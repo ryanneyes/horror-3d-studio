@@ -1,0 +1,1046 @@
+{
+  "project": "horror-3d-studio — HyperFrames Engine",
+  "title": "KAMAR 07",
+  "channel": "arsip malam",
+  "logline": "Seorang penyewa kos tua melanggar satu-satunya aturan: jangan buka mata saat lampu berkedip tiga kali.",
+  "genre": "urban legend psikologis Indonesia",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 92.61,
+    "totalFrames": 2778,
+    "aspect": "9:16"
+  },
+  "generatedBy": "scripts/build_timeline.mjs (audio-first: durasi tiap adegan = durasi VO asli)",
+  "audioMaster": {
+    "targetLufs": -14,
+    "truePeakDb": -1.5
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "name": "KORIDOR",
+      "title": "Hook — koridor kos tua",
+      "summary": "Kamera menyusup pelan ke koridor kos. Satu lampu gantung berayun, pintu kamar 07 setengah terbuka, kabut tebal menelan ujung koridor.",
+      "timing": {
+        "startSec": 0,
+        "endSec": 14.316,
+        "durationSec": 14.316,
+        "startFrame": 0,
+        "endFrame": 429
+      },
+      "cameraMove": "slow creeping dolly maju 0.42 unit/detik, lookAt drift 0.04, tremor sin(t*1.8) amplitudo 0.012",
+      "lighting": "satu bulb tungsten #DFA664 di langit-langit + cold rim dari jendela jauh #B2BCC6; foreground underexposed",
+      "narration": [
+        {
+          "line": "vo_01",
+          "startSec": 2.4,
+          "endSec": 9.816,
+          "text": "Kalau malam-malam kamu mendengar jam berdentang satu kali, jangan pernah menoleh ke cermin."
+        },
+        {
+          "line": "vo_02",
+          "startSec": 10.8,
+          "endSec": 15.576,
+          "text": "Itu bukan jam. Itu sesuatu yang sedang menghitung."
+        }
+      ],
+      "beats": [
+        {
+          "scene": "A",
+          "timeSec": 0,
+          "frame": 0,
+          "action": "frame 0 = thumbnail cover (judul + badge), subtitle disembunyikan"
+        },
+        {
+          "scene": "A",
+          "timeSec": 0.07,
+          "frame": 2,
+          "action": "cover hilang (display none), 3D diorama terlihat penuh"
+        },
+        {
+          "scene": "A",
+          "timeSec": 2.25,
+          "frame": 68,
+          "action": "lampu gantung mulai berayun, dentang jam pertama"
+        },
+        {
+          "scene": "A",
+          "timeSec": 10.7,
+          "frame": 321,
+          "action": "dolly merayap lebih dekat ke pintu 07; kabut menebal"
+        }
+      ],
+      "sfx": [
+        "bell @ vo_01 -0.15",
+        "drone bed"
+      ],
+      "danger": "pintu 07 tidak pernah menutup penuh"
+    },
+    {
+      "id": "B",
+      "name": "KAMAR 07",
+      "title": "Setup — di dalam kamar",
+      "summary": "Cut keras ke dalam kamar: jam dinding berhenti di 02:17, cermin retak bersandar di dinding, ponsel menyala di lantai memantulkan cahaya biru.",
+      "timing": {
+        "startSec": 14.316,
+        "endSec": 30.7,
+        "durationSec": 16.384,
+        "startFrame": 429,
+        "endFrame": 921
+      },
+      "cameraMove": "dolly menyamping sangat pelan 0.30 unit/detik dari kiri ke kanan, kamera berhenti sebelum cermin keluar frame",
+      "lighting": "cold moonlight rim #B2BCC6 dari jendela kiri, fill biru dari layar ponsel, jam mendapat glow amber tipis",
+      "narration": [
+        {
+          "line": "vo_03",
+          "startSec": 15.916,
+          "endSec": 20.692,
+          "text": "Aku tinggal di kos tua dekat stasiun. Kamar nomor tujuh."
+        },
+        {
+          "line": "vo_04",
+          "startSec": 22.2,
+          "endSec": 30.768,
+          "text": "Pemiliknya cuma berpesan satu aturan. Kalau lampu berkedip tiga kali, tutup matamu sampai pagi."
+        }
+      ],
+      "beats": [
+        {
+          "scene": "B",
+          "timeSec": 14.816,
+          "frame": 444,
+          "action": "cut masuk; jam dinding terlihat jelas di dinding belakang"
+        },
+        {
+          "scene": "B",
+          "timeSec": 22.2,
+          "frame": 666,
+          "action": "cermin retak masuk frame kanan; ponsel berkedip satu kali"
+        }
+      ],
+      "sfx": [
+        "clock tick halus",
+        "drone naik 1.5 dB"
+      ],
+      "danger": "jarum jam tidak bergerak sama sekali"
+    },
+    {
+      "id": "C",
+      "name": "TIGA KEDIPAN",
+      "title": "Aturan dilanggar",
+      "summary": "Close-up lampu gantung. Bulb berkedip tiga kali dengan ritme tidak rata; setiap kedipan, kamera bergerak 10 cm lebih dekat ke pintu yang kini terbuka sedikit.",
+      "timing": {
+        "startSec": 30.7,
+        "endSec": 44,
+        "durationSec": 13.3,
+        "startFrame": 921,
+        "endFrame": 1320
+      },
+      "cameraMove": "micro dolly 0.18 unit/detik + punch 0.04 pada tiap kedipan",
+      "lighting": "cahaya tunggal bulb berkedip; saat mati, hanya rim dingin yang tersisa di kusen pintu",
+      "narration": [
+        {
+          "line": "vo_05",
+          "startSec": 32,
+          "endSec": 35.768,
+          "text": "Malam ketujuh, lampu itu berkedip sekali."
+        },
+        {
+          "line": "vo_06",
+          "startSec": 36.6,
+          "endSec": 38.184,
+          "text": "Dua kali."
+        },
+        {
+          "line": "vo_07",
+          "startSec": 40.6,
+          "endSec": 42.208,
+          "text": "Tiga kali."
+        }
+      ],
+      "beats": [
+        {
+          "scene": "C",
+          "timeSec": 32.4,
+          "frame": 972,
+          "action": "kedipan 1 (0.42 s)"
+        },
+        {
+          "scene": "C",
+          "timeSec": 36.4,
+          "frame": 1092,
+          "action": "kedipan 2 (0.26 s) + pintu bergeser terbuka 4°"
+        },
+        {
+          "scene": "C",
+          "timeSec": 40.4,
+          "frame": 1212,
+          "action": "kedipan 3 (0.60 s) + sting"
+        },
+        {
+          "scene": "C",
+          "timeSec": 41.6,
+          "frame": 1248,
+          "action": "lampu menyala penuh sesaat lalu turun ke 40%"
+        }
+      ],
+      "sfx": [
+        "sting @ vo_07 -0.2",
+        "riser 6.6 s menuju kedipan 3"
+      ],
+      "danger": "pintu bergerak tanpa ada yang menyentuhnya"
+    },
+    {
+      "id": "D",
+      "name": "CERMIN",
+      "title": "Reveal — ada yang di belakang",
+      "summary": "Cermin retak memantulkan ruangan. Di dalam pantulan, sesosok siluet berdiri di belakang bahu penonton — hanya kontur gelap dan sepasang mata menyala.",
+      "timing": {
+        "startSec": 44,
+        "endSec": 59.4,
+        "durationSec": 15.4,
+        "startFrame": 1320,
+        "endFrame": 1782
+      },
+      "cameraMove": "kamera hampir berhenti (0.09 unit/detik), hanya napas kamera",
+      "lighting": "amber soft dari kiri, kegelapan total di dalam cermin; mata memakai CanvasTexture emissive",
+      "narration": [
+        {
+          "line": "vo_08",
+          "startSec": 45.2,
+          "endSec": 48.248,
+          "text": "Dan aku tetap membuka mata."
+        },
+        {
+          "line": "vo_09",
+          "startSec": 50,
+          "endSec": 56.504,
+          "text": "Di cermin, ada yang berdiri di belakangku. Padahal kamarku kosong."
+        }
+      ],
+      "beats": [
+        {
+          "scene": "D",
+          "timeSec": 45.7,
+          "frame": 1371,
+          "action": "cermin terisi penuh frame; pantulan mulai tidak sinkron"
+        },
+        {
+          "scene": "D",
+          "timeSec": 51.6,
+          "frame": 1548,
+          "action": "siluet muncul perlahan di dalam cermin"
+        },
+        {
+          "scene": "D",
+          "timeSec": 53.4,
+          "frame": 1602,
+          "action": "sepasang mata menyala — sting kedua"
+        }
+      ],
+      "sfx": [
+        "sting @ vo_09 +3.4",
+        "drone turun, tick berhenti"
+      ],
+      "danger": "pantulan menunjukkan ruangan yang lebih gelap dari aslinya"
+    },
+    {
+      "id": "E",
+      "name": "PUNCAK",
+      "title": "Pintu terbuka penuh",
+      "summary": "Tanpa narasi. Pintu terbuka penuh ke kegelapan; kamera terus mendorong masuk sampai sepasang mata di kabut memenuhi frame, lalu potong ke hitam.",
+      "timing": {
+        "startSec": 59.4,
+        "endSec": 72.2,
+        "durationSec": 12.8,
+        "startFrame": 1782,
+        "endFrame": 2166
+      },
+      "cameraMove": "creeping dolly 0.55 unit/detik (batas maksimum), tidak pernah menyentuh pintu",
+      "lighting": "keyLight darah #DC2626 sangat redup dari balik pintu + fog density 0.135",
+      "narration": [],
+      "beats": [
+        {
+          "scene": "E",
+          "timeSec": 59.4,
+          "frame": 1782,
+          "action": "cut keras ke pintu; satu riser 8.2 s mulai"
+        },
+        {
+          "scene": "E",
+          "timeSec": 63.8,
+          "frame": 1914,
+          "action": "mata muncul di kabut, blur, lalu menghilang"
+        },
+        {
+          "scene": "E",
+          "timeSec": 65.4,
+          "frame": 1962,
+          "action": "sting ketiga; kamera berhenti 4.2 unit dari target"
+        },
+        {
+          "scene": "E",
+          "timeSec": 68.8,
+          "frame": 2064,
+          "action": "fog memenuhi frame, semua cahaya padam"
+        }
+      ],
+      "sfx": [
+        "riser 8.2 s",
+        "sting @ scene+6.0",
+        "silence narasi"
+      ],
+      "danger": "tidak ada narasi — hanya drone dan napas"
+    },
+    {
+      "id": "F",
+      "name": "PENUTUP",
+      "title": "Button + brand",
+      "summary": "Kembali ke koridor dari kejauhan. Jam dinding bercahaya di ujung koridor. Narasi menutup dengan ancaman personal, lalu end card brand.",
+      "timing": {
+        "startSec": 72.2,
+        "endSec": 92.61,
+        "durationSec": 20.41,
+        "startFrame": 2166,
+        "endFrame": 2778
+      },
+      "cameraMove": "dolly mundur 0.28 unit/detik, sangat lambat, berhenti di akhir",
+      "lighting": "bulb amber redup + glow jam; vignette bawah paling pekat",
+      "narration": [
+        {
+          "line": "vo_10",
+          "startSec": 73.6,
+          "endSec": 82.648,
+          "text": "Sekarang, setiap malam, jam itu masih berdentang. Satu kali. Tepat pukul dua lewat tujuh belas."
+        },
+        {
+          "line": "vo_11",
+          "startSec": 84.2,
+          "endSec": 89.176,
+          "text": "Kalau nanti malam kamu mendengar dentangnya, jangan jawab."
+        }
+      ],
+      "beats": [
+        {
+          "scene": "F",
+          "timeSec": 72.2,
+          "frame": 2166,
+          "action": "cut ke koridor lebar; jam bercahaya"
+        },
+        {
+          "scene": "F",
+          "timeSec": 79.8,
+          "frame": 2394,
+          "action": "dentang kedua (motif 02:17)"
+        },
+        {
+          "scene": "F",
+          "timeSec": 84.8,
+          "frame": 2544,
+          "action": "end card: arsip/malam + CTA 'ikuti untuk arsip berikutnya'"
+        }
+      ],
+      "sfx": [
+        "bell @ vo_10 +6.2",
+        "sting penutup"
+      ],
+      "danger": "frame terakhir tetap menampilkan jam"
+    }
+  ],
+  "subtitles": {
+    "rule": "5–6 kata per frasa, maks 2 baris, fade-in per kata 0.13 s (power3.out), fade-out frase 0.16 s (power2.in)",
+    "phrases": [
+      {
+        "startSec": 2.47,
+        "endSec": 6.364,
+        "scene": "A",
+        "text": "Kalau malam-malam kamu mendengar jam berdentang",
+        "words": [
+          {
+            "word": "Kalau",
+            "startSec": 2.47,
+            "endSec": 2.898
+          },
+          {
+            "word": "malam-malam",
+            "startSec": 2.991,
+            "endSec": 3.674
+          },
+          {
+            "word": "kamu",
+            "startSec": 3.824,
+            "endSec": 4.252
+          },
+          {
+            "word": "mendengar",
+            "startSec": 4.346,
+            "endSec": 4.901
+          },
+          {
+            "word": "jam",
+            "startSec": 5.023,
+            "endSec": 5.323
+          },
+          {
+            "word": "berdentang",
+            "startSec": 5.389,
+            "endSec": 5.944
+          }
+        ]
+      },
+      {
+        "startSec": 6.066,
+        "endSec": 9.549,
+        "scene": "A",
+        "text": "satu kali, jangan pernah menoleh ke",
+        "words": [
+          {
+            "word": "satu",
+            "startSec": 6.066,
+            "endSec": 6.493
+          },
+          {
+            "word": "kali,",
+            "startSec": 6.587,
+            "endSec": 7.015
+          },
+          {
+            "word": "jangan",
+            "startSec": 7.109,
+            "endSec": 7.536
+          },
+          {
+            "word": "pernah",
+            "startSec": 7.63,
+            "endSec": 8.058
+          },
+          {
+            "word": "menoleh",
+            "startSec": 8.152,
+            "endSec": 8.707
+          },
+          {
+            "word": "ke",
+            "startSec": 8.829,
+            "endSec": 9.129
+          }
+        ]
+      },
+      {
+        "startSec": 9.195,
+        "endSec": 10.042,
+        "scene": "A",
+        "text": "cermin.",
+        "words": [
+          {
+            "word": "cermin.",
+            "startSec": 9.195,
+            "endSec": 9.622
+          }
+        ]
+      },
+      {
+        "startSec": 10.87,
+        "endSec": 14.5,
+        "scene": "A",
+        "text": "Itu bukan jam. Itu sesuatu yang",
+        "words": [
+          {
+            "word": "Itu",
+            "startSec": 10.87,
+            "endSec": 11.342
+          },
+          {
+            "word": "bukan",
+            "startSec": 11.446,
+            "endSec": 11.918
+          },
+          {
+            "word": "jam.",
+            "startSec": 12.021,
+            "endSec": 12.353
+          },
+          {
+            "word": "Itu",
+            "startSec": 12.425,
+            "endSec": 12.897
+          },
+          {
+            "word": "sesuatu",
+            "startSec": 13.001,
+            "endSec": 13.614
+          },
+          {
+            "word": "yang",
+            "startSec": 13.749,
+            "endSec": 14.08
+          }
+        ]
+      },
+      {
+        "startSec": 14.153,
+        "endSec": 15.761,
+        "scene": "A",
+        "text": "sedang menghitung.",
+        "words": [
+          {
+            "word": "sedang",
+            "startSec": 14.153,
+            "endSec": 14.625
+          },
+          {
+            "word": "menghitung.",
+            "startSec": 14.728,
+            "endSec": 15.341
+          }
+        ]
+      },
+      {
+        "startSec": 15.986,
+        "endSec": 18.818,
+        "scene": "B",
+        "text": "Aku tinggal di kos tua dekat",
+        "words": [
+          {
+            "word": "Aku",
+            "startSec": 15.986,
+            "endSec": 16.388
+          },
+          {
+            "word": "tinggal",
+            "startSec": 16.476,
+            "endSec": 16.878
+          },
+          {
+            "word": "di",
+            "startSec": 16.966,
+            "endSec": 17.247
+          },
+          {
+            "word": "kos",
+            "startSec": 17.309,
+            "endSec": 17.591
+          },
+          {
+            "word": "tua",
+            "startSec": 17.653,
+            "endSec": 17.935
+          },
+          {
+            "word": "dekat",
+            "startSec": 17.997,
+            "endSec": 18.398
+          }
+        ]
+      },
+      {
+        "startSec": 18.486,
+        "endSec": 20.924,
+        "scene": "B",
+        "text": "stasiun. Kamar nomor tujuh.",
+        "words": [
+          {
+            "word": "stasiun.",
+            "startSec": 18.486,
+            "endSec": 19.008
+          },
+          {
+            "word": "Kamar",
+            "startSec": 19.122,
+            "endSec": 19.524
+          },
+          {
+            "word": "nomor",
+            "startSec": 19.612,
+            "endSec": 20.014
+          },
+          {
+            "word": "tujuh.",
+            "startSec": 20.102,
+            "endSec": 20.504
+          }
+        ]
+      },
+      {
+        "startSec": 22.27,
+        "endSec": 26.42,
+        "scene": "B",
+        "text": "Pemiliknya cuma berpesan satu aturan. Kalau",
+        "words": [
+          {
+            "word": "Pemiliknya",
+            "startSec": 22.27,
+            "endSec": 22.966
+          },
+          {
+            "word": "cuma",
+            "startSec": 23.119,
+            "endSec": 23.555
+          },
+          {
+            "word": "berpesan",
+            "startSec": 23.651,
+            "endSec": 24.217
+          },
+          {
+            "word": "satu",
+            "startSec": 24.342,
+            "endSec": 24.778
+          },
+          {
+            "word": "aturan.",
+            "startSec": 24.874,
+            "endSec": 25.44
+          },
+          {
+            "word": "Kalau",
+            "startSec": 25.564,
+            "endSec": 26
+          }
+        ]
+      },
+      {
+        "startSec": 26.096,
+        "endSec": 29.9,
+        "scene": "B",
+        "text": "lampu berkedip tiga kali, tutup matamu",
+        "words": [
+          {
+            "word": "lampu",
+            "startSec": 26.096,
+            "endSec": 26.532
+          },
+          {
+            "word": "berkedip",
+            "startSec": 26.628,
+            "endSec": 27.194
+          },
+          {
+            "word": "tiga",
+            "startSec": 27.318,
+            "endSec": 27.754
+          },
+          {
+            "word": "kali,",
+            "startSec": 27.85,
+            "endSec": 28.286
+          },
+          {
+            "word": "tutup",
+            "startSec": 28.382,
+            "endSec": 28.818
+          },
+          {
+            "word": "matamu",
+            "startSec": 28.914,
+            "endSec": 29.48
+          }
+        ]
+      },
+      {
+        "startSec": 29.604,
+        "endSec": 30.992,
+        "scene": "B",
+        "text": "sampai pagi.",
+        "words": [
+          {
+            "word": "sampai",
+            "startSec": 29.604,
+            "endSec": 30.04
+          },
+          {
+            "word": "pagi.",
+            "startSec": 30.136,
+            "endSec": 30.572
+          }
+        ]
+      },
+      {
+        "startSec": 32.07,
+        "endSec": 35.966,
+        "scene": "C",
+        "text": "Malam ketujuh, lampu itu berkedip sekali.",
+        "words": [
+          {
+            "word": "Malam",
+            "startSec": 32.07,
+            "endSec": 32.498
+          },
+          {
+            "word": "ketujuh,",
+            "startSec": 32.592,
+            "endSec": 33.147
+          },
+          {
+            "word": "lampu",
+            "startSec": 33.269,
+            "endSec": 33.697
+          },
+          {
+            "word": "itu",
+            "startSec": 33.791,
+            "endSec": 34.219
+          },
+          {
+            "word": "berkedip",
+            "startSec": 34.313,
+            "endSec": 34.868
+          },
+          {
+            "word": "sekali.",
+            "startSec": 34.99,
+            "endSec": 35.546
+          }
+        ]
+      },
+      {
+        "startSec": 36.67,
+        "endSec": 38.354,
+        "scene": "C",
+        "text": "Dua kali.",
+        "words": [
+          {
+            "word": "Dua",
+            "startSec": 36.67,
+            "endSec": 37.148
+          },
+          {
+            "word": "kali.",
+            "startSec": 37.253,
+            "endSec": 37.934
+          }
+        ]
+      },
+      {
+        "startSec": 40.67,
+        "endSec": 42.399,
+        "scene": "C",
+        "text": "Tiga kali.",
+        "words": [
+          {
+            "word": "Tiga",
+            "startSec": 40.67,
+            "endSec": 41.26
+          },
+          {
+            "word": "kali.",
+            "startSec": 41.389,
+            "endSec": 41.979
+          }
+        ]
+      },
+      {
+        "startSec": 45.27,
+        "endSec": 48.464,
+        "scene": "D",
+        "text": "Dan aku tetap membuka mata.",
+        "words": [
+          {
+            "word": "Dan",
+            "startSec": 45.27,
+            "endSec": 45.601
+          },
+          {
+            "word": "aku",
+            "startSec": 45.674,
+            "endSec": 46.146
+          },
+          {
+            "word": "tetap",
+            "startSec": 46.249,
+            "endSec": 46.721
+          },
+          {
+            "word": "membuka",
+            "startSec": 46.825,
+            "endSec": 47.438
+          },
+          {
+            "word": "mata.",
+            "startSec": 47.572,
+            "endSec": 48.044
+          }
+        ]
+      },
+      {
+        "startSec": 50.07,
+        "endSec": 53.644,
+        "scene": "D",
+        "text": "Di cermin, ada yang berdiri di",
+        "words": [
+          {
+            "word": "Di",
+            "startSec": 50.07,
+            "endSec": 50.414
+          },
+          {
+            "word": "cermin,",
+            "startSec": 50.489,
+            "endSec": 50.979
+          },
+          {
+            "word": "ada",
+            "startSec": 51.087,
+            "endSec": 51.577
+          },
+          {
+            "word": "yang",
+            "startSec": 51.685,
+            "endSec": 52.029
+          },
+          {
+            "word": "berdiri",
+            "startSec": 52.104,
+            "endSec": 52.74
+          },
+          {
+            "word": "di",
+            "startSec": 52.88,
+            "endSec": 53.224
+          }
+        ]
+      },
+      {
+        "startSec": 53.299,
+        "endSec": 56.716,
+        "scene": "D",
+        "text": "belakangku. Padahal kamarku kosong.",
+        "words": [
+          {
+            "word": "belakangku.",
+            "startSec": 53.299,
+            "endSec": 54.082
+          },
+          {
+            "word": "Padahal",
+            "startSec": 54.254,
+            "endSec": 54.89
+          },
+          {
+            "word": "kamarku",
+            "startSec": 55.03,
+            "endSec": 55.667
+          },
+          {
+            "word": "kosong.",
+            "startSec": 55.806,
+            "endSec": 56.296
+          }
+        ]
+      },
+      {
+        "startSec": 73.67,
+        "endSec": 77.535,
+        "scene": "F",
+        "text": "Sekarang, setiap malam, jam itu masih",
+        "words": [
+          {
+            "word": "Sekarang,",
+            "startSec": 73.67,
+            "endSec": 74.3
+          },
+          {
+            "word": "setiap",
+            "startSec": 74.439,
+            "endSec": 74.924
+          },
+          {
+            "word": "malam,",
+            "startSec": 75.03,
+            "endSec": 75.516
+          },
+          {
+            "word": "jam",
+            "startSec": 75.622,
+            "endSec": 75.963
+          },
+          {
+            "word": "itu",
+            "startSec": 76.037,
+            "endSec": 76.523
+          },
+          {
+            "word": "masih",
+            "startSec": 76.629,
+            "endSec": 77.115
+          }
+        ]
+      },
+      {
+        "startSec": 77.221,
+        "endSec": 81.118,
+        "scene": "F",
+        "text": "berdentang. Satu kali. Tepat pukul dua",
+        "words": [
+          {
+            "word": "berdentang.",
+            "startSec": 77.221,
+            "endSec": 77.851
+          },
+          {
+            "word": "Satu",
+            "startSec": 77.99,
+            "endSec": 78.475
+          },
+          {
+            "word": "kali.",
+            "startSec": 78.582,
+            "endSec": 79.067
+          },
+          {
+            "word": "Tepat",
+            "startSec": 79.173,
+            "endSec": 79.659
+          },
+          {
+            "word": "pukul",
+            "startSec": 79.765,
+            "endSec": 80.251
+          },
+          {
+            "word": "dua",
+            "startSec": 80.357,
+            "endSec": 80.698
+          }
+        ]
+      },
+      {
+        "startSec": 80.772,
+        "endSec": 82.861,
+        "scene": "F",
+        "text": "lewat tujuh belas.",
+        "words": [
+          {
+            "word": "lewat",
+            "startSec": 80.772,
+            "endSec": 81.258
+          },
+          {
+            "word": "tujuh",
+            "startSec": 81.364,
+            "endSec": 81.85
+          },
+          {
+            "word": "belas.",
+            "startSec": 81.956,
+            "endSec": 82.441
+          }
+        ]
+      },
+      {
+        "startSec": 84.27,
+        "endSec": 88.247,
+        "scene": "F",
+        "text": "Kalau nanti malam kamu mendengar dentangnya,",
+        "words": [
+          {
+            "word": "Kalau",
+            "startSec": 84.27,
+            "endSec": 84.728
+          },
+          {
+            "word": "nanti",
+            "startSec": 84.829,
+            "endSec": 85.287
+          },
+          {
+            "word": "malam",
+            "startSec": 85.388,
+            "endSec": 85.846
+          },
+          {
+            "word": "kamu",
+            "startSec": 85.947,
+            "endSec": 86.405
+          },
+          {
+            "word": "mendengar",
+            "startSec": 86.506,
+            "endSec": 87.101
+          },
+          {
+            "word": "dentangnya,",
+            "startSec": 87.232,
+            "endSec": 87.827
+          }
+        ]
+      },
+      {
+        "startSec": 87.958,
+        "endSec": 89.395,
+        "scene": "F",
+        "text": "jangan jawab.",
+        "words": [
+          {
+            "word": "jangan",
+            "startSec": 87.958,
+            "endSec": 88.416
+          },
+          {
+            "word": "jawab.",
+            "startSec": 88.517,
+            "endSec": 88.975
+          }
+        ]
+      }
+    ]
+  },
+  "thumbnail": {
+    "frames": [
+      0,
+      1
+    ],
+    "hideAtSec": 0.07,
+    "contains": [
+      "judul kontras tinggi",
+      "badge kategori",
+      "sudut kamera 3D paling mencekam"
+    ],
+    "note": "subtitle-container disembunyikan pada t < 0.07 s agar cover bersih"
+  },
+  "audio": {
+    "vo": {
+      "voice": "id-ID pria, rate -5%, pitch -3Hz (edge-tts) / Arena TTS id-ID",
+      "sources": [
+        "local-arena-tts",
+        "placeholder-wav"
+      ],
+      "lineCount": 11,
+      "sourcesNote": "sebagian baris masih placeholder — jalankan ulang pipeline setelah VO tersedia"
+    },
+    "design": {
+      "drone": "sub-bass 55–85 Hz kontinu (tanpa jeda hening)",
+      "risers": [
+        {
+          "start": 37.4,
+          "dur": 6.6
+        },
+        {
+          "start": 55.4,
+          "dur": 8.2
+        }
+      ],
+      "stings": [
+        {
+          "start": 43.2,
+          "dur": 3.6
+        },
+        {
+          "start": 62,
+          "dur": 5
+        },
+        {
+          "start": 85,
+          "dur": 3.2
+        }
+      ],
+      "bells": [
+        2.55,
+        86.4
+      ],
+      "lufs": -14
+    }
+  }
+}
