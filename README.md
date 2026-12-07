@@ -119,15 +119,19 @@ sebagai artefak.
 ### Render di mesin tanpa GPU
 
 `npx hyperframes render` bisa kehilangan compositor setelah ribuan frame di mesin
-software-GL (gejala: ekor video jadi hitam). `scripts/render_frames.mjs` menangkap frame
-per frame dengan Chrome baru setiap chunk, jadi aman untuk render panjang:
+software-GL (gejala: ekor video jadi hitam), dan pipe encoder-nya memperlambat capture.
+`scripts/capture_sequence.mjs` menangkap per frame ke deret JPEG (≈4× lebih cepat dari
+PNG), restart Chrome tiap N frame, mendeteksi frame hitam lalu menangkap ulang, dan
+meng-encode sekali dengan ffmpeg:
 
 ```bash
-node scripts/render_frames.mjs --from 87.8 --to 92.7 --out /tmp/tail --codec png --crf 20
+node scripts/capture_sequence.mjs --out renders/kamar-07.mp4 --chunk 700
+node scripts/capture_sequence.mjs --from 87.8 --to 92.7 --out /tmp/tail.mp4   # potongan
 ```
 
-Hasil render final (`out/kamar-07.mp4`, 92.7 s, 1080x1920, 30 fps, AAC 192k, −14.3 LUFS)
-dibuat dari master HyperFrames (0–87.8 s) + chunk hasil skrip ini (87.8–92.7 s).
+Render final ada di **`renders/kamar-07.mp4`** (92,6 s, 1080x1920, 30 fps, AAC 192k,
+2.778 frame, −14.3 LUFS). Folder `out/` tidak ikut tersimpan di snapshot workspace, jadi
+hasil render disimpan di `renders/`.
 
 ## 8. Catatan jujur
 
