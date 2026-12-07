@@ -1,0 +1,39 @@
+# dependensi & cache
+node_modules/
+.next/
+.cache/
+.parcel-cache/
+
+# materi referensi (unduhan Google Drive + hasil ekstraksi frame) — tidak untuk repo
+reference_videos/
+reference_frames/
+_sheets/
+
+# artefak HyperFrames (laporan check, snapshot sementara)
+.hyperframes/
+
+# berkas kerja agen / lingkungan lokal
+.agents/
+.claude/
+agent/
+google_drive/
+skills-lock.json
+.env
+.env.local
+
+# hasil render besar (diunggah sebagai artefak CI, bukan isi repo)
+out/*.mp4
+out/*.mp4.*
+out/*.webm
+out/*.mov
+out/raw/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# audio kerja (WAV besar + potongan VO) — yang masuk repo hanya mix akhir MP3
+public/audio/*.wav
+public/audio/vo/
+public/audio/.build/

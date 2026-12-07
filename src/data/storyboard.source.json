@@ -1,0 +1,110 @@
+{
+  "title": "KAMAR 07",
+  "channel": "arsip malam",
+  "logline": "Seorang penyewa kos tua melanggar satu-satunya aturan: jangan buka mata saat lampu berkedip tiga kali.",
+  "genre": "urban legend psikologis Indonesia",
+  "fps": 30,
+  "resolution": "1080x1920",
+  "audioFirst": true,
+  "notes": "Semua waktu dihitung ulang dari VO asli oleh scripts/build_timeline.mjs. 'anchorEnd' menentukan batas adegan terhadap awal sebuah baris VO; 'beats[].at' boleh berupa 'line:vo_xx' dengan offset detik relatif.",
+  "scenes": [
+    {
+      "id": "A",
+      "name": "KORIDOR",
+      "title": "Hook — koridor kos tua",
+      "summary": "Kamera menyusup pelan ke koridor kos. Satu lampu gantung berayun, pintu kamar 07 setengah terbuka, kabut tebal menelan ujung koridor.",
+      "anchor": { "start": 0, "endBefore": { "line": "vo_03", "lead": 1.6 } },
+      "cameraMove": "slow creeping dolly maju 0.42 unit/detik, lookAt drift 0.04, tremor sin(t*1.8) amplitudo 0.012",
+      "lighting": "satu bulb tungsten #DFA664 di langit-langit + cold rim dari jendela jauh #B2BCC6; foreground underexposed",
+      "beats": [
+        { "at": "scene", "offset": 0.0, "action": "frame 0 = thumbnail cover (judul + badge), subtitle disembunyikan" },
+        { "at": "scene", "offset": 0.07, "action": "cover hilang (display none), 3D diorama terlihat penuh" },
+        { "at": "line:vo_01", "offset": -0.15, "action": "lampu gantung mulai berayun, dentang jam pertama" },
+        { "at": "line:vo_02", "offset": -0.1, "action": "dolly merayap lebih dekat ke pintu 07; kabut menebal" }
+      ],
+      "sfx": ["bell @ vo_01 -0.15", "drone bed"],
+      "danger": "pintu 07 tidak pernah menutup penuh"
+    },
+    {
+      "id": "B",
+      "name": "KAMAR 07",
+      "title": "Setup — di dalam kamar",
+      "summary": "Cut keras ke dalam kamar: jam dinding berhenti di 02:17, cermin retak bersandar di dinding, ponsel menyala di lantai memantulkan cahaya biru.",
+      "anchor": { "endBefore": { "line": "vo_05", "lead": 1.3 } },
+      "cameraMove": "dolly menyamping sangat pelan 0.30 unit/detik dari kiri ke kanan, kamera berhenti sebelum cermin keluar frame",
+      "lighting": "cold moonlight rim #B2BCC6 dari jendela kiri, fill biru dari layar ponsel, jam mendapat glow amber tipis",
+      "beats": [
+        { "at": "line:vo_03", "offset": -1.1, "action": "cut masuk; jam dinding terlihat jelas di dinding belakang" },
+        { "at": "line:vo_04", "offset": 0.0, "action": "cermin retak masuk frame kanan; ponsel berkedip satu kali" }
+      ],
+      "sfx": ["clock tick halus", "drone naik 1.5 dB"],
+      "danger": "jarum jam tidak bergerak sama sekali"
+    },
+    {
+      "id": "C",
+      "name": "TIGA KEDIPAN",
+      "title": "Aturan dilanggar",
+      "summary": "Close-up lampu gantung. Bulb berkedip tiga kali dengan ritme tidak rata; setiap kedipan, kamera bergerak 10 cm lebih dekat ke pintu yang kini terbuka sedikit.",
+      "anchor": { "endBefore": { "line": "vo_08", "lead": 1.2 } },
+      "cameraMove": "micro dolly 0.18 unit/detik + punch 0.04 pada tiap kedipan",
+      "lighting": "cahaya tunggal bulb berkedip; saat mati, hanya rim dingin yang tersisa di kusen pintu",
+      "beats": [
+        { "at": "line:vo_05", "offset": 0.4, "action": "kedipan 1 (0.42 s)" },
+        { "at": "line:vo_06", "offset": -0.2, "action": "kedipan 2 (0.26 s) + pintu bergeser terbuka 4°" },
+        { "at": "line:vo_07", "offset": -0.2, "action": "kedipan 3 (0.60 s) + sting" },
+        { "at": "line:vo_07", "offset": 1.0, "action": "lampu menyala penuh sesaat lalu turun ke 40%" }
+      ],
+      "sfx": ["sting @ vo_07 -0.2", "riser 6.6 s menuju kedipan 3"],
+      "danger": "pintu bergerak tanpa ada yang menyentuhnya"
+    },
+    {
+      "id": "D",
+      "name": "CERMIN",
+      "title": "Reveal — ada yang di belakang",
+      "summary": "Cermin retak memantulkan ruangan. Di dalam pantulan, sesosok siluet berdiri di belakang bahu penonton — hanya kontur gelap dan sepasang mata menyala.",
+      "anchor": { "endBefore": { "line": "vo_10", "lead": 14.2 } },
+      "cameraMove": "kamera hampir berhenti (0.09 unit/detik), hanya napas kamera",
+      "lighting": "amber soft dari kiri, kegelapan total di dalam cermin; mata memakai CanvasTexture emissive",
+      "beats": [
+        { "at": "line:vo_08", "offset": 0.5, "action": "cermin terisi penuh frame; pantulan mulai tidak sinkron" },
+        { "at": "line:vo_09", "offset": 1.6, "action": "siluet muncul perlahan di dalam cermin" },
+        { "at": "line:vo_09", "offset": 3.4, "action": "sepasang mata menyala — sting kedua" }
+      ],
+      "sfx": ["sting @ vo_09 +3.4", "drone turun, tick berhenti"],
+      "danger": "pantulan menunjukkan ruangan yang lebih gelap dari aslinya"
+    },
+    {
+      "id": "E",
+      "name": "PUNCAK",
+      "title": "Pintu terbuka penuh",
+      "summary": "Tanpa narasi. Pintu terbuka penuh ke kegelapan; kamera terus mendorong masuk sampai sepasang mata di kabut memenuhi frame, lalu potong ke hitam.",
+      "anchor": { "endBefore": { "line": "vo_10", "lead": 1.4 }, "durationFallback": 14.2 },
+      "cameraMove": "creeping dolly 0.55 unit/detik (batas maksimum), tidak pernah menyentuh pintu",
+      "lighting": "keyLight darah #DC2626 sangat redup dari balik pintu + fog density 0.135",
+      "beats": [
+        { "at": "scene", "offset": 0.0, "action": "cut keras ke pintu; satu riser 8.2 s mulai" },
+        { "at": "scene", "offset": 4.4, "action": "mata muncul di kabut, blur, lalu menghilang" },
+        { "at": "scene", "offset": 6.0, "action": "sting ketiga; kamera berhenti 4.2 unit dari target" },
+        { "at": "scene", "offset": 9.4, "action": "fog memenuhi frame, semua cahaya padam" }
+      ],
+      "sfx": ["riser 8.2 s", "sting @ scene+6.0", "silence narasi"],
+      "danger": "tidak ada narasi — hanya drone dan napas"
+    },
+    {
+      "id": "F",
+      "name": "PENUTUP",
+      "title": "Button + brand",
+      "summary": "Kembali ke koridor dari kejauhan. Jam dinding bercahaya di ujung koridor. Narasi menutup dengan ancaman personal, lalu end card brand.",
+      "anchor": { "endBefore": null },
+      "cameraMove": "dolly mundur 0.28 unit/detik, sangat lambat, berhenti di akhir",
+      "lighting": "bulb amber redup + glow jam; vignette bawah paling pekat",
+      "beats": [
+        { "at": "line:vo_10", "offset": -1.4, "action": "cut ke koridor lebar; jam bercahaya" },
+        { "at": "line:vo_10", "offset": 6.2, "action": "dentang kedua (motif 02:17)" },
+        { "at": "line:vo_11", "offset": 0.6, "action": "end card: arsip/malam + CTA 'ikuti untuk arsip berikutnya'" }
+      ],
+      "sfx": ["bell @ vo_10 +6.2", "sting penutup"],
+      "danger": "frame terakhir tetap menampilkan jam"
+    }
+  ]
+}
