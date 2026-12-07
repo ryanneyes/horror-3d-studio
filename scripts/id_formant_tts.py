@@ -44,25 +44,95 @@ def env(n, attack, release, sr=SR):
         else: out[i] = 1.0
     return out
 
-def formant_vowel(v, dur_ms, pitch, sr=SR):
+class Resonator:
+    """2-pole band-pass formant resonator (Klatt cascade style).
+
+    retune() updates coefficients WITHOUT touching y1/y2 — resetting the state
+    (which an earlier version did) stops the filter ringing and destroys the
+    formant peaks, leaving a flat harmonic stack.
+    """
+
+    def __init__(self, f, bw, sr=SR):
+        self.sr = sr
+        self.y1 = 0.0
+        self.y2 = 0.0
+        self.retune(f, bw)
+
+    def retune(self, f, bw):
+        f = max(60.0, min(f, self.sr * 0.45))
+        r = math.exp(-math.pi * bw / self.sr)
+        theta = 2 * math.pi * f / self.sr
+        self.a1 = -2 * r * math.cos(theta)
+        self.a2 = r * r
+        # unity gain at DC so different formants stay balanced
+        self.gain = (1 - r) * math.sqrt(1 - 2 * r * math.cos(2 * theta) + r * r)
+
+    def step(self, x):
+        y = self.gain * x - self.a1 * self.y1 - self.a2 * self.y2
+        self.y2 = self.y1
+        self.y1 = y
+        return y
+
+
+def formant_vowel(v, dur_ms, pitch, sr=SR, prev=None, nxt=None):
+    """Source-filter vowel: glottal pulse -> 4 parallel formant resonators.
+
+    prev/nxt are the neighbouring vowels; formant targets glide toward them so
+    syllables coarticulate instead of sounding like separate beeps.
+    """
     n = int(dur_ms * sr / 1000)
     f1, f2, f3 = VOWELS.get(v, VOWELS['a'])
-    samples = []
-    phase = [0.0, 0.0, 0.0]
-    e = env(n, 22, 40, sr)
-    # slight pitch glide + vibrato for a human feel
+    pf = VOWELS.get(prev, (f1, f2, f3)) if prev else (f1, f2, f3)
+    nf = VOWELS.get(nxt, (f1, f2, f3)) if nxt else (f1, f2, f3)
+
+    # formant bandwidths (Hz): narrow F1, wider higher formants
+    bw = (80.0, 110.0, 170.0)
+    r1 = Resonator(pf[0], bw[0], sr)
+    r2 = Resonator(pf[1], bw[1], sr)
+    r3 = Resonator(pf[2], bw[2], sr)
+    e = env(n, 26, 46, sr)
+
+    out = []
+    phase = 0.0
+    liquid = 0.0
     for i in range(n):
         t = i / sr
-        f0 = pitch * (1.0 + 0.012 * math.sin(2 * math.pi * 1.6 * t)) * (1.0 - 0.06 * i / n)
-        ph = 2 * math.pi * f0 *t
-        # glottal pulse train approximated with 3 harmonics
-        gl = math.sin(ph) + .5 * math.sin(2 * ph) + .28 * math.sin(3 * ph)
-        val = 0.0
-        for k, (fc, amp) in enumerate(((f1, .55), (f2, .30), (f3, .15))):
-            phase[k] = 2 * math.pi * fc * t
-            val += amp * math.sin(phase[k]) * gl
-        samples.append(val * e[i] * 0.55)
-    return samples
+        k = i / n
+        # formant glide: prev -> target -> next (coarticulation)
+        if k < 0.35:
+            g = k / 0.35
+            tgt = tuple(pf[j] + (f1, f2, f3)[j] * 0 + ((f1, f2, f3)[j] - pf[j]) * g for j in range(3))
+        elif k > 0.7:
+            g = (k - 0.7) / 0.3
+            tgt = tuple((f1, f2, f3)[j] + (((nf[j] if nf else (f1, f2, f3)[j]) - (f1, f2, f3)[j]) * g * 0.5) for j in range(3))
+        else:
+            tgt = (f1, f2, f3)
+        # retune in place every 32 samples: coefficients move, STATE IS KEPT
+        if i % 32 == 0:
+            r1.retune(tgt[0], bw[0])
+            r2.retune(tgt[1], bw[1])
+            r3.retune(tgt[2], bw[2])
+
+        # glottal source: jitter + shimmer + vibrato + downward drift
+        jitter = 1.0 + 0.006 * math.sin(2 * math.pi * 5.3 * t) + 0.004 * math.sin(2 * math.pi * 11.7 * t)
+        f0 = pitch * jitter * (1.0 + 0.010 * math.sin(2 * math.pi * 1.5 * t)) * (1.0 - 0.05 * k)
+        phase += 2 * math.pi * f0 / sr
+        # Rosenberg-ish glottal pulse: asymmetric, rich in harmonics
+        ph = phase % (2 * math.pi)
+        gl = 0.0
+        if ph < 2.4:
+            gl = math.sin(ph * 1.6) ** 2
+        else:
+            gl = 0.12 * math.sin(ph)
+        # breathiness: low-passed deterministic noise
+        seedn = (i * 1103515245 + 12345) & 0x7FFFFFFF
+        nz = ((seedn >> 8) / 8388608.0) - 1.0
+        liquid = 0.86 * liquid + 0.14 * nz
+        src = gl + 0.055 * liquid
+
+        val = 0.62 * r1.step(src) + 0.30 * r2.step(src) + 0.16 * r3.step(src)
+        out.append(val * e[i] * 1.5)
+    return out
 
 def consonant_noise(c, dur_ms, sr=SR):
     voiced, amp, fc, _ = CONS.get(c, (0, .3, 2000, 40))

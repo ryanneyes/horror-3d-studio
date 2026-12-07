@@ -50,13 +50,13 @@ const useShared = () => {
     floorGeo.rotateX(-Math.PI / 2);
 
     const wallMat = new THREE.MeshStandardMaterial({
-      color: '#5A6577',
-      roughness: 0.9,
+      color: '#434B59',
+      roughness: 0.92,
       metalness: 0.02,
     });
     const wallDarkMat = new THREE.MeshStandardMaterial({
-      color: '#232B37',
-      roughness: 0.96,
+      color: '#1B212A',
+      roughness: 0.97,
       metalness: 0.0,
     });
     const woodMat = new THREE.MeshStandardMaterial({
@@ -65,7 +65,7 @@ const useShared = () => {
       metalness: 0.04,
     });
     const doorMat = new THREE.MeshStandardMaterial({
-      color: '#3E2A1F',
+      color: '#33231A',
       roughness: 0.8,
       metalness: 0.03,
     });
@@ -280,8 +280,8 @@ const Door: React.FC<{
   //   blood slit   -0.10
   return (
     <group position={position} rotation={rotation}>
-      {/* architrave */}
-      <mesh position={[0, h / 2, -0.09]} material={woodMat}>
+      {/* architrave: dark trim so doors read as recesses, not white slabs */}
+      <mesh position={[0, h / 2, -0.09]} material={voidMat}>
         <boxGeometry args={[w + 0.26, h + 0.2, 0.18]} />
       </mesh>
 
@@ -510,7 +510,7 @@ const SceneCorridor: React.FC<{ frame: number; variant: 'hook' | 'return' }> = (
       <pointLight position={[0, 5.2, -4]} color={palette.ember} intensity={bulb * 46} distance={11} decay={1.55} />
       <pointLight position={[0, 5.2, -13]} color={palette.ember} intensity={flickerAt(frame, 3) * 30} distance={10} decay={1.6} />
       <pointLight position={[0.9, 1.5, -18.2]} color={palette.blood} intensity={isReturn ? 34 : 14} distance={9} decay={1.5} />
-      <TorchLight frame={frame} origin={[0.35, 1.85, 6.2]} target={[0.2, 1.6, -13]} intensity={isReturn ? 150 : 210} />
+      <TorchLight frame={frame} origin={[0.35, 1.85, 6.2]} target={[0.2, 1.6, -13]} intensity={isReturn ? 95 : 130} />
       <directionalLight position={[-7, 7.5, -3]} color={palette.moon} intensity={0.42} />
       <directionalLight position={[6, 3, -1]} color="#4C6EA8" intensity={0.6} />
       <directionalLight position={[0, 2, -22]} color={palette.blood} intensity={0.4} />

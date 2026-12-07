@@ -15,6 +15,7 @@ export const ThumbnailCover00: React.FC = () => {
   if (frame >= 2) {
     return null;
   }
+  // hooks above this line only; the component has no other hooks
 
   return (
     <div

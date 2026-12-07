@@ -83,10 +83,11 @@ export const springs = {
 export const grade = {
   /** radial vignette from this opacity at the edges */
   vignette: 0.86,
-  /** film grain opacity, deterministic from frame */
-  grain: 0.045,
+  /** film grain opacity, deterministic from frame. Must survive H.264:
+   *  below ~0.10 the encoder averages it away and dark gradients band. */
+  grain: 0.16,
   /** PS1 dither strength */
-  dither: 0.035,
+  dither: 0.03,
   /** global contrast bump in the colour grade layer */
   contrast: 1.16,
   saturation: 0.74,

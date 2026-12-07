@@ -11,6 +11,10 @@ Config.setJpegQuality(82);
 Config.setOverwriteOutput(true);
 Config.setChromiumOpenGlRenderer('swangle');
 
+// Social short: CRF 23 keeps a clean dark image at a sane bitrate.
+// (Dark 3D scenes compress brilliantly once banding is avoided by the grain layer.)
+Config.setCrf(23);
+
 if (process.env.REMOTION_BROWSER_EXECUTABLE) {
   Config.setBrowserExecutable(process.env.REMOTION_BROWSER_EXECUTABLE);
 }

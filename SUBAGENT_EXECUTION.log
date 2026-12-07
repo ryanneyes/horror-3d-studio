@@ -62,3 +62,61 @@ date: 2026-12-07
      the theme, and lists the exact acceptance criteria.
 
 ================================================================================
+
+================================================================================
+SESSION 2 — additional fixes found by rendering actual video (not stills)
+================================================================================
+
+[BUG-01] React error #310 at frame 2 of a real render
+  symptom : `remotion render` dies immediately ("Rendered more hooks than during
+            the previous render"), while `remotion still` worked fine.
+  cause   : WordByWordSubtitle returned null BEFORE useCurrentFrame ran on
+            frames < 2, so the hook count changed between frame 1 and frame 2.
+            Stills never evaluate two adjacent frames in one React tree, which is
+            exactly why this class of bug is invisible in the still QA loop.
+  fix     : moved every hook above the early return; the `frame < 2` guard now
+            sits after the useMemo phrase builder.
+  lesson  : a still-based QA loop cannot catch hook-order bugs. Always render a
+            short --frames slice before committing to a full render.
+
+[BUG-02] Corridor side doors rendered as bright white slabs
+  cause   : the door architrave used woodMat (albedo 0.25) and sat directly in
+            the torch cone; the panel itself was correctly dark, so the frame
+            showed a white rectangle with a dark rectangle inside it.
+  fix     : architrave -> voidMat (near-black), corridor torch 210 -> 130
+            (95 on the return), wall albedo #5A6577 -> #434B59.
+  result  : verified in out/probe_frames/corridor_fix.png — the corridor now
+            reads as a dark hall with a single ember-lit door at the end.
+
+[BUG-03] H.264 bitrate 29.6 Mbps (37 MB for 10 s)
+  cause   : Remotion's default CRF 18 on a dark, grainy 1080x1920 frame.
+  fix     : Config.setCrf(23) in remotion.config.ts + --crf=23 on the CLI.
+  result  : 8.0 Mbps / 5 MB per 5 s — sane for social delivery, and the grain is
+            still intact after encoding (verified by cropping a 1:1 region).
+
+[BUG-04] Watermark had drifted to top:34% (spec says 44%)
+  fix     : reads layout.watermarkTop from the theme again.
+
+[BUG-05] Film grain was invisible at 1:1 (strength 0.045)
+  cause   : sparse white-only dots at 4.5% opacity; the encoder averaged them out,
+            so the dark gradients would have banded in the final MP4.
+  fix     : rewrote FilmGrain to be bipolar (screen + multiply patterns), with a
+            low-frequency clump mask and a radial mask that clears the corners;
+            raised grade.grain to 0.16.
+  result  : verified at 1:1 crop — organic clumped grain over the dark door.
+
+[BUG-06] Formant synthesiser produced a flat harmonic stack (no formants)
+  symptom : showspectrumpic showed perfectly even harmonic bars from 100 Hz to
+            8 kHz with no F1/F2 peaks — i.e. a buzzer, not a vowel.
+  cause   : the 2-pole resonators were RE-CONSTRUCTED every 32 samples to glide
+            the formant targets, which zeroed y1/y2 and never let the filter ring.
+          fix     : Resonator.retune(f, bw) now updates the coefficients in place
+            and keeps the filter state.
+  upgrade : also added Rosenberg-style glottal pulses, jitter/shimmer, vibrato,
+            breath noise and prev/next-vowel coarticulation, plus a narration
+            chain (highpass 95 / lowpass 7.8k / presence EQ / dark aecho room).
+  result  : spectrogram now shows real F1/F2 bands with vowel-to-vowel movement;
+            master -14.7 LUFS / -1.5 dBTP, VO peak -1.08 dBFS, no clipping.
+
+[NOTE] Full render restarted after these fixes so the delivered MP4 contains the
+       corrected audio, grain and corridor. First attempt was discarded.

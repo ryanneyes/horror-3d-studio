@@ -60,7 +60,7 @@ export const PlatformWatermark: React.FC = () => {
     <div
       style={{
         position: 'absolute',
-        top: '34%',
+        top: layout.watermarkTop,
         right: layout.watermarkRight,
         display: 'flex',
         flexDirection: 'column',

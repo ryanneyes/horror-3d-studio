@@ -74,17 +74,16 @@ const buildPhrases = (words: Word[]): Phrase[] => {
 export const WordByWordSubtitle: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-
-  // the cover frames (0-1) must be completely clean: no subtitle, ever
-  if (frame < 2) {
-    return null;
-  }
   const words = (timings as { words: Word[] }).words;
   const phrases = useMemo(() => buildPhrases(words), [words]);
 
   // the phrase visible right now (allow a small tail so it can fade out)
   const active = phrases.find((p) => frame >= p.start && frame <= p.end + motion.subtitleFadeOut);
-  if (!active) {
+
+  // the cover frames (0-1) must be completely clean: no subtitle, ever.
+  // This is a render-phase early exit placed AFTER every hook so the hook
+  // order is identical on every frame (React error #310 otherwise).
+  if (!active || frame < 2) {
     return null;
   }
 

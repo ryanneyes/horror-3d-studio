@@ -343,9 +343,25 @@ const buildMix = async ({ voiceParts, engine }) => {
     '-map', '[duck]', '-ac', '1', '-ar', '48000', ducked,
   ]);
 
-  // narration loudness first (-16 LUFS pre-master so the sum lands near -14)
-  const voNorm = path.join(WORK, 'vo_norm.wav');
-  ff(['-i', vo, '-af', 'loudnorm=I=-16:TP=-2:LRA=11,alimiter=limit=0.9', '-ac', '1', '-ar', '48000', voNorm]);
+  // narration chain: de-rumble -> presence lift -> short dark room -> echo tail
+  // -> loudness. The room (0.9 s, dark) is what makes it sound recorded in a
+  // kontrakan instead of a vacuum.
+  const voRoom = path.join(WORK, 'vo_room.wav');
+  ff([
+    '-i', vo,
+    '-af',
+    [
+      'highpass=f=95',
+      'lowpass=f=7800',
+      'equalizer=f=220:t=q:w=1.1:g=-2.5',
+      'equalizer=f=3100:t=q:w=1.2:g=2.2',
+      'aecho=0.82:0.46:57|113|191:0.42|0.28|0.16',
+      'loudnorm=I=-16:TP=-2:LRA=11',
+      'alimiter=limit=0.9',
+    ].join(','),
+    '-ac', '1', '-ar', '48000', voRoom,
+  ]);
+  const voNorm = voRoom;
 
   const master = path.join(AUDIO, 'horror_master_mix.mp3');
   ff([
