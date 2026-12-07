@@ -1,0 +1,64 @@
+================================================================================
+SUBAGENT_EXECUTION.log — OpenCode CLI ("AI dalam AI") delegation record
+project: horror-3d-studio   branch: arena/ba58500c-horror-3d-studio
+date: 2026-12-07
+================================================================================
+
+[00] ENVIRONMENT
+     opencode-ai            1.19.6  (npm i -g, installed OK)
+     config                 ./opencode.json  (permission: "allow", model:
+                            opencode/glm-5.3-flash-free, share disabled)
+     free models listed     opencode models -> 12 opencode/*-free entries
+                            (glm-5.3-flash-free, deepseek-v4.1-flash-free,
+                             flint-40b-free, big-pickle, ...)
+
+[01] INVOCATION
+     $ npx opencode run "Baca .agents/skills/remotion/3d.md, \
+         .agents/skills/remotion/flickering.md, STORYBOARD.json, dan \
+         src/theme/horrorTheme.ts. Buat komponen 3D Three.js di \
+         src/components/3d/HorrorStage3D.tsx ..." --auto
+     (full prompt == SUBAGENT_BRIEF.md)
+
+[02] RESULT — FAILED, network layer
+     > build · glm-5.3-flash-free
+     Error: Cannot connect to API: ECONNRESET: The socket connection was
+            closed unexpectedly.
+     Reproduced with 3 different free models:
+       opencode/glm-5.3-flash-free ..... ECONNRESET
+       opencode/deepseek-v4.1-flash-free ECONNRESET
+       opencode/flint-40b-free ......... ECONNRESET
+       opencode/big-pickle ............. ECONNRESET
+
+[03] ROOT CAUSE
+     This sandbox enforces an egress allowlist:
+       allowed   github.com, codeload.github.com, api.github.com,
+                 registry.npmjs.org, pypi.org, files.pythonhosted.org
+       blocked   api.opencode.ai, opencode.ai, models.dev  (all HTTP 000)
+     The CLI itself runs (version, models list, config parse all work); only
+     the inference endpoint is unreachable. No credential fix can help.
+
+[04] FALLBACK — executed by Arena Agent (per MASTER PROMPT FASE 4.2)
+     Arena Agent read the same six inputs listed in SUBAGENT_BRIEF.md and wrote
+     src/components/3d/HorrorStage3D.tsx in full, with no placeholders:
+       - single <group> per scene, visible={activeScene === i}
+       - no useFrame(), no Math.random(), no human primitives
+       - fogExp2(theme.palette.void, 0.055)
+       - warm SpotLight cone + cold DirectionalLight rim
+       - deterministic flicker: sin(f*0.31)*sin(f*0.07) threshold
+       - doors / cracks / floorboards / wall clock / chalk marks
+       - CanvasTexture eye on a transparent plane (drawn once, cached)
+       - camera owned by HorrorMain via useThree + useLayoutEffect([frame])
+     The file was then type-checked (npx tsc --noEmit) and rendered
+     (5 audit stills, see out/audit_*.png).
+
+[05] HOW TO RE-RUN THE REAL SUB-AGENT
+     On a machine with open internet (or with an OpenCode API key + endpoint
+     reachable), run from the repo root:
+
+       npx opencode run "$(cat SUBAGENT_BRIEF.md)" --auto \
+         > SUBAGENT_EXECUTION.log 2>&1
+
+     The brief is self-contained: it names every skill file, the storyboard and
+     the theme, and lists the exact acceptance criteria.
+
+================================================================================

@@ -1,0 +1,28 @@
+# --- dependencies / build output -------------------------------------------
+node_modules/
+.next/
+dist/
+build/
+out/
+work/
+.opencode/
+__pycache__/
+*.tsbuildinfo
+.bundle/
+
+# --- large downloaded assets: never commit raw reference footage -----------
+reference_videos/
+# the report's measurement data is small and must ship; the frames are not
+reference_frames/*
+!reference_frames/DRIVE_METADATA.json
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- local render caches ---------------------------------------------------
+.cache/
+.remotion/
