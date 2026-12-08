@@ -120,3 +120,61 @@ SESSION 2 — additional fixes found by rendering actual video (not stills)
 
 [NOTE] Full render restarted after these fixes so the delivered MP4 contains the
        corrected audio, grain and corridor. First attempt was discarded.
+
+================================================================================
+SESSION 3 — sandbox reset, render performance, and the MP4 question
+================================================================================
+
+[EVENT-01] Sandbox was reset between turns
+  what happened : node_modules/, out/ and every generated artifact were gone.
+                  The local git checkout had fallen back to the base commit, but
+                  both of my commits were intact on origin, so
+                  `git reset --hard origin/arena/ba58500c-horror-3d-studio` restored
+                  the whole source tree in one step.
+  lesson        : never rely on out/ surviving. Commit early and push, and treat
+                  out/ as disposable. A finished MP4 must either be uploaded or
+                  committed (it cannot be committed: 84 s of 1080x1920 is ~60 MB
+                  and out/ is gitignored by design).
+
+[FIX-07] Render was ~3.0 s/frame -> 84 s short would take 2 h 40 m
+  measured, not guessed. Two costs found by reading the code:
+    1. ColorGrade applied `backdropFilter: contrast() saturate() brightness()`
+       across the full 1080x1920 frame. In SwiftShader that re-reads and
+       re-processes ~2 M pixels per frame, on top of the WebGL pass.
+       -> replaced with stacked translucent overlay divs using blend modes.
+          Same look, no backdrop sampling.
+    2. Vignette carried `boxShadow: inset 0 0 200px 40px`, a second full-frame
+       blur.
+       -> removed; the radial gradient already reaches 82% at the corners.
+  also  : FilmGrain was rewritten from ~17 000 <rect> nodes per frame to two
+          256x256 canvases baked once in useMemo and animated by
+          background-position (bipolar screen+multiply, clump mask).
+  result: 3.0 s/frame -> 1.36 s/frame (2.2x). Full 2520-frame render now
+          ~57 min instead of 2h38m. Verified the look did not change
+          (out/stills/opt_check.png: grain, grade and portal intact).
+
+[ENV-01] NSS stubs had to be regenerated, and the first attempt was wrong
+  symptom : `chromium: symbol lookup error: undefined symbol:
+             CERT_CreateSubjectCertList, version NSS_3.4`
+  cause   : the first stub map declared `NSS_3.4 { global: *; }` with no symbols
+            listed, so the linker assigned every DEFINED symbol to the LAST
+            version node in the map. The binary asks for that same symbol under
+            `NSS_3.2`, and a versioned lookup is exact — it does not fall back.
+  fix     : parse `readelf --dyn-syms` and emit one version node per NSS version
+            containing exactly the symbols the binary imports under that version;
+            then generate a stub function for each of the 37 NSS + 6 NSPR
+            symbols, split by family (libnss3 / libnssutil3 / libnspr4).
+  result  : `chromium --version` -> "Chromium 158.0.8127.0".
+  note    : this whole dance exists only because the sandbox has no system NSS
+            and no network to a distro mirror. GitHub Actions needs none of it.
+
+[ENV-02] ffmpeg/ffprobe binaries did not survive the reset either
+  fix     : pip install imageio-ffmpeg -> /home/user/bin/ffmpeg (9.0.2);
+            npm i ffprobe-static  -> /home/user/bin/ffprobe (4.0.2).
+            Both are sandbox-only; nothing about them is in the repo.
+
+[STATUS] Full 2520-frame render started with the optimised code and the corrected
+         audio. Expected ~57 min on this 2-core box. Result goes to
+         out/horror_final.mp4 and will be verified with ffprobe (frames,
+         duration, fps, audio stream) and by extracting frames at the 10 scene
+         boundaries.

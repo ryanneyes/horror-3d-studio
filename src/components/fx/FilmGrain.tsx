@@ -1,25 +1,23 @@
 /**
  * FilmGrain.tsx — layer 5 (top) of the stack: animated grain + PS1 dither.
  *
- * Determinism matters: the noise field is generated once from a seeded PRNG
- * (mulberry32) into inline SVG patterns, and only the *pattern offset* changes
- * with the frame. That gives real film-grain motion without Math.random() at
- * render time, so every Coldframe chunk produces the same pixels for the same
- * frame.
+ * PERFORMANCE NOTE (learned the hard way): generating the noise field as tens of
+ * thousands of <rect> nodes costs ~1 s of CPU per frame. Instead the grain is
+ * baked ONCE into 256x256 canvases (light + dark), cached as data URLs, and
+ * animated purely by CSS `background-position` — the compositor does the work.
+ *
+ * Determinism: canvases are filled from mulberry32 with constant seeds, so every
+ * Coldframe chunk produces identical pixels for the same frame index. The offset
+ * is a pure function of `frame` — no Math.random(), no time.
  *
  * Two things separate film grain from video-game noise, both done here:
- *   1. grain is *bipolar* — it brightens AND darkens (two overlaid patterns,
- *      one in `screen` and one in `multiply`), instead of only adding white dots;
- *   2. it *clumps* — a low-frequency mask modulates the fine grain, so grain
- *      clusters in mid-tones and clears in deep blacks, like real silver halide.
- * A soft vignette-shaped mask also keeps grain off the extreme corners, which is
- * where a cheap grain overlay always reveals itself.
+ * bipolar (screen + multiply) so it darkens shadows as well as lifting mid-tones,
+ * and clumped by a low-frequency mask so it breathes in patches.
  */
 import React, { useMemo } from 'react';
 import { useCurrentFrame } from 'remotion';
 import { grade } from '../../theme/horrorTheme';
 
-/** tiny deterministic PRNG */
 const mulberry32 = (seed: number) => {
   let a = seed >>> 0;
   return () => {
@@ -31,118 +29,87 @@ const mulberry32 = (seed: number) => {
   };
 };
 
-const TILE = 160;
+const TILE = 256;
 
-type GrainSet = { bright: string[]; dark: string[]; clump: string[] };
+/** Bake one grain tile: fine bipolar speckle, clumped, transparent background. */
+const bakeTile = (seed: number, dark: boolean): string => {
+  if (typeof document === 'undefined') return '';
+  const cv = document.createElement('canvas');
+  cv.width = TILE;
+  cv.height = TILE;
+  const ctx = cv.getContext('2d');
+  if (!ctx) return '';
 
-const buildTile = (seed: number): GrainSet => {
   const rand = mulberry32(seed);
-  const bright: string[] = [];
-  const dark: string[] = [];
-  const clump: string[] = [];
+  const img = ctx.createImageData(TILE, TILE);
 
-  // fine, dense grain: ~45% coverage, split into light and dark speckles
-  for (let y = 0; y < TILE; y += 1) {
-    for (let x = 0; x < TILE; x += 1) {
+  // low-frequency clump mask (8 px blocks) so grain breathes in patches
+  const clump: number[] = [];
+  for (let i = 0; i < (TILE / 8) * (TILE / 8); i++) clump.push(rand());
+
+  for (let y = 0; y < TILE; y++) {
+    for (let x = 0; x < TILE; x++) {
       const v = rand();
-      if (v > 0.62) bright.push(`${x},${y},${(v - 0.62).toFixed(2)}`);
-      else if (v < 0.30) dark.push(`${x},${y},${(0.30 - v).toFixed(2)}`);
+      const i = (y * TILE + x) * 4;
+      const c = clump[Math.floor(y / 8) * (TILE / 8) + Math.floor(x / 8)];
+      const gain = 0.45 + c * 0.55;
+      let a = 0;
+      if (dark) {
+        if (v > 0.52) a = (v - 0.52) / 0.48;
+      } else if (v < 0.48) {
+        a = (0.48 - v) / 0.48;
+      }
+      img.data[i] = dark ? 0 : 255;
+      img.data[i + 1] = dark ? 0 : 246;
+      img.data[i + 2] = dark ? 0 : 232;
+      img.data[i + 3] = Math.round(a * a * 255 * gain);
     }
   }
-
-  // low-frequency clump mask: 8px blocks, so grain breathes in patches
-  for (let y = 0; y < TILE; y += 8) {
-    for (let x = 0; x < TILE; x += 8) {
-      if (rand() > 0.55) clump.push(`${x},${y}`);
-    }
-  }
-
-  return { bright, dark, clump };
+  ctx.putImageData(img, 0, 0);
+  return cv.toDataURL('image/png');
 };
 
 export const FilmGrain: React.FC<{ strength?: number }> = ({ strength = grade.grain }) => {
   const frame = useCurrentFrame();
 
-  // a handful of tiles cycled slowly: grain "boils" but never repeats visibly
-  const sets = useMemo(() => [0, 1, 2, 3, 4].map((k) => buildTile(0x9e3779b9 + k * 7919)), []);
+  const tiles = useMemo(
+    () => ({ hi: bakeTile(0x9e3779b9, false), lo: bakeTile(0x85ebca6b, true), hi2: bakeTile(0xc2b2ae35, false) }),
+    [],
+  );
 
-  const a = sets[frame % sets.length];
-  const b = sets[(frame * 3 + 1) % sets.length];
-
-  // sub-pixel jitter — no integer lock-step, which would look like sliding wallpaper
-  const dx = ((frame * 37.13) % TILE) * 1;
-  const dy = ((frame * 53.71) % TILE) * 1;
-  const dx2 = ((frame * 19.31 + 40) % TILE) * 1;
-  const dy2 = ((frame * 71.07 + 90) % TILE) * 1;
+  // pure function of frame: sub-pixel drift so grain "boils" rather than slides
+  const dx = ((frame * 37.13) % TILE).toFixed(1);
+  const dy = ((frame * 53.71) % TILE).toFixed(1);
+  const dx2 = ((frame * 19.31 + 40) % TILE).toFixed(1);
+  const dy2 = ((frame * 71.07 + 90) % TILE).toFixed(1);
 
   return (
     <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', overflow: 'hidden' }}>
-      <svg width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
-        <defs>
-          <pattern
-            id="grain-hi"
-            width={TILE}
-            height={TILE}
-            patternUnits="userSpaceOnUse"
-            patternTransform={`translate(${dx} ${dy})`}
-          >
-            {a.bright.map((pt, i) => {
-              const [x, y, k] = pt.split(',');
-              return (
-                <rect
-                  key={i}
-                  x={x}
-                  y={y}
-                  width="1.2"
-                  height="1.2"
-                  fill="#FFF6E8"
-                  opacity={0.25 + Number(k) * 0.75}
-                />
-              );
-            })}
-          </pattern>
-          <pattern
-            id="grain-lo"
-            width={TILE}
-            height={TILE}
-            patternUnits="userSpaceOnUse"
-            patternTransform={`translate(${dx2} ${dy2})`}
-          >
-            {b.dark.map((pt, i) => {
-              const [x, y, k] = pt.split(',');
-              return (
-                <rect
-                  key={i}
-                  x={x}
-                  y={y}
-                  width="1.3"
-                  height="1.3"
-                  fill="#000000"
-                  opacity={0.15 + Number(k) * 0.55}
-                />
-              );
-            })}
-          </pattern>
-          {/* soft radial mask: grain fades out of the very corners */}
-          <radialGradient id="grain-mask" cx="50%" cy="48%" r="72%">
-            <stop offset="0%" stopColor="#fff" stopOpacity="1" />
-            <stop offset="72%" stopColor="#fff" stopOpacity="0.85" />
-            <stop offset="100%" stopColor="#fff" stopOpacity="0.35" />
-          </radialGradient>
-          <mask id="grainMask">
-            <rect width="100%" height="100%" fill="url(#grain-mask)" />
-          </mask>
-        </defs>
-
-        <g mask="url(#grainMask)" style={{ mixBlendMode: 'screen' }} opacity={strength * 0.85}>
-          <rect width="100%" height="100%" fill="url(#grain-hi)" />
-        </g>
-        <g mask="url(#grainMask)" style={{ mixBlendMode: 'multiply' }} opacity={strength * 0.6}>
-          <rect width="100%" height="100%" fill="url(#grain-lo)" />
-        </g>
-      </svg>
-
-      {/* PS1 dither: a 3px checkerboard at very low opacity, overlay only */}
+      {/* light grain — screen keeps it in the mid-tones, invisible in blacks */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          backgroundImage: `url(${frame % 3 === 0 ? tiles.hi2 : tiles.hi})`,
+          backgroundRepeat: 'repeat',
+          backgroundPosition: `${dx}px ${dy}px`,
+          mixBlendMode: 'screen',
+          opacity: strength * 0.9,
+        }}
+      />
+      {/* dark grain — multiply gives the shadow side of the bipolar pair */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          backgroundImage: `url(${tiles.lo})`,
+          backgroundRepeat: 'repeat',
+          backgroundPosition: `${dx2}px ${dy2}px`,
+          mixBlendMode: 'multiply',
+          opacity: strength * 0.7,
+        }}
+      />
+      {/* PS1 dither */}
       <div
         style={{
           position: 'absolute',
