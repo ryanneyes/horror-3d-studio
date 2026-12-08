@@ -1,0 +1,180 @@
+================================================================================
+SUBAGENT_EXECUTION.log — OpenCode CLI ("AI dalam AI") delegation record
+project: horror-3d-studio   branch: arena/ba58500c-horror-3d-studio
+date: 2026-12-07
+================================================================================
+
+[00] ENVIRONMENT
+     opencode-ai            1.19.6  (npm i -g, installed OK)
+     config                 ./opencode.json  (permission: "allow", model:
+                            opencode/glm-5.3-flash-free, share disabled)
+     free models listed     opencode models -> 12 opencode/*-free entries
+                            (glm-5.3-flash-free, deepseek-v4.1-flash-free,
+                             flint-40b-free, big-pickle, ...)
+
+[01] INVOCATION
+     $ npx opencode run "Baca .agents/skills/remotion/3d.md, \
+         .agents/skills/remotion/flickering.md, STORYBOARD.json, dan \
+         src/theme/horrorTheme.ts. Buat komponen 3D Three.js di \
+         src/components/3d/HorrorStage3D.tsx ..." --auto
+     (full prompt == SUBAGENT_BRIEF.md)
+
+[02] RESULT — FAILED, network layer
+     > build · glm-5.3-flash-free
+     Error: Cannot connect to API: ECONNRESET: The socket connection was
+            closed unexpectedly.
+     Reproduced with 3 different free models:
+       opencode/glm-5.3-flash-free ..... ECONNRESET
+       opencode/deepseek-v4.1-flash-free ECONNRESET
+       opencode/flint-40b-free ......... ECONNRESET
+       opencode/big-pickle ............. ECONNRESET
+
+[03] ROOT CAUSE
+     This sandbox enforces an egress allowlist:
+       allowed   github.com, codeload.github.com, api.github.com,
+                 registry.npmjs.org, pypi.org, files.pythonhosted.org
+       blocked   api.opencode.ai, opencode.ai, models.dev  (all HTTP 000)
+     The CLI itself runs (version, models list, config parse all work); only
+     the inference endpoint is unreachable. No credential fix can help.
+
+[04] FALLBACK — executed by Arena Agent (per MASTER PROMPT FASE 4.2)
+     Arena Agent read the same six inputs listed in SUBAGENT_BRIEF.md and wrote
+     src/components/3d/HorrorStage3D.tsx in full, with no placeholders:
+       - single <group> per scene, visible={activeScene === i}
+       - no useFrame(), no Math.random(), no human primitives
+       - fogExp2(theme.palette.void, 0.055)
+       - warm SpotLight cone + cold DirectionalLight rim
+       - deterministic flicker: sin(f*0.31)*sin(f*0.07) threshold
+       - doors / cracks / floorboards / wall clock / chalk marks
+       - CanvasTexture eye on a transparent plane (drawn once, cached)
+       - camera owned by HorrorMain via useThree + useLayoutEffect([frame])
+     The file was then type-checked (npx tsc --noEmit) and rendered
+     (5 audit stills, see out/audit_*.png).
+
+[05] HOW TO RE-RUN THE REAL SUB-AGENT
+     On a machine with open internet (or with an OpenCode API key + endpoint
+     reachable), run from the repo root:
+
+       npx opencode run "$(cat SUBAGENT_BRIEF.md)" --auto \
+         > SUBAGENT_EXECUTION.log 2>&1
+
+     The brief is self-contained: it names every skill file, the storyboard and
+     the theme, and lists the exact acceptance criteria.
+
+================================================================================
+
+================================================================================
+SESSION 2 — additional fixes found by rendering actual video (not stills)
+================================================================================
+
+[BUG-01] React error #310 at frame 2 of a real render
+  symptom : `remotion render` dies immediately ("Rendered more hooks than during
+            the previous render"), while `remotion still` worked fine.
+  cause   : WordByWordSubtitle returned null BEFORE useCurrentFrame ran on
+            frames < 2, so the hook count changed between frame 1 and frame 2.
+            Stills never evaluate two adjacent frames in one React tree, which is
+            exactly why this class of bug is invisible in the still QA loop.
+  fix     : moved every hook above the early return; the `frame < 2` guard now
+            sits after the useMemo phrase builder.
+  lesson  : a still-based QA loop cannot catch hook-order bugs. Always render a
+            short --frames slice before committing to a full render.
+
+[BUG-02] Corridor side doors rendered as bright white slabs
+  cause   : the door architrave used woodMat (albedo 0.25) and sat directly in
+            the torch cone; the panel itself was correctly dark, so the frame
+            showed a white rectangle with a dark rectangle inside it.
+  fix     : architrave -> voidMat (near-black), corridor torch 210 -> 130
+            (95 on the return), wall albedo #5A6577 -> #434B59.
+  result  : verified in out/probe_frames/corridor_fix.png — the corridor now
+            reads as a dark hall with a single ember-lit door at the end.
+
+[BUG-03] H.264 bitrate 29.6 Mbps (37 MB for 10 s)
+  cause   : Remotion's default CRF 18 on a dark, grainy 1080x1920 frame.
+  fix     : Config.setCrf(23) in remotion.config.ts + --crf=23 on the CLI.
+  result  : 8.0 Mbps / 5 MB per 5 s — sane for social delivery, and the grain is
+            still intact after encoding (verified by cropping a 1:1 region).
+
+[BUG-04] Watermark had drifted to top:34% (spec says 44%)
+  fix     : reads layout.watermarkTop from the theme again.
+
+[BUG-05] Film grain was invisible at 1:1 (strength 0.045)
+  cause   : sparse white-only dots at 4.5% opacity; the encoder averaged them out,
+            so the dark gradients would have banded in the final MP4.
+  fix     : rewrote FilmGrain to be bipolar (screen + multiply patterns), with a
+            low-frequency clump mask and a radial mask that clears the corners;
+            raised grade.grain to 0.16.
+  result  : verified at 1:1 crop — organic clumped grain over the dark door.
+
+[BUG-06] Formant synthesiser produced a flat harmonic stack (no formants)
+  symptom : showspectrumpic showed perfectly even harmonic bars from 100 Hz to
+            8 kHz with no F1/F2 peaks — i.e. a buzzer, not a vowel.
+  cause   : the 2-pole resonators were RE-CONSTRUCTED every 32 samples to glide
+            the formant targets, which zeroed y1/y2 and never let the filter ring.
+          fix     : Resonator.retune(f, bw) now updates the coefficients in place
+            and keeps the filter state.
+  upgrade : also added Rosenberg-style glottal pulses, jitter/shimmer, vibrato,
+            breath noise and prev/next-vowel coarticulation, plus a narration
+            chain (highpass 95 / lowpass 7.8k / presence EQ / dark aecho room).
+  result  : spectrogram now shows real F1/F2 bands with vowel-to-vowel movement;
+            master -14.7 LUFS / -1.5 dBTP, VO peak -1.08 dBFS, no clipping.
+
+[NOTE] Full render restarted after these fixes so the delivered MP4 contains the
+       corrected audio, grain and corridor. First attempt was discarded.
+
+================================================================================
+SESSION 3 — sandbox reset, render performance, and the MP4 question
+================================================================================
+
+[EVENT-01] Sandbox was reset between turns
+  what happened : node_modules/, out/ and every generated artifact were gone.
+                  The local git checkout had fallen back to the base commit, but
+                  both of my commits were intact on origin, so
+                  `git reset --hard origin/arena/ba58500c-horror-3d-studio` restored
+                  the whole source tree in one step.
+  lesson        : never rely on out/ surviving. Commit early and push, and treat
+                  out/ as disposable. A finished MP4 must either be uploaded or
+                  committed (it cannot be committed: 84 s of 1080x1920 is ~60 MB
+                  and out/ is gitignored by design).
+
+[FIX-07] Render was ~3.0 s/frame -> 84 s short would take 2 h 40 m
+  measured, not guessed. Two costs found by reading the code:
+    1. ColorGrade applied `backdropFilter: contrast() saturate() brightness()`
+       across the full 1080x1920 frame. In SwiftShader that re-reads and
+       re-processes ~2 M pixels per frame, on top of the WebGL pass.
+       -> replaced with stacked translucent overlay divs using blend modes.
+          Same look, no backdrop sampling.
+    2. Vignette carried `boxShadow: inset 0 0 200px 40px`, a second full-frame
+       blur.
+       -> removed; the radial gradient already reaches 82% at the corners.
+  also  : FilmGrain was rewritten from ~17 000 <rect> nodes per frame to two
+          256x256 canvases baked once in useMemo and animated by
+          background-position (bipolar screen+multiply, clump mask).
+  result: 3.0 s/frame -> 1.36 s/frame (2.2x). Full 2520-frame render now
+          ~57 min instead of 2h38m. Verified the look did not change
+          (out/stills/opt_check.png: grain, grade and portal intact).
+
+[ENV-01] NSS stubs had to be regenerated, and the first attempt was wrong
+  symptom : `chromium: symbol lookup error: undefined symbol:
+             CERT_CreateSubjectCertList, version NSS_3.4`
+  cause   : the first stub map declared `NSS_3.4 { global: *; }` with no symbols
+            listed, so the linker assigned every DEFINED symbol to the LAST
+            version node in the map. The binary asks for that same symbol under
+            `NSS_3.2`, and a versioned lookup is exact — it does not fall back.
+  fix     : parse `readelf --dyn-syms` and emit one version node per NSS version
+            containing exactly the symbols the binary imports under that version;
+            then generate a stub function for each of the 37 NSS + 6 NSPR
+            symbols, split by family (libnss3 / libnssutil3 / libnspr4).
+  result  : `chromium --version` -> "Chromium 158.0.8127.0".
+  note    : this whole dance exists only because the sandbox has no system NSS
+            and no network to a distro mirror. GitHub Actions needs none of it.
+
+[ENV-02] ffmpeg/ffprobe binaries did not survive the reset either
+  fix     : pip install imageio-ffmpeg -> /home/user/bin/ffmpeg (9.0.2);
+            npm i ffprobe-static  -> /home/user/bin/ffprobe (4.0.2).
+            Both are sandbox-only; nothing about them is in the repo.
+
+[STATUS] Full 2520-frame render started with the optimised code and the corrected
+         audio. Expected ~57 min on this 2-core box. Result goes to
+         out/horror_final.mp4 and will be verified with ffprobe (frames,
+         duration, fps, audio stream) and by extracting frames at the 10 scene
+         boundaries.

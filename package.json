@@ -1,0 +1,32 @@
+{
+  "name": "horror-3d-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion + Three.js 3D horror shorts pipeline (Indonesia, 1080x1920, 30fps)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts HorrorMain out/horror_final.mp4",
+    "audio": "node scripts/build_horror_audio.mjs",
+    "typecheck": "tsc --noEmit",
+    "still": "remotion still src/index.ts HorrorMain"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@sparticuz/chromium": "^158.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "@types/node": "^22.20.7",
+    "@types/react": "19.2.2",
+    "@types/three": "0.182.0",
+    "typescript": "5.9.3"
+  }
+}

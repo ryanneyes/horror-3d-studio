@@ -1,0 +1,57 @@
+# ============================================================================
+# Coldframe cloud render — 8 parallel GitHub Actions runners, free tier.
+# No interactive CLI login: trigger from the Actions UI or `gh workflow run`.
+#
+#   gh workflow run coldframe.yml -f composition=HorrorMain -f chunks=8
+#
+# Calls the public reusable workflow Razee4315/coldframe/.github/workflows/render.yml
+# (plan -> matrix of chunks -> stitch, sample-exact joins, artifact upload).
+# ============================================================================
+name: coldframe
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: Composition id
+        type: string
+        default: HorrorMain
+      chunks:
+        description: Parallel machines (1-20)
+        type: string
+        default: '8'
+      props:
+        description: Input props (JSON)
+        type: string
+        default: '{}'
+      output-name:
+        description: Output file name (optional)
+        type: string
+        default: horror_final.mp4
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'remotion.config.ts'
+      - 'package.json'
+      - '.github/workflows/coldframe.yml'
+
+concurrency:
+  group: coldframe-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    uses: Razee4315/coldframe/.github/workflows/render.yml@v1
+    with:
+      composition: ${{ github.event.inputs.composition || 'HorrorMain' }}
+      chunks: ${{ fromJSON(github.event.inputs.chunks || '8') }}
+      props: ${{ github.event.inputs.props || '{}' }}
+      output-name: ${{ github.event.inputs.output-name || 'horror_final.mp4' }}
+      project-dir: '.'
+      gl: swangle
+      concurrency: '1'
+      # 3D/WebGL on CPU runners is slow; give each frame room.
+      frame-timeout: 180000
+      extra-args: '--dpr=1'
