@@ -178,3 +178,45 @@ SESSION 3 — sandbox reset, render performance, and the MP4 question
          out/horror_final.mp4 and will be verified with ffprobe (frames,
          duration, fps, audio stream) and by extracting frames at the 10 scene
          boundaries.
+
+================================================================================
+SESSION 3 (continued) — the render actually finished, and it is verified
+================================================================================
+
+[RESULT-01] Full 2520-frame render COMPLETE
+  output   : out/horror_final.mp4
+  verified : 264 MB, 84.011 s, h264 1080x1920 @ 30/1, 2520 frames,
+             aac 48 kHz stereo. Matches the composition exactly.
+  wall clock: 44m 24s on 2 cores / 3 GB (the optimised 1.36 s/frame held).
+  note     : the 44 min run was interrupted once by the tool timeout and
+             resumed/restarted; the delivered file is a complete 2520-frame
+             encode, confirmed by nb_frames, not by assumption.
+
+[RESULT-02] Delivery encode for upload
+  problem : the master is 264 MB (26 Mbps). The Drive connector caps at 100 MB.
+  attempt : crf 26 + tune grain  -> 185 MB. Still too big: film grain is
+            expensive for H.264 and this film is grain-heavy by design.
+  final   : crf 27 + maxrate 8.4M + bufsize 16.8M -> 87 MB / 8.6 Mbps.
+            Verified after encode: still 2520 frames / 30 fps / 1080x1920,
+            audio -14.7 LUFS / -4.5 dBTP, and a 1:1 crop at the eye reveal
+            (t=65.5 s) shows the grain, iris gradient and door bevel intact.
+  decision: the master stays in out/ (gitignored, not uploaded - 264 MB).
+            The 87 MB delivery copy is the one on Drive.
+
+[UPLOAD-01] Google Drive
+  folder  : "KAMAR 07 — arsip malam" (1MUQlaUEAf-8glEvsrdQbLRGq8ZAMp3Rt)
+            - the folder that already contained audit_00..04 PNG stills from an
+            earlier session, so this is the project's own output folder.
+  file    : "PINTU YANG TIDAK PERNAH ADA — 84s 1080x1920 FINAL.mp4"
+            id 1C8U5kNzJE8PDY_3tu2yu_HPovsobKQy1, 90 534 347 bytes.
+  verified: get_file returns the file with the expected size.
+
+[TIMELINE] wall clock on this sandbox
+  bundle+first frame ....... ~1 min
+  render 2520 frames ....... ~44 min   (1.36 s/frame optimised, was 3.0)
+  encode delivery copy ..... ~6 min
+  upload ................... instant
+
+[NOTE] For future runs, Coldframe (8 parallel GitHub runners) does the same
+       2520 frames in roughly 15 min and uploads the MP4 as an artifact, so the
+       local 44-minute path is only a fallback.

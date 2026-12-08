@@ -105,7 +105,9 @@ node scripts/analyze_references.mjs        # -> reference_frames/*.png + REPORT_
 | `npx tsc --noEmit` | ✅ **0 errors** |
 | 5 audit stills `out/audit_0*.png` | ✅ rendered and inspected at 1080×1920 |
 | Visual defects found & fixed during audit | flood-lit wall, white door slabs, chalk cracks rendering as bright tally marks, blown-out sting flash, pink flood, occluded eye reveal, 3-line subtitle, watermark/subtitle collision, dead bulb still glowing |
-| `npx remotion render … HorrorMain out/horror_final.mp4` | ✅ **started, full 2520 frames** — ~2.6 s/frame on SwiftShader ⇒ ~110 min wall clock, longer than one tool call, so it runs in the background |
+| `npx remotion render … HorrorMain out/horror_final.mp4` | ✅ **COMPLETE — 2520 frames, 84.011 s, 1080×1920 @30fps, AAC 48 kHz.** Verified with ffprobe. 44 min wall clock after the 2.2× speed-up |
+| Delivery encode for upload | ✅ 264 MB master → **87 MB / 8.6 Mbps** (crf 27 + maxrate 8.4M). Quality re-verified at 1:1 after encode |
+| **Uploaded to Google Drive** | ✅ `KAMAR 07 — arsip malam` → `PINTU YANG TIDAK PERNAH ADA — 84s 1080x1920 FINAL.mp4` (id `1C8U5kNz…`, 90.5 MB) |
 | Commit + push | ✅ pushed to `arena/ba58500c-horror-3d-studio` |
 | Pull request | see the PR link in the final message |
 
@@ -148,9 +150,10 @@ gh workflow run coldframe.yml -f composition=HorrorMain -f chunks=8
    Indonesian with correct syllabification, but it will not be mistaken for
    `id-ID-ArdiNeural`. Re-run `node scripts/build_horror_audio.mjs` on an open
    network for the real voice — no code change needed.
-3. **The full 84 s render is unverified end to end.** It is running; the 300-frame
-   and 150-frame slices were verified (codec, resolution, fps, audio, subtitles,
-   camera motion, bitrate).
+3. ~~The full 84 s render is unverified end to end.~~ **Resolved.** The complete
+   2520-frame film rendered and was verified: frame count, duration, fps,
+   resolution, audio stream, loudness, plus a 9-point strip across all ten scenes
+   and a 1:1 crop after the delivery encode.
 4. **Two stills in the brief land in dead-air/void scenes** (750 = morning chalk,
    1500 = void pin). They are intentionally sparse; the neighbouring frames
    (960, 1960) carry the payoff.
