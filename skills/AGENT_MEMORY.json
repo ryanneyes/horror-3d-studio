@@ -1,0 +1,169 @@
+{
+  "schema_version": "5.0.0",
+  "project_identity": {
+    "project_id": "NalarVisual_Ep01_TickleParadox",
+    "channel_name": "Nalar Visual",
+    "channel_handle": "@nalarvisual.id",
+    "episode_number": 1,
+    "episode_title": "Kenapa Kamu Nggak Bisa Geli Kalau Ngelitikin Diri Sendiri?",
+    "visual_archetype": "HD_2_5D_CelShaded_Vector_Chibi_Edutainment",
+    "render_specs": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_sample_rate": 48000
+    }
+  },
+  "color_system_60_30_10": {
+    "backgrounds": {
+      "room_cream_top": "#FAF4EC",
+      "room_cream_bottom": "#EADFD2",
+      "room_floor_wood": "#D6B892",
+      "room_floor_line": "#B8966C",
+      "window_sky": "#B8E4FF",
+      "blueprint_navy_light": "#163252",
+      "blueprint_navy_dark": "#0C1C30",
+      "blueprint_grid": "#234975",
+      "nature_sky_top": "#7CCBFF",
+      "nature_sky_bottom": "#DCF3FF",
+      "nature_grass_main": "#6BCB77",
+      "nature_grass_dark": "#4CA657"
+    },
+    "character_rig": {
+      "skin_base": "#F3C29F",
+      "skin_shadow": "#D69B74",
+      "skin_blush": "#FF8A8A",
+      "hair_base": "#4A3525",
+      "hair_shadow": "#2E1F14",
+      "hair_highlight": "#78573E",
+      "polo_blue_base": "#4BA3E3",
+      "polo_blue_shadow": "#2A74AB",
+      "polo_blue_highlight": "#7EC4F7",
+      "pants_slate": "#363B48",
+      "pants_shadow": "#222630",
+      "shoes_blue": "#2563EB",
+      "shoes_sole": "#F8FAFC",
+      "outline_charcoal": "#231F20"
+    },
+    "props_and_ui": {
+      "brain_pink_base": "#F48FB1",
+      "brain_pink_shadow": "#D15E86",
+      "brain_pink_highlight": "#FFC4D9",
+      "glass_cyan": "#A5F3FC",
+      "radar_bg": "#06281E",
+      "radar_green": "#22C55E",
+      "accent_gold": "#FFD43B",
+      "accent_gold_dark": "#D99B00",
+      "alert_coral": "#FF5A5F",
+      "alert_coral_dark": "#C93237",
+      "pure_white": "#FFFFFF",
+      "subtitle_stroke": "#18181B"
+    }
+  },
+  "strict_safe_zones": {
+    "thumbnail_frame_indices": [
+      0,
+      1,
+      2
+    ],
+    "main_content_start_frame": 3,
+    "x_safe_min": 70,
+    "x_safe_max": 1010,
+    "zone_1_header_y": [
+      105,
+      295
+    ],
+    "zone_2_stage_y": [
+      300,
+      1320
+    ],
+    "zone_3_subtitle_y": [
+      1365,
+      1485
+    ],
+    "subtitle_center_y": 1415,
+    "watermark_top_px": 500,
+    "watermark_right_px": 38
+  },
+  "scene_timings": [
+    {
+      "id": "scene_01",
+      "startFrame": 3,
+      "endFrame": 336,
+      "durationSec": 11.1
+    },
+    {
+      "id": "scene_02",
+      "startFrame": 336,
+      "endFrame": 605,
+      "durationSec": 8.97
+    },
+    {
+      "id": "scene_03",
+      "startFrame": 605,
+      "endFrame": 1023,
+      "durationSec": 13.93
+    },
+    {
+      "id": "scene_04",
+      "startFrame": 1023,
+      "endFrame": 1441,
+      "durationSec": 13.93
+    },
+    {
+      "id": "scene_05",
+      "startFrame": 1441,
+      "endFrame": 1820,
+      "durationSec": 12.63
+    },
+    {
+      "id": "scene_06",
+      "startFrame": 1820,
+      "endFrame": 2188,
+      "durationSec": 12.27
+    },
+    {
+      "id": "scene_07",
+      "startFrame": 2188,
+      "endFrame": 2490,
+      "durationSec": 10.07
+    }
+  ],
+  "revision_log": {
+    "v1_audit_findings": [
+      "V1 automated audit PASS (83.01s, thumbnail_contrast_std=45.27, zero >0.85s silence gaps).",
+      "VISUAL-1 LEVER_LABEL_Z_ORDER: pill 'REDAM: ON/OFF' drawn beneath console base, text half-hidden in all brain scenes (frames 3-7 of QA grid).",
+      "VISUAL-2 CALLOUT_FACE_OVERLAP: Scene01 callout pills (boxY 760/820) overlapped the chibi face at scale 2.05 (self-tickle frame at 3.5s + external frame at 7.5s).",
+      "VISUAL-3 WATERMARK_SHELF_COLLISION: Scene01 bookshelf plank (y 470-494) collided with watermark badge (y ~500, right 38px).",
+      "VISUAL-4 INVISIBLE_GEAR_ROTATION: Scene06 tickle-machine gear was a plain circle so rotate(localFrame*5) produced no perceptible motion (PENYAKIT 1 static-illusion risk).",
+      "VISUAL-5 FLAT_LAUGH_ARMS: laugh/shock arm poses at +/-115-118 deg read as stiff T-pose in QA grid frames 2, 8, 9."
+    ],
+    "v2_fixes_applied": [
+      "FIX-1 BrainControlRoom: lever switch group moved after console base + radar scope so the REDAM label renders on top (z-order corrected).",
+      "FIX-2 Scene01: callout pills relocated to (280, 555) above the head; targets re-aimed to the tickling hand (585,960 / 595,1030).",
+      "FIX-3 Scene01: bookshelf + books raised 55px (plank y 470->415) to clear the watermark badge.",
+      "FIX-4 Scene06: gear now has 8 teeth rects + cross spokes so the 5-deg/frame rotation is visible every frame.",
+      "FIX-5 laugh/shock shoulder angles raised 118->128 / 115->125 (Scene01, Scene05, ThumbnailCover) for diagonal energy.",
+      "MICRO-POLISH: subtitle word-highlight and 3-word chunking verified against WordBoundary-fallback timings; breathing + blink cycles confirmed active on every scene (2 motion layers) and camera shake confirmed on Scene01 external phase."
+    ]
+  },
+  "checkpoints": {
+    "01_memory_and_skill_saved": true,
+    "02_research_and_script_validated": true,
+    "03_prosody_audio_and_sfx_generated": true,
+    "04_remotion_components_built": true,
+    "05_v1_draft_rendered_and_audited": true,
+    "06_v2_revisions_applied_and_compiled": true,
+    "07_thumbnail_00_00_verified": true,
+    "08_final_master_video_verified": false
+  },
+  "environment_constraints": {
+    "note": "Sandbox network allowlist: github.com, codeload.github.com, api.github.com, registry.npmjs.org, pypi.org, files.pythonhosted.org. Microsoft TTS endpoint (edge-tts), fonts.gstatic.com and storage.googleapis.com (Chrome download) are unreachable.",
+    "tts_engine_used": "espeak-ng 1.52 (Indonesian id voice) built offline from GitHub source; prosody pipeline (per-phrase rate/pitch, pauses, FFmpeg mastering) preserved",
+    "ffmpeg_source": "@ffmpeg-installer/ffmpeg + @ffprobe-installer/ffprobe npm bundles (tools/), symlinked into .tools/bin",
+    "browser_source": "@sparticuz/chromium npm bundle (headless Chromium) for Remotion renders",
+    "font_source": "Plus Jakarta Sans variable TTF downloaded from github.com/google/fonts, served locally via public/fonts"
+  }
+}

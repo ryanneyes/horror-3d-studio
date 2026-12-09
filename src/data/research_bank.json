@@ -1,0 +1,38 @@
+[
+  {
+    "episode": 1,
+    "slug": "tickle_paradox",
+    "title": "Kenapa Kamu Nggak Bisa Geli Kalau Ngelitikin Diri Sendiri?",
+    "curiosity_hook": "Tes langsung di detik ke-1: coba kelitikin pinggangmu sendiri sekarang!",
+    "scientific_core": "Cerebellum (Otak Kecil) memprediksi konsekuensi sensorik gerakan sendiri dalam ~200ms dan mengirim sinyal peredam (sensory attenuation) ke korteks somatosensori.",
+    "visual_metaphor": "Ruang Kontrol Otak dalam tabung kaca dengan tuas sakelar REDAM GELI dan radar prediksi 0.2 detik.",
+    "retention_score": 9.6
+  },
+  {
+    "episode": 2,
+    "slug": "hypnic_jerk",
+    "title": "Kenapa Badanmu Tiba-Tiba Kaget Seperti Jatuh Saat Mau Tidur?",
+    "curiosity_hook": "Pernah baru merem 5 menit, tiba-tiba kakimu menyentak kaget kayak jatuh dari gedung?",
+    "scientific_core": "Hypnic Jerk terjadi saat detak jantung dan otot melemas terlalu cepat; otak purba salah mengira tubuh sedang jatuh dan menembakkan impuls darurat.",
+    "visual_metaphor": "Otak menekan tombol alarm merah AWAS JATUH! di ruang kontrol saat lampu kamar mulai redup.",
+    "retention_score": 9.5
+  },
+  {
+    "episode": 3,
+    "slug": "doorway_effect",
+    "title": "Kenapa Kamu Sering Lupa Mau Ngapain Begitu Masuk Kamar?",
+    "curiosity_hook": "Jalan dari ruang tamu ke dapur niat ambil sesuatu, sampai dapur malah bengong lupa total!",
+    "scientific_core": "Doorway Effect (Event Horizon Model): otak menganggap pintu sebagai batas episode memori baru dan mengarsipkan memori ruangan sebelumnya.",
+    "visual_metaphor": "Pintu kamar bekerja seperti mesin pemindai yang mengarsipkan berkas pikiran ke laci belakang otak.",
+    "retention_score": 9.4
+  },
+  {
+    "episode": 4,
+    "slug": "brain_freeze",
+    "title": "Kenapa Minum Es Terlalu Cepat Bikin Kepala Mendadak Nyut-Nyutan?",
+    "curiosity_hook": "Baru nyeruput es teh manis pas siang bolong, tiba-tiba jidat berasa ketusuk jarum!",
+    "scientific_core": "Sphenopalatine ganglioneuralgia: suhu dingin ekstrem di langit-langit mulut memicu pelebaran mendadak pembuluh darah otak untuk menghangatkan kepala.",
+    "visual_metaphor": "Termostat di ruang kontrol otak panik menyalakan pemanas darurat sampai alarm tekanan berbunyi.",
+    "retention_score": 9.3
+  }
+]

@@ -1,0 +1,15 @@
+# Dependencies & offline toolchain (large binaries — never commit)
+node_modules/
+tools/node_modules/
+tools/espeak-ng-1.52.0/
+tools/espeak-ng-1.52.0.tar.gz
+tools/espeak-prefix/
+.tools/
+
+# Build artifacts & rendered media
+out/
+public/audio/vo/*.wav
+public/audio/sfx/*.wav
+
+# OS noise
+.DS_Store

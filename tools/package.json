@@ -1,0 +1,11 @@
+{
+  "name": "h3ds-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline build tools: ffmpeg/ffprobe binaries and headless Chromium, bundled in npm tarballs",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@sparticuz/chromium": "^131.0.0"
+  }
+}
