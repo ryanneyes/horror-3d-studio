@@ -157,7 +157,7 @@
     "05_v1_draft_rendered_and_audited": true,
     "06_v2_revisions_applied_and_compiled": true,
     "07_thumbnail_00_00_verified": true,
-    "08_final_master_video_verified": false
+    "08_final_master_video_verified": true
   },
   "environment_constraints": {
     "note": "Sandbox network allowlist: github.com, codeload.github.com, api.github.com, registry.npmjs.org, pypi.org, files.pythonhosted.org. Microsoft TTS endpoint (edge-tts), fonts.gstatic.com and storage.googleapis.com (Chrome download) are unreachable.",
