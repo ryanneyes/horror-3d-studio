@@ -1,0 +1,5 @@
+# Artefak produksi BONGKAR LOGIKA — jangan commit output render/audio
+build/
+out/
+__pycache__/
+*.pyc

@@ -1,0 +1,6 @@
+# Environment & artefak — jangan commit
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
