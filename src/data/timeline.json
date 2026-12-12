@@ -1,0 +1,769 @@
+{
+  "generatedBy": "scripts/build_timeline.mjs",
+  "derivedFrom": "src/data/wordTimestamps.json",
+  "fps": 30,
+  "totalFrames": 1850,
+  "totalSeconds": 61.667,
+  "scenes": [
+    {
+      "id": "S01",
+      "component": "S01Corridor",
+      "from": 0,
+      "to": 72,
+      "durationInFrames": 72,
+      "vo": null,
+      "note": "hook: corridor, breathing slit"
+    },
+    {
+      "id": "S02",
+      "component": "S02Room",
+      "from": 72,
+      "to": 271,
+      "durationInFrames": 199,
+      "vo": "vo1",
+      "note": "kontrakan: two glasses, one bed"
+    },
+    {
+      "id": "S03",
+      "component": "S03Plan",
+      "from": 271,
+      "to": 367,
+      "durationInFrames": 96,
+      "vo": null,
+      "note": "floor plan, five doors, blood drop"
+    },
+    {
+      "id": "S04",
+      "component": "S04Knock",
+      "from": 367,
+      "to": 681,
+      "durationInFrames": 314,
+      "vo": "vo2",
+      "note": "three knocks inside the wall"
+    },
+    {
+      "id": "S05",
+      "component": "S05Morning",
+      "from": 681,
+      "to": 890,
+      "durationInFrames": 209,
+      "vo": "vo3",
+      "note": "the mark moved"
+    },
+    {
+      "id": "S06",
+      "component": "S06Counting",
+      "from": 890,
+      "to": 1130,
+      "durationInFrames": 240,
+      "vo": "vo4",
+      "note": "count to five, see six"
+    },
+    {
+      "id": "S07",
+      "component": "S07Eye",
+      "from": 1130,
+      "to": 1238,
+      "durationInFrames": 108,
+      "vo": null,
+      "note": "the eye in the gap"
+    },
+    {
+      "id": "S08",
+      "component": "S08Reveal",
+      "from": 1238,
+      "to": 1520,
+      "durationInFrames": 282,
+      "vo": "vo5",
+      "note": "skull cavity, door opens into dark"
+    },
+    {
+      "id": "S09",
+      "component": "S09Behind",
+      "from": 1520,
+      "to": 1804,
+      "durationInFrames": 284,
+      "vo": "vo6",
+      "note": "180 turn; the door is behind you"
+    },
+    {
+      "id": "S10",
+      "component": "S10End",
+      "from": 1804,
+      "to": 1850,
+      "durationInFrames": 46,
+      "vo": null,
+      "note": "the light goes out"
+    }
+  ],
+  "vo": {
+    "vo1": {
+      "startFrame": 92,
+      "endFrame": 247,
+      "stem": "work/tts/line_vo1.wav",
+      "lead": 20,
+      "words": [
+        {
+          "word": "Kontrakan",
+          "startMs": 0,
+          "endMs": 728,
+          "f": 0,
+          "sceneFrame": 92
+        },
+        {
+          "word": "ini",
+          "startMs": 728,
+          "endMs": 1102,
+          "f": 22,
+          "sceneFrame": 114
+        },
+        {
+          "word": "murah",
+          "startMs": 1102,
+          "endMs": 2125,
+          "f": 33,
+          "sceneFrame": 125
+        },
+        {
+          "word": "Terlalu",
+          "startMs": 2125,
+          "endMs": 2827,
+          "f": 64,
+          "sceneFrame": 156
+        },
+        {
+          "word": "murah",
+          "startMs": 2827,
+          "endMs": 3393,
+          "f": 85,
+          "sceneFrame": 177
+        },
+        {
+          "word": "untuk",
+          "startMs": 3393,
+          "endMs": 3847,
+          "f": 102,
+          "sceneFrame": 194
+        },
+        {
+          "word": "kota",
+          "startMs": 3847,
+          "endMs": 4308,
+          "f": 115,
+          "sceneFrame": 207
+        },
+        {
+          "word": "ini",
+          "startMs": 4308,
+          "endMs": 5173,
+          "f": 129,
+          "sceneFrame": 221
+        }
+      ]
+    },
+    "vo2": {
+      "startFrame": 401,
+      "endFrame": 655,
+      "stem": "work/tts/line_vo2.wav",
+      "lead": 34,
+      "words": [
+        {
+          "word": "Malam",
+          "startMs": 0,
+          "endMs": 468,
+          "f": 0,
+          "sceneFrame": 401
+        },
+        {
+          "word": "pertama",
+          "startMs": 468,
+          "endMs": 1800,
+          "f": 14,
+          "sceneFrame": 415
+        },
+        {
+          "word": "ada",
+          "startMs": 1800,
+          "endMs": 2132,
+          "f": 54,
+          "sceneFrame": 455
+        },
+        {
+          "word": "yang",
+          "startMs": 2132,
+          "endMs": 2380,
+          "f": 64,
+          "sceneFrame": 465
+        },
+        {
+          "word": "mengetuk",
+          "startMs": 2380,
+          "endMs": 3633,
+          "f": 71,
+          "sceneFrame": 472
+        },
+        {
+          "word": "Bukan",
+          "startMs": 3633,
+          "endMs": 4197,
+          "f": 109,
+          "sceneFrame": 510
+        },
+        {
+          "word": "dari",
+          "startMs": 4197,
+          "endMs": 4634,
+          "f": 126,
+          "sceneFrame": 527
+        },
+        {
+          "word": "pintu",
+          "startMs": 4634,
+          "endMs": 5915,
+          "f": 139,
+          "sceneFrame": 540
+        },
+        {
+          "word": "Dari",
+          "startMs": 5915,
+          "endMs": 6554,
+          "f": 177,
+          "sceneFrame": 578
+        },
+        {
+          "word": "dalam",
+          "startMs": 6554,
+          "endMs": 7199,
+          "f": 197,
+          "sceneFrame": 598
+        },
+        {
+          "word": "dinding",
+          "startMs": 7199,
+          "endMs": 8464,
+          "f": 216,
+          "sceneFrame": 617
+        }
+      ]
+    },
+    "vo3": {
+      "startFrame": 707,
+      "endFrame": 858,
+      "stem": "work/tts/line_vo3.wav",
+      "lead": 26,
+      "words": [
+        {
+          "word": "Pagi",
+          "startMs": 0,
+          "endMs": 385,
+          "f": 0,
+          "sceneFrame": 707
+        },
+        {
+          "word": "harinya",
+          "startMs": 385,
+          "endMs": 1267,
+          "f": 12,
+          "sceneFrame": 719
+        },
+        {
+          "word": "tanda",
+          "startMs": 1267,
+          "endMs": 1667,
+          "f": 38,
+          "sceneFrame": 745
+        },
+        {
+          "word": "kapurku",
+          "startMs": 1667,
+          "endMs": 2323,
+          "f": 50,
+          "sceneFrame": 757
+        },
+        {
+          "word": "pindah",
+          "startMs": 2323,
+          "endMs": 3617,
+          "f": 70,
+          "sceneFrame": 777
+        },
+        {
+          "word": "Sendiri",
+          "startMs": 3617,
+          "endMs": 5024,
+          "f": 109,
+          "sceneFrame": 816
+        }
+      ]
+    },
+    "vo4": {
+      "startFrame": 916,
+      "endFrame": 1094,
+      "stem": "work/tts/line_vo4.wav",
+      "lead": 26,
+      "words": [
+        {
+          "word": "Denahnya",
+          "startMs": 0,
+          "endMs": 494,
+          "f": 0,
+          "sceneFrame": 916
+        },
+        {
+          "word": "cuma",
+          "startMs": 494,
+          "endMs": 942,
+          "f": 15,
+          "sceneFrame": 931
+        },
+        {
+          "word": "lima",
+          "startMs": 942,
+          "endMs": 1294,
+          "f": 28,
+          "sceneFrame": 944
+        },
+        {
+          "word": "pintu",
+          "startMs": 1294,
+          "endMs": 2120,
+          "f": 39,
+          "sceneFrame": 955
+        },
+        {
+          "word": "Malam",
+          "startMs": 2120,
+          "endMs": 2505,
+          "f": 64,
+          "sceneFrame": 980
+        },
+        {
+          "word": "itu",
+          "startMs": 2505,
+          "endMs": 3044,
+          "f": 75,
+          "sceneFrame": 991
+        },
+        {
+          "word": "aku",
+          "startMs": 3044,
+          "endMs": 3351,
+          "f": 91,
+          "sceneFrame": 1007
+        },
+        {
+          "word": "hitung",
+          "startMs": 3351,
+          "endMs": 4778,
+          "f": 101,
+          "sceneFrame": 1017
+        },
+        {
+          "word": "enam",
+          "startMs": 4778,
+          "endMs": 5946,
+          "f": 143,
+          "sceneFrame": 1059
+        }
+      ]
+    },
+    "vo5": {
+      "startFrame": 1270,
+      "endFrame": 1494,
+      "stem": "work/tts/line_vo5.wav",
+      "lead": 32,
+      "words": [
+        {
+          "word": "Yang",
+          "startMs": 0,
+          "endMs": 294,
+          "f": 0,
+          "sceneFrame": 1270
+        },
+        {
+          "word": "mengetuk",
+          "startMs": 294,
+          "endMs": 1012,
+          "f": 9,
+          "sceneFrame": 1279
+        },
+        {
+          "word": "bukan",
+          "startMs": 1012,
+          "endMs": 1588,
+          "f": 30,
+          "sceneFrame": 1300
+        },
+        {
+          "word": "dari",
+          "startMs": 1588,
+          "endMs": 2040,
+          "f": 48,
+          "sceneFrame": 1318
+        },
+        {
+          "word": "dinding",
+          "startMs": 2040,
+          "endMs": 3782,
+          "f": 61,
+          "sceneFrame": 1331
+        },
+        {
+          "word": "Dia",
+          "startMs": 3782,
+          "endMs": 4359,
+          "f": 113,
+          "sceneFrame": 1383
+        },
+        {
+          "word": "dari",
+          "startMs": 4359,
+          "endMs": 5052,
+          "f": 131,
+          "sceneFrame": 1401
+        },
+        {
+          "word": "dalam",
+          "startMs": 5052,
+          "endMs": 5751,
+          "f": 152,
+          "sceneFrame": 1422
+        },
+        {
+          "word": "kepalaku",
+          "startMs": 5751,
+          "endMs": 7460,
+          "f": 173,
+          "sceneFrame": 1443
+        }
+      ]
+    },
+    "vo6": {
+      "startFrame": 1554,
+      "endFrame": 1772,
+      "stem": "work/tts/line_vo6.wav",
+      "lead": 34,
+      "words": [
+        {
+          "word": "Sekarang",
+          "startMs": 0,
+          "endMs": 1221,
+          "f": 0,
+          "sceneFrame": 1554
+        },
+        {
+          "word": "tiap",
+          "startMs": 1221,
+          "endMs": 1694,
+          "f": 37,
+          "sceneFrame": 1591
+        },
+        {
+          "word": "aku",
+          "startMs": 1694,
+          "endMs": 2064,
+          "f": 51,
+          "sceneFrame": 1605
+        },
+        {
+          "word": "pejamkan",
+          "startMs": 2064,
+          "endMs": 2797,
+          "f": 62,
+          "sceneFrame": 1616
+        },
+        {
+          "word": "mata",
+          "startMs": 2797,
+          "endMs": 3971,
+          "f": 84,
+          "sceneFrame": 1638
+        },
+        {
+          "word": "pintu",
+          "startMs": 3971,
+          "endMs": 4536,
+          "f": 119,
+          "sceneFrame": 1673
+        },
+        {
+          "word": "itu",
+          "startMs": 4536,
+          "endMs": 4971,
+          "f": 136,
+          "sceneFrame": 1690
+        },
+        {
+          "word": "ada",
+          "startMs": 4971,
+          "endMs": 5429,
+          "f": 149,
+          "sceneFrame": 1703
+        },
+        {
+          "word": "di",
+          "startMs": 5429,
+          "endMs": 5651,
+          "f": 163,
+          "sceneFrame": 1717
+        },
+        {
+          "word": "belakangku",
+          "startMs": 5651,
+          "endMs": 7261,
+          "f": 170,
+          "sceneFrame": 1724
+        }
+      ]
+    }
+  },
+  "cues": [
+    {
+      "scene": "S01",
+      "frame": 4,
+      "localFrame": 4,
+      "type": "sub-hit",
+      "gainDb": -19
+    },
+    {
+      "scene": "S01",
+      "frame": 58,
+      "localFrame": 58,
+      "type": "riser",
+      "durFrames": 20,
+      "gainDb": -26
+    },
+    {
+      "scene": "S02",
+      "frame": 80,
+      "localFrame": 8,
+      "type": "creak",
+      "gainDb": -24
+    },
+    {
+      "scene": "S02",
+      "frame": 156,
+      "localFrame": 84,
+      "type": "sub-hit",
+      "gainDb": -20
+    },
+    {
+      "scene": "S03",
+      "frame": 297,
+      "localFrame": 26,
+      "type": "paper-tick",
+      "index": 0,
+      "gainDb": -22
+    },
+    {
+      "scene": "S03",
+      "frame": 308,
+      "localFrame": 37,
+      "type": "paper-tick",
+      "index": 1,
+      "gainDb": -22
+    },
+    {
+      "scene": "S03",
+      "frame": 319,
+      "localFrame": 48,
+      "type": "paper-tick",
+      "index": 2,
+      "gainDb": -22
+    },
+    {
+      "scene": "S03",
+      "frame": 330,
+      "localFrame": 59,
+      "type": "paper-tick",
+      "index": 3,
+      "gainDb": -22
+    },
+    {
+      "scene": "S03",
+      "frame": 341,
+      "localFrame": 70,
+      "type": "paper-tick",
+      "index": 4,
+      "gainDb": -22
+    },
+    {
+      "scene": "S03",
+      "frame": 341,
+      "localFrame": 70,
+      "type": "blood-drop",
+      "gainDb": -14
+    },
+    {
+      "scene": "S04",
+      "frame": 455,
+      "localFrame": 88,
+      "type": "knock",
+      "power": 0.72,
+      "freq": 92
+    },
+    {
+      "scene": "S04",
+      "frame": 472,
+      "localFrame": 105,
+      "type": "knock",
+      "power": 1,
+      "freq": 104
+    },
+    {
+      "scene": "S04",
+      "frame": 510,
+      "localFrame": 143,
+      "type": "knock",
+      "power": 1.28,
+      "freq": 118
+    },
+    {
+      "scene": "S04",
+      "frame": 524,
+      "localFrame": 157,
+      "type": "crack",
+      "gainDb": -17
+    },
+    {
+      "scene": "S04",
+      "frame": 598,
+      "localFrame": 231,
+      "type": "sub-swell",
+      "durFrames": 60,
+      "gainDb": -25
+    },
+    {
+      "scene": "S05",
+      "frame": 777,
+      "localFrame": 96,
+      "type": "chalk-slide",
+      "gainDb": -15
+    },
+    {
+      "scene": "S05",
+      "frame": 816,
+      "localFrame": 135,
+      "type": "sub-hit",
+      "gainDb": -22
+    },
+    {
+      "scene": "S06",
+      "frame": 944,
+      "localFrame": 54,
+      "type": "count",
+      "index": 1,
+      "gainDb": -12
+    },
+    {
+      "scene": "S06",
+      "frame": 965,
+      "localFrame": 75,
+      "type": "count",
+      "index": 2,
+      "gainDb": -12
+    },
+    {
+      "scene": "S06",
+      "frame": 987,
+      "localFrame": 97,
+      "type": "count",
+      "index": 3,
+      "gainDb": -12
+    },
+    {
+      "scene": "S06",
+      "frame": 1008,
+      "localFrame": 118,
+      "type": "count",
+      "index": 4,
+      "gainDb": -12
+    },
+    {
+      "scene": "S06",
+      "frame": 1030,
+      "localFrame": 140,
+      "type": "count",
+      "index": 5,
+      "gainDb": -12
+    },
+    {
+      "scene": "S06",
+      "frame": 1059,
+      "localFrame": 169,
+      "type": "sixth-door",
+      "gainDb": -11
+    },
+    {
+      "scene": "S06",
+      "frame": 1017,
+      "localFrame": 127,
+      "type": "heartbeat-start"
+    },
+    {
+      "scene": "S07",
+      "frame": 1200,
+      "localFrame": 70,
+      "type": "blink"
+    },
+    {
+      "scene": "S07",
+      "frame": 1134,
+      "localFrame": 4,
+      "type": "riser",
+      "durFrames": 108,
+      "gainDb": -20
+    },
+    {
+      "scene": "S08",
+      "frame": 1331,
+      "localFrame": 93,
+      "type": "morph-end",
+      "gainDb": -18
+    },
+    {
+      "scene": "S08",
+      "frame": 1383,
+      "localFrame": 145,
+      "type": "door-open",
+      "gainDb": -13
+    },
+    {
+      "scene": "S08",
+      "frame": 1422,
+      "localFrame": 184,
+      "type": "sub-swell",
+      "durFrames": 90,
+      "gainDb": -21
+    },
+    {
+      "scene": "S08",
+      "frame": 1443,
+      "localFrame": 205,
+      "type": "sting",
+      "gainDb": -6
+    },
+    {
+      "scene": "S09",
+      "frame": 1724,
+      "localFrame": 204,
+      "type": "lights-on",
+      "gainDb": -9
+    },
+    {
+      "scene": "S09",
+      "frame": 1538,
+      "localFrame": 18,
+      "type": "riser",
+      "durFrames": 34,
+      "gainDb": -22
+    },
+    {
+      "scene": "S10",
+      "frame": 1806,
+      "localFrame": 2,
+      "type": "sub-hit",
+      "gainDb": -17
+    }
+  ]
+}

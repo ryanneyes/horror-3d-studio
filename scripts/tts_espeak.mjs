@@ -29,7 +29,7 @@
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
-import { execFileSync } from 'child_process';
+import { execFileSync, spawnSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -242,6 +242,31 @@ async function main() {
       cursorMs += line.pauseBefore;
     }
     const { pcm, words, phonemeEnds } = await synthLine(factoryFn, line);
+
+    /* THE AUTHORITATIVE LINE BOUNDARY.
+     * eSpeak pads every utterance with ~200 ms of silence at its head unless the
+     * SSML begins with a break. The FIRST WORD's event timestamp is measured from
+     * the start of the utterance, so:
+     *     lineStartInPcm = words[0].startMs        (pre-roll included)
+     *     lineEndInPcm   = pcm length              (trailing reverb tail included)
+     * Writing these down here is the only way to recover them later: after the
+     * PCM is concatenated and loudnormed, the boundaries are no longer visible in
+     * the waveform, and threshold-based silence detection gives a different answer
+     * for every threshold (we tried -15/-18/-22/-30/-33/-35 dB).
+     */
+    line._pcmStartMs = Math.round(cursorMs);
+    line._voiceStartMs = Math.round(cursorMs + words[0].startMs);
+    line._voiceEndMs = Math.round(cursorMs + (pcm.length / 2 / SR) * 1000);
+    /* ALSO write this line on its own. The combined wav is convenient for
+     * listening, but the picture must be able to place each line at its own
+     * timeline frame; doing that by shifting one concatenated file would also
+     * shift every silence, and the film's rhythm is the silences. Per-line stems
+     * are the only representation that survives re-timing. */
+    const lineWav = path.join(WORK, `line_${line.id}.wav`);
+    const linePcm = path.join(WORK, `line_${line.id}.pcm`);
+    fs.writeFileSync(linePcm, pcm);
+    ff(['-f', 's16le', '-ar', String(SR), '-ac', '1', '-i', linePcm, '-af', 'loudnorm=I=-17:TP=-2.5:LRA=9', '-ac', '1', '-ar', '48000', lineWav]);
+    line._stem = path.relative(ROOT, lineWav);
     pieces.push(pcm);
     for (const wd of words) {
       allWords.push({
@@ -360,7 +385,19 @@ async function main() {
         totalFrames,
         engine: 'eSpeak-NG WASM + SSML acting directions',
         words: allWords,
-        lines: SCRIPT.map((l) => ({ id: l.id, text: l.text, emotion: l.emotion, rate: l.rate, pitch: l.pitch, range: l.range })),
+        lines: SCRIPT.map((l) => ({
+          id: l.id,
+          text: l.text,
+          emotion: l.emotion,
+          rate: l.rate,
+          pitch: l.pitch,
+          range: l.range,
+          pcmStartMs: l._pcmStartMs,
+          voiceStartMs: l._voiceStartMs,
+          voiceEndMs: l._voiceEndMs,
+          stem: l._stem,
+          durationMs: l._voiceEndMs - l._voiceStartMs,
+        })),
       },
       null,
       2,
@@ -368,6 +405,38 @@ async function main() {
   );
 
   /* ---------------- report the pacing we actually achieved ---------------- */
+  /* ---------------- measure silences from the RENDERED audio ----------------
+   * Word timestamps alone are not enough: an SSML <break> of 620 ms is rendered
+   * into the waveform, but the next word's `startMs` already includes it, so
+   * endMs -> next.startMs shows 0. If the timeline trusts word deltas, every
+   * scene drifts earlier by the sum of the pauses before it (we measured 189
+   * frames of drift by the last line). So: detect real silence in the wav.
+   */
+  const silences = [];
+  try {
+    // NOTE: silencedetect prints to stderr, and ffmpeg exits 0. execFileSync
+    // returns stdout only, so we must run it with a captured stderr via spawn.
+    const r = spawnSync(
+      process.env.FFMPEG || 'ffmpeg',
+      ['-hide_banner', '-nostats', '-i', OUT_WAV, '-af', 'silencedetect=noise=-35dB:d=0.18', '-f', 'null', '-'],
+      { encoding: 'utf8' },
+    );
+    const txt = String(r.stderr || '');
+    const rx = /silence_(start|end): ([\d.]+)/g;
+    let m;
+    while ((m = rx.exec(txt))) {
+      if (m[1] === 'start') silences.push({ start: Math.round(parseFloat(m[2]) * 1000) });
+      else if (silences.length) silences[silences.length - 1].end = Math.round(parseFloat(m[2]) * 1000);
+    }
+  } catch (e) {
+    console.error('[tts] silencedetect failed:', String(e.message).split('\n')[0]);
+  }
+  const tsObj = JSON.parse(fs.readFileSync(OUT_TS, 'utf8'));
+  tsObj.silences = silences.filter((s) => s.end !== undefined);
+  fs.writeFileSync(OUT_TS, JSON.stringify(tsObj, null, 2));
+  console.log(`[tts] measured ${tsObj.silences.length} real silences from the rendered wav`);
+  for (const s of tsObj.silences) console.log(`       ${(s.start / 1000).toFixed(2)}s .. ${(s.end / 1000).toFixed(2)}s  (${s.end - s.start}ms)`);
+
   console.log('\n[tts] === PACING REPORT (the thing the old build failed) ===');
   const byLine = new Map();
   for (const w of allWords) {

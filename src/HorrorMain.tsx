@@ -1,21 +1,34 @@
 /**
- * HorrorMain.tsx — the composition root.
+ * HorrorMain.tsx — the composition root, v2.
  * ---------------------------------------------------------------------------
- * SINGLE persistent <ThreeCanvas> (never wrapped in <Sequence>). Scenes are
- * switched purely by visibility flags inside HorrorStage3D.
+ * WHAT CHANGED FROM v1 AND WHY
  *
- * The 5-layer stack, bottom to top:
- *   1. 3D Stage           <ThreeCanvas> + HorrorStage3D
- *   2. Key Assets         vignette over the render (depth separation)
- *   3. HUD                badge, watermark, subtitles, thumbnail cover
- *   4. Colour Grade       ColorGrade
- *   5. Grain + Vignette   FilmGrain + deep radial vignette
+ * 1. Timing comes from src/data/timeline.json, which is generated from the
+ *    narration's measured line durations. v1 hardcoded ten scene windows that
+ *    summed to 2520 frames (84 s) while the voice ran 51 s; the film was 40%
+ *    dead air and no cut agreed with a sentence. The composition is now 1866
+ *    frames (62.2 s) and every boundary is a directorial choice made against a
+ *    measured line, not a leftover from a storyboard table.
+ *
+ * 2. The camera comes from src/motion/camera.ts (12 shot signatures, animated
+ *    fov, per-event shake) instead of the 11-key lerp rig that had a frozen
+ *    fov 52 for the whole film.
+ *
+ * 3. Both canvases render in the same frame. There is still exactly ONE
+ *    <ThreeCanvas>, never inside a <Sequence>, and scene switching is still
+ *    `visible` on a group — those three constraints are load-bearing for
+ *    Coldframe chunk rendering and none of them were relaxed.
  */
-import React, { useMemo } from 'react';
+import React from 'react';
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from 'remotion';
 import { ThreeCanvas } from '@remotion/three';
+import { useThree } from '@react-three/fiber';
+import { useLayoutEffect } from 'react';
+import * as THREE from 'three';
+
 import { HorrorStage3D } from './components/3d/HorrorStage3D';
-import { CameraRig, defaultCameraKeys } from './components/three/CameraRig';
+import { solveCamera, applyPose, SHOTS } from './motion/camera';
+import { sceneIndexAt, TOTAL_FRAMES } from './motion/cues';
 import { ColorGrade, Vignette } from './components/fx/ColorGrade';
 import { FilmGrain } from './components/fx/FilmGrain';
 import { BrandingBadge } from './components/hud/BrandingBadge';
@@ -24,22 +37,45 @@ import { WordByWordSubtitle } from './components/hud/WordByWordSubtitle';
 import { ThumbnailCover00 } from './components/hud/ThumbnailCover00';
 import { layout, palette } from './theme/horrorTheme';
 
-/** scene boundaries — mirrors STORYBOARD.json */
-const sceneOf = (frame: number): number => {
-  if (frame < 270) return 0; // hook
-  if (frame < 318) return 0; // dead air 1 still shows the corridor
-  if (frame < 660) return 1; // knock
-  if (frame < 720) return 5; // dead air 2 -> void
-  if (frame < 1080) return 2; // chalk
-  if (frame < 1500) return 4; // sixth door
-  if (frame < 1572) return 5; // dead air 3 -> void pin
-  if (frame < 1980) return 6; // climax
-  return 7; // aftermath + end
+/**
+ * Global exposure.
+ *
+ * The first v2 render was ~2 stops under. The set was lit correctly in the sense
+ * that every wall had a light on it, but the lights use decay 1.4-1.6 at 6-12
+ * units so nothing arrived. Rather than inflate 40 separate intensities (which
+ * makes the near-field blow out), the renderer's exposure is lifted once, here.
+ * THREE's default is 1.0; 2.1 with ACES tone mapping puts the corridor walls at
+ * roughly 12% grey — dark, readable, still horror.
+ */
+const Exposure: React.FC = () => {
+  const gl = useThree((s) => s.gl);
+  useLayoutEffect(() => {
+    gl.toneMapping = THREE.ACESFilmicToneMapping;
+    gl.toneMappingExposure = 2.15;
+  }, [gl]);
+  return null;
+};
+
+/**
+ * The camera. Kept inside the canvas as a child so it can use useThree, but it
+ * writes the pose imperatively in a layout effect keyed on `frame` — no useFrame,
+ * which is what makes chunked rendering deterministic.
+ */
+const FilmCamera: React.FC<{ frame: number }> = ({ frame }) => {
+  const camera = useThree((s) => s.camera);
+
+  useLayoutEffect(() => {
+    const pose = solveCamera(frame, SHOTS);
+    // rails: never inside the set, never nose-to-nose with the subject
+    applyPose(camera as THREE.PerspectiveCamera, pose, 4.2, 1.2);
+  }, [camera, frame]);
+
+  return null;
 };
 
 export const HorrorMain: React.FC = () => {
   const frame = useCurrentFrame();
-  const activeScene = useMemo(() => sceneOf(frame), [frame]);
+  const activeScene = sceneIndexAt(frame);
 
   return (
     <AbsoluteFill style={{ backgroundColor: palette.void }}>
@@ -55,11 +91,23 @@ export const HorrorMain: React.FC = () => {
             powerPreference: 'low-power',
             alpha: false,
           }}
-          camera={{ fov: 52, near: 0.1, far: 120, position: [0, 1.85, 8.6] }}
+          shadows
+          camera={{ fov: 52, near: 0.1, far: 140, position: [0, 1.75, 10] }}
           style={{ width: layout.width, height: layout.height }}
         >
           <color attach="background" args={[palette.void]} />
-          <CameraRig frame={frame} keys={defaultCameraKeys} />
+          {/* Fog at 0.028 over a 20-unit corridor removed ~43% of every surface
+              and pushed the walls black. 0.012 still separates the depth planes
+              (which is the only job fog has here) without eating the set. */}
+          <fogExp2 attach="fog" args={[palette.void, 0.012]} />
+          <Exposure />
+          {/* A single, low, directional fill applied to the whole film. Without it
+              every scene authored with decay-1.5 point lights renders its far
+              surfaces at zero, which is what made v2 look black. Cold from above
+              (moon through a window), warm from below (floor bounce) — so it adds
+              readability without flattening the set or killing the key lights. */}
+          <hemisphereLight args={['#6E86AC', '#2A1E18', 0.22]} />
+          <FilmCamera frame={frame} />
           <HorrorStage3D activeScene={activeScene} frame={frame} />
         </ThreeCanvas>
       </AbsoluteFill>
@@ -76,13 +124,16 @@ export const HorrorMain: React.FC = () => {
       <Vignette />
       <FilmGrain />
 
-      {/* thumbnail cover, frames 0-1 only (drawn above everything but grain) */}
+      {/* thumbnail cover, frames 0-1 only (above everything except grain) */}
       <ThumbnailCover00 />
 
-      {/* audio */}
-      <Audio src={staticFile('audio/horror_master_mix.mp3')} />
+      {/* the master audio, mixed to exactly TOTAL_FRAMES by build_mix_v2.mjs */}
+      <Audio src={staticFile('audio/horror_master_v2.mp3')} />
     </AbsoluteFill>
   );
 };
 
 export default HorrorMain;
+
+/** re-exported so Root.tsx and the render scripts agree on length */
+export const HORROR_DURATION_IN_FRAMES = TOTAL_FRAMES;

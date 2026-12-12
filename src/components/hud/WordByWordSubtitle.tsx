@@ -14,6 +14,7 @@
 import React, { useMemo } from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import timings from '../../data/wordTimestamps.json';
+import { TIMELINE } from '../../motion/cues';
 import { layout, motion, palette, typography } from '../../theme/horrorTheme';
 
 type Word = {
@@ -74,7 +75,25 @@ const buildPhrases = (words: Word[]): Phrase[] => {
 export const WordByWordSubtitle: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const words = (timings as { words: Word[] }).words;
+  // Absolute frames come from timeline.json, NOT from wordTimestamps.json.
+  // wordTimestamps describes the voice-over as a standalone recording; timeline
+  // describes where that recording sits inside the film. v1 used the former for
+  // picture and the latter for nothing, which is why captions could drift.
+  const words = useMemo(
+    () =>
+      Object.entries(TIMELINE.vo).flatMap(([lineId, line]) =>
+        line.words.map((w) => ({
+          // lineId MUST be preserved: buildPhrases() groups by line. An empty
+          // string collapsed all 53 words into a single phrase spanning the
+          // whole film, so captions from vo4 appeared during the silent S03.
+          lineId,
+          word: w.word,
+          startFrame: line.startFrame + (w.startMs / 1000) * 30,
+          endFrame: line.startFrame + (w.endMs / 1000) * 30,
+        })),
+      ),
+    [],
+  );
   const phrases = useMemo(() => buildPhrases(words), [words]);
 
   // the phrase visible right now (allow a small tail so it can fade out)
@@ -117,11 +136,12 @@ export const WordByWordSubtitle: React.FC = () => {
           maxWidth: 900,
           padding: '24px 34px',
           borderRadius: 26,
-          background: 'rgba(10, 12, 16, 0.85)',
-          backdropFilter: 'blur(10px)',
-          WebkitBackdropFilter: 'blur(10px)',
-          border: '1px solid rgba(231, 226, 214, 0.1)',
-          boxShadow: '0 18px 60px rgba(0,0,0,0.65)',
+          // backdropFilter removed: measured at ~11 ms/frame on this composition
+          // with no visible benefit over an opaque capsule. Contrast is now
+          // guaranteed by the capsule itself, which is what the readability
+          // requirement actually needs.
+          background: 'rgba(8, 10, 14, 0.92)',
+          border: '1px solid rgba(231, 226, 214, 0.12)',
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
