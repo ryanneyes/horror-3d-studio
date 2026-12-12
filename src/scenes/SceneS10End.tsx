@@ -13,10 +13,14 @@ import { heartbeat, c01 } from '../motion/primitives';
 import { Door, Dust, Floor, Skirting, Wall } from '../components/3d/kit';
 import { palette } from '../theme/horrorTheme';
 
-const T0 = 2460;
-
+/* `f` is the LOCAL frame inside the scene (HorrorStage3D passes `frame - scene.from`).
+ * This used to be `f - 2460`, i.e. the absolute frame number of the scene in an
+ * older 2520-frame cut, subtracted from a local frame — so `t` ran from -2460 and
+ * every animation curve in the scene was pinned at its final value from frame
+ * one: the door was already shut, the light already dead. Scenes receive local
+ * frames; this one now trusts that. */
 export const SceneS10End: React.FC<{ f: number }> = ({ f }) => {
-  const t = f - T0;
+  const t = f;
   const beat = heartbeat(t, 52);
 
   // the light in the gap dies across the scene, and the door closes on it
@@ -26,10 +30,19 @@ export const SceneS10End: React.FC<{ f: number }> = ({ f }) => {
   return (
     <group>
       <Floor frame={f} length={26} count={16} />
-      <Wall position={[-3.6, 3.2, -2]} size={[0.26, 7, 20]} dark />
-      <Wall position={[3.6, 3.2, -2]} size={[0.26, 7, 20]} dark />
-      <Wall position={[0, 3.4, -12.3]} size={[7.5, 7.6, 0.36]} plaster />
-      <Wall position={[0, 3.4, 7.4]} size={[7.5, 7.6, 0.36]} plaster />
+      <Wall position={[-4.2, 3.2, -2]} size={[0.26, 7, 20]} dark />
+      <Wall position={[4.2, 3.2, -2]} size={[0.26, 7, 20]} dark />
+      <Wall position={[0, 3.4, -12.3]} size={[8.7, 7.6, 0.36]} plaster />
+      <Wall position={[0, 3.4, 7.4]} size={[8.7, 7.6, 0.36]} plaster />
+
+      {/* the same dead doors as S09 — the turn showed them, the last shot must
+          still be the same corridor or the two scenes do not belong together */}
+      {[-8.4, -5.6, -2.8, 0.0, 2.8, 5.6].map((z, i) => (
+        <React.Fragment key={`d${i}`}>
+          <Door position={[-3.99, 0, z]} rotationY={Math.PI / 2} open={0} glow={0.02} width={0.95} height={2.15} />
+          <Door position={[3.99, 0, z]} rotationY={-Math.PI / 2} open={0} glow={0.02} width={0.95} height={2.15} />
+        </React.Fragment>
+      ))}
 
       <group position={[0, 0, -12.0]}>
         <Door position={[0, 0, 0]} open={0.1 * (1 - close)} glow={slit} width={1.5} height={3.1} />

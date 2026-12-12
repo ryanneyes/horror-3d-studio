@@ -108,7 +108,7 @@ export const SceneS04Knock: React.FC<SceneProps> = ({ f, cues }) => {
       <pointLight
         position={[1.7, 2.6, -1.5]}
         color={palette.ember}
-        intensity={bulbIntensity * 7}
+        intensity={bulbIntensity * 2.2}
         distance={7.2}
         decay={1.34}
       />
@@ -118,14 +118,14 @@ export const SceneS04Knock: React.FC<SceneProps> = ({ f, cues }) => {
         position={[-3.0, 2.9, 2.2]}
         target-position={[0.4, 1.4, -3.6]}
         color="#8FA6C4"
-        intensity={26}
-        distance={12}
-        angle={0.85}
-        penumbra={0.75}
+        intensity={9}
+        distance={9}
+        angle={0.62}
+        penumbra={0.9}
         decay={1.1}
       />
-      <pointLight position={[-2.4, 1.7, 1.2]} color="#3E5A80" intensity={deadWindow ? 5 : 3} distance={5.5} decay={1.55} />
-      <directionalLight position={[3, 2.4, 3]} color={palette.moon} intensity={0.85} />
+      <pointLight position={[-2.4, 1.7, 1.2]} color="#3E5A80" intensity={deadWindow ? 3 : 1.8} distance={5.5} decay={1.55} />
+      <directionalLight position={[3, 2.4, 3]} color={palette.moon} intensity={0.45} />
       {/* the impact flash: red, tiny, brief — it marks the exact frame of the hit */}
       <pointLight
         position={[0.35, 1.45, -3.2]}

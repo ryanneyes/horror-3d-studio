@@ -106,7 +106,11 @@ export const HorrorMain: React.FC = () => {
               surfaces at zero, which is what made v2 look black. Cold from above
               (moon through a window), warm from below (floor bounce) — so it adds
               readability without flattening the set or killing the key lights. */}
-          <hemisphereLight args={['#6E86AC', '#2A1E18', 0.22]} />
+          {/* The global fill is deliberately LOW (0.22 -> 0.30): at 0.55 it lit every
+              interior by itself and scene-level intensity changes stopped mattering,
+              which sent an earlier lighting pass in circles. 0.30 keeps that lesson
+              while lifting the S09 turn, which has no practical on its shadow side. */}
+          <hemisphereLight args={['#6E86AC', '#2A1E18', 0.30]} />
           <FilmCamera frame={frame} />
           <HorrorStage3D activeScene={activeScene} frame={frame} />
         </ThreeCanvas>

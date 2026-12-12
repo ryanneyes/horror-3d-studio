@@ -148,9 +148,23 @@ export const solveCamera = (f: number, shots: Shot[]): CameraPose => {
       break;
     }
     case 'yaw-reveal': {
-      // turn around on the spot: the lookAt sweeps 180° while position holds
+      /* Turn around on the spot: the lookAt sweeps 180° while position holds.
+       *
+       * DIRECTION MATTERS, AND IT IS NOT A COSMETIC CHOICE. This corridor runs
+       * along Z with its walls at x = +-3.6. The camera starts looking down +Z at
+       * the closed end (z = +7.4) and must end looking down -Z at the ajar door
+       * (z = -12). Rotating by +PI takes the bearing from +90deg through 180deg
+       * to -90deg the SHORT way round, which for a +Z-facing camera means the
+       * first 90 degrees are spent staring into the left wall at very close
+       * range: five seconds of flat plaster with nothing on it. The turn has to
+       * go the other way, through 0 degrees, so it drags across the long axis of
+       * the corridor and lands on the door.
+       *
+       * A 180 degree turn whose path crosses a bare wall is a black frame by
+       * construction — this is that trap, caught by reading the bearing table
+       * rather than by re-lighting the scene. */
       const a0 = Math.atan2(look[2] - pos[2], look[0] - pos[0]);
-      const a = a0 + Math.PI * (shot.sweep ?? 1) * t;
+      const a = a0 - Math.PI * (shot.sweep ?? 1) * t;
       const dist = 10;
       look = [pos[0] + Math.cos(a) * dist, look[1], pos[2] + Math.sin(a) * dist];
       break;

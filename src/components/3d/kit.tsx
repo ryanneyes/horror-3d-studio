@@ -58,13 +58,42 @@ export const useMaterials = () =>
 
 /* ------------------------------------------------------------------ shells  */
 
+/**
+ * Material for a solid, with a translucent variant when `opacity < 1`.
+ *
+ * THE KIT'S MATERIALS ARE SHARED SINGLETONS. Setting `.opacity` on them to fade a
+ * set would fade every other scene that uses the same object, because the stage
+ * mounts all ten scenes at once. Clones are created per opacity value and cached
+ * on it, so a fade costs one material per distinct value rather than one per mesh.
+ */
+const FADED_CACHE = new WeakMap<THREE.Material, Map<number, THREE.Material>>();
+const useFadedMaterial = (base: THREE.Material, opacity: number): THREE.Material =>
+  React.useMemo(() => {
+    if (opacity >= 0.999) return base;
+    const key = Math.round(Math.min(1, Math.max(0, opacity)) * 100) / 100;
+    let perBase = FADED_CACHE.get(base);
+    if (!perBase) FADED_CACHE.set(base, (perBase = new Map()));
+    let mat = perBase.get(key);
+    if (!mat) {
+      mat = base.clone();
+      mat.transparent = true;
+      mat.opacity = key;
+      mat.depthWrite = false;
+      perBase.set(key, mat);
+    }
+    return mat;
+  }, [base, opacity]);
+
 /** A floor made of individual boards, so light falls across seams. */
-export const Floor: React.FC<{ frame: number; length?: number; count?: number; y?: number; lit?: boolean }> = ({
+export const Floor: React.FC<{ frame: number; length?: number; count?: number; y?: number; lit?: boolean; opacity?: number }> = ({
   length = 34,
   count = 18,
   y = 0,
+  opacity = 1,
 }) => {
   const m = useMaterials();
+  const wood = useFadedMaterial(m.wood, opacity);
+  const woodLight = useFadedMaterial(m.woodLight, opacity);
   const boards = useMemo(
     () =>
       Array.from({ length: count }, (_, i) => ({
@@ -78,7 +107,7 @@ export const Floor: React.FC<{ frame: number; length?: number; count?: number; y
   return (
     <group position={[0, y, 0]}>
       {boards.map((b, i) => (
-        <mesh key={i} position={[0, 0, b.z]} material={i % 3 === 0 ? m.woodLight : m.wood}>
+        <mesh key={i} position={[0, 0, b.z]} material={i % 3 === 0 ? woodLight : wood}>
           <boxGeometry args={[b.w, 0.06, b.d]} />
         </mesh>
       ))}
@@ -93,10 +122,14 @@ export const Wall: React.FC<{
   rotation?: [number, number, number];
   dark?: boolean;
   plaster?: boolean;
-}> = ({ position, size, rotation = [0, 0, 0], dark, plaster }) => {
+  /** 0..1. <1 swaps in a translucent CLONE so the shared kit material is never mutated. */
+  opacity?: number;
+}> = ({ position, size, rotation = [0, 0, 0], dark, plaster, opacity = 1 }) => {
   const m = useMaterials();
+  const base = dark ? m.wallDark : plaster ? m.plaster : m.wall;
+  const mat = useFadedMaterial(base, opacity);
   return (
-    <mesh position={position} rotation={rotation} material={dark ? m.wallDark : plaster ? m.plaster : m.wall} receiveShadow>
+    <mesh position={position} rotation={rotation} material={mat} receiveShadow>
       <boxGeometry args={size} />
     </mesh>
   );

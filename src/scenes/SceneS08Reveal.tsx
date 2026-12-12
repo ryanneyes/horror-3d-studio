@@ -81,12 +81,21 @@ export const SceneS08Reveal: React.FC<SceneProps> = ({ f, cues }) => {
   const STING = at(cues, 'sting', 0, 203);
 
   const morph = ease.creep(c01(t / Math.max(24, MORPH_END)));
-  // the corridor fades as the cavity forms
-  const corridorFade = 1 - c01((t - 10) / Math.max(30, MORPH_END - 10));
+  /* The corridor does NOT disappear.
+   *
+   * It used to fade to nothing between +10 and +90, and the "darkness floods
+   * out" plane then covered the rest — so the whole last second of this scene
+   * was a pure black frame with grain on it. Measured: YAVG 22.5 at the tail,
+   * i.e. nothing but the grade's black lift. An audience reading a black frame
+   * does not think "the void swallowed the corridor", they think the file is
+   * broken. The walls now fade only to 0.42 and the flood stops at 0.55
+   * opacity, so the corridor is always legible underneath: what fills the
+   * frame is darkness WITH DEPTH, not absence of picture. */
+  const corridorFade = 1 - c01((t - 10) / Math.max(30, MORPH_END - 10)) * 0.58;
   // door opens with 12 frames of anticipation before the word lands
   const doorOpen = anticipate(t, DOOR, 12, 34, -0.035, 1) * 0.85;
-  // the dark floods out AFTER the sting, so the last thing you see is the void
-  const flood = c01((t - STING) / 18);
+  // the dark creeps out AFTER the sting, and never fully hides the set
+  const flood = c01((t - STING) / 90) * 0.55;
   const beat = heartbeat(t, 56);
 
   const { target, origin } = useCavity(380);
@@ -115,13 +124,13 @@ export const SceneS08Reveal: React.FC<SceneProps> = ({ f, cues }) => {
   return (
     <group>
       {/* ---------------- residue of the corridor, fading ---------------- */}
-      {corridorFade > 0.02 && (
-        <group>
-          <Floor frame={f} length={20} count={12} />
-          <Wall position={[-3.4, 2.6, -9]} size={[0.2, 5.4, 16]} dark />
-          <Wall position={[3.4, 2.6, -9]} size={[0.2, 5.4, 16]} dark />
-        </group>
-      )}
+      {/* the corridor is ALWAYS present; corridorFade only takes it down to 42%,
+          which keeps a floor line and two wall lines under everything else */}
+      <group>
+        <Floor frame={f} length={20} count={12} opacity={corridorFade} />
+        <Wall position={[-3.4, 2.6, -9]} size={[0.2, 5.4, 16]} dark opacity={corridorFade} />
+        <Wall position={[3.4, 2.6, -9]} size={[0.2, 5.4, 16]} dark opacity={corridorFade} />
+      </group>
 
       {/* ---------------- the cavity ---------------- */}
       <points ref={points} geometry={geo} frustumCulled={false}>
@@ -142,9 +151,9 @@ export const SceneS08Reveal: React.FC<SceneProps> = ({ f, cues }) => {
 
         {/* the darkness that comes out: a black plane expanding from the gap */}
         {flood > 0.001 && (
-          <mesh position={[0, 1.45, 0.4 + flood * 2.6]} scale={[flood * 1.35, flood * 1.25, 1]}>
+          <mesh position={[0, 1.45, 0.4 + flood * 2.0]} scale={[0.5 + flood * 2.2, 0.5 + flood * 2.0, 1]}>
             <planeGeometry args={[2.4, 3.2]} />
-            <meshBasicMaterial color="#000000" transparent opacity={flood * 0.99} depthWrite={false} />
+            <meshBasicMaterial color="#000000" transparent opacity={flood} depthWrite={false} />
           </mesh>
         )}
       </group>
