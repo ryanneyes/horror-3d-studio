@@ -131,24 +131,34 @@
       "durationSec": 11.57
     }
   ],
-  "revision_log": {
-    "v1_audit_findings": [
-      "V1 automated audit PASS (83.01s, thumbnail_contrast_std=45.27, zero >0.85s silence gaps).",
-      "VISUAL-1 LEVER_LABEL_Z_ORDER: pill 'REDAM: ON/OFF' drawn beneath console base, text half-hidden in all brain scenes (frames 3-7 of QA grid).",
-      "VISUAL-2 CALLOUT_FACE_OVERLAP: Scene01 callout pills (boxY 760/820) overlapped the chibi face at scale 2.05 (self-tickle frame at 3.5s + external frame at 7.5s).",
-      "VISUAL-3 WATERMARK_SHELF_COLLISION: Scene01 bookshelf plank (y 470-494) collided with watermark badge (y ~500, right 38px).",
-      "VISUAL-4 INVISIBLE_GEAR_ROTATION: Scene06 tickle-machine gear was a plain circle so rotate(localFrame*5) produced no perceptible motion (PENYAKIT 1 static-illusion risk).",
-      "VISUAL-5 FLAT_LAUGH_ARMS: laugh/shock arm poses at +/-115-118 deg read as stiff T-pose in QA grid frames 2, 8, 9."
-    ],
-    "v2_fixes_applied": [
-      "FIX-1 BrainControlRoom: lever switch group moved after console base + radar scope so the REDAM label renders on top (z-order corrected).",
-      "FIX-2 Scene01: callout pills relocated to (280, 555) above the head; targets re-aimed to the tickling hand (585,960 / 595,1030).",
-      "FIX-3 Scene01: bookshelf + books raised 55px (plank y 470->415) to clear the watermark badge.",
-      "FIX-4 Scene06: gear now has 8 teeth rects + cross spokes so the 5-deg/frame rotation is visible every frame.",
-      "FIX-5 laugh/shock shoulder angles raised 118->128 / 115->125 (Scene01, Scene05, ThumbnailCover) for diagonal energy.",
-      "MICRO-POLISH: subtitle word-highlight and 3-word chunking verified against WordBoundary-fallback timings; breathing + blink cycles confirmed active on every scene (2 motion layers) and camera shake confirmed on Scene01 external phase."
-    ]
-  },
+  "revision_log": [
+    {
+      "v1_audit_findings": [
+        "V1 automated audit PASS (83.01s, thumbnail_contrast_std=45.27, zero >0.85s silence gaps).",
+        "VISUAL-1 LEVER_LABEL_Z_ORDER: pill 'REDAM: ON/OFF' drawn beneath console base, text half-hidden in all brain scenes (frames 3-7 of QA grid).",
+        "VISUAL-2 CALLOUT_FACE_OVERLAP: Scene01 callout pills (boxY 760/820) overlapped the chibi face at scale 2.05 (self-tickle frame at 3.5s + external frame at 7.5s).",
+        "VISUAL-3 WATERMARK_SHELF_COLLISION: Scene01 bookshelf plank (y 470-494) collided with watermark badge (y ~500, right 38px).",
+        "VISUAL-4 INVISIBLE_GEAR_ROTATION: Scene06 tickle-machine gear was a plain circle so rotate(localFrame*5) produced no perceptible motion (PENYAKIT 1 static-illusion risk).",
+        "VISUAL-5 FLAT_LAUGH_ARMS: laugh/shock arm poses at +/-115-118 deg read as stiff T-pose in QA grid frames 2, 8, 9."
+      ],
+      "v2_fixes_applied": [
+        "FIX-1 BrainControlRoom: lever switch group moved after console base + radar scope so the REDAM label renders on top (z-order corrected).",
+        "FIX-2 Scene01: callout pills relocated to (280, 555) above the head; targets re-aimed to the tickling hand (585,960 / 595,1030).",
+        "FIX-3 Scene01: bookshelf + books raised 55px (plank y 470->415) to clear the watermark badge.",
+        "FIX-4 Scene06: gear now has 8 teeth rects + cross spokes so the 5-deg/frame rotation is visible every frame.",
+        "FIX-5 laugh/shock shoulder angles raised 118->128 / 115->125 (Scene01, Scene05, ThumbnailCover) for diagonal energy.",
+        "MICRO-POLISH: subtitle word-highlight and 3-word chunking verified against WordBoundary-fallback timings; breathing + blink cycles confirmed active on every scene (2 motion layers) and camera shake confirmed on Scene01 external phase."
+      ]
+    },
+    {
+      "version": "v2-revision",
+      "date": "2026-12-12",
+      "trigger": "user feedback: animasi jelek/kurang detail + suara robotik",
+      "voice_overhaul": "ArboTTS Paradee-8M neural ONNX (Ardi-style 24kHz) + clause-level voice direction (tempo/pitch/gain/pauses 120-450ms), GLOBAL_TEMPO=1.12 -> 2490 frames / 83.00s; espeak-ng & MMS-ind rejected",
+      "animation_overhaul": "skills/ANIMATION_DIRECTOR.md study (12 principles) -> motionMath primitives + MotionFX library + squash/stretch rig + hair follow-through + real iris/pop-zoom/slide transitions + word-accurate subtitles; 7 scenes re-choreographed with beats anchored to TTS word timestamps",
+      "qa": "14 spot stills + 3 motion clips + 12-frame final grid before full render; H.264 1080x1920 30fps AAC48k 83.008s"
+    }
+  ],
   "checkpoints": {
     "01_memory_and_skill_saved": true,
     "02_research_and_script_validated": true,
@@ -164,6 +174,11 @@
     "tts_engine_used": "ArboTTS Paradee-8M neural ONNX (Indonesian Ardi-style, 24kHz) from github.com/ARBO-TEAM/arboTTS with clause-level emotional voice direction (scripts/voice_direction.py): tempo/pitch/gain/pauses per beat",
     "ffmpeg_source": "@ffmpeg-installer/ffmpeg + @ffprobe-installer/ffprobe npm bundles (tools/), symlinked into .tools/bin",
     "browser_source": "@sparticuz/chromium npm bundle (headless Chromium) for Remotion renders",
-    "font_source": "Plus Jakarta Sans variable TTF downloaded from github.com/google/fonts, served locally via public/fonts"
+    "font_source": "Plus Jakarta Sans variable TTF downloaded from github.com/google/fonts, served locally via public/fonts",
+    "toolchain_reset_gotchas": [
+      "sandbox resets wipe pip packages + tools/node_modules + /tmp/chromium: reinstall pip deps, npm install in tools/, re-extract chromium",
+      "remotion render --concurrency=2 (2 cores); still CLI: remotion still src/index.ts NalarVisualEp1 <out.png> --frame=N",
+      "LD_LIBRARY_PATH=.tools/chromium-libs/lib required for every chromium command"
+    ]
   }
 }
