@@ -74,6 +74,32 @@ Output akhir: **`out/final_episode_01.mp4`** (1080x1920, 30 fps, H.264 + AAC 48 
 4. Mastering **FFmpeg**: `highpass → equalizer → acompressor → loudnorm` (suara broadcast -16 LUFS).
 5. Durasi eksak audio menjadi patokan frame: `ceil(duration × 30)` → `build/timeline.json`, yang menggerakkan keyframe kamera, pose, Boolean cutaway, dan emisi material.
 
+## Mode Offline (Resiliensi TTS)
+
+Jika layanan `edge-tts` tidak terjangkau (tanpa internet / endpoint diblokir), pipeline **tidak crash**:
+probe cepat saat start → otomatis pindah ke **mode offline** — suara placeholder "gumaman" ber-timing
+estimasi (±150 kpm + jeda tanda baca) dengan event kata yang tetap presisi untuk kinetic subtitle.
+`build/timeline.json` mencatat `voice_backend: "edge-tts"` atau `"offline_placeholder"`.
+
+* Paksa mode offline: `BONGKAR_FORCE_OFFLINE=1 python3 pipeline/01_audio_mastering.py`
+* Untuk suara **id-ID-ArdiNeural asli**, jalankan ulang di mesin ber-internet — tanpa perubahan kode.
+* Semua baris dinormalisasi ke PCM 48 kHz mono sebelum concat (anti mismatch format antar file).
+
+## Pratinjau Audio-First (`tools/hud_preview.py`)
+
+Review HUD (badge, gauge, callout, subtitle) **sebelum** render 3D — komposit langsung ke latar:
+
+```bash
+# Latar konseptual per adegan (out/mock_bg/scene_XX.png) -> still + video pratinjau
+python3 tools/hud_preview.py --mode both
+
+# Atau langsung ke frame render Blender asli (per-frame):
+python3 tools/hud_preview.py --mode video --bg-dir build/frames_3d --bg-pattern 'frame_%04d.png'
+```
+
+Output: `out/hud_preview/scene_XX_hud_preview.png` + `out/episode_01_preview.mp4`
+(video penuh durasi episode + audio master). Subtitle otomatis mengecil bila baris terlalu lebar.
+
 ## Protokol Anti-Bug (Self-Check Sebelum Full Render)
 
 `pipeline/02_audit_visuals.py` **menghentikan pipeline** sebelum render penuh bila menemukan:

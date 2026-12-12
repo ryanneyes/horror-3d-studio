@@ -3,6 +3,7 @@
 import asyncio
 import json
 import math
+import os
 import random
 import struct
 import subprocess
@@ -20,6 +21,9 @@ AUDIO_DIR = BUILD_DIR / "audio"
 RAW_DIR = AUDIO_DIR / "raw"
 SFX_DIR = AUDIO_DIR / "sfx"
 SCENE_AUDIO_DIR = AUDIO_DIR / "scenes"
+
+# Mode offline: dipakai otomatis bila layanan edge-tts tidak terjangkau.
+OFFLINE_MODE = False
 
 def ffprobe_duration(path: Path) -> float:
     cmd = [
@@ -51,6 +55,55 @@ async def synth_line(text: str, rate: str, pitch: str, out_mp3: Path) -> list[di
         for idx, w in enumerate(words):
             word_events.append({"word": w, "start": idx * step, "duration": step})
     return word_events
+
+def estimate_speech_duration(text: str) -> float:
+    """Estimasi durasi ucapan Indonesia (±150 kpm + jeda tanda baca)."""
+    words = len(text.split())
+    pauses = 0.22 * text.count(",") + 0.42 * sum(text.count(c) for c in ".!?")
+    return max(1.2, words * 0.34 + pauses)
+
+def synth_line_offline(text: str, out_mp3: Path, sr: int = 24000) -> list[dict]:
+    """Fallback offline: placeholder 'gumaman' AM-tone per kata dengan timing estimasi presisi.
+
+    Dipakai HANYA bila edge-tts tidak terjangkau (tanpa internet / endpoint diblokir),
+    agar pipeline tetap bisa menghasilkan timeline & mixing yang utuh. Untuk suara
+    id-ID-ArdiNeural asli, jalankan ulang di mesin dengan akses internet.
+    """
+    words = text.split()
+    events: list[dict] = []
+    samples: list[float] = []
+    burst_s, gap_s = 0.27, 0.07
+    for w in words:
+        start = len(samples) / sr
+        n_burst = int(burst_s * sr)
+        for i in range(n_burst):
+            t = i / sr
+            env = math.sin(math.pi * min(1.0, t / burst_s)) ** 1.3
+            am = 0.55 + 0.45 * math.sin(2 * math.pi * 4.3 * t)
+            samples.append(0.16 * env * am * (math.sin(2 * math.pi * 210 * t) + 0.55 * math.sin(2 * math.pi * 316 * t)))
+        samples.extend([0.0] * int(gap_s * sr))
+        events.append({"word": w, "start": round(start, 4), "duration": round(burst_s, 4)})
+    samples.extend([0.0] * int(0.25 * sr))  # ekor napas
+
+    tmp = out_mp3.with_suffix(".tmp.wav")
+    write_wav(tmp, samples, sr)
+    try:
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", str(tmp), "-codec:a", "libmp3lame", "-b:a", "128k", str(out_mp3)],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+    except Exception:
+        # Encoder mp3 tidak ada -> simpan PCM utuh pada path tsb (ffmpeg/ffprobe tetap membaca)
+        out_mp3.write_bytes(tmp.read_bytes())
+    tmp.unlink(missing_ok=True)
+    return events
+
+def normalize_line_wav(src: Path, dst: Path) -> None:
+    """Samakan semua baris ke PCM 48kHz mono sebelum concat (anti mismatch format)."""
+    subprocess.run(
+        ["ffmpeg", "-y", "-i", str(src), "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", str(dst)],
+        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+    )
 
 def write_wav(path: Path, samples: list[float], sr: int = 48000) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -136,11 +189,37 @@ def master_voice_ffmpeg(concat_list: Path, out_wav: Path) -> None:
         "-af", af, "-ar", "48000", "-ac", "1", str(out_wav),
     ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
+async def probe_tts() -> bool:
+    """Uji koneksi singkat ke layanan edge-tts (fast-fail, tanpa menyimpan audio)."""
+    try:
+        comm = edge_tts.Communicate(text="tes", voice=VOICE_ID)
+        async for chunk in comm.stream():
+            if chunk["type"] == "audio":
+                return True
+        return False
+    except Exception as exc:
+        print(f"[WARN] Probe edge-tts gagal: {type(exc).__name__}: {exc}")
+        return False
+
 async def build_all_audio() -> None:
     for d in (RAW_DIR, SFX_DIR, SCENE_AUDIO_DIR):
         d.mkdir(parents=True, exist_ok=True)
 
-    timeline = {"fps": FPS, "total_frames": 0, "total_duration": 0.0, "scenes": []}
+    # Deteksi cepat: edge-tts asli atau mode offline (placeholder ber-timing estimasi)
+    global OFFLINE_MODE
+    if os.environ.get("BONGKAR_FORCE_OFFLINE") == "1":
+        OFFLINE_MODE = True
+    else:
+        try:
+            OFFLINE_MODE = not await asyncio.wait_for(probe_tts(), timeout=20)
+        except (asyncio.TimeoutError, Exception):
+            OFFLINE_MODE = True
+    if OFFLINE_MODE:
+        print("[WARN] edge-tts tidak terjangkau -> mode OFFLINE: suara placeholder ber-timing estimasi.")
+        print("[WARN] Jalankan ulang di mesin ber-internet untuk suara id-ID-ArdiNeural asli.")
+
+    timeline = {"fps": FPS, "total_frames": 0, "total_duration": 0.0, "scenes": [],
+                "voice_backend": "offline_placeholder" if OFFLINE_MODE else "edge-tts"}
     global_t = 0.0
     global_frame = 1
     scene_mix_paths: list[Path] = []
@@ -153,7 +232,14 @@ async def build_all_audio() -> None:
 
         for idx, line in enumerate(scene["lines"]):
             raw_mp3 = RAW_DIR / f"{sid}_line_{idx:02d}.mp3"
-            words = await synth_line(line["text"], line["rate"], line["pitch"], raw_mp3)
+            if OFFLINE_MODE:
+                words = synth_line_offline(line["text"], raw_mp3)
+            else:
+                try:
+                    words = await synth_line(line["text"], line["rate"], line["pitch"], raw_mp3)
+                except Exception as exc:
+                    print(f"[WARN] synth_line gagal ({type(exc).__name__}); fallback placeholder utk baris ini.")
+                    words = synth_line_offline(line["text"], raw_mp3)
             dur = ffprobe_duration(raw_mp3)
             for w in words:
                 scene_words.append({
@@ -161,7 +247,10 @@ async def build_all_audio() -> None:
                     "start": round(local_offset + w["start"], 4),
                     "end": round(local_offset + w["start"] + max(w["duration"], 0.08), 4),
                 })
-            concat_entries.append(f"file '{raw_mp3.resolve()}'\n")
+            # Normalisasi ke WAV 48kHz mono -> concat dijamin seragam format
+            norm_wav = RAW_DIR / f"{sid}_line_{idx:02d}.wav"
+            normalize_line_wav(raw_mp3, norm_wav)
+            concat_entries.append(f"file '{norm_wav.resolve()}'\n")
             local_offset += dur
 
         # Jeda napas 0.35 detik antar adegan

@@ -64,7 +64,10 @@ def draw_callouts(draw: ImageDraw.ImageDraw, callouts: list[dict], font_xs) -> N
         draw.text((bx + 3, by + 7), c["label"], font=font_xs, fill=COLORS["sub_active"])
 
 def draw_dynamic_subtitle(draw: ImageDraw.ImageDraw, chunks: list[list[dict]], local_t: float, font_sub) -> None:
-    """Subtitle Dinamis Y = 1420px: maks 4 kata, kata aktif putih tebal (#FFFFFF), berikutnya abu-abu (#CBD5E1)."""
+    """Subtitle Dinamis Y = 1420px: maks 4 kata, kata aktif putih tebal (#FFFFFF), berikutnya abu-abu (#CBD5E1).
+
+    Font otomatis mengecil bila lebar baris melebihi margin aman (anti terpotong di tepi layar).
+    """
     active_chunk = None
     for ch in chunks:
         if ch and (ch[0]["start"] - 0.05) <= local_t <= (ch[-1]["end"] + 0.15):
@@ -74,8 +77,20 @@ def draw_dynamic_subtitle(draw: ImageDraw.ImageDraw, chunks: list[list[dict]], l
         return
 
     space_w = 18
-    widths = [draw.textbbox((0, 0), w["word"].upper(), font=font_sub)[2] for w in active_chunk]
-    total_w = sum(widths) + space_w * (len(widths) - 1)
+    max_w = WIDTH - 140  # margin aman kiri-kanan 70px
+
+    def measure(font):
+        widths = [draw.textbbox((0, 0), w["word"].upper(), font=font)[2] for w in active_chunk]
+        total = sum(widths) + space_w * (len(widths) - 1)
+        return widths, total
+
+    font_fit = font_sub
+    widths, total_w = measure(font_fit)
+    if total_w > max_w and hasattr(font_sub, "font_variant"):
+        scale = max_w / total_w
+        font_fit = font_sub.font_variant(size=max(30, int(font_sub.size * scale)))
+        widths, total_w = measure(font_fit)
+
     cur_x = (WIDTH - total_w) // 2
     y = 1420
 
@@ -84,8 +99,8 @@ def draw_dynamic_subtitle(draw: ImageDraw.ImageDraw, chunks: list[list[dict]], l
         is_spoken = local_t >= (w["start"] - 0.02)
         color = COLORS["sub_active"] if is_spoken else COLORS["sub_next"]
         # Shadow / outline hitam bersih agar terbaca tajam di atas 3D
-        draw.text((cur_x + 3, y + 4), token, font=font_sub, fill=(0, 0, 0, 210))
-        draw.text((cur_x, y), token, font=font_sub, fill=color, stroke_width=5, stroke_fill=(0, 0, 0, 255))
+        draw.text((cur_x + 3, y + 4), token, font=font_fit, fill=(0, 0, 0, 210))
+        draw.text((cur_x, y), token, font=font_fit, fill=color, stroke_width=5, stroke_fill=(0, 0, 0, 255))
         cur_x += widths[idx] + space_w
 
 def main() -> None:
