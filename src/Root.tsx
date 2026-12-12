@@ -4,7 +4,7 @@ import { HorrorMain } from './HorrorMain';
 import { TOTAL_FRAMES } from './motion/cues';
 
 /**
- * HorrorMain — 1080x1920, 30 fps, 1866 frames (62.2 s).
+ * HorrorMain — 1080x1920, 30 fps, 1852 frames (61.733 s).
  *
  * The duration is NOT a constant in this file any more. It is read from
  * src/data/timeline.json, which is generated from the narration's measured line
