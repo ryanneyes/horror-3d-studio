@@ -10,180 +10,128 @@ export const BGM_SRC = 'audio/sfx/bgm_marimba_curious.wav';
 export const SCENES_TIMELINE: SceneTimeline[] = [
   {
     "id": "scene_01",
-    "component": "Scene01HookTest",
+    "component": "Scene01SelfTickle",
     "headerWhite": "TES",
     "headerGold": "SEKARANG!",
     "transitionIn": "pop-zoom",
     "startFrame": 3,
-    "endFrame": 336,
-    "durationFrames": 333,
+    "endFrame": 310,
+    "durationFrames": 307,
     "audioSrc": "audio/vo/scene_01.wav",
     "wordChunks": [
       {
         "startFrame": 3,
-        "endFrame": 49,
+        "endFrame": 50,
         "words": [
           {
-            "text": "Coba",
+            "text": "TES",
             "startFrame": 3,
-            "endFrame": 11
+            "endFrame": 10
           },
           {
-            "text": "sekarang,",
-            "startFrame": 11,
-            "endFrame": 30
+            "text": "SEKARANG!",
+            "startFrame": 10,
+            "endFrame": 31
           },
           {
-            "text": "kelitikin",
-            "startFrame": 30,
-            "endFrame": 49
+            "text": "Coba",
+            "startFrame": 39,
+            "endFrame": 50
           }
         ]
       },
       {
-        "startFrame": 49,
-        "endFrame": 113,
+        "startFrame": 50,
+        "endFrame": 97,
         "words": [
           {
-            "text": "pinggangmu",
-            "startFrame": 49,
-            "endFrame": 70
+            "text": "deh",
+            "startFrame": 50,
+            "endFrame": 59
           },
           {
-            "text": "sendiri.",
-            "startFrame": 70,
+            "text": "ngelitikin",
+            "startFrame": 59,
             "endFrame": 86
           },
           {
-            "text": "Garing,",
-            "startFrame": 95,
-            "endFrame": 113
+            "text": "diri",
+            "startFrame": 86,
+            "endFrame": 97
           }
         ]
       },
       {
-        "startFrame": 113,
-        "endFrame": 147,
+        "startFrame": 97,
+        "endFrame": 151,
         "words": [
           {
-            "text": "kan?",
-            "startFrame": 113,
-            "endFrame": 124
+            "text": "sendiri",
+            "startFrame": 97,
+            "endFrame": 117
           },
           {
-            "text": "Nggak",
+            "text": "pake",
             "startFrame": 124,
             "endFrame": 137
           },
           {
-            "text": "geli",
+            "text": "jari",
             "startFrame": 137,
-            "endFrame": 147
+            "endFrame": 151
           }
         ]
       },
       {
-        "startFrame": 147,
-        "endFrame": 198,
+        "startFrame": 151,
+        "endFrame": 242,
         "words": [
           {
-            "text": "sama",
-            "startFrame": 147,
-            "endFrame": 157
+            "text": "telunjukmu...",
+            "startFrame": 151,
+            "endFrame": 194
           },
           {
-            "text": "sekali.",
-            "startFrame": 157,
-            "endFrame": 176
+            "text": "Tapi",
+            "startFrame": 203,
+            "endFrame": 218
           },
           {
-            "text": "Padahal",
-            "startFrame": 186,
-            "endFrame": 198
-          }
-        ]
-      },
-      {
-        "startFrame": 198,
-        "endFrame": 223,
-        "words": [
-          {
-            "text": "kalau",
-            "startFrame": 198,
-            "endFrame": 207
-          },
-          {
-            "text": "orang",
-            "startFrame": 207,
-            "endFrame": 216
-          },
-          {
-            "text": "lain",
-            "startFrame": 216,
-            "endFrame": 223
-          }
-        ]
-      },
-      {
-        "startFrame": 223,
-        "endFrame": 251,
-        "words": [
-          {
-            "text": "yang",
-            "startFrame": 223,
-            "endFrame": 230
-          },
-          {
-            "text": "nyentuh",
-            "startFrame": 230,
+            "text": "kenapa",
+            "startFrame": 218,
             "endFrame": 242
-          },
-          {
-            "text": "dikit",
-            "startFrame": 242,
-            "endFrame": 251
           }
         ]
       },
       {
-        "startFrame": 251,
-        "endFrame": 283,
+        "startFrame": 246,
+        "endFrame": 285,
         "words": [
           {
-            "text": "aja...",
-            "startFrame": 251,
-            "endFrame": 262
+            "text": "nggak",
+            "startFrame": 246,
+            "endFrame": 261
           },
           {
-            "text": "kamu",
-            "startFrame": 262,
-            "endFrame": 269
+            "text": "bisa",
+            "startFrame": 261,
+            "endFrame": 273
           },
           {
-            "text": "langsung",
-            "startFrame": 269,
-            "endFrame": 283
+            "text": "geli",
+            "startFrame": 273,
+            "endFrame": 285
           }
         ]
       },
       {
-        "startFrame": 283,
-        "endFrame": 328,
+        "startFrame": 285,
+        "endFrame": 303,
         "words": [
           {
-            "text": "ngakak",
-            "startFrame": 283,
-            "endFrame": 293
-          },
-          {
-            "text": "sampai",
-            "startFrame": 293,
-            "endFrame": 304
-          },
-          {
-            "text": "guling-guling!",
-            "startFrame": 304,
-            "endFrame": 328
+            "text": "ya...?",
+            "startFrame": 285,
+            "endFrame": 303
           }
         ]
       }
@@ -191,171 +139,150 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_pop.wav",
-        "frame": 16,
-        "volume": 0.65
+        "frame": 15,
+        "volume": 0.7
       },
       {
         "src": "audio/sfx/sfx_whoosh.wav",
-        "frame": 189,
-        "volume": 0.8
+        "frame": 175,
+        "volume": 0.6
       },
       {
         "src": "audio/sfx/sfx_boing.wav",
-        "frame": 216,
+        "frame": 199,
         "volume": 0.7
       }
     ]
   },
   {
     "id": "scene_02",
-    "component": "Scene02BrainControl",
-    "headerWhite": "RUANG KENDALI",
-    "headerGold": "OTAK",
+    "component": "Scene02BrainControlRoom",
+    "headerWhite": "BUKAN CUMA",
+    "headerGold": "PENERIMA",
     "transitionIn": "iris-wipe",
-    "startFrame": 336,
-    "endFrame": 605,
-    "durationFrames": 269,
+    "startFrame": 310,
+    "endFrame": 631,
+    "durationFrames": 321,
     "audioSrc": "audio/vo/scene_02.wav",
     "wordChunks": [
       {
-        "startFrame": 336,
-        "endFrame": 370,
+        "startFrame": 310,
+        "endFrame": 377,
         "words": [
           {
-            "text": "Lho,",
-            "startFrame": 336,
-            "endFrame": 345
+            "text": "Nah,",
+            "startFrame": 310,
+            "endFrame": 340
           },
           {
-            "text": "padahal",
-            "startFrame": 345,
-            "endFrame": 361
+            "text": "otak",
+            "startFrame": 346,
+            "endFrame": 362
           },
           {
-            "text": "jari",
-            "startFrame": 361,
-            "endFrame": 370
-          }
-        ]
-      },
-      {
-        "startFrame": 370,
-        "endFrame": 404,
-        "words": [
-          {
-            "text": "dan",
-            "startFrame": 370,
+            "text": "kamu",
+            "startFrame": 362,
             "endFrame": 377
-          },
+          }
+        ]
+      },
+      {
+        "startFrame": 377,
+        "endFrame": 419,
+        "words": [
           {
-            "text": "kulitnya",
+            "text": "itu",
             "startFrame": 377,
-            "endFrame": 395
+            "endFrame": 388
           },
           {
-            "text": "sama",
-            "startFrame": 395,
-            "endFrame": 404
+            "text": "nggak",
+            "startFrame": 392,
+            "endFrame": 407
+          },
+          {
+            "text": "cuma",
+            "startFrame": 407,
+            "endFrame": 419
           }
         ]
       },
       {
-        "startFrame": 404,
-        "endFrame": 458,
+        "startFrame": 419,
+        "endFrame": 472,
         "words": [
           {
-            "text": "persis!",
-            "startFrame": 404,
-            "endFrame": 420
+            "text": "nerima",
+            "startFrame": 419,
+            "endFrame": 436
           },
           {
-            "text": "Terus,",
-            "startFrame": 429,
-            "endFrame": 444
+            "text": "info",
+            "startFrame": 436,
+            "endFrame": 448
           },
           {
-            "text": "kenapa",
-            "startFrame": 444,
-            "endFrame": 458
+            "text": "doang...",
+            "startFrame": 448,
+            "endFrame": 472
           }
         ]
       },
       {
-        "startFrame": 458,
-        "endFrame": 499,
+        "startFrame": 479,
+        "endFrame": 516,
         "words": [
           {
-            "text": "otakmu",
-            "startFrame": 458,
-            "endFrame": 473
+            "text": "Dia",
+            "startFrame": 479,
+            "endFrame": 488
           },
           {
-            "text": "pilih",
-            "startFrame": 473,
-            "endFrame": 485
+            "text": "juga",
+            "startFrame": 488,
+            "endFrame": 500
           },
           {
-            "text": "kasih?",
-            "startFrame": 485,
-            "endFrame": 499
+            "text": "bikin",
+            "startFrame": 500,
+            "endFrame": 516
           }
         ]
       },
       {
-        "startFrame": 510,
-        "endFrame": 538,
+        "startFrame": 516,
+        "endFrame": 571,
         "words": [
           {
-            "text": "Jawabannya",
-            "startFrame": 510,
-            "endFrame": 529
+            "text": "ramalan",
+            "startFrame": 516,
+            "endFrame": 537
           },
           {
-            "text": "ada",
-            "startFrame": 529,
-            "endFrame": 534
+            "text": "soal",
+            "startFrame": 543,
+            "endFrame": 555
           },
           {
-            "text": "di",
-            "startFrame": 534,
-            "endFrame": 538
+            "text": "gerak",
+            "startFrame": 555,
+            "endFrame": 571
           }
         ]
       },
       {
-        "startFrame": 538,
-        "endFrame": 565,
+        "startFrame": 571,
+        "endFrame": 624,
         "words": [
           {
-            "text": "ruang",
-            "startFrame": 538,
-            "endFrame": 548
+            "text": "tubuhmu",
+            "startFrame": 571,
+            "endFrame": 593
           },
           {
-            "text": "kendali",
-            "startFrame": 548,
-            "endFrame": 561
-          },
-          {
-            "text": "di",
-            "startFrame": 561,
-            "endFrame": 565
-          }
-        ]
-      },
-      {
-        "startFrame": 565,
-        "endFrame": 597,
-        "words": [
-          {
-            "text": "belakang",
-            "startFrame": 565,
-            "endFrame": 580
-          },
-          {
-            "text": "kepalamu.",
-            "startFrame": 580,
-            "endFrame": 597
+            "text": "sendiri...",
+            "startFrame": 593,
+            "endFrame": 624
           }
         ]
       }
@@ -363,12 +290,12 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_whoosh.wav",
-        "frame": 341,
-        "volume": 0.75
+        "frame": 316,
+        "volume": 0.6
       },
       {
         "src": "audio/sfx/sfx_pop.wav",
-        "frame": 492,
+        "frame": 496,
         "volume": 0.7
       }
     ]
@@ -376,237 +303,153 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
   {
     "id": "scene_03",
     "component": "Scene03CerebellumRadar",
-    "headerWhite": "OTAK KECIL",
-    "headerGold": "(CEREBELLUM)",
+    "headerWhite": "CEREBELLUM",
+    "headerGold": "AKTIF!",
     "transitionIn": "slide-left",
-    "startFrame": 605,
-    "endFrame": 1023,
-    "durationFrames": 418,
+    "startFrame": 631,
+    "endFrame": 1013,
+    "durationFrames": 382,
     "audioSrc": "audio/vo/scene_03.wav",
     "wordChunks": [
       {
-        "startFrame": 605,
-        "endFrame": 647,
+        "startFrame": 631,
+        "endFrame": 684,
         "words": [
           {
-            "text": "Kenalin,",
-            "startFrame": 605,
-            "endFrame": 623
-          },
-          {
-            "text": "namanya",
-            "startFrame": 623,
-            "endFrame": 638
-          },
-          {
-            "text": "Otak",
-            "startFrame": 638,
+            "text": "Jadi",
+            "startFrame": 631,
             "endFrame": 647
-          }
-        ]
-      },
-      {
-        "startFrame": 647,
-        "endFrame": 687,
-        "words": [
+          },
           {
-            "text": "Kecil.",
+            "text": "otak",
             "startFrame": 647,
-            "endFrame": 660
+            "endFrame": 663
           },
           {
-            "text": "Tugasnya",
-            "startFrame": 660,
-            "endFrame": 678
-          },
-          {
-            "text": "jadi",
-            "startFrame": 678,
-            "endFrame": 687
+            "text": "kecil",
+            "startFrame": 663,
+            "endFrame": 684
           }
         ]
       },
       {
-        "startFrame": 687,
-        "endFrame": 733,
+        "startFrame": 690,
+        "endFrame": 758,
         "words": [
           {
-            "text": "tukang",
-            "startFrame": 687,
-            "endFrame": 700
+            "text": "alias",
+            "startFrame": 690,
+            "endFrame": 705
           },
           {
-            "text": "ramal",
-            "startFrame": 700,
-            "endFrame": 711
+            "text": "otak",
+            "startFrame": 705,
+            "endFrame": 718
           },
           {
-            "text": "gerakanmu.",
-            "startFrame": 711,
-            "endFrame": 733
+            "text": "belakangmu...",
+            "startFrame": 718,
+            "endFrame": 758
           }
         ]
       },
       {
-        "startFrame": 740,
-        "endFrame": 767,
+        "startFrame": 765,
+        "endFrame": 806,
         "words": [
           {
-            "text": "Begitu",
-            "startFrame": 740,
-            "endFrame": 752
+            "text": "dia",
+            "startFrame": 765,
+            "endFrame": 774
           },
           {
-            "text": "kamu",
-            "startFrame": 752,
-            "endFrame": 759
-          },
-          {
-            "text": "niat",
-            "startFrame": 759,
-            "endFrame": 767
-          }
-        ]
-      },
-      {
-        "startFrame": 767,
-        "endFrame": 795,
-        "words": [
-          {
-            "text": "gerakin",
-            "startFrame": 767,
-            "endFrame": 780
-          },
-          {
-            "text": "tangan",
-            "startFrame": 780,
+            "text": "ngirim",
+            "startFrame": 774,
             "endFrame": 791
           },
           {
-            "text": "ke",
-            "startFrame": 791,
-            "endFrame": 795
-          }
-        ]
-      },
-      {
-        "startFrame": 795,
-        "endFrame": 838,
-        "words": [
-          {
-            "text": "pinggang,",
-            "startFrame": 795,
-            "endFrame": 812
-          },
-          {
-            "text": "otakmu",
-            "startFrame": 812,
-            "endFrame": 823
-          },
-          {
-            "text": "langsung",
-            "startFrame": 823,
-            "endFrame": 838
-          }
-        ]
-      },
-      {
-        "startFrame": 838,
-        "endFrame": 876,
-        "words": [
-          {
-            "text": "ngirim",
-            "startFrame": 838,
-            "endFrame": 850
-          },
-          {
             "text": "surat",
-            "startFrame": 850,
+            "startFrame": 791,
+            "endFrame": 806
+          }
+        ]
+      },
+      {
+        "startFrame": 806,
+        "endFrame": 859,
+        "words": [
+          {
+            "text": "tembusan",
+            "startFrame": 806,
+            "endFrame": 829
+          },
+          {
+            "text": "ke",
+            "startFrame": 838,
+            "endFrame": 845
+          },
+          {
+            "text": "otak",
+            "startFrame": 845,
             "endFrame": 859
-          },
+          }
+        ]
+      },
+      {
+        "startFrame": 859,
+        "endFrame": 936,
+        "words": [
           {
-            "text": "tembusan:",
+            "text": "besar...",
             "startFrame": 859,
-            "endFrame": 876
+            "endFrame": 887
+          },
+          {
+            "text": "Kayak",
+            "startFrame": 897,
+            "endFrame": 913
+          },
+          {
+            "text": "bilang,",
+            "startFrame": 913,
+            "endFrame": 936
           }
         ]
       },
       {
-        "startFrame": 882,
-        "endFrame": 923,
+        "startFrame": 940,
+        "endFrame": 979,
         "words": [
           {
-            "text": "Awas!",
-            "startFrame": 882,
-            "endFrame": 893
+            "text": "'Bro,",
+            "startFrame": 940,
+            "endFrame": 952
           },
           {
-            "text": "Tangan",
-            "startFrame": 893,
-            "endFrame": 907
+            "text": "tanganmu",
+            "startFrame": 952,
+            "endFrame": 970
           },
           {
-            "text": "sendiri",
-            "startFrame": 907,
-            "endFrame": 923
+            "text": "lagi",
+            "startFrame": 970,
+            "endFrame": 979
           }
         ]
       },
       {
-        "startFrame": 923,
-        "endFrame": 964,
+        "startFrame": 979,
+        "endFrame": 1006,
         "words": [
           {
-            "text": "mau",
-            "startFrame": 923,
-            "endFrame": 930
+            "text": "gerak",
+            "startFrame": 979,
+            "endFrame": 990
           },
           {
-            "text": "nyentuh",
-            "startFrame": 930,
-            "endFrame": 946
-          },
-          {
-            "text": "pinggang",
-            "startFrame": 946,
-            "endFrame": 964
-          }
-        ]
-      },
-      {
-        "startFrame": 964,
-        "endFrame": 991,
-        "words": [
-          {
-            "text": "dalam",
-            "startFrame": 964,
-            "endFrame": 975
-          },
-          {
-            "text": "nol",
-            "startFrame": 975,
-            "endFrame": 982
-          },
-          {
-            "text": "koma",
-            "startFrame": 982,
-            "endFrame": 991
-          }
-        ]
-      },
-      {
-        "startFrame": 991,
-        "endFrame": 1012,
-        "words": [
-          {
-            "text": "dua",
-            "startFrame": 991,
-            "endFrame": 998
-          },
-          {
-            "text": "detik!",
-            "startFrame": 998,
-            "endFrame": 1012
+            "text": "nih...'",
+            "startFrame": 990,
+            "endFrame": 1006
           }
         ]
       }
@@ -614,250 +457,166 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_pop.wav",
-        "frame": 638,
+        "frame": 662,
         "volume": 0.7
       },
       {
         "src": "audio/sfx/sfx_chime.wav",
-        "frame": 889,
-        "volume": 0.78
+        "frame": 891,
+        "volume": 0.6
       }
     ]
   },
   {
     "id": "scene_04",
-    "component": "Scene04DampeningSwitch",
-    "headerWhite": "SAKELAR",
+    "component": "Scene04PredictionDampening",
+    "headerWhite": "GERBANG",
     "headerGold": "PEREDAM",
     "transitionIn": "slide-left",
-    "startFrame": 1023,
-    "endFrame": 1441,
-    "durationFrames": 418,
+    "startFrame": 1013,
+    "endFrame": 1421,
+    "durationFrames": 408,
     "audioSrc": "audio/vo/scene_04.wav",
     "wordChunks": [
       {
-        "startFrame": 1023,
-        "endFrame": 1054,
+        "startFrame": 1013,
+        "endFrame": 1067,
         "words": [
           {
-            "text": "Nah,",
-            "startFrame": 1023,
-            "endFrame": 1032
+            "text": "Kalau",
+            "startFrame": 1013,
+            "endFrame": 1029
           },
           {
-            "text": "karena",
-            "startFrame": 1032,
+            "text": "semua",
+            "startFrame": 1029,
             "endFrame": 1045
           },
           {
-            "text": "udah",
+            "text": "gerakan",
             "startFrame": 1045,
-            "endFrame": 1054
+            "endFrame": 1067
           }
         ]
       },
       {
-        "startFrame": 1054,
-        "endFrame": 1093,
+        "startFrame": 1072,
+        "endFrame": 1123,
         "words": [
           {
-            "text": "ketebak",
-            "startFrame": 1054,
-            "endFrame": 1069
+            "text": "udah",
+            "startFrame": 1072,
+            "endFrame": 1086
           },
           {
-            "text": "duluan,",
-            "startFrame": 1069,
-            "endFrame": 1084
+            "text": "bisa",
+            "startFrame": 1086,
+            "endFrame": 1099
           },
           {
-            "text": "Otak",
-            "startFrame": 1084,
-            "endFrame": 1093
+            "text": "ditebak",
+            "startFrame": 1099,
+            "endFrame": 1123
           }
         ]
       },
       {
-        "startFrame": 1093,
-        "endFrame": 1132,
-        "words": [
-          {
-            "text": "Kecil",
-            "startFrame": 1093,
-            "endFrame": 1104
-          },
-          {
-            "text": "langsung",
-            "startFrame": 1104,
-            "endFrame": 1121
-          },
-          {
-            "text": "narik",
-            "startFrame": 1121,
-            "endFrame": 1132
-          }
-        ]
-      },
-      {
-        "startFrame": 1132,
+        "startFrame": 1123,
         "endFrame": 1179,
         "words": [
           {
-            "text": "tuas",
-            "startFrame": 1132,
-            "endFrame": 1141
+            "text": "duluan",
+            "startFrame": 1123,
+            "endFrame": 1144
           },
           {
-            "text": "peredam!",
-            "startFrame": 1141,
-            "endFrame": 1158
+            "text": "sama",
+            "startFrame": 1148,
+            "endFrame": 1161
           },
           {
-            "text": "Sensor",
-            "startFrame": 1166,
+            "text": "sistem",
+            "startFrame": 1161,
             "endFrame": 1179
           }
         ]
       },
       {
         "startFrame": 1179,
-        "endFrame": 1207,
+        "endFrame": 1255,
         "words": [
           {
-            "text": "geli",
+            "text": "prediksi",
             "startFrame": 1179,
-            "endFrame": 1187
+            "endFrame": 1204
           },
           {
-            "text": "di",
-            "startFrame": 1187,
-            "endFrame": 1192
+            "text": "tubuh...",
+            "startFrame": 1204,
+            "endFrame": 1229
           },
           {
-            "text": "kulitmu",
-            "startFrame": 1192,
-            "endFrame": 1207
+            "text": "sinyal",
+            "startFrame": 1237,
+            "endFrame": 1255
           }
         ]
       },
       {
-        "startFrame": 1207,
-        "endFrame": 1251,
+        "startFrame": 1255,
+        "endFrame": 1317,
         "words": [
           {
-            "text": "dimatiin",
-            "startFrame": 1207,
-            "endFrame": 1224
+            "text": "kejutnya",
+            "startFrame": 1255,
+            "endFrame": 1280
           },
           {
-            "text": "sebelum",
-            "startFrame": 1224,
-            "endFrame": 1239
+            "text": "bakal",
+            "startFrame": 1280,
+            "endFrame": 1295
           },
           {
-            "text": "jarimu",
-            "startFrame": 1239,
-            "endFrame": 1251
+            "text": "diredam",
+            "startFrame": 1295,
+            "endFrame": 1317
           }
         ]
       },
       {
-        "startFrame": 1251,
-        "endFrame": 1303,
+        "startFrame": 1326,
+        "endFrame": 1374,
         "words": [
           {
-            "text": "sempat",
-            "startFrame": 1251,
-            "endFrame": 1264
+            "text": "otak",
+            "startFrame": 1326,
+            "endFrame": 1338
           },
           {
-            "text": "nyentuh.",
-            "startFrame": 1264,
-            "endFrame": 1281
+            "text": "lewat",
+            "startFrame": 1338,
+            "endFrame": 1353
           },
           {
-            "text": "Ibarat",
-            "startFrame": 1290,
-            "endFrame": 1303
+            "text": "gerbang",
+            "startFrame": 1353,
+            "endFrame": 1374
           }
         ]
       },
       {
-        "startFrame": 1303,
-        "endFrame": 1335,
+        "startFrame": 1374,
+        "endFrame": 1414,
         "words": [
           {
-            "text": "nonton",
-            "startFrame": 1303,
-            "endFrame": 1316
+            "text": "peredam",
+            "startFrame": 1374,
+            "endFrame": 1396
           },
           {
-            "text": "film",
-            "startFrame": 1316,
-            "endFrame": 1324
-          },
-          {
-            "text": "horor",
-            "startFrame": 1324,
-            "endFrame": 1335
-          }
-        ]
-      },
-      {
-        "startFrame": 1335,
-        "endFrame": 1367,
-        "words": [
-          {
-            "text": "yang",
-            "startFrame": 1335,
-            "endFrame": 1343
-          },
-          {
-            "text": "udah",
-            "startFrame": 1343,
-            "endFrame": 1352
-          },
-          {
-            "text": "dikasih",
-            "startFrame": 1352,
-            "endFrame": 1367
-          }
-        ]
-      },
-      {
-        "startFrame": 1367,
-        "endFrame": 1411,
-        "words": [
-          {
-            "text": "tahu",
-            "startFrame": 1367,
-            "endFrame": 1375
-          },
-          {
-            "text": "spoiler-nya.",
-            "startFrame": 1375,
-            "endFrame": 1401
-          },
-          {
-            "text": "Nggak",
-            "startFrame": 1401,
-            "endFrame": 1411
-          }
-        ]
-      },
-      {
-        "startFrame": 1411,
-        "endFrame": 1433,
-        "words": [
-          {
-            "text": "kaget",
-            "startFrame": 1411,
-            "endFrame": 1422
-          },
-          {
-            "text": "lagi!",
-            "startFrame": 1422,
-            "endFrame": 1433
+            "text": "itu...",
+            "startFrame": 1396,
+            "endFrame": 1414
           }
         ]
       }
@@ -865,245 +624,161 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_pop.wav",
-        "frame": 1127,
-        "volume": 0.8
+        "frame": 1115,
+        "volume": 0.7
       },
       {
         "src": "audio/sfx/sfx_chime.wav",
-        "frame": 1240,
-        "volume": 0.7
+        "frame": 1225,
+        "volume": 0.6
       }
     ]
   },
   {
     "id": "scene_05",
-    "component": "Scene05EvolutionAlarm",
+    "component": "Scene05ExternalTickle",
     "headerWhite": "SISTEM ALARM",
-    "headerGold": "ALAMI",
+    "headerGold": "BAHAYA!",
     "transitionIn": "whip-pan",
-    "startFrame": 1441,
-    "endFrame": 1820,
-    "durationFrames": 379,
+    "startFrame": 1421,
+    "endFrame": 1744,
+    "durationFrames": 323,
     "audioSrc": "audio/vo/scene_05.wav",
     "wordChunks": [
       {
-        "startFrame": 1441,
-        "endFrame": 1469,
+        "startFrame": 1421,
+        "endFrame": 1464,
         "words": [
           {
-            "text": "Tapi,",
-            "startFrame": 1441,
-            "endFrame": 1453
-          },
-          {
-            "text": "buat",
-            "startFrame": 1453,
-            "endFrame": 1462
-          },
-          {
-            "text": "apa",
-            "startFrame": 1462,
-            "endFrame": 1469
-          }
-        ]
-      },
-      {
-        "startFrame": 1469,
-        "endFrame": 1511,
-        "words": [
-          {
-            "text": "sih",
-            "startFrame": 1469,
-            "endFrame": 1476
-          },
-          {
-            "text": "otak",
-            "startFrame": 1476,
-            "endFrame": 1485
-          },
-          {
-            "text": "repot-repot",
-            "startFrame": 1485,
-            "endFrame": 1511
-          }
-        ]
-      },
-      {
-        "startFrame": 1511,
-        "endFrame": 1546,
-        "words": [
-          {
-            "text": "bikin",
-            "startFrame": 1511,
-            "endFrame": 1523
-          },
-          {
-            "text": "fitur",
-            "startFrame": 1523,
-            "endFrame": 1534
-          },
-          {
-            "text": "kayak",
-            "startFrame": 1534,
-            "endFrame": 1546
-          }
-        ]
-      },
-      {
-        "startFrame": 1546,
-        "endFrame": 1592,
-        "words": [
-          {
-            "text": "gini?",
-            "startFrame": 1546,
-            "endFrame": 1558
-          },
-          {
-            "text": "Bayangin",
-            "startFrame": 1565,
-            "endFrame": 1582
-          },
-          {
-            "text": "kalau",
-            "startFrame": 1582,
-            "endFrame": 1592
-          }
-        ]
-      },
-      {
-        "startFrame": 1592,
-        "endFrame": 1627,
-        "words": [
-          {
-            "text": "tiap",
-            "startFrame": 1592,
-            "endFrame": 1600
-          },
-          {
-            "text": "gesekan",
-            "startFrame": 1600,
-            "endFrame": 1615
-          },
-          {
-            "text": "bajumu",
-            "startFrame": 1615,
-            "endFrame": 1627
-          }
-        ]
-      },
-      {
-        "startFrame": 1627,
-        "endFrame": 1660,
-        "words": [
-          {
-            "text": "sendiri",
-            "startFrame": 1627,
-            "endFrame": 1641
-          },
-          {
-            "text": "bikin",
-            "startFrame": 1641,
-            "endFrame": 1652
+            "text": "Kalau",
+            "startFrame": 1421,
+            "endFrame": 1435
           },
           {
             "text": "kamu",
-            "startFrame": 1652,
-            "endFrame": 1660
+            "startFrame": 1435,
+            "endFrame": 1445
+          },
+          {
+            "text": "dicolek",
+            "startFrame": 1445,
+            "endFrame": 1464
           }
         ]
       },
       {
-        "startFrame": 1660,
-        "endFrame": 1709,
+        "startFrame": 1464,
+        "endFrame": 1514,
         "words": [
           {
-            "text": "kegelian...",
-            "startFrame": 1660,
-            "endFrame": 1683
+            "text": "orang",
+            "startFrame": 1464,
+            "endFrame": 1478
           },
           {
-            "text": "Kamu",
-            "startFrame": 1692,
+            "text": "lain,",
+            "startFrame": 1478,
+            "endFrame": 1491
+          },
+          {
+            "text": "sistem",
+            "startFrame": 1499,
+            "endFrame": 1514
+          }
+        ]
+      },
+      {
+        "startFrame": 1514,
+        "endFrame": 1554,
+        "words": [
+          {
+            "text": "alarm",
+            "startFrame": 1514,
+            "endFrame": 1528
+          },
+          {
+            "text": "bahaya",
+            "startFrame": 1528,
+            "endFrame": 1543
+          },
+          {
+            "text": "luar",
+            "startFrame": 1543,
+            "endFrame": 1554
+          }
+        ]
+      },
+      {
+        "startFrame": 1554,
+        "endFrame": 1622,
+        "words": [
+          {
+            "text": "aktif.",
+            "startFrame": 1554,
+            "endFrame": 1570
+          },
+          {
+            "text": "Refleks",
+            "startFrame": 1578,
+            "endFrame": 1600
+          },
+          {
+            "text": "tubuhmu",
+            "startFrame": 1600,
+            "endFrame": 1622
+          }
+        ]
+      },
+      {
+        "startFrame": 1626,
+        "endFrame": 1682,
+        "words": [
+          {
+            "text": "langsung",
+            "startFrame": 1626,
+            "endFrame": 1651
+          },
+          {
+            "text": "'Bahaya,",
+            "startFrame": 1657,
+            "endFrame": 1675
+          },
+          {
+            "text": "ada",
+            "startFrame": 1675,
+            "endFrame": 1682
+          }
+        ]
+      },
+      {
+        "startFrame": 1682,
+        "endFrame": 1726,
+        "words": [
+          {
+            "text": "serangan",
+            "startFrame": 1682,
             "endFrame": 1699
           },
           {
-            "text": "nggak",
+            "text": "luar,",
             "startFrame": 1699,
-            "endFrame": 1709
+            "endFrame": 1711
+          },
+          {
+            "text": "ancaman",
+            "startFrame": 1711,
+            "endFrame": 1726
           }
         ]
       },
       {
-        "startFrame": 1709,
-        "endFrame": 1738,
+        "startFrame": 1726,
+        "endFrame": 1737,
         "words": [
           {
-            "text": "bakal",
-            "startFrame": 1709,
-            "endFrame": 1719
-          },
-          {
-            "text": "sadar",
-            "startFrame": 1719,
-            "endFrame": 1728
-          },
-          {
-            "text": "kalau",
-            "startFrame": 1728,
-            "endFrame": 1738
-          }
-        ]
-      },
-      {
-        "startFrame": 1738,
-        "endFrame": 1768,
-        "words": [
-          {
-            "text": "ada",
-            "startFrame": 1738,
-            "endFrame": 1744
-          },
-          {
-            "text": "laba-laba",
-            "startFrame": 1744,
-            "endFrame": 1761
-          },
-          {
-            "text": "atau",
-            "startFrame": 1761,
-            "endFrame": 1768
-          }
-        ]
-      },
-      {
-        "startFrame": 1768,
-        "endFrame": 1793,
-        "words": [
-          {
-            "text": "ular",
-            "startFrame": 1768,
-            "endFrame": 1776
-          },
-          {
-            "text": "merayap",
-            "startFrame": 1776,
-            "endFrame": 1790
-          },
-          {
-            "text": "di",
-            "startFrame": 1790,
-            "endFrame": 1793
-          }
-        ]
-      },
-      {
-        "startFrame": 1793,
-        "endFrame": 1811,
-        "words": [
-          {
-            "text": "lenganmu!",
-            "startFrame": 1793,
-            "endFrame": 1811
+            "text": "nih!'",
+            "startFrame": 1726,
+            "endFrame": 1737
           }
         ]
       }
@@ -1111,234 +786,171 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_whoosh.wav",
-        "frame": 1449,
-        "volume": 0.75
+        "frame": 1427,
+        "volume": 0.6
       },
       {
         "src": "audio/sfx/sfx_alarm.wav",
-        "frame": 1691,
-        "volume": 0.82
+        "frame": 1634,
+        "volume": 0.7
       }
     ]
   },
   {
     "id": "scene_06",
-    "component": "Scene06BrainHackMachine",
-    "headerWhite": "TRIK HACK",
-    "headerGold": "OTAK",
+    "component": "Scene06PredictionHack",
+    "headerWhite": "TRIK",
+    "headerGold": "OTAK HACK",
     "transitionIn": "iris-wipe",
-    "startFrame": 1820,
-    "endFrame": 2188,
-    "durationFrames": 368,
+    "startFrame": 1744,
+    "endFrame": 2143,
+    "durationFrames": 399,
     "audioSrc": "audio/vo/scene_06.wav",
     "wordChunks": [
       {
-        "startFrame": 1820,
-        "endFrame": 1851,
+        "startFrame": 1744,
+        "endFrame": 1777,
         "words": [
           {
-            "text": "Eits,",
-            "startFrame": 1820,
-            "endFrame": 1830
+            "text": "Tapi",
+            "startFrame": 1744,
+            "endFrame": 1754
           },
           {
-            "text": "tapi",
-            "startFrame": 1830,
-            "endFrame": 1839
+            "text": "kalau",
+            "startFrame": 1754,
+            "endFrame": 1767
           },
           {
-            "text": "sistem",
-            "startFrame": 1839,
-            "endFrame": 1851
+            "text": "kamu",
+            "startFrame": 1767,
+            "endFrame": 1777
           }
         ]
       },
       {
-        "startFrame": 1851,
-        "endFrame": 1889,
+        "startFrame": 1777,
+        "endFrame": 1832,
         "words": [
           {
-            "text": "canggih",
-            "startFrame": 1851,
-            "endFrame": 1866
+            "text": "ngelitikin",
+            "startFrame": 1777,
+            "endFrame": 1802
           },
           {
-            "text": "ini",
-            "startFrame": 1866,
-            "endFrame": 1872
+            "text": "diri",
+            "startFrame": 1802,
+            "endFrame": 1812
           },
           {
-            "text": "ternyata",
-            "startFrame": 1872,
-            "endFrame": 1889
+            "text": "sendiri,",
+            "startFrame": 1812,
+            "endFrame": 1832
           }
         ]
       },
       {
-        "startFrame": 1889,
-        "endFrame": 1938,
+        "startFrame": 1838,
+        "endFrame": 1888,
         "words": [
           {
-            "text": "bisa",
-            "startFrame": 1889,
-            "endFrame": 1898
+            "text": "gerakan",
+            "startFrame": 1838,
+            "endFrame": 1855
           },
           {
-            "text": "diakalin!",
-            "startFrame": 1898,
-            "endFrame": 1917
+            "text": "tanganmu",
+            "startFrame": 1855,
+            "endFrame": 1875
           },
           {
-            "text": "Ilmuwan",
-            "startFrame": 1924,
-            "endFrame": 1938
+            "text": "bakal",
+            "startFrame": 1875,
+            "endFrame": 1888
           }
         ]
       },
       {
-        "startFrame": 1938,
-        "endFrame": 1979,
+        "startFrame": 1888,
+        "endFrame": 1945,
         "words": [
           {
-            "text": "bikin",
-            "startFrame": 1938,
-            "endFrame": 1948
+            "text": "terdeteksi",
+            "startFrame": 1888,
+            "endFrame": 1913
           },
           {
-            "text": "mesin",
-            "startFrame": 1948,
-            "endFrame": 1958
+            "text": "duluan",
+            "startFrame": 1913,
+            "endFrame": 1928
           },
           {
-            "text": "penggelitik",
-            "startFrame": 1958,
-            "endFrame": 1979
+            "text": "sama",
+            "startFrame": 1932,
+            "endFrame": 1945
           }
         ]
       },
       {
-        "startFrame": 1979,
+        "startFrame": 1945,
         "endFrame": 2009,
         "words": [
           {
-            "text": "dengan",
-            "startFrame": 1979,
-            "endFrame": 1991
+            "text": "sistem",
+            "startFrame": 1945,
+            "endFrame": 1964
           },
           {
-            "text": "jeda",
-            "startFrame": 1991,
-            "endFrame": 1999
+            "text": "prediksi",
+            "startFrame": 1964,
+            "endFrame": 1990
           },
           {
-            "text": "waktu",
-            "startFrame": 1999,
+            "text": "tubuh.",
+            "startFrame": 1990,
             "endFrame": 2009
           }
         ]
       },
       {
-        "startFrame": 2009,
-        "endFrame": 2029,
+        "startFrame": 2016,
+        "endFrame": 2083,
         "words": [
           {
-            "text": "nol",
-            "startFrame": 2009,
-            "endFrame": 2015
+            "text": "Seolah-olah",
+            "startFrame": 2016,
+            "endFrame": 2060
           },
           {
-            "text": "koma",
-            "startFrame": 2015,
-            "endFrame": 2023
+            "text": "otak",
+            "startFrame": 2065,
+            "endFrame": 2074
           },
-          {
-            "text": "dua",
-            "startFrame": 2023,
-            "endFrame": 2029
-          }
-        ]
-      },
-      {
-        "startFrame": 2029,
-        "endFrame": 2081,
-        "words": [
-          {
-            "text": "detik.",
-            "startFrame": 2029,
-            "endFrame": 2040
-          },
-          {
-            "text": "Karena",
-            "startFrame": 2048,
-            "endFrame": 2059
-          },
-          {
-            "text": "sentuhannya",
-            "startFrame": 2059,
-            "endFrame": 2081
-          }
-        ]
-      },
-      {
-        "startFrame": 2081,
-        "endFrame": 2113,
-        "words": [
-          {
-            "text": "telat",
-            "startFrame": 2081,
-            "endFrame": 2090
-          },
-          {
-            "text": "dari",
-            "startFrame": 2090,
-            "endFrame": 2098
-          },
-          {
-            "text": "ramalan,",
-            "startFrame": 2098,
-            "endFrame": 2113
-          }
-        ]
-      },
-      {
-        "startFrame": 2113,
-        "endFrame": 2140,
-        "words": [
-          {
-            "text": "otakmu",
-            "startFrame": 2113,
-            "endFrame": 2125
-          },
-          {
-            "text": "panik",
-            "startFrame": 2125,
-            "endFrame": 2134
-          },
-          {
-            "text": "dan",
-            "startFrame": 2134,
-            "endFrame": 2140
-          }
-        ]
-      },
-      {
-        "startFrame": 2140,
-        "endFrame": 2178,
-        "words": [
           {
             "text": "kamu",
-            "startFrame": 2140,
-            "endFrame": 2148
+            "startFrame": 2074,
+            "endFrame": 2083
+          }
+        ]
+      },
+      {
+        "startFrame": 2083,
+        "endFrame": 2136,
+        "words": [
+          {
+            "text": "nge-hack",
+            "startFrame": 2083,
+            "endFrame": 2101
           },
           {
-            "text": "beneran",
-            "startFrame": 2148,
-            "endFrame": 2161
+            "text": "dirimu",
+            "startFrame": 2101,
+            "endFrame": 2114
           },
           {
-            "text": "kegelian!",
-            "startFrame": 2161,
-            "endFrame": 2178
+            "text": "sendiri...",
+            "startFrame": 2114,
+            "endFrame": 2136
           }
         ]
       }
@@ -1346,187 +958,182 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_pop.wav",
-        "frame": 1930,
-        "volume": 0.75
+        "frame": 1864,
+        "volume": 0.7
       },
       {
         "src": "audio/sfx/sfx_boing.wav",
-        "frame": 2059,
-        "volume": 0.82
+        "frame": 2003,
+        "volume": 0.7
       }
     ]
   },
   {
     "id": "scene_07",
-    "component": "Scene07OutroChallenge",
-    "headerWhite": "SUDAH PAHAM",
-    "headerGold": "KAN?",
+    "component": "Scene07Conclusion",
+    "headerWhite": "SEKARANG",
+    "headerGold": "COBA SENDIRI!",
     "transitionIn": "pop-zoom",
-    "startFrame": 2188,
+    "startFrame": 2143,
     "endFrame": 2490,
-    "durationFrames": 302,
+    "durationFrames": 347,
     "audioSrc": "audio/vo/scene_07.wav",
     "wordChunks": [
       {
-        "startFrame": 2188,
-        "endFrame": 2217,
+        "startFrame": 2143,
+        "endFrame": 2188,
         "words": [
           {
             "text": "Jadi",
-            "startFrame": 2188,
-            "endFrame": 2197
+            "startFrame": 2143,
+            "endFrame": 2154
+          },
+          {
+            "text": "sekarang",
+            "startFrame": 2154,
+            "endFrame": 2177
           },
           {
             "text": "kamu",
-            "startFrame": 2197,
-            "endFrame": 2206
-          },
-          {
-            "text": "nggak",
-            "startFrame": 2206,
-            "endFrame": 2217
+            "startFrame": 2177,
+            "endFrame": 2188
           }
         ]
       },
       {
-        "startFrame": 2217,
-        "endFrame": 2252,
+        "startFrame": 2188,
+        "endFrame": 2229,
         "words": [
           {
-            "text": "kebal",
-            "startFrame": 2217,
-            "endFrame": 2227
+            "text": "tahu",
+            "startFrame": 2188,
+            "endFrame": 2199
           },
           {
-            "text": "geli.",
-            "startFrame": 2227,
-            "endFrame": 2238
+            "text": "kan",
+            "startFrame": 2199,
+            "endFrame": 2208
           },
           {
-            "text": "Otakmu",
-            "startFrame": 2238,
+            "text": "kenapa",
+            "startFrame": 2213,
+            "endFrame": 2229
+          }
+        ]
+      },
+      {
+        "startFrame": 2229,
+        "endFrame": 2262,
+        "words": [
+          {
+            "text": "kamu",
+            "startFrame": 2229,
+            "endFrame": 2239
+          },
+          {
+            "text": "nggak",
+            "startFrame": 2239,
             "endFrame": 2252
-          }
-        ]
-      },
-      {
-        "startFrame": 2252,
-        "endFrame": 2285,
-        "words": [
+          },
           {
-            "text": "cuma",
+            "text": "bisa",
             "startFrame": 2252,
-            "endFrame": 2260
-          },
-          {
-            "text": "terlalu",
-            "startFrame": 2260,
-            "endFrame": 2276
-          },
-          {
-            "text": "jago",
-            "startFrame": 2276,
-            "endFrame": 2285
+            "endFrame": 2262
           }
         ]
       },
       {
-        "startFrame": 2285,
-        "endFrame": 2333,
+        "startFrame": 2262,
+        "endFrame": 2317,
         "words": [
           {
-            "text": "nebak",
-            "startFrame": 2285,
-            "endFrame": 2296
+            "text": "geli",
+            "startFrame": 2262,
+            "endFrame": 2273
           },
           {
-            "text": "gerakanmu",
-            "startFrame": 2296,
-            "endFrame": 2315
+            "text": "kalau",
+            "startFrame": 2277,
+            "endFrame": 2290
           },
           {
-            "text": "sendiri.",
-            "startFrame": 2315,
+            "text": "ngelitikin",
+            "startFrame": 2290,
+            "endFrame": 2317
+          }
+        ]
+      },
+      {
+        "startFrame": 2317,
+        "endFrame": 2376,
+        "words": [
+          {
+            "text": "dirimu",
+            "startFrame": 2317,
             "endFrame": 2333
+          },
+          {
+            "text": "sendiri?",
+            "startFrame": 2333,
+            "endFrame": 2354
+          },
+          {
+            "text": "Nah,",
+            "startFrame": 2362,
+            "endFrame": 2376
           }
         ]
       },
       {
-        "startFrame": 2340,
-        "endFrame": 2378,
+        "startFrame": 2376,
+        "endFrame": 2420,
         "words": [
           {
-            "text": "Masih",
-            "startFrame": 2340,
-            "endFrame": 2351
+            "text": "kalau",
+            "startFrame": 2376,
+            "endFrame": 2394
           },
           {
-            "text": "nggak",
-            "startFrame": 2351,
-            "endFrame": 2361
+            "text": "mau",
+            "startFrame": 2394,
+            "endFrame": 2405
           },
           {
-            "text": "percaya?",
-            "startFrame": 2361,
-            "endFrame": 2378
+            "text": "coba",
+            "startFrame": 2405,
+            "endFrame": 2420
           }
         ]
       },
       {
-        "startFrame": 2378,
-        "endFrame": 2411,
-        "words": [
-          {
-            "text": "Coba",
-            "startFrame": 2378,
-            "endFrame": 2386
-          },
-          {
-            "text": "suruh",
-            "startFrame": 2386,
-            "endFrame": 2396
-          },
-          {
-            "text": "temanmu",
-            "startFrame": 2396,
-            "endFrame": 2411
-          }
-        ]
-      },
-      {
-        "startFrame": 2411,
-        "endFrame": 2453,
+        "startFrame": 2424,
+        "endFrame": 2466,
         "words": [
           {
             "text": "yang",
-            "startFrame": 2411,
-            "endFrame": 2419
+            "startFrame": 2424,
+            "endFrame": 2434
           },
           {
-            "text": "ngelitikin...",
-            "startFrame": 2419,
-            "endFrame": 2446
+            "text": "lebih",
+            "startFrame": 2434,
+            "endFrame": 2447
           },
           {
-            "text": "eh,",
-            "startFrame": 2446,
-            "endFrame": 2453
+            "text": "ekstrem,",
+            "startFrame": 2447,
+            "endFrame": 2466
           }
         ]
       },
       {
-        "startFrame": 2453,
-        "endFrame": 2484,
+        "startFrame": 2466,
+        "endFrame": 2483,
         "words": [
           {
-            "text": "jangan",
-            "startFrame": 2453,
-            "endFrame": 2465
-          },
-          {
-            "text": "sekarang!",
-            "startFrame": 2465,
-            "endFrame": 2484
+            "text": "gimana?",
+            "startFrame": 2466,
+            "endFrame": 2483
           }
         ]
       }
@@ -1534,13 +1141,13 @@ export const SCENES_TIMELINE: SceneTimeline[] = [
     "sfxCues": [
       {
         "src": "audio/sfx/sfx_chime.wav",
-        "frame": 2218,
-        "volume": 0.65
+        "frame": 2178,
+        "volume": 0.6
       },
       {
         "src": "audio/sfx/sfx_whoosh.wav",
-        "frame": 2405,
-        "volume": 0.78
+        "frame": 2393,
+        "volume": 0.6
       }
     ]
   }

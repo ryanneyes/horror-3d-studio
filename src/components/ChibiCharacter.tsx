@@ -1,6 +1,6 @@
 import React, { useId } from 'react';
 import { CharacterExpression } from '../types/timeline';
-import { getBreathingOffset, isEyeBlinking } from '../utils/motionMath';
+import { getBreathingOffset, isEyeBlinking, followLag, getBreathingOffset as breath } from '../utils/motionMath';
 
 export interface ChibiCharacterProps {
   frame: number;
@@ -14,6 +14,15 @@ export interface ChibiCharacterProps {
   rightElbowDeg?: number;
   bodyTiltDeg?: number;
   flipX?: boolean;
+  /** Squash & stretch multiplier pair (1 = neutral). */
+  squashX?: number;
+  squashY?: number;
+  /** Head turn offset in degrees (extra to body tilt). */
+  headTurnDeg?: number;
+  /** Eye pupil look direction -1 (left) .. +1 (right). */
+  eyeLookX?: number;
+  /** Show a sweat drop (shock/scared). */
+  sweat?: boolean;
 }
 
 export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
@@ -28,11 +37,18 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
   rightElbowDeg = 10,
   bodyTiltDeg = 0,
   flipX = false,
+  squashX = 1,
+  squashY = 1,
+  headTurnDeg = 0,
+  eyeLookX = 0,
+  sweat = false,
 }) => {
   const rawId = useId();
   const uid = rawId.replace(/:/g, '');
   const breathY = getBreathingOffset(frame, 60, 3.2);
   const blinking = isEyeBlinking(frame, 105, 5);
+  // Hair follow-through: hair swings opposite to recent head motion (lagged).
+  const hairLag = followLag(frame, 3, (f) => breath(f, 60, 3.2) + Math.sin(f * 0.12) * 1.2);
 
   const renderEyebrows = () => {
     switch (expression) {
@@ -75,6 +91,7 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
   };
 
   const renderEyes = () => {
+    const look = eyeLookX * 4.5;
     if (expression === 'laugh_open') {
       return (
         <>
@@ -94,11 +111,11 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
     return (
       <>
         <ellipse cx={-39} cy={-216} rx={12} ry={14} fill="#231F20" />
-        <circle cx={-43} cy={-221} r={4.2} fill="#FFFFFF" />
-        <circle cx={-35} cy={-212} r={2} fill="#FFFFFF" />
+        <circle cx={-43 + look} cy={-221} r={4.2} fill="#FFFFFF" />
+        <circle cx={-35 + look} cy={-212} r={2} fill="#FFFFFF" />
         <ellipse cx={39} cy={-216} rx={12} ry={14} fill="#231F20" />
-        <circle cx={35} cy={-221} r={4.2} fill="#FFFFFF" />
-        <circle cx={43} cy={-212} r={2} fill="#FFFFFF" />
+        <circle cx={35 + look} cy={-221} r={4.2} fill="#FFFFFF" />
+        <circle cx={43 + look} cy={-212} r={2} fill="#FFFFFF" />
       </>
     );
   };
@@ -128,7 +145,7 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
   };
 
   return (
-    <g transform={`translate(${x}, ${y}) scale(${flipX ? -scale : scale}, ${scale})`}>
+    <g transform={`translate(${x}, ${y}) scale(${(flipX ? -scale : scale) * squashX}, ${scale * squashY})`}>
       <defs>
         <linearGradient id={`skinGrad_${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#F8CFAF" />
@@ -250,8 +267,8 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
         {/* Neck */}
         <rect x={-14} y={-162} width={28} height={22} rx={8} fill="#D69B74" stroke="#231F20" strokeWidth={3.5} />
 
-        {/* Head Group (Pivot at Neck Base 0, -154) */}
-        <g transform={`translate(0, -154) rotate(${bodyTiltDeg * 0.4}) translate(0, 154)`}>
+        {/* Head Group (Pivot at Neck Base 0, -154) — extra head turn + hair follow-through */}
+        <g transform={`translate(0, -154) rotate(${bodyTiltDeg * 0.4 + headTurnDeg}) translate(0, 154)`}>
           {/* Ears */}
           <ellipse cx={-82} cy={-212} rx={13} ry={18} fill="#E5B08B" stroke="#231F20" strokeWidth={3.5} />
           <ellipse cx={82} cy={-212} rx={13} ry={18} fill="#D69B74" stroke="#231F20" strokeWidth={3.5} />
@@ -272,23 +289,25 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
           <ellipse cx={-52} cy={-194} rx={14} ry={8} fill="#FF8A8A" opacity={0.42} />
           <ellipse cx={52} cy={-194} rx={14} ry={8} fill="#FF8A8A" opacity={0.42} />
 
-          {/* Layered Chibi Hair */}
-          <path
-            d="M -84 -234 C -90 -286 -48 -314 0 -312 C 52 -314 92 -284 84 -232 C 74 -256 56 -266 36 -258 C 18 -272 -6 -272 -24 -256 C -46 -268 -70 -258 -84 -234 Z"
-            fill={`url(#hairGrad_${uid})`}
-            stroke="#231F20"
-            strokeWidth={4}
-            strokeLinejoin="round"
-          />
-          {/* Hair Specular Highlight */}
-          <path
-            d="M -46 -288 Q -12 -300 26 -288"
-            fill="none"
-            stroke="#8C674B"
-            strokeWidth={6}
-            strokeLinecap="round"
-            opacity={0.75}
-          />
+          {/* Layered Chibi Hair (follow-through lag on strand group) */}
+          <g transform={`translate(${hairLag * 1.6}, ${hairLag * 0.8})`}>
+            <path
+              d="M -84 -234 C -90 -286 -48 -314 0 -312 C 52 -314 92 -284 84 -232 C 74 -256 56 -266 36 -258 C 18 -272 -6 -272 -24 -256 C -46 -268 -70 -258 -84 -234 Z"
+              fill={`url(#hairGrad_${uid})`}
+              stroke="#231F20"
+              strokeWidth={4}
+              strokeLinejoin="round"
+            />
+            {/* Hair Specular Highlight */}
+            <path
+              d="M -46 -288 Q -12 -300 26 -288"
+              fill="none"
+              stroke="#8C674B"
+              strokeWidth={6}
+              strokeLinecap="round"
+              opacity={0.75}
+            />
+          </g>
 
           {/* Facial Features */}
           {renderEyebrows()}
@@ -296,6 +315,19 @@ export const ChibiCharacter: React.FC<ChibiCharacterProps> = ({
           {/* Cute Small Nose */}
           <path d="M -4 -198 Q 0 -193 4 -198" fill="none" stroke="#B87A56" strokeWidth={3.5} strokeLinecap="round" />
           {renderMouth()}
+
+          {/* Sweat Drop (shock) */}
+          {sweat && (
+            <g>
+              <path
+                d={`M 66 -258 C 74 -246 78 -238 78 -232 C 78 -226 72 -222 66 -222 C 60 -222 54 -226 54 -232 C 54 -238 58 -246 66 -258 Z`}
+                fill="#A5F3FC"
+                stroke="#231F20"
+                strokeWidth={3}
+              />
+              <circle cx={62} cy={-236} r={3} fill="#FFFFFF" opacity={0.9} />
+            </g>
+          )}
         </g>
       </g>
     </g>

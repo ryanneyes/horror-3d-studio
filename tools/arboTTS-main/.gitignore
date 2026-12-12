@@ -1,0 +1,59 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+env/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Audio waveforms & samples
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+!examples/audio/*.wav
+audition_samples*/
+audition_clone*/
+benchmark_samples*/
+samples_eval/
+
+# Training checkpoints & logs
+checkpoints*/
+*.log
+*.pth
+*.ckpt
+training_err.log
+training.log
+empirical_durations.json
+
+# Raw dataset audio (text metadata train_pilot_raw.txt is kept)
+dataset/wavs/
+dataset/pilot_wavs/
+dataset/user_clips/
+
+# Model binaries (released via GitHub Releases v1.0.0, except lightweight nano/mcu tier)
+*.onnx
+*.onnx.json
+!arbotts_v2_nina_*.onnx.json
+!arbotts_v2_omar_*.onnx.json
+!arbotts/models/*.onnx
+!arbotts/models/*.json
+!arbotts/models/*.bin
+!arbotts/models/*.exe
+!arbotts/models/*.h
+arbotts/models/front-q8/
+arbotts/models/dec-q8/
+
+# User adaptation & dataset
+dataset/train_user_adaptation.txt
+
+# Recordings & personal experimentation scripts
+recordings/
+tools/*_tholib.py
+tools/*_edukasi.py
+examples/docs/

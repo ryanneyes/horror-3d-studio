@@ -24,12 +24,14 @@ export interface SfxCue {
   volume: number;
 }
 
+export type TransitionType = 'pop-zoom' | 'whip-pan' | 'iris-wipe' | 'slide-left' | 'fade-black';
+
 export interface SceneTimeline {
   id: string;
   component: string;
   headerWhite: string;
   headerGold: string;
-  transitionIn: string;
+  transitionIn: TransitionType;
   startFrame: number;
   endFrame: number;
   durationFrames: number;

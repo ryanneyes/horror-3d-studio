@@ -91,44 +91,44 @@
     {
       "id": "scene_01",
       "startFrame": 3,
-      "endFrame": 336,
-      "durationSec": 11.1
+      "endFrame": 310,
+      "durationSec": 10.23
     },
     {
       "id": "scene_02",
-      "startFrame": 336,
-      "endFrame": 605,
-      "durationSec": 8.97
+      "startFrame": 310,
+      "endFrame": 631,
+      "durationSec": 10.7
     },
     {
       "id": "scene_03",
-      "startFrame": 605,
-      "endFrame": 1023,
-      "durationSec": 13.93
+      "startFrame": 631,
+      "endFrame": 1013,
+      "durationSec": 12.73
     },
     {
       "id": "scene_04",
-      "startFrame": 1023,
-      "endFrame": 1441,
-      "durationSec": 13.93
+      "startFrame": 1013,
+      "endFrame": 1421,
+      "durationSec": 13.6
     },
     {
       "id": "scene_05",
-      "startFrame": 1441,
-      "endFrame": 1820,
-      "durationSec": 12.63
+      "startFrame": 1421,
+      "endFrame": 1744,
+      "durationSec": 10.77
     },
     {
       "id": "scene_06",
-      "startFrame": 1820,
-      "endFrame": 2188,
-      "durationSec": 12.27
+      "startFrame": 1744,
+      "endFrame": 2143,
+      "durationSec": 13.3
     },
     {
       "id": "scene_07",
-      "startFrame": 2188,
+      "startFrame": 2143,
       "endFrame": 2490,
-      "durationSec": 10.07
+      "durationSec": 11.57
     }
   ],
   "revision_log": {
@@ -161,7 +161,7 @@
   },
   "environment_constraints": {
     "note": "Sandbox network allowlist: github.com, codeload.github.com, api.github.com, registry.npmjs.org, pypi.org, files.pythonhosted.org. Microsoft TTS endpoint (edge-tts), fonts.gstatic.com and storage.googleapis.com (Chrome download) are unreachable.",
-    "tts_engine_used": "espeak-ng 1.52 (Indonesian id voice) built offline from GitHub source; prosody pipeline (per-phrase rate/pitch, pauses, FFmpeg mastering) preserved",
+    "tts_engine_used": "ArboTTS Paradee-8M neural ONNX (Indonesian Ardi-style, 24kHz) from github.com/ARBO-TEAM/arboTTS with clause-level emotional voice direction (scripts/voice_direction.py): tempo/pitch/gain/pauses per beat",
     "ffmpeg_source": "@ffmpeg-installer/ffmpeg + @ffprobe-installer/ffprobe npm bundles (tools/), symlinked into .tools/bin",
     "browser_source": "@sparticuz/chromium npm bundle (headless Chromium) for Remotion renders",
     "font_source": "Plus Jakarta Sans variable TTF downloaded from github.com/google/fonts, served locally via public/fonts"

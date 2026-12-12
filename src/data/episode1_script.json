@@ -1,282 +1,114 @@
 {
-  "episode": 1,
+  "episode": "Ep. 1",
   "title": "Kenapa Kamu Nggak Bisa Geli Kalau Ngelitikin Diri Sendiri?",
-  "thumbnail": {
-    "line1": "NGGAK BISA",
-    "line2": "GELI SENDIRI?!",
-    "badge": "OTAKMU NGERJAIN KAMU!"
-  },
+  "thumbnail": "public/thumbnail/thumbnail_00_00.png",
   "scenes": [
     {
       "id": "scene_01",
-      "component": "Scene01HookTest",
+      "component": "Scene01SelfTickle",
       "headerWhite": "TES",
       "headerGold": "SEKARANG!",
       "transitionIn": "pop-zoom",
       "phrases": [
-        {
-          "text": "Coba sekarang, kelitikin pinggangmu sendiri.",
-          "rate": "+4%",
-          "pitch": "+3Hz",
-          "pauseAfterMs": 280
-        },
-        {
-          "text": "Garing, kan? Nggak geli sama sekali.",
-          "rate": "-2%",
-          "pitch": "-3Hz",
-          "pauseAfterMs": 350
-        },
-        {
-          "text": "Padahal kalau orang lain yang nyentuh dikit aja... kamu langsung ngakak sampai guling-guling!",
-          "rate": "+8%",
-          "pitch": "+5Hz",
-          "pauseAfterMs": 250
-        }
+        { "text": "TES SEKARANG!", "pauseAfterMs": 300 },
+        { "text": "Coba deh ngelitikin diri sendiri pake jari telunjukmu...", "pauseAfterMs": 350 },
+        { "text": "Tapi kenapa nggak bisa geli ya...?", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_pop.wav",
-          "atRatio": 0.04,
-          "volume": 0.65
-        },
-        {
-          "sfx": "sfx_whoosh.wav",
-          "atRatio": 0.56,
-          "volume": 0.8
-        },
-        {
-          "sfx": "sfx_boing.wav",
-          "atRatio": 0.64,
-          "volume": 0.7
-        }
+        { "sfx": "sfx_pop.wav", "atRatio": 0.04, "volume": 0.7 },
+        { "sfx": "sfx_whoosh.wav", "atRatio": 0.56, "volume": 0.6 },
+        { "sfx": "sfx_boing.wav", "atRatio": 0.64, "volume": 0.7 }
       ]
     },
     {
       "id": "scene_02",
-      "component": "Scene02BrainControl",
-      "headerWhite": "RUANG KENDALI",
-      "headerGold": "OTAK",
+      "component": "Scene02BrainControlRoom",
+      "headerWhite": "BUKAN CUMA",
+      "headerGold": "PENERIMA",
       "transitionIn": "iris-wipe",
       "phrases": [
-        {
-          "text": "Lho, padahal jari dan kulitnya sama persis!",
-          "rate": "+2%",
-          "pitch": "+4Hz",
-          "pauseAfterMs": 300
-        },
-        {
-          "text": "Terus, kenapa otakmu pilih kasih?",
-          "rate": "-1%",
-          "pitch": "-2Hz",
-          "pauseAfterMs": 350
-        },
-        {
-          "text": "Jawabannya ada di ruang kendali di belakang kepalamu.",
-          "rate": "+5%",
-          "pitch": "+2Hz",
-          "pauseAfterMs": 250
-        }
+        { "text": "Nah, otak kamu itu nggak cuma nerima info doang...", "pauseAfterMs": 300 },
+        { "text": "Dia juga bikin ramalan soal gerak tubuhmu sendiri...", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_whoosh.wav",
-          "atRatio": 0.02,
-          "volume": 0.75
-        },
-        {
-          "sfx": "sfx_pop.wav",
-          "atRatio": 0.58,
-          "volume": 0.7
-        }
+        { "sfx": "sfx_whoosh.wav", "atRatio": 0.02, "volume": 0.6 },
+        { "sfx": "sfx_pop.wav", "atRatio": 0.58, "volume": 0.7 }
       ]
     },
     {
       "id": "scene_03",
       "component": "Scene03CerebellumRadar",
-      "headerWhite": "OTAK KECIL",
-      "headerGold": "(CEREBELLUM)",
+      "headerWhite": "CEREBELLUM",
+      "headerGold": "AKTIF!",
       "transitionIn": "slide-left",
       "phrases": [
-        {
-          "text": "Kenalin, namanya Otak Kecil. Tugasnya jadi tukang ramal gerakanmu.",
-          "rate": "+3%",
-          "pitch": "+2Hz",
-          "pauseAfterMs": 250
-        },
-        {
-          "text": "Begitu kamu niat gerakin tangan ke pinggang, otakmu langsung ngirim surat tembusan:",
-          "rate": "+7%",
-          "pitch": "+4Hz",
-          "pauseAfterMs": 200
-        },
-        {
-          "text": "Awas! Tangan sendiri mau nyentuh pinggang dalam nol koma dua detik!",
-          "rate": "-3%",
-          "pitch": "-4Hz",
-          "pauseAfterMs": 350
-        }
+        { "text": "Jadi otak kecil alias otak belakangmu...", "pauseAfterMs": 280 },
+        { "text": "dia ngirim surat tembusan ke otak besar...", "pauseAfterMs": 400 },
+        { "text": "Kayak bilang, 'Bro, tanganmu lagi gerak nih...'", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_pop.wav",
-          "atRatio": 0.08,
-          "volume": 0.7
-        },
-        {
-          "sfx": "sfx_chime.wav",
-          "atRatio": 0.68,
-          "volume": 0.78
-        }
+        { "sfx": "sfx_pop.wav", "atRatio": 0.08, "volume": 0.7 },
+        { "sfx": "sfx_chime.wav", "atRatio": 0.68, "volume": 0.6 }
       ]
     },
     {
       "id": "scene_04",
-      "component": "Scene04DampeningSwitch",
-      "headerWhite": "SAKELAR",
+      "component": "Scene04PredictionDampening",
+      "headerWhite": "GERBANG",
       "headerGold": "PEREDAM",
       "transitionIn": "slide-left",
       "phrases": [
-        {
-          "text": "Nah, karena udah ketebak duluan, Otak Kecil langsung narik tuas peredam!",
-          "rate": "+4%",
-          "pitch": "+3Hz",
-          "pauseAfterMs": 250
-        },
-        {
-          "text": "Sensor geli di kulitmu dimatiin sebelum jarimu sempat nyentuh.",
-          "rate": "-2%",
-          "pitch": "-3Hz",
-          "pauseAfterMs": 300
-        },
-        {
-          "text": "Ibarat nonton film horor yang udah dikasih tahu spoiler-nya. Nggak kaget lagi!",
-          "rate": "+3%",
-          "pitch": "+1Hz",
-          "pauseAfterMs": 250
-        }
+        { "text": "Kalau semua gerakan udah bisa ditebak duluan sama sistem prediksi tubuh...", "pauseAfterMs": 300 },
+        { "text": "sinyal kejutnya bakal diredam otak lewat gerbang peredam itu...", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_pop.wav",
-          "atRatio": 0.25,
-          "volume": 0.8
-        },
-        {
-          "sfx": "sfx_chime.wav",
-          "atRatio": 0.52,
-          "volume": 0.7
-        }
+        { "sfx": "sfx_pop.wav", "atRatio": 0.25, "volume": 0.7 },
+        { "sfx": "sfx_chime.wav", "atRatio": 0.52, "volume": 0.6 }
       ]
     },
     {
       "id": "scene_05",
-      "component": "Scene05EvolutionAlarm",
+      "component": "Scene05ExternalTickle",
       "headerWhite": "SISTEM ALARM",
-      "headerGold": "ALAMI",
+      "headerGold": "BAHAYA!",
       "transitionIn": "whip-pan",
       "phrases": [
-        {
-          "text": "Tapi, buat apa sih otak repot-repot bikin fitur kayak gini?",
-          "rate": "+1%",
-          "pitch": "+3Hz",
-          "pauseAfterMs": 250
-        },
-        {
-          "text": "Bayangin kalau tiap gesekan bajumu sendiri bikin kamu kegelian...",
-          "rate": "-4%",
-          "pitch": "-5Hz",
-          "pauseAfterMs": 300
-        },
-        {
-          "text": "Kamu nggak bakal sadar kalau ada laba-laba atau ular merayap di lenganmu!",
-          "rate": "+5%",
-          "pitch": "+4Hz",
-          "pauseAfterMs": 300
-        }
+        { "text": "Kalau kamu dicolek orang lain, sistem alarm bahaya luar aktif.", "pauseAfterMs": 300 },
+        { "text": "Refleks tubuhmu langsung 'Bahaya, ada serangan luar, ancaman nih!'", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_whoosh.wav",
-          "atRatio": 0.02,
-          "volume": 0.75
-        },
-        {
-          "sfx": "sfx_alarm.wav",
-          "atRatio": 0.66,
-          "volume": 0.82
-        }
+        { "sfx": "sfx_whoosh.wav", "atRatio": 0.02, "volume": 0.6 },
+        { "sfx": "sfx_alarm.wav", "atRatio": 0.66, "volume": 0.7 }
       ]
     },
     {
       "id": "scene_06",
-      "component": "Scene06BrainHackMachine",
-      "headerWhite": "TRIK HACK",
-      "headerGold": "OTAK",
+      "component": "Scene06PredictionHack",
+      "headerWhite": "TRIK",
+      "headerGold": "OTAK HACK",
       "transitionIn": "iris-wipe",
       "phrases": [
-        {
-          "text": "Eits, tapi sistem canggih ini ternyata bisa diakalin!",
-          "rate": "+6%",
-          "pitch": "+5Hz",
-          "pauseAfterMs": 250
-        },
-        {
-          "text": "Ilmuwan bikin mesin penggelitik dengan jeda waktu nol koma dua detik.",
-          "rate": "+4%",
-          "pitch": "+2Hz",
-          "pauseAfterMs": 250
-        },
-        {
-          "text": "Karena sentuhannya telat dari ramalan, otakmu panik dan kamu beneran kegelian!",
-          "rate": "+8%",
-          "pitch": "+6Hz",
-          "pauseAfterMs": 300
-        }
+        { "text": "Tapi kalau kamu ngelitikin diri sendiri, gerakan tanganmu bakal terdeteksi duluan sama sistem prediksi tubuh.", "pauseAfterMs": 280 },
+        { "text": "Seolah-olah otak kamu nge-hack dirimu sendiri...", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_pop.wav",
-          "atRatio": 0.3,
-          "volume": 0.75
-        },
-        {
-          "sfx": "sfx_boing.wav",
-          "atRatio": 0.65,
-          "volume": 0.82
-        }
+        { "sfx": "sfx_pop.wav", "atRatio": 0.3, "volume": 0.7 },
+        { "sfx": "sfx_boing.wav", "atRatio": 0.65, "volume": 0.7 }
       ]
     },
     {
       "id": "scene_07",
-      "component": "Scene07OutroChallenge",
-      "headerWhite": "SUDAH PAHAM",
-      "headerGold": "KAN?",
+      "component": "Scene07Conclusion",
+      "headerWhite": "SEKARANG",
+      "headerGold": "COBA SENDIRI!",
       "transitionIn": "pop-zoom",
       "phrases": [
-        {
-          "text": "Jadi kamu nggak kebal geli. Otakmu cuma terlalu jago nebak gerakanmu sendiri.",
-          "rate": "+1%",
-          "pitch": "-1Hz",
-          "pauseAfterMs": 250
-        },
-        {
-          "text": "Masih nggak percaya? Coba suruh temanmu yang ngelitikin... eh, jangan sekarang!",
-          "rate": "+5%",
-          "pitch": "+4Hz",
-          "pauseAfterMs": 200
-        }
+        { "text": "Jadi sekarang kamu tahu kan kenapa kamu nggak bisa geli kalau ngelitikin dirimu sendiri?", "pauseAfterMs": 280 },
+        { "text": "Nah, kalau mau coba yang lebih ekstrem, gimana?", "pauseAfterMs": 250 }
       ],
       "sfxCues": [
-        {
-          "sfx": "sfx_chime.wav",
-          "atRatio": 0.1,
-          "volume": 0.65
-        },
-        {
-          "sfx": "sfx_whoosh.wav",
-          "atRatio": 0.72,
-          "volume": 0.78
-        }
+        { "sfx": "sfx_chime.wav", "atRatio": 0.1, "volume": 0.6 },
+        { "sfx": "sfx_whoosh.wav", "atRatio": 0.72, "volume": 0.6 }
       ]
     }
   ]

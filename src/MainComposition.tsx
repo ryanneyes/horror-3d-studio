@@ -7,34 +7,39 @@ import { ThumbnailCover } from './components/ThumbnailCover';
 import { DynamicSubtitles } from './components/DynamicSubtitles';
 import { WatermarkBadge } from './components/WatermarkBadge';
 import { SceneTransition } from './components/SceneTransition';
-import { Scene01HookTest } from './scenes/Scene01HookTest';
-import { Scene02BrainControl } from './scenes/Scene02BrainControl';
+import { TopHeaderTitle } from './components/TopHeaderTitle';
+import { Scene01SelfTickle } from './scenes/Scene01SelfTickle';
+import { Scene02BrainControlRoom } from './scenes/Scene02BrainControlRoom';
 import { Scene03CerebellumRadar } from './scenes/Scene03CerebellumRadar';
-import { Scene04DampeningSwitch } from './scenes/Scene04DampeningSwitch';
-import { Scene05EvolutionAlarm } from './scenes/Scene05EvolutionAlarm';
-import { Scene06BrainHackMachine } from './scenes/Scene06BrainHackMachine';
-import { Scene07OutroChallenge } from './scenes/Scene07OutroChallenge';
+import { Scene04PredictionDampening } from './scenes/Scene04PredictionDampening';
+import { Scene05ExternalTickle } from './scenes/Scene05ExternalTickle';
+import { Scene06PredictionHack } from './scenes/Scene06PredictionHack';
+import { Scene07Conclusion } from './scenes/Scene07Conclusion';
 
 // Plus Jakarta Sans served locally (see src/utils/fontLoader.ts).
-// Production profile: import { loadFont } from '@remotion/google-fonts/PlusJakartaSans'.
+// Production profile: import { loadFont } from '@remotion/google-fonts/PlusJakartaSans';
 loadFont();
 
-const renderSceneNode = (scene: SceneTimeline): React.ReactNode => {
+export interface SceneProps {
+  frame: number;
+}
+
+const renderSceneNode = (scene: SceneTimeline, localFrame: number): React.ReactNode => {
   switch (scene.component) {
-    case 'Scene01HookTest':
-      return <Scene01HookTest scene={scene} />;
-    case 'Scene02BrainControl':
-      return <Scene02BrainControl scene={scene} />;
+    case 'Scene01SelfTickle':
+      return <Scene01SelfTickle frame={localFrame} />;
+    case 'Scene02BrainControlRoom':
+      return <Scene02BrainControlRoom frame={localFrame} />;
     case 'Scene03CerebellumRadar':
-      return <Scene03CerebellumRadar scene={scene} />;
-    case 'Scene04DampeningSwitch':
-      return <Scene04DampeningSwitch scene={scene} />;
-    case 'Scene05EvolutionAlarm':
-      return <Scene05EvolutionAlarm scene={scene} />;
-    case 'Scene06BrainHackMachine':
-      return <Scene06BrainHackMachine scene={scene} />;
+      return <Scene03CerebellumRadar frame={localFrame} />;
+    case 'Scene04PredictionDampening':
+      return <Scene04PredictionDampening frame={localFrame} />;
+    case 'Scene05ExternalTickle':
+      return <Scene05ExternalTickle frame={localFrame} />;
+    case 'Scene06PredictionHack':
+      return <Scene06PredictionHack frame={localFrame} />;
     default:
-      return <Scene07OutroChallenge scene={scene} />;
+      return <Scene07Conclusion frame={localFrame} />;
   }
 };
 
@@ -53,7 +58,7 @@ export const MainComposition: React.FC = () => {
   const prevScene = sceneIndex > 0 ? SCENES_TIMELINE[sceneIndex - 1] : null;
   const localFrame = frame - activeScene.startFrame;
   const transitionDur =
-    activeScene.transitionIn === 'whip-pan' ? 8 : activeScene.transitionIn === 'slide-left' ? 12 : 10;
+    activeScene.transitionIn === 'whip-pan' ? 12 : activeScene.transitionIn === 'slide-left' ? 13 : 12;
 
   return (
     <div style={{ width: 1080, height: 1920, position: 'relative', overflow: 'hidden' }}>
@@ -72,15 +77,15 @@ export const MainComposition: React.FC = () => {
         </React.Fragment>
       ))}
 
-      <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-        {/* Previous scene stays visible beneath slide/whip transitions (no black flash) */}
-        {prevScene && localFrame < transitionDur ? renderSceneNode(prevScene) : null}
-        <SceneTransition localFrame={localFrame} type={activeScene.transitionIn}>
-          {renderSceneNode(activeScene)}
-        </SceneTransition>
-        <WatermarkBadge />
-        <DynamicSubtitles chunks={activeScene.wordChunks} frame={frame} />
-      </svg>
+      {/* Previous scene stays visible beneath slide/whip transitions (no black flash) */}
+      {prevScene && localFrame < transitionDur ? renderSceneNode(prevScene, prevScene.durationFrames - 1) : null}
+      <SceneTransition frame={localFrame} durationInFrames={activeScene.durationFrames} type={activeScene.transitionIn}>
+        {renderSceneNode(activeScene, localFrame)}
+      </SceneTransition>
+
+      <TopHeaderTitle whiteText={activeScene.headerWhite} goldText={activeScene.headerGold} localFrame={localFrame} />
+      <WatermarkBadge />
+      <DynamicSubtitles chunks={activeScene.wordChunks} scene={sceneIndex + 1} frame={frame} />
     </div>
   );
 };

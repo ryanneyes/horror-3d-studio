@@ -3,12 +3,10 @@
 Indonesian Expressive Prosody TTS, Vocal Mastering, Procedural Foley SFX & Timeline Generator
 Channel: Nalar Visual (@nalarvisual.id)
 
-TTS engine notes (offline sandbox adaptation):
-- Primary engine per spec: edge-tts (id-ID-ArdiNeural) with WordBoundary timestamps.
-- This sandbox cannot reach Microsoft's TTS endpoint, so the pipeline automatically
-  falls back to espeak-ng (Indonesian "id" voice, built offline from source) while
-  preserving the exact same phrase-level prosody parameters (rate/pitch/pauses),
-  FFmpeg mastering chain, and proportional word-timing fallback from the spec.
+Voice engine v2 (per QA feedback): neural ArboTTS Paradee-8M (Indonesian Ardi-style
+24 kHz) with a professional clause-level voice-direction layer
+(scripts/voice_direction.py): tempo, pitch, loudness, deliberate pauses, emphasis.
+Falls back to espeak-ng only if the neural model is missing.
 """
 import asyncio
 import json
@@ -24,11 +22,12 @@ from scipy import signal
 # --- Resolve bundled ffmpeg/ffprobe (npm-installed static builds) ---
 _ROOT = Path(__file__).resolve().parent.parent
 os.environ["PATH"] = str(_ROOT / ".tools" / "bin") + os.pathsep + os.environ.get("PATH", "")
-ESPEAK_BIN = _ROOT / "tools" / "espeak-prefix" / "bin" / "espeak-ng"
 
 FPS = 30
 SAMPLE_RATE = 48000
-VOICE_ID = "id-ID-ArdiNeural"
+
+# Global tempo calibration applied to every clause speed (tuned to hit ~82s runtime).
+GLOBAL_TEMPO = 1.12
 
 
 def run_cmd(cmd: list[str]) -> str:
@@ -134,79 +133,6 @@ def synthesize_all_sfx(sfx_dir: Path, total_duration_sec: float):
     write_wav(sfx_dir / "bgm_marimba_curious.wav", bgm)
 
 
-# --------------------------------------------------------------------------------------
-# TTS engine adapter: edge-tts (online) with espeak-ng (offline) fallback
-# --------------------------------------------------------------------------------------
-
-_EDGE_TTS_STATE = {"available": None}  # None = not probed yet
-
-
-def _parse_rate_percent(rate: str) -> float:
-    return float(rate.replace("%", "").replace("+", ""))
-
-
-def _parse_pitch_hz(pitch: str) -> float:
-    return float(pitch.lower().replace("hz", "").replace("+", ""))
-
-
-def espeak_synth(text: str, rate: str, pitch: str, out_path: Path) -> None:
-    """Offline fallback: espeak-ng Indonesian voice, mapped prosody parameters."""
-    if not ESPEAK_BIN.exists():
-        raise RuntimeError(f"espeak-ng not found at {ESPEAK_BIN}; run scripts/build_offline_tts.sh first")
-    # Base 215 wpm calibrates the offline engine to the ~82s target runtime of the
-    # online id-ID-ArdiNeural engine (espeak speaks more slowly at equal nominal rate).
-    wpm = int(round(190.0 * (1.0 + _parse_rate_percent(rate) / 100.0)))
-    wpm = max(80, min(320, wpm))
-    pitch_val = int(round(50.0 + _parse_pitch_hz(pitch) * 2.0))
-    pitch_val = max(0, min(99, pitch_val))
-    run_cmd([
-        str(ESPEAK_BIN), "-v", "id", "-s", str(wpm), "-p", str(pitch_val),
-        "-a", "185", "-g", "0", "-w", str(out_path), text
-    ])
-
-
-async def _edge_tts_probe() -> bool:
-    import edge_tts  # local import: package may be absent in some environments
-    try:
-        communicate = edge_tts.Communicate(text="tes", voice=VOICE_ID)
-        with open(os.devnull, "wb") as devnull:
-            async for chunk in communicate.stream():
-                if chunk["type"] == "audio":
-                    devnull.write(chunk["data"])
-        return True
-    except Exception:
-        return False
-
-
-async def synth_phrase(text: str, rate: str, pitch: str, out_mp3: Path) -> list[dict]:
-    """Synthesize one emotional phrase. Returns WordBoundary list (may be empty)."""
-    if _EDGE_TTS_STATE["available"] is None:
-        try:
-            _EDGE_TTS_STATE["available"] = await asyncio.wait_for(_edge_tts_probe(), timeout=6.0)
-        except Exception:
-            _EDGE_TTS_STATE["available"] = False
-        print(f"[TTS] engine = {'edge-tts ' + VOICE_ID if _EDGE_TTS_STATE['available'] else 'espeak-ng id (offline fallback)'}")
-
-    if _EDGE_TTS_STATE["available"]:
-        import edge_tts
-        communicate = edge_tts.Communicate(text=text, voice=VOICE_ID, rate=rate, pitch=pitch)
-        boundaries = []
-        with open(out_mp3, "wb") as f:
-            async for chunk in communicate.stream():
-                if chunk["type"] == "audio":
-                    f.write(chunk["data"])
-                elif chunk["type"] == "WordBoundary":
-                    boundaries.append({
-                        "text": chunk["text"],
-                        "offsetSec": chunk["offset"] / 10_000_000.0,
-                        "durationSec": chunk["duration"] / 10_000_000.0
-                    })
-        return boundaries
-
-    espeak_synth(text, rate, pitch, out_mp3)
-    return []  # triggers the spec's proportional word-timing fallback
-
-
 def build_proportional_words(text: str, start_sec: float, end_sec: float) -> list[dict]:
     raw_words = [w for w in text.strip().split() if w]
     if not raw_words:
@@ -218,74 +144,75 @@ def build_proportional_words(text: str, start_sec: float, end_sec: float) -> lis
     result = []
     for w, wt in zip(raw_words, weights):
         w_dur = span * (wt / total_w)
-        result.append({
-            "text": w,
-            "startSec": round(cur, 4),
-            "endSec": round(cur + w_dur, 4)
-        })
+        result.append({"text": w, "startSec": round(cur, 4), "endSec": round(cur + w_dur, 4)})
         cur += w_dur
     return result
 
 
 async def main_async():
+    from neural_tts_engine import NeuralVoice, render_phrase
+    from voice_direction import VOICE_DIRECTION
+
     script = json.loads(Path("src/data/episode1_script.json").read_text(encoding="utf-8"))
     vo_dir = Path("public/audio/vo")
     tmp_dir = Path("out/tmp_audio")
     vo_dir.mkdir(parents=True, exist_ok=True)
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
+    voice = NeuralVoice()
+    print("[TTS] engine = ArboTTS Paradee-8M neural (Indonesian, Ardi-style, 24kHz) + emotional voice direction")
+
     current_frame = 3
     scenes_out = []
 
     for scene in script["scenes"]:
         sid = scene["id"]
-        concat_list_path = tmp_dir / f"{sid}_concat.txt"
-        concat_lines = []
         scene_words_sec = []
         cursor_sec = 0.0
+        phrase_audios = []
 
-        for idx, phrase in enumerate(scene["phrases"]):
-            p_mp3 = tmp_dir / f"{sid}_p{idx}.mp3"
+        directions = VOICE_DIRECTION.get(sid)
+        if directions is None or len(directions) != len(scene["phrases"]):
+            raise RuntimeError(f"Voice direction mismatch for {sid}")
+
+        for idx, (phrase, clauses) in enumerate(zip(scene["phrases"], directions)):
+            # Sanity: directed clauses must reproduce the master script text verbatim.
+            joined = " ".join(c["text"] for c in clauses)
+            normalized = lambda s: " ".join(s.replace("...", " ").split())
+            if normalized(joined) != normalized(phrase["text"]):
+                raise RuntimeError(f"Clause text mismatch {sid} p{idx}:\n  dir: {joined}\n  src: {phrase['text']}")
+
+            scaled = []
+            for c in clauses:
+                c2 = dict(c)
+                c2["speed"] = round(float(c["speed"]) * GLOBAL_TEMPO, 3)
+                scaled.append(c2)
+
+            audio48, words = render_phrase(voice, scaled, tag=f"{sid}_p{idx}")
             p_wav = tmp_dir / f"{sid}_p{idx}.wav"
-            sil_wav = tmp_dir / f"{sid}_sil{idx}.wav"
+            write_wav(p_wav, audio48)
+            phrase_audios.append(audio48)
 
-            boundaries = await synth_phrase(phrase["text"], phrase["rate"], phrase["pitch"], p_mp3)
-            run_cmd(["ffmpeg", "-y", "-i", str(p_mp3), "-ar", str(SAMPLE_RATE), "-ac", "1", str(p_wav)])
-            p_dur = get_audio_duration(p_wav)
+            for w in words:
+                scene_words_sec.append({
+                    "text": w["text"],
+                    "startSec": round(cursor_sec + w["startSec"], 4),
+                    "endSec": round(cursor_sec + w["endSec"], 4),
+                })
+            cursor_sec += len(audio48) / SAMPLE_RATE
 
-            if boundaries:
-                for b_i, b in enumerate(boundaries):
-                    w_start = cursor_sec + b["offsetSec"]
-                    if b_i + 1 < len(boundaries):
-                        w_end = cursor_sec + boundaries[b_i + 1]["offsetSec"]
-                    else:
-                        w_end = cursor_sec + p_dur
-                    scene_words_sec.append({
-                        "text": b["text"],
-                        "startSec": round(w_start, 4),
-                        "endSec": round(max(w_end, w_start + 0.06), 4)
-                    })
-            else:
-                scene_words_sec.extend(build_proportional_words(phrase["text"], cursor_sec, cursor_sec + p_dur))
-
-            cursor_sec += p_dur
-            concat_lines.append(f"file '{p_wav.resolve()}'")
-
-            pause_sec = phrase.get("pauseAfterMs", 250) / 1000.0
+            # Phrase-level breath pause from the master script.
+            pause_sec = phrase.get("pauseAfterMs", 250) / 1000.0 * 0.85
             if pause_sec > 0:
-                run_cmd([
-                    "ffmpeg", "-y", "-f", "lavfi",
-                    "-i", f"anullsrc=r={SAMPLE_RATE}:cl=mono",
-                    "-t", f"{pause_sec:.3f}", str(sil_wav)
-                ])
-                concat_lines.append(f"file '{sil_wav.resolve()}'")
+                phrase_audios.append(np.zeros(int(SAMPLE_RATE * pause_sec), dtype=np.float32))
                 cursor_sec += pause_sec
 
-        concat_list_path.write_text("\n".join(concat_lines), encoding="utf-8")
+        raw_audio = np.concatenate(phrase_audios)
         raw_scene_wav = tmp_dir / f"{sid}_raw.wav"
         mastered_scene_wav = vo_dir / f"{sid}.wav"
+        write_wav(raw_scene_wav, raw_audio)
 
-        run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list_path), "-c", "copy", str(raw_scene_wav)])
+        # Mastering chain per PASAL 3 (equalizer + compressor + loudnorm).
         run_cmd([
             "ffmpeg", "-y", "-i", str(raw_scene_wav),
             "-af",
@@ -370,9 +297,13 @@ async def main_async():
             for s in scenes_out
         ]
         mem["checkpoints"]["03_prosody_audio_and_sfx_generated"] = True
+        mem["environment_constraints"]["tts_engine_used"] = (
+            "ArboTTS Paradee-8M neural ONNX (Indonesian Ardi-style, 24kHz) from github.com/ARBO-TEAM/arboTTS "
+            "with clause-level emotional voice direction (scripts/voice_direction.py): tempo/pitch/gain/pauses per beat"
+        )
         mem_path.write_text(json.dumps(mem, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    print(f"[OK] Generated {len(scenes_out)} mastered VO scenes, 6 SFX/BGM files, and src/data/timelineData.ts ({total_frames} frames / {total_duration_sec:.2f}s).")
+    print(f"[OK] Generated {len(scenes_out)} mastered neural VO scenes, 6 SFX/BGM files, and src/data/timelineData.ts ({total_frames} frames / {total_duration_sec:.2f}s).")
 
 
 if __name__ == "__main__":
