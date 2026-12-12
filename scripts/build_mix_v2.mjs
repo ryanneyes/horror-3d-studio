@@ -465,7 +465,15 @@ if (Math.abs(after.I - target) > 0.6) log(`loudness  WARNING: ${(after.I - targe
 if (after.TP > ceiling + 0.2) log(`loudness  WARNING: true peak ${after.TP.toFixed(1)} exceeds ceiling ${ceiling}`);
 
 const master = path.join(AUDIO, 'horror_master_v2.mp3');
-ff(['-i', src, '-t', (TOTAL / FPS).toFixed(4), '-c:a', 'libmp3lame', '-b:a', '192k', '-ac', '1', master]);
+ff(['-i', src, '-t', (TOTAL / FPS).toFixed(6), '-c:a', 'libmp3lame', '-b:a', '192k', '-ac', '1', master]);
+/* MP3 frames are 26.12 ms, so the encoder rounds the last frame up and the file
+ * can sit up to ~30 ms longer than the picture. That is inaudible but it is not
+ * "the same length", and some muxers react by padding the video instead of
+ * trimming the audio. Keep an exact copy alongside: the mux step uses this one. */
+const exact = path.join(AUDIO, 'horror_master_v2_exact.wav');
+ff(['-i', src, '-t', (TOTAL / FPS).toFixed(6), '-ac', '1', '-ar', '48000', exact]);
+const exactDur = execFileSync(process.env.FFPROBE || 'ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', exact], { encoding: 'utf8' }).trim();
+log(`exact   ${path.basename(exact)}  ${exactDur}s  = picture ${(TOTAL / FPS).toFixed(6)}s`);
 
 /* ====================================================================== */
 /* REPORT                                                                 */
