@@ -20,7 +20,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 
 const ROOT = path.resolve(new URL('.', import.meta.url).pathname, '..');
 const WORK = path.join(ROOT, 'work/audio_v2');
@@ -382,6 +382,23 @@ ff([
 ]);
 
 const masterWav = path.join(WORK, 'master.wav');
+
+/**
+ * Integrated loudness (LUFS), loudness range and true peak of a file.
+ * Parsed from ffmpeg's ebur128 summary — the only numbers we trust, because
+ * loudnorm's own reporting is what silently detuned the previous master.
+ */
+function measureLoudness(file) {
+  const r = spawnSync(FF, ['-hide_banner', '-nostats', '-i', file, '-af', 'ebur128=peak=true', '-f', 'null', '-'], { encoding: 'utf8' });
+  const out = r.stderr || '';
+  const summary = out.slice(out.lastIndexOf('Summary:'));
+  const num = (re) => { const m = re.exec(summary); return m ? parseFloat(m[1]) : NaN; };
+  return {
+    I: num(/I:\s+(-?[\d.]+) LUFS/),
+    LRA: num(/LRA:\s+(-?[\d.]+) LU/),
+    TP: num(/Peak:\s+(-?[\d.]+) dBFS/),
+  };
+}
 ff([
   '-i', voRoom, '-i', ducked,
   '-filter_complex',
@@ -389,7 +406,15 @@ ff([
     '[0:a]volume=1.0[a0]',
     '[1:a]volume=0.9[a1]',
     '[a0][a1]amix=inputs=2:normalize=0[sum]',
-    `[sum]loudnorm=I=-14:TP=-1.2:LRA=11,aresample=48000,afade=t=out:st=${(DUR - 0.5).toFixed(2)}:d=0.5[out]`,
+    /* NO loudnorm ON THE MASTER.
+     *
+     * Single-pass loudnorm runs in DYNAMIC mode whenever its measurement cannot
+     * be solved linearly, and in this build it did so on every master we gave it:
+     * a mix measured at -17.8 LUFS came back at -24.1 LUFS, i.e. the "normaliser"
+     * quietly made the film quieter by 6 dB and the defect looked like a mixing
+     * problem. Loudness is a measured quantity here, so it is measured and then
+     * corrected with one static gain plus a true-peak limiter (below). */
+    `[sum]aresample=48000,afade=t=out:st=${(DUR - 0.5).toFixed(2)}:d=0.5[out]`,
   ].join(';'),
   '-map', '[out]', '-ac', '1', '-ar', '48000', masterWav,
 ]);
@@ -399,8 +424,48 @@ ff([
  * depending on codec, and mp3 frame padding adds 25-60 ms of tail that shifts
  * nothing but breaks the "audio and video are the same object" guarantee held by
  * timeline.json. So: trim to the frame count, then verify with ffprobe. */
+/* ── LOUDNESS PASS ─────────────────────────────────────────────────────────
+ * Measure the assembled master, then apply ONE static gain to reach the -14 LUFS
+ * delivery target and a true-peak limiter at -1.5 dBTP. The gain is computed
+ * from a real measurement, never assumed, and it is capped so that a mix which
+ * arrives too hot is limited rather than clipped. */
+const target = -14.0;
+const ceiling = -1.5;
+const limitLin = (10 ** (ceiling / 20)).toFixed(4);
+const MAX_ITERS = 8;
+
+let src = masterWav;
+let gainDb = 0;
+let measured = measureLoudness(src);
+
+for (let i = 1; i <= MAX_ITERS; i++) {
+  /* each pass reads the previous pass's file and writes a NEW one: ffmpeg refuses
+   * to write over its own input, and overwriting would also destroy the only
+   * copy if a pass failed halfway */
+  const out = path.join(WORK, `master_loud_${i}.wav`);
+  const need = target - measured.I;
+  if (Math.abs(need) <= 0.25) break;
+  /* CORRECT INCREMENTALLY. A gain that is applied once can be eaten by the
+   * limiter, so each pass measures the file it just produced and applies only
+   * the remaining error. This converges even though the limiter is non-linear. */
+  gainDb += need;
+  ff([
+    '-i', src,
+    '-af', `volume=${need.toFixed(2)}dB,` +
+           `aresample=192000,alimiter=limit=${limitLin}:attack=4:release=80:level=0:latency=1,aresample=48000`,
+    '-ac', '1', '-ar', '48000', out,
+  ]);
+  src = out;
+  measured = measureLoudness(src);
+  log(`loudness  pass ${i}: ${need >= 0 ? '+' : ''}${need.toFixed(2)} dB -> ${measured.I.toFixed(1)} LUFS, TP ${measured.TP.toFixed(1)} dBTP`);
+}
+const after = measureLoudness(src);
+log(`loudness  ${after.I.toFixed(1)} LUFS integrated  ·  LRA ${after.LRA.toFixed(1)} LU  ·  true peak ${after.TP.toFixed(1)} dBTP  ·  total gain ${gainDb >= 0 ? '+' : ''}${gainDb.toFixed(1)} dB`);
+if (Math.abs(after.I - target) > 0.6) log(`loudness  WARNING: ${(after.I - target).toFixed(1)} LU off target`);
+if (after.TP > ceiling + 0.2) log(`loudness  WARNING: true peak ${after.TP.toFixed(1)} exceeds ceiling ${ceiling}`);
+
 const master = path.join(AUDIO, 'horror_master_v2.mp3');
-ff(['-i', masterWav, '-t', (TOTAL / FPS).toFixed(4), '-c:a', 'libmp3lame', '-b:a', '192k', '-ac', '1', master]);
+ff(['-i', src, '-t', (TOTAL / FPS).toFixed(4), '-c:a', 'libmp3lame', '-b:a', '192k', '-ac', '1', master]);
 
 /* ====================================================================== */
 /* REPORT                                                                 */

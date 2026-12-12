@@ -2,8 +2,8 @@
   "generatedBy": "scripts/build_timeline.mjs",
   "derivedFrom": "src/data/wordTimestamps.json",
   "fps": 30,
-  "totalFrames": 1850,
-  "totalSeconds": 61.667,
+  "totalFrames": 1852,
+  "totalSeconds": 61.733,
   "scenes": [
     {
       "id": "S01",
@@ -72,25 +72,25 @@
       "id": "S08",
       "component": "S08Reveal",
       "from": 1238,
-      "to": 1520,
-      "durationInFrames": 282,
+      "to": 1521,
+      "durationInFrames": 283,
       "vo": "vo5",
       "note": "skull cavity, door opens into dark"
     },
     {
       "id": "S09",
       "component": "S09Behind",
-      "from": 1520,
-      "to": 1804,
-      "durationInFrames": 284,
+      "from": 1521,
+      "to": 1806,
+      "durationInFrames": 285,
       "vo": "vo6",
       "note": "180 turn; the door is behind you"
     },
     {
       "id": "S10",
       "component": "S10End",
-      "from": 1804,
-      "to": 1850,
+      "from": 1806,
+      "to": 1852,
       "durationInFrames": 46,
       "vo": null,
       "note": "the light goes out"
@@ -100,7 +100,7 @@
     "vo1": {
       "startFrame": 92,
       "endFrame": 247,
-      "stem": "work/tts/line_vo1.wav",
+      "stem": "public/audio/stems/line_vo1.wav",
       "lead": 20,
       "words": [
         {
@@ -113,49 +113,49 @@
         {
           "word": "ini",
           "startMs": 728,
-          "endMs": 1102,
+          "endMs": 1093,
           "f": 22,
           "sceneFrame": 114
         },
         {
           "word": "murah",
-          "startMs": 1102,
-          "endMs": 2125,
+          "startMs": 1093,
+          "endMs": 2107,
           "f": 33,
           "sceneFrame": 125
         },
         {
           "word": "Terlalu",
-          "startMs": 2125,
-          "endMs": 2827,
-          "f": 64,
-          "sceneFrame": 156
+          "startMs": 2107,
+          "endMs": 2809,
+          "f": 63,
+          "sceneFrame": 155
         },
         {
           "word": "murah",
-          "startMs": 2827,
-          "endMs": 3393,
-          "f": 85,
-          "sceneFrame": 177
+          "startMs": 2809,
+          "endMs": 3375,
+          "f": 84,
+          "sceneFrame": 176
         },
         {
           "word": "untuk",
-          "startMs": 3393,
-          "endMs": 3847,
-          "f": 102,
-          "sceneFrame": 194
+          "startMs": 3375,
+          "endMs": 3829,
+          "f": 101,
+          "sceneFrame": 193
         },
         {
           "word": "kota",
-          "startMs": 3847,
-          "endMs": 4308,
+          "startMs": 3829,
+          "endMs": 4290,
           "f": 115,
           "sceneFrame": 207
         },
         {
           "word": "ini",
-          "startMs": 4308,
-          "endMs": 5173,
+          "startMs": 4290,
+          "endMs": 5155,
           "f": 129,
           "sceneFrame": 221
         }
@@ -164,7 +164,7 @@
     "vo2": {
       "startFrame": 401,
       "endFrame": 655,
-      "stem": "work/tts/line_vo2.wav",
+      "stem": "public/audio/stems/line_vo2.wav",
       "lead": 34,
       "words": [
         {
@@ -249,7 +249,7 @@
     "vo3": {
       "startFrame": 707,
       "endFrame": 858,
-      "stem": "work/tts/line_vo3.wav",
+      "stem": "public/audio/stems/line_vo3.wav",
       "lead": 26,
       "words": [
         {
@@ -299,7 +299,7 @@
     "vo4": {
       "startFrame": 916,
       "endFrame": 1094,
-      "stem": "work/tts/line_vo4.wav",
+      "stem": "public/audio/stems/line_vo4.wav",
       "lead": 26,
       "words": [
         {
@@ -312,56 +312,56 @@
         {
           "word": "cuma",
           "startMs": 494,
-          "endMs": 942,
+          "endMs": 934,
           "f": 15,
           "sceneFrame": 931
         },
         {
           "word": "lima",
-          "startMs": 942,
-          "endMs": 1294,
+          "startMs": 934,
+          "endMs": 1278,
           "f": 28,
           "sceneFrame": 944
         },
         {
           "word": "pintu",
-          "startMs": 1294,
-          "endMs": 2120,
-          "f": 39,
-          "sceneFrame": 955
+          "startMs": 1278,
+          "endMs": 2104,
+          "f": 38,
+          "sceneFrame": 954
         },
         {
           "word": "Malam",
-          "startMs": 2120,
-          "endMs": 2505,
-          "f": 64,
-          "sceneFrame": 980
+          "startMs": 2104,
+          "endMs": 2489,
+          "f": 63,
+          "sceneFrame": 979
         },
         {
           "word": "itu",
-          "startMs": 2505,
-          "endMs": 3044,
+          "startMs": 2489,
+          "endMs": 3028,
           "f": 75,
           "sceneFrame": 991
         },
         {
           "word": "aku",
-          "startMs": 3044,
-          "endMs": 3351,
+          "startMs": 3028,
+          "endMs": 3335,
           "f": 91,
           "sceneFrame": 1007
         },
         {
           "word": "hitung",
-          "startMs": 3351,
-          "endMs": 4778,
-          "f": 101,
-          "sceneFrame": 1017
+          "startMs": 3335,
+          "endMs": 4762,
+          "f": 100,
+          "sceneFrame": 1016
         },
         {
           "word": "enam",
-          "startMs": 4778,
-          "endMs": 5946,
+          "startMs": 4762,
+          "endMs": 5930,
           "f": 143,
           "sceneFrame": 1059
         }
@@ -369,79 +369,79 @@
     },
     "vo5": {
       "startFrame": 1270,
-      "endFrame": 1494,
-      "stem": "work/tts/line_vo5.wav",
+      "endFrame": 1495,
+      "stem": "public/audio/stems/line_vo5.wav",
       "lead": 32,
       "words": [
         {
           "word": "Yang",
           "startMs": 0,
-          "endMs": 294,
+          "endMs": 295,
           "f": 0,
           "sceneFrame": 1270
         },
         {
           "word": "mengetuk",
-          "startMs": 294,
-          "endMs": 1012,
+          "startMs": 295,
+          "endMs": 1013,
           "f": 9,
           "sceneFrame": 1279
         },
         {
           "word": "bukan",
-          "startMs": 1012,
-          "endMs": 1588,
+          "startMs": 1013,
+          "endMs": 1589,
           "f": 30,
           "sceneFrame": 1300
         },
         {
           "word": "dari",
-          "startMs": 1588,
-          "endMs": 2040,
+          "startMs": 1589,
+          "endMs": 2041,
           "f": 48,
           "sceneFrame": 1318
         },
         {
           "word": "dinding",
-          "startMs": 2040,
-          "endMs": 3782,
+          "startMs": 2041,
+          "endMs": 3812,
           "f": 61,
           "sceneFrame": 1331
         },
         {
           "word": "Dia",
-          "startMs": 3782,
-          "endMs": 4359,
-          "f": 113,
-          "sceneFrame": 1383
+          "startMs": 3812,
+          "endMs": 4389,
+          "f": 114,
+          "sceneFrame": 1384
         },
         {
           "word": "dari",
-          "startMs": 4359,
-          "endMs": 5052,
-          "f": 131,
-          "sceneFrame": 1401
+          "startMs": 4389,
+          "endMs": 5082,
+          "f": 132,
+          "sceneFrame": 1402
         },
         {
           "word": "dalam",
-          "startMs": 5052,
-          "endMs": 5751,
+          "startMs": 5082,
+          "endMs": 5781,
           "f": 152,
           "sceneFrame": 1422
         },
         {
           "word": "kepalaku",
-          "startMs": 5751,
-          "endMs": 7460,
+          "startMs": 5781,
+          "endMs": 7502,
           "f": 173,
           "sceneFrame": 1443
         }
       ]
     },
     "vo6": {
-      "startFrame": 1554,
-      "endFrame": 1772,
-      "stem": "work/tts/line_vo6.wav",
+      "startFrame": 1555,
+      "endFrame": 1774,
+      "stem": "public/audio/stems/line_vo6.wav",
       "lead": 34,
       "words": [
         {
@@ -449,70 +449,70 @@
           "startMs": 0,
           "endMs": 1221,
           "f": 0,
-          "sceneFrame": 1554
+          "sceneFrame": 1555
         },
         {
           "word": "tiap",
           "startMs": 1221,
           "endMs": 1694,
           "f": 37,
-          "sceneFrame": 1591
+          "sceneFrame": 1592
         },
         {
           "word": "aku",
           "startMs": 1694,
           "endMs": 2064,
           "f": 51,
-          "sceneFrame": 1605
+          "sceneFrame": 1606
         },
         {
           "word": "pejamkan",
           "startMs": 2064,
           "endMs": 2797,
           "f": 62,
-          "sceneFrame": 1616
+          "sceneFrame": 1617
         },
         {
           "word": "mata",
           "startMs": 2797,
-          "endMs": 3971,
+          "endMs": 3987,
           "f": 84,
-          "sceneFrame": 1638
+          "sceneFrame": 1639
         },
         {
           "word": "pintu",
-          "startMs": 3971,
-          "endMs": 4536,
-          "f": 119,
-          "sceneFrame": 1673
+          "startMs": 3987,
+          "endMs": 4552,
+          "f": 120,
+          "sceneFrame": 1675
         },
         {
           "word": "itu",
-          "startMs": 4536,
-          "endMs": 4971,
-          "f": 136,
-          "sceneFrame": 1690
+          "startMs": 4552,
+          "endMs": 4986,
+          "f": 137,
+          "sceneFrame": 1692
         },
         {
           "word": "ada",
-          "startMs": 4971,
-          "endMs": 5429,
-          "f": 149,
-          "sceneFrame": 1703
+          "startMs": 4986,
+          "endMs": 5445,
+          "f": 150,
+          "sceneFrame": 1705
         },
         {
           "word": "di",
-          "startMs": 5429,
-          "endMs": 5651,
+          "startMs": 5445,
+          "endMs": 5667,
           "f": 163,
-          "sceneFrame": 1717
+          "sceneFrame": 1718
         },
         {
           "word": "belakangku",
-          "startMs": 5651,
-          "endMs": 7261,
+          "startMs": 5667,
+          "endMs": 7290,
           "f": 170,
-          "sceneFrame": 1724
+          "sceneFrame": 1725
         }
       ]
     }
@@ -542,8 +542,8 @@
     },
     {
       "scene": "S02",
-      "frame": 156,
-      "localFrame": 84,
+      "frame": 155,
+      "localFrame": 83,
       "type": "sub-hit",
       "gainDb": -20
     },
@@ -696,8 +696,8 @@
     },
     {
       "scene": "S06",
-      "frame": 1017,
-      "localFrame": 127,
+      "frame": 1016,
+      "localFrame": 126,
       "type": "heartbeat-start"
     },
     {
@@ -723,8 +723,8 @@
     },
     {
       "scene": "S08",
-      "frame": 1383,
-      "localFrame": 145,
+      "frame": 1384,
+      "localFrame": 146,
       "type": "door-open",
       "gainDb": -13
     },
@@ -745,14 +745,14 @@
     },
     {
       "scene": "S09",
-      "frame": 1724,
+      "frame": 1725,
       "localFrame": 204,
       "type": "lights-on",
       "gainDb": -9
     },
     {
       "scene": "S09",
-      "frame": 1538,
+      "frame": 1539,
       "localFrame": 18,
       "type": "riser",
       "durFrames": 34,
@@ -760,7 +760,7 @@
     },
     {
       "scene": "S10",
-      "frame": 1806,
+      "frame": 1808,
       "localFrame": 2,
       "type": "sub-hit",
       "gainDb": -17

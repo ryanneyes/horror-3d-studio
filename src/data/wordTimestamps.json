@@ -3,8 +3,8 @@
   "provider": "espeak-ng",
   "voice": "id+klatt6",
   "sr": 48000,
-  "totalMs": 50828,
-  "totalFrames": 1525,
+  "totalMs": 50878,
+  "totalFrames": 1526,
   "engine": "eSpeak-NG WASM + SSML acting directions",
   "words": [
     {
@@ -19,417 +19,417 @@
       "lineId": "vo1",
       "word": "ini",
       "startMs": 1928,
-      "endMs": 2302,
+      "endMs": 2293,
       "startFrame": 57.84,
-      "endFrame": 69.06
+      "endFrame": 68.79
     },
     {
       "lineId": "vo1",
       "word": "murah",
-      "startMs": 2302,
-      "endMs": 3325,
-      "startFrame": 69.06,
-      "endFrame": 99.75
+      "startMs": 2293,
+      "endMs": 3307,
+      "startFrame": 68.79,
+      "endFrame": 99.21
     },
     {
       "lineId": "vo1",
       "word": "Terlalu",
-      "startMs": 3325,
-      "endMs": 4027,
-      "startFrame": 99.75,
-      "endFrame": 120.81
+      "startMs": 3307,
+      "endMs": 4009,
+      "startFrame": 99.21,
+      "endFrame": 120.27
     },
     {
       "lineId": "vo1",
       "word": "murah",
-      "startMs": 4027,
-      "endMs": 4593,
-      "startFrame": 120.81,
-      "endFrame": 137.79
+      "startMs": 4009,
+      "endMs": 4575,
+      "startFrame": 120.27,
+      "endFrame": 137.25
     },
     {
       "lineId": "vo1",
       "word": "untuk",
-      "startMs": 4593,
-      "endMs": 5047,
-      "startFrame": 137.79,
-      "endFrame": 151.41
+      "startMs": 4575,
+      "endMs": 5029,
+      "startFrame": 137.25,
+      "endFrame": 150.87
     },
     {
       "lineId": "vo1",
       "word": "kota",
-      "startMs": 5047,
-      "endMs": 5508,
-      "startFrame": 151.41,
-      "endFrame": 165.24
+      "startMs": 5029,
+      "endMs": 5490,
+      "startFrame": 150.87,
+      "endFrame": 164.7
     },
     {
       "lineId": "vo1",
       "word": "ini",
-      "startMs": 5508,
-      "endMs": 6373,
-      "startFrame": 165.24,
-      "endFrame": 191.19
+      "startMs": 5490,
+      "endMs": 6355,
+      "startFrame": 164.7,
+      "endFrame": 190.65
     },
     {
       "lineId": "vo2",
       "word": "Malam",
-      "startMs": 8973,
-      "endMs": 9441,
-      "startFrame": 269.19,
-      "endFrame": 283.23
+      "startMs": 8955,
+      "endMs": 9423,
+      "startFrame": 268.65,
+      "endFrame": 282.69
     },
     {
       "lineId": "vo2",
       "word": "pertama",
-      "startMs": 9441,
-      "endMs": 10773,
-      "startFrame": 283.23,
-      "endFrame": 323.19
+      "startMs": 9423,
+      "endMs": 10755,
+      "startFrame": 282.69,
+      "endFrame": 322.65
     },
     {
       "lineId": "vo2",
       "word": "ada",
-      "startMs": 10773,
-      "endMs": 11105,
-      "startFrame": 323.19,
-      "endFrame": 333.15
+      "startMs": 10755,
+      "endMs": 11087,
+      "startFrame": 322.65,
+      "endFrame": 332.61
     },
     {
       "lineId": "vo2",
       "word": "yang",
-      "startMs": 11105,
-      "endMs": 11353,
-      "startFrame": 333.15,
-      "endFrame": 340.59
+      "startMs": 11087,
+      "endMs": 11335,
+      "startFrame": 332.61,
+      "endFrame": 340.05
     },
     {
       "lineId": "vo2",
       "word": "mengetuk",
-      "startMs": 11353,
-      "endMs": 12606,
-      "startFrame": 340.59,
-      "endFrame": 378.18
+      "startMs": 11335,
+      "endMs": 12588,
+      "startFrame": 340.05,
+      "endFrame": 377.64
     },
     {
       "lineId": "vo2",
       "word": "Bukan",
-      "startMs": 12606,
-      "endMs": 13170,
-      "startFrame": 378.18,
-      "endFrame": 395.1
+      "startMs": 12588,
+      "endMs": 13152,
+      "startFrame": 377.64,
+      "endFrame": 394.56
     },
     {
       "lineId": "vo2",
       "word": "dari",
-      "startMs": 13170,
-      "endMs": 13607,
-      "startFrame": 395.1,
-      "endFrame": 408.21
+      "startMs": 13152,
+      "endMs": 13589,
+      "startFrame": 394.56,
+      "endFrame": 407.67
     },
     {
       "lineId": "vo2",
       "word": "pintu",
-      "startMs": 13607,
-      "endMs": 14888,
-      "startFrame": 408.21,
-      "endFrame": 446.64
+      "startMs": 13589,
+      "endMs": 14870,
+      "startFrame": 407.67,
+      "endFrame": 446.1
     },
     {
       "lineId": "vo2",
       "word": "Dari",
-      "startMs": 14888,
-      "endMs": 15527,
-      "startFrame": 446.64,
-      "endFrame": 465.81
+      "startMs": 14870,
+      "endMs": 15509,
+      "startFrame": 446.1,
+      "endFrame": 465.27
     },
     {
       "lineId": "vo2",
       "word": "dalam",
-      "startMs": 15527,
-      "endMs": 16172,
-      "startFrame": 465.81,
-      "endFrame": 485.16
+      "startMs": 15509,
+      "endMs": 16154,
+      "startFrame": 465.27,
+      "endFrame": 484.62
     },
     {
       "lineId": "vo2",
       "word": "dinding",
-      "startMs": 16172,
-      "endMs": 17437,
-      "startFrame": 485.16,
-      "endFrame": 523.11
+      "startMs": 16154,
+      "endMs": 17419,
+      "startFrame": 484.62,
+      "endFrame": 522.57
     },
     {
       "lineId": "vo3",
       "word": "Pagi",
-      "startMs": 18937,
-      "endMs": 19322,
-      "startFrame": 568.11,
-      "endFrame": 579.66
+      "startMs": 18919,
+      "endMs": 19304,
+      "startFrame": 567.57,
+      "endFrame": 579.12
     },
     {
       "lineId": "vo3",
       "word": "harinya",
-      "startMs": 19322,
-      "endMs": 20204,
-      "startFrame": 579.66,
-      "endFrame": 606.12
+      "startMs": 19304,
+      "endMs": 20186,
+      "startFrame": 579.12,
+      "endFrame": 605.58
     },
     {
       "lineId": "vo3",
       "word": "tanda",
-      "startMs": 20204,
-      "endMs": 20604,
-      "startFrame": 606.12,
-      "endFrame": 618.12
+      "startMs": 20186,
+      "endMs": 20586,
+      "startFrame": 605.58,
+      "endFrame": 617.58
     },
     {
       "lineId": "vo3",
       "word": "kapurku",
-      "startMs": 20604,
-      "endMs": 21260,
-      "startFrame": 618.12,
-      "endFrame": 637.8
+      "startMs": 20586,
+      "endMs": 21242,
+      "startFrame": 617.58,
+      "endFrame": 637.26
     },
     {
       "lineId": "vo3",
       "word": "pindah",
-      "startMs": 21260,
-      "endMs": 22554,
-      "startFrame": 637.8,
-      "endFrame": 676.62
+      "startMs": 21242,
+      "endMs": 22536,
+      "startFrame": 637.26,
+      "endFrame": 676.08
     },
     {
       "lineId": "vo3",
       "word": "Sendiri",
-      "startMs": 22554,
-      "endMs": 23961,
-      "startFrame": 676.62,
-      "endFrame": 718.83
+      "startMs": 22536,
+      "endMs": 23943,
+      "startFrame": 676.08,
+      "endFrame": 718.29
     },
     {
       "lineId": "vo4",
       "word": "Denahnya",
-      "startMs": 25361,
-      "endMs": 25855,
-      "startFrame": 760.83,
-      "endFrame": 775.65
+      "startMs": 25343,
+      "endMs": 25837,
+      "startFrame": 760.29,
+      "endFrame": 775.11
     },
     {
       "lineId": "vo4",
       "word": "cuma",
-      "startMs": 25855,
-      "endMs": 26303,
-      "startFrame": 775.65,
-      "endFrame": 789.09
+      "startMs": 25837,
+      "endMs": 26277,
+      "startFrame": 775.11,
+      "endFrame": 788.31
     },
     {
       "lineId": "vo4",
       "word": "lima",
-      "startMs": 26303,
-      "endMs": 26655,
-      "startFrame": 789.09,
-      "endFrame": 799.65
+      "startMs": 26277,
+      "endMs": 26621,
+      "startFrame": 788.31,
+      "endFrame": 798.63
     },
     {
       "lineId": "vo4",
       "word": "pintu",
-      "startMs": 26655,
-      "endMs": 27481,
-      "startFrame": 799.65,
-      "endFrame": 824.43
+      "startMs": 26621,
+      "endMs": 27447,
+      "startFrame": 798.63,
+      "endFrame": 823.41
     },
     {
       "lineId": "vo4",
       "word": "Malam",
-      "startMs": 27481,
-      "endMs": 27866,
-      "startFrame": 824.43,
-      "endFrame": 835.98
+      "startMs": 27447,
+      "endMs": 27832,
+      "startFrame": 823.41,
+      "endFrame": 834.96
     },
     {
       "lineId": "vo4",
       "word": "itu",
-      "startMs": 27866,
-      "endMs": 28405,
-      "startFrame": 835.98,
-      "endFrame": 852.15
+      "startMs": 27832,
+      "endMs": 28371,
+      "startFrame": 834.96,
+      "endFrame": 851.13
     },
     {
       "lineId": "vo4",
       "word": "aku",
-      "startMs": 28405,
-      "endMs": 28712,
-      "startFrame": 852.15,
-      "endFrame": 861.36
+      "startMs": 28371,
+      "endMs": 28678,
+      "startFrame": 851.13,
+      "endFrame": 860.34
     },
     {
       "lineId": "vo4",
       "word": "hitung",
-      "startMs": 28712,
-      "endMs": 30139,
-      "startFrame": 861.36,
-      "endFrame": 904.17
+      "startMs": 28678,
+      "endMs": 30105,
+      "startFrame": 860.34,
+      "endFrame": 903.15
     },
     {
       "lineId": "vo4",
       "word": "enam",
-      "startMs": 30139,
-      "endMs": 31307,
-      "startFrame": 904.17,
-      "endFrame": 939.21
+      "startMs": 30105,
+      "endMs": 31273,
+      "startFrame": 903.15,
+      "endFrame": 938.19
     },
     {
       "lineId": "vo5",
       "word": "Yang",
-      "startMs": 33207,
-      "endMs": 33501,
-      "startFrame": 996.21,
-      "endFrame": 1005.03
+      "startMs": 33186,
+      "endMs": 33481,
+      "startFrame": 995.58,
+      "endFrame": 1004.43
     },
     {
       "lineId": "vo5",
       "word": "mengetuk",
-      "startMs": 33501,
-      "endMs": 34219,
-      "startFrame": 1005.03,
-      "endFrame": 1026.57
+      "startMs": 33481,
+      "endMs": 34199,
+      "startFrame": 1004.43,
+      "endFrame": 1025.97
     },
     {
       "lineId": "vo5",
       "word": "bukan",
-      "startMs": 34219,
-      "endMs": 34795,
-      "startFrame": 1026.57,
-      "endFrame": 1043.85
+      "startMs": 34199,
+      "endMs": 34775,
+      "startFrame": 1025.97,
+      "endFrame": 1043.25
     },
     {
       "lineId": "vo5",
       "word": "dari",
-      "startMs": 34795,
-      "endMs": 35247,
-      "startFrame": 1043.85,
-      "endFrame": 1057.41
+      "startMs": 34775,
+      "endMs": 35227,
+      "startFrame": 1043.25,
+      "endFrame": 1056.81
     },
     {
       "lineId": "vo5",
       "word": "dinding",
-      "startMs": 35247,
-      "endMs": 36989,
-      "startFrame": 1057.41,
-      "endFrame": 1109.67
+      "startMs": 35227,
+      "endMs": 36998,
+      "startFrame": 1056.81,
+      "endFrame": 1109.94
     },
     {
       "lineId": "vo5",
       "word": "Dia",
-      "startMs": 36989,
-      "endMs": 37566,
-      "startFrame": 1109.67,
-      "endFrame": 1126.98
+      "startMs": 36998,
+      "endMs": 37575,
+      "startFrame": 1109.94,
+      "endFrame": 1127.25
     },
     {
       "lineId": "vo5",
       "word": "dari",
-      "startMs": 37566,
-      "endMs": 38259,
-      "startFrame": 1126.98,
-      "endFrame": 1147.77
+      "startMs": 37575,
+      "endMs": 38268,
+      "startFrame": 1127.25,
+      "endFrame": 1148.04
     },
     {
       "lineId": "vo5",
       "word": "dalam",
-      "startMs": 38259,
-      "endMs": 38958,
-      "startFrame": 1147.77,
-      "endFrame": 1168.74
+      "startMs": 38268,
+      "endMs": 38967,
+      "startFrame": 1148.04,
+      "endFrame": 1169.01
     },
     {
       "lineId": "vo5",
       "word": "kepalaku",
-      "startMs": 38958,
-      "endMs": 40667,
-      "startFrame": 1168.74,
-      "endFrame": 1220.01
+      "startMs": 38967,
+      "endMs": 40688,
+      "startFrame": 1169.01,
+      "endFrame": 1220.64
     },
     {
       "lineId": "vo6",
       "word": "Sekarang",
-      "startMs": 42367,
-      "endMs": 43588,
-      "startFrame": 1271.01,
-      "endFrame": 1307.64
+      "startMs": 42388,
+      "endMs": 43609,
+      "startFrame": 1271.64,
+      "endFrame": 1308.27
     },
     {
       "lineId": "vo6",
       "word": "tiap",
-      "startMs": 43588,
-      "endMs": 44061,
-      "startFrame": 1307.64,
-      "endFrame": 1321.83
+      "startMs": 43609,
+      "endMs": 44082,
+      "startFrame": 1308.27,
+      "endFrame": 1322.46
     },
     {
       "lineId": "vo6",
       "word": "aku",
-      "startMs": 44061,
-      "endMs": 44431,
-      "startFrame": 1321.83,
-      "endFrame": 1332.93
+      "startMs": 44082,
+      "endMs": 44452,
+      "startFrame": 1322.46,
+      "endFrame": 1333.56
     },
     {
       "lineId": "vo6",
       "word": "pejamkan",
-      "startMs": 44431,
-      "endMs": 45164,
-      "startFrame": 1332.93,
-      "endFrame": 1354.92
+      "startMs": 44452,
+      "endMs": 45185,
+      "startFrame": 1333.56,
+      "endFrame": 1355.55
     },
     {
       "lineId": "vo6",
       "word": "mata",
-      "startMs": 45164,
-      "endMs": 46338,
-      "startFrame": 1354.92,
-      "endFrame": 1390.14
+      "startMs": 45185,
+      "endMs": 46375,
+      "startFrame": 1355.55,
+      "endFrame": 1391.25
     },
     {
       "lineId": "vo6",
       "word": "pintu",
-      "startMs": 46338,
-      "endMs": 46903,
-      "startFrame": 1390.14,
-      "endFrame": 1407.09
+      "startMs": 46375,
+      "endMs": 46940,
+      "startFrame": 1391.25,
+      "endFrame": 1408.2
     },
     {
       "lineId": "vo6",
       "word": "itu",
-      "startMs": 46903,
-      "endMs": 47338,
-      "startFrame": 1407.09,
-      "endFrame": 1420.14
+      "startMs": 46940,
+      "endMs": 47374,
+      "startFrame": 1408.2,
+      "endFrame": 1421.22
     },
     {
       "lineId": "vo6",
       "word": "ada",
-      "startMs": 47338,
-      "endMs": 47796,
-      "startFrame": 1420.14,
-      "endFrame": 1433.88
+      "startMs": 47374,
+      "endMs": 47833,
+      "startFrame": 1421.22,
+      "endFrame": 1434.99
     },
     {
       "lineId": "vo6",
       "word": "di",
-      "startMs": 47796,
-      "endMs": 48018,
-      "startFrame": 1433.88,
-      "endFrame": 1440.54
+      "startMs": 47833,
+      "endMs": 48055,
+      "startFrame": 1434.99,
+      "endFrame": 1441.65
     },
     {
       "lineId": "vo6",
       "word": "belakangku",
-      "startMs": 48018,
-      "endMs": 49628,
-      "startFrame": 1440.54,
-      "endFrame": 1488.84
+      "startMs": 48055,
+      "endMs": 49678,
+      "startFrame": 1441.65,
+      "endFrame": 1490.34
     }
   ],
   "lines": [
@@ -442,9 +442,9 @@
       "range": 62,
       "pcmStartMs": 1200,
       "voiceStartMs": 1200,
-      "voiceEndMs": 6373,
-      "stem": "work/tts/line_vo1.wav",
-      "durationMs": 5173
+      "voiceEndMs": 6355,
+      "stem": "public/audio/stems/line_vo1.wav",
+      "durationMs": 5155
     },
     {
       "id": "vo2",
@@ -453,10 +453,10 @@
       "rate": 136,
       "pitch": 34,
       "range": 70,
-      "pcmStartMs": 8973,
-      "voiceStartMs": 8973,
-      "voiceEndMs": 17437,
-      "stem": "work/tts/line_vo2.wav",
+      "pcmStartMs": 8955,
+      "voiceStartMs": 8955,
+      "voiceEndMs": 17419,
+      "stem": "public/audio/stems/line_vo2.wav",
       "durationMs": 8464
     },
     {
@@ -466,10 +466,10 @@
       "rate": 145,
       "pitch": 36,
       "range": 46,
-      "pcmStartMs": 18937,
-      "voiceStartMs": 18937,
-      "voiceEndMs": 23961,
-      "stem": "work/tts/line_vo3.wav",
+      "pcmStartMs": 18919,
+      "voiceStartMs": 18919,
+      "voiceEndMs": 23943,
+      "stem": "public/audio/stems/line_vo3.wav",
       "durationMs": 5024
     },
     {
@@ -479,11 +479,11 @@
       "rate": 152,
       "pitch": 36,
       "range": 58,
-      "pcmStartMs": 25361,
-      "voiceStartMs": 25361,
-      "voiceEndMs": 31307,
-      "stem": "work/tts/line_vo4.wav",
-      "durationMs": 5946
+      "pcmStartMs": 25343,
+      "voiceStartMs": 25343,
+      "voiceEndMs": 31273,
+      "stem": "public/audio/stems/line_vo4.wav",
+      "durationMs": 5930
     },
     {
       "id": "vo5",
@@ -492,11 +492,11 @@
       "rate": 128,
       "pitch": 30,
       "range": 44,
-      "pcmStartMs": 33207,
-      "voiceStartMs": 33207,
-      "voiceEndMs": 40667,
-      "stem": "work/tts/line_vo5.wav",
-      "durationMs": 7460
+      "pcmStartMs": 33173,
+      "voiceStartMs": 33186,
+      "voiceEndMs": 40688,
+      "stem": "public/audio/stems/line_vo5.wav",
+      "durationMs": 7502
     },
     {
       "id": "vo6",
@@ -505,65 +505,97 @@
       "rate": 124,
       "pitch": 28,
       "range": 52,
-      "pcmStartMs": 42367,
-      "voiceStartMs": 42367,
-      "voiceEndMs": 49628,
-      "stem": "work/tts/line_vo6.wav",
-      "durationMs": 7261
+      "pcmStartMs": 42388,
+      "voiceStartMs": 42388,
+      "voiceEndMs": 49678,
+      "stem": "public/audio/stems/line_vo6.wav",
+      "durationMs": 7290
     }
   ],
   "silences": [
     {
       "start": 0,
-      "end": 965
+      "end": 974
     },
     {
-      "start": 1217,
-      "end": 2308
+      "start": 2944,
+      "end": 3362
     },
     {
-      "start": 2953,
-      "end": 3379
+      "start": 6146,
+      "end": 7328
     },
     {
-      "start": 4784,
-      "end": 7336
+      "start": 7561,
+      "end": 8961
     },
     {
-      "start": 7587,
-      "end": 14900
+      "start": 10424,
+      "end": 10761
     },
     {
-      "start": 17136,
-      "end": 18419
+      "start": 12133,
+      "end": 12613
     },
     {
-      "start": 18650,
-      "end": 24930
+      "start": 14397,
+      "end": 14882
     },
     {
-      "start": 25178,
-      "end": 26309
+      "start": 17118,
+      "end": 18405
     },
     {
-      "start": 26853,
-      "end": 30145
+      "start": 18614,
+      "end": 18981
     },
     {
-      "start": 31077,
-      "end": 32288
+      "start": 21888,
+      "end": 22560
     },
     {
-      "start": 32519,
-      "end": 37001
+      "start": 23715,
+      "end": 24933
     },
     {
-      "start": 40312,
-      "end": 41637
+      "start": 25131,
+      "end": 25362
     },
     {
-      "start": 41882,
-      "end": 51039
+      "start": 29366,
+      "end": 30111
+    },
+    {
+      "start": 31043,
+      "end": 32245
+    },
+    {
+      "start": 32485,
+      "end": 33193
+    },
+    {
+      "start": 36085,
+      "end": 37010
+    },
+    {
+      "start": 40321,
+      "end": 41678
+    },
+    {
+      "start": 41878,
+      "end": 42409
+    },
+    {
+      "start": 43487,
+      "end": 43679
+    },
+    {
+      "start": 45942,
+      "end": 46454
+    },
+    {
+      "start": 49332,
+      "end": 51089
     }
   ]
 }

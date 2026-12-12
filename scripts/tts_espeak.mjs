@@ -150,6 +150,13 @@ export const SCRIPT = [
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 /** Synthesise one line, return { pcm: Int16Array, words: [{word,startMs,endMs}] } */
+/** measured peak of an audio file, in dBFS (string parse: ffmpeg has no API) */
+function peakDb(file) {
+  const r = spawnSync(process.env.FFMPEG || 'ffmpeg', ['-hide_banner', '-nostats', '-i', file, '-af', 'volumedetect', '-f', 'null', '-'], { encoding: 'utf8' });
+  const m = /max_volume: ([\-\d.]+)/.exec(r.stderr || '');
+  return m ? parseFloat(m[1]) : -999;
+}
+
 async function synthLine(factoryFn, line) {
   const mod = await factoryFn();
   const w = new mod.eSpeakNGWorker();
@@ -160,7 +167,14 @@ async function synthLine(factoryFn, line) {
   w.set_rate(line.rate);
   w.set_pitch(line.pitch);
   w.set_range(line.range);
-  if (typeof w.set_volume === 'function') w.set_volume(line.volume ?? 1);
+  /* DO NOT CALL w.set_volume().
+   *
+   * In this emscripten build set_volume(0.98) and set_volume(0.90) synthesise
+   * pure silence for some lines — vo3 and vo6 deterministically, while the same
+   * lines at the same rate/pitch/range peak at 31085/32000 with it omitted.
+   * Per-line level is applied as a gain when the mix places the stem, which is
+   * also where it belongs: changing a level must never be able to delete a line.
+   * (Verified with scripts/_dbg/voltest.mjs.) */
 
   const ssml = `<speak>${line.ssml}</speak>`;
   const chunks = [];
@@ -173,7 +187,26 @@ async function synthLine(factoryFn, line) {
   // are accumulated in order.
   w.synthesize(ssml, (samples, evs) => {
     if (samples && samples.length) {
-      chunks.push(Buffer.from(samples.buffer, samples.byteOffset, samples.byteLength));
+      /* COPY THE SAMPLES, AND COPY THEM THROUGH A SHARED BUFFER.
+       *
+       * `samples` is an Int16Array that the emscripten build hands out over the
+       * wasm heap. Two traps, and the second one cost the film two whole lines:
+       *
+       *   1. Buffer.from(array.buffer, ...) is a VIEW, so later heap writes by
+       *      the next synthesis overwrite it.
+       *   2. `samples.length` is the count of Int16 ELEMENTS, but the array can
+       *      carry a non-zero `byteOffset` into a heap buffer that keeps growing.
+       *      Allocating `new Int16Array(samples.length)` and calling .set() on it
+       *      is a typed-array-to-typed-array copy with no byteOffset semantics —
+       *      which is why an earlier fix looked correct and still wrote 221554
+       *      bytes of zeros to disk while the samples themselves peaked at 31085.
+       *
+       * Buffer.from(new Int16Array(...).buffer) has offset 0 and a length that is
+       * exactly the sample count, so the bytes written are the bytes heard. */
+      const copy = new Int16Array(samples.length);
+      copy.set(samples);
+      const buf = Buffer.from(copy.buffer, 0, copy.length * 2);
+      chunks.push(buf);
     }
     if (evs) {
       for (const e of evs) {
@@ -262,10 +295,27 @@ async function main() {
      * timeline frame; doing that by shifting one concatenated file would also
      * shift every silence, and the film's rhythm is the silences. Per-line stems
      * are the only representation that survives re-timing. */
-    const lineWav = path.join(WORK, `line_${line.id}.wav`);
+    const STEM_DIR = path.join(ROOT, 'public', 'audio', 'stems');
+    fs.mkdirSync(STEM_DIR, { recursive: true });
+    const lineWav = path.join(STEM_DIR, `line_${line.id}.wav`);
     const linePcm = path.join(WORK, `line_${line.id}.pcm`);
     fs.writeFileSync(linePcm, pcm);
-    ff(['-f', 's16le', '-ar', String(SR), '-ac', '1', '-i', linePcm, '-af', 'loudnorm=I=-17:TP=-2.5:LRA=9', '-ac', '1', '-ar', '48000', lineWav]);
+
+    /* VERIFY THE STEM, DO NOT ASSUME IT.
+     * Two lines (vo3, vo6) came out of this pipeline as 5 s of digital silence
+     * and it went unnoticed until the master mix was measured window by window.
+     * A silent stem is the one failure that makes the whole film wrong, so it is
+     * now checked with ffmpeg's peak meter and the build stops if it is silent. */
+    // per-line level as GAIN (see the note in synthLine about set_volume), then
+    // loudness-normalise so every line sits at the same place in the mix
+    const gain = line.volume ?? 1;
+    ff(['-f', 's16le', '-ar', String(SR), '-ac', '1', '-i', linePcm, '-af', `volume=${gain},loudnorm=I=-17:TP=-2.5:LRA=9`, '-ac', '1', '-ar', '48000', lineWav]);
+    const peak = peakDb(lineWav);
+    if (!(peak > -60)) {
+      console.error(`[tts] FATAL: stem ${line.id} is silent (peak ${peak} dB) — refusing to build a film without this line`);
+      process.exit(1);
+    }
+    console.log(`[tts]   stem ${line.id} ok (peak ${peak.toFixed(1)} dB)`);
     line._stem = path.relative(ROOT, lineWav);
     pieces.push(pcm);
     for (const wd of words) {
