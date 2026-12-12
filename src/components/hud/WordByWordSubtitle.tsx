@@ -96,8 +96,32 @@ export const WordByWordSubtitle: React.FC = () => {
   );
   const phrases = useMemo(() => buildPhrases(words), [words]);
 
+  /* Force sentence-case at RENDER time instead of fixing the words.
+   *
+   * eSpeak reports the word after an internal <break> as a new sentence, so the
+   * transcript carries "…Bukan dari pintu Dari dalam dinding…" — a capital on
+   * every side of a break that is not a sentence boundary. The words and their
+   * timings are correct and come from the engine; only the casing is a lie, so
+   * only the casing is corrected, and it is done as a display transform so the
+   * data stays a faithful record of what the engine said. */
+  const cased = useMemo(
+    () =>
+      phrases.map((p) => ({
+        ...p,
+        words: p.words.map((w, i) => {
+          if (i === 0) return w;
+          const prev = p.words[i - 1].word;
+          const endsSentence = /[.!?]$/.test(prev);
+          // keep genuinely capitalised words (proper nouns, line openings)
+          if (endsSentence) return w;
+          return { ...w, word: w.word.charAt(0).toLowerCase() + w.word.slice(1) };
+        }),
+      })),
+    [phrases],
+  );
+
   // the phrase visible right now (allow a small tail so it can fade out)
-  const active = phrases.find((p) => frame >= p.start && frame <= p.end + motion.subtitleFadeOut);
+  const active = cased.find((p) => frame >= p.start && frame <= p.end + motion.subtitleFadeOut);
 
   // the cover frames (0-1) must be completely clean: no subtitle, ever.
   // This is a render-phase early exit placed AFTER every hook so the hook
