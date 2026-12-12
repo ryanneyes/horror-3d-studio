@@ -1,654 +1,485 @@
 {
-  "source": "id_formant_tts_fallback",
-  "voice": "id-ID-ArdiNeural (offline formant fallback)",
+  "source": "espeak-ng (wasm) voice id+klatt6",
+  "provider": "espeak-ng",
+  "voice": "id+klatt6",
   "sr": 48000,
-  "totalMs": 84000,
+  "totalMs": 50828,
+  "totalFrames": 1525,
+  "engine": "eSpeak-NG WASM + SSML acting directions",
   "words": [
     {
       "lineId": "vo1",
       "word": "Kontrakan",
-      "startMs": 400,
-      "endMs": 1358.0,
-      "startFrame": 12.0,
-      "endFrame": 40.7,
-      "syllables": [
-        "kon",
-        "tra",
-        "kan"
-      ]
+      "startMs": 1200,
+      "endMs": 1928,
+      "startFrame": 36,
+      "endFrame": 57.84
     },
     {
       "lineId": "vo1",
-      "word": "itu",
-      "startMs": 1384.0,
-      "endMs": 1826.0,
-      "startFrame": 41.5,
-      "endFrame": 54.8,
-      "syllables": [
-        "i",
-        "tu"
-      ]
-    },
-    {
-      "lineId": "vo1",
-      "word": "murah.",
-      "startMs": 1852.0,
-      "endMs": 2374.0,
-      "startFrame": 55.6,
-      "endFrame": 71.2,
-      "syllables": [
-        "mu",
-        "rah"
-      ]
-    },
-    {
-      "lineId": "vo1",
-      "word": "Terlalu",
-      "startMs": 2400.0,
-      "endMs": 3211.0,
-      "startFrame": 72.0,
-      "endFrame": 96.3,
-      "syllables": [
-        "te",
-        "rla",
-        "lu"
-      ]
+      "word": "ini",
+      "startMs": 1928,
+      "endMs": 2302,
+      "startFrame": 57.84,
+      "endFrame": 69.06
     },
     {
       "lineId": "vo1",
       "word": "murah",
-      "startMs": 3237.0,
-      "endMs": 3759.0,
-      "startFrame": 97.1,
-      "endFrame": 112.8,
-      "syllables": [
-        "mu",
-        "rah"
-      ]
+      "startMs": 2302,
+      "endMs": 3325,
+      "startFrame": 69.06,
+      "endFrame": 99.75
+    },
+    {
+      "lineId": "vo1",
+      "word": "Terlalu",
+      "startMs": 3325,
+      "endMs": 4027,
+      "startFrame": 99.75,
+      "endFrame": 120.81
+    },
+    {
+      "lineId": "vo1",
+      "word": "murah",
+      "startMs": 4027,
+      "endMs": 4593,
+      "startFrame": 120.81,
+      "endFrame": 137.79
     },
     {
       "lineId": "vo1",
       "word": "untuk",
-      "startMs": 3785.0,
-      "endMs": 4261.0,
-      "startFrame": 113.6,
-      "endFrame": 127.8,
-      "syllables": [
-        "u",
-        "ntuk"
-      ]
+      "startMs": 4593,
+      "endMs": 5047,
+      "startFrame": 137.79,
+      "endFrame": 151.41
     },
     {
       "lineId": "vo1",
       "word": "kota",
-      "startMs": 4287.0,
-      "endMs": 4815.0,
-      "startFrame": 128.6,
-      "endFrame": 144.5,
-      "syllables": [
-        "ko",
-        "ta"
-      ]
+      "startMs": 5047,
+      "endMs": 5508,
+      "startFrame": 151.41,
+      "endFrame": 165.24
     },
     {
       "lineId": "vo1",
-      "word": "ini.",
-      "startMs": 4841.0,
-      "endMs": 5283.0,
-      "startFrame": 145.2,
-      "endFrame": 158.5,
-      "syllables": [
-        "i",
-        "ni"
-      ]
+      "word": "ini",
+      "startMs": 5508,
+      "endMs": 6373,
+      "startFrame": 165.24,
+      "endFrame": 191.19
     },
     {
       "lineId": "vo2",
-      "word": "Tengah",
-      "startMs": 11400,
-      "endMs": 12120.0,
-      "startFrame": 342.0,
-      "endFrame": 363.6,
-      "syllables": [
-        "te",
-        "ngah"
-      ]
+      "word": "Malam",
+      "startMs": 8973,
+      "endMs": 9441,
+      "startFrame": 269.19,
+      "endFrame": 283.23
     },
     {
       "lineId": "vo2",
-      "word": "malam,",
-      "startMs": 12146.0,
-      "endMs": 12668.0,
-      "startFrame": 364.4,
-      "endFrame": 380.0,
-      "syllables": [
-        "ma",
-        "lam"
-      ]
+      "word": "pertama",
+      "startMs": 9441,
+      "endMs": 10773,
+      "startFrame": 283.23,
+      "endFrame": 323.19
     },
     {
       "lineId": "vo2",
       "word": "ada",
-      "startMs": 12694.0,
-      "endMs": 13136.0,
-      "startFrame": 380.8,
-      "endFrame": 394.1,
-      "syllables": [
-        "a",
-        "da"
-      ]
+      "startMs": 10773,
+      "endMs": 11105,
+      "startFrame": 323.19,
+      "endFrame": 333.15
     },
     {
       "lineId": "vo2",
       "word": "yang",
-      "startMs": 13162.0,
-      "endMs": 13542.0,
-      "startFrame": 394.9,
-      "endFrame": 406.3,
-      "syllables": [
-        "yang"
-      ]
+      "startMs": 11105,
+      "endMs": 11353,
+      "startFrame": 333.15,
+      "endFrame": 340.59
     },
     {
       "lineId": "vo2",
       "word": "mengetuk",
-      "startMs": 13568.0,
-      "endMs": 14532.0,
-      "startFrame": 407.0,
-      "endFrame": 436.0,
-      "syllables": [
-        "me",
-        "nge",
-        "tuk"
-      ]
+      "startMs": 11353,
+      "endMs": 12606,
+      "startFrame": 340.59,
+      "endFrame": 378.18
+    },
+    {
+      "lineId": "vo2",
+      "word": "Bukan",
+      "startMs": 12606,
+      "endMs": 13170,
+      "startFrame": 378.18,
+      "endFrame": 395.1
     },
     {
       "lineId": "vo2",
       "word": "dari",
-      "startMs": 14558.0,
-      "endMs": 15086.0,
-      "startFrame": 436.7,
-      "endFrame": 452.6,
-      "syllables": [
-        "da",
-        "ri"
-      ]
+      "startMs": 13170,
+      "endMs": 13607,
+      "startFrame": 395.1,
+      "endFrame": 408.21
+    },
+    {
+      "lineId": "vo2",
+      "word": "pintu",
+      "startMs": 13607,
+      "endMs": 14888,
+      "startFrame": 408.21,
+      "endFrame": 446.64
+    },
+    {
+      "lineId": "vo2",
+      "word": "Dari",
+      "startMs": 14888,
+      "endMs": 15527,
+      "startFrame": 446.64,
+      "endFrame": 465.81
     },
     {
       "lineId": "vo2",
       "word": "dalam",
-      "startMs": 15112.0,
-      "endMs": 15634.0,
-      "startFrame": 453.4,
-      "endFrame": 469.0,
-      "syllables": [
-        "da",
-        "lam"
-      ]
+      "startMs": 15527,
+      "endMs": 16172,
+      "startFrame": 465.81,
+      "endFrame": 485.16
     },
     {
       "lineId": "vo2",
-      "word": "dinding.",
-      "startMs": 15660.0,
-      "endMs": 16420.0,
-      "startFrame": 469.8,
-      "endFrame": 492.6,
-      "syllables": [
-        "di",
-        "nding"
-      ]
+      "word": "dinding",
+      "startMs": 16172,
+      "endMs": 17437,
+      "startFrame": 485.16,
+      "endFrame": 523.11
     },
     {
       "lineId": "vo3",
       "word": "Pagi",
-      "startMs": 24933.3,
-      "endMs": 25461.3,
-      "startFrame": 748.0,
-      "endFrame": 763.8,
-      "syllables": [
-        "pa",
-        "gi"
-      ]
+      "startMs": 18937,
+      "endMs": 19322,
+      "startFrame": 568.11,
+      "endFrame": 579.66
     },
     {
       "lineId": "vo3",
-      "word": "harinya,",
-      "startMs": 25487.3,
-      "endMs": 26298.3,
-      "startFrame": 764.6,
-      "endFrame": 788.9,
-      "syllables": [
-        "ha",
-        "ri",
-        "nya"
-      ]
+      "word": "harinya",
+      "startMs": 19322,
+      "endMs": 20204,
+      "startFrame": 579.66,
+      "endFrame": 606.12
     },
     {
       "lineId": "vo3",
       "word": "tanda",
-      "startMs": 26324.3,
-      "endMs": 26892.3,
-      "startFrame": 789.7,
-      "endFrame": 806.8,
-      "syllables": [
-        "ta",
-        "nda"
-      ]
+      "startMs": 20204,
+      "endMs": 20604,
+      "startFrame": 606.12,
+      "endFrame": 618.12
     },
     {
       "lineId": "vo3",
       "word": "kapurku",
-      "startMs": 26918.3,
-      "endMs": 27729.3,
-      "startFrame": 807.5,
-      "endFrame": 831.9,
-      "syllables": [
-        "ka",
-        "pu",
-        "rku"
-      ]
-    },
-    {
-      "lineId": "vo3",
-      "word": "sudah",
-      "startMs": 27755.3,
-      "endMs": 28277.3,
-      "startFrame": 832.7,
-      "endFrame": 848.3,
-      "syllables": [
-        "su",
-        "dah"
-      ]
+      "startMs": 20604,
+      "endMs": 21260,
+      "startFrame": 618.12,
+      "endFrame": 637.8
     },
     {
       "lineId": "vo3",
       "word": "pindah",
-      "startMs": 28303.3,
-      "endMs": 29023.3,
-      "startFrame": 849.1,
-      "endFrame": 870.7,
-      "syllables": [
-        "pi",
-        "ndah"
-      ]
+      "startMs": 21260,
+      "endMs": 22554,
+      "startFrame": 637.8,
+      "endFrame": 676.62
     },
     {
       "lineId": "vo3",
-      "word": "sisi.",
-      "startMs": 29049.3,
-      "endMs": 29577.3,
-      "startFrame": 871.5,
-      "endFrame": 887.3,
-      "syllables": [
-        "si",
-        "si"
-      ]
+      "word": "Sendiri",
+      "startMs": 22554,
+      "endMs": 23961,
+      "startFrame": 676.62,
+      "endFrame": 718.83
     },
     {
       "lineId": "vo4",
-      "word": "Rumah",
-      "startMs": 37333.3,
-      "endMs": 37855.3,
-      "startFrame": 1120.0,
-      "endFrame": 1135.7,
-      "syllables": [
-        "ru",
-        "mah"
-      ]
-    },
-    {
-      "lineId": "vo4",
-      "word": "ini",
-      "startMs": 37881.3,
-      "endMs": 38323.3,
-      "startFrame": 1136.4,
-      "endFrame": 1149.7,
-      "syllables": [
-        "i",
-        "ni"
-      ]
+      "word": "Denahnya",
+      "startMs": 25361,
+      "endMs": 25855,
+      "startFrame": 760.83,
+      "endFrame": 775.65
     },
     {
       "lineId": "vo4",
       "word": "cuma",
-      "startMs": 38349.3,
-      "endMs": 38877.3,
-      "startFrame": 1150.5,
-      "endFrame": 1166.3,
-      "syllables": [
-        "cu",
-        "ma"
-      ]
-    },
-    {
-      "lineId": "vo4",
-      "word": "punya",
-      "startMs": 38903.3,
-      "endMs": 39471.3,
-      "startFrame": 1167.1,
-      "endFrame": 1184.1,
-      "syllables": [
-        "pu",
-        "nya"
-      ]
+      "startMs": 25855,
+      "endMs": 26303,
+      "startFrame": 775.65,
+      "endFrame": 789.09
     },
     {
       "lineId": "vo4",
       "word": "lima",
-      "startMs": 39497.3,
-      "endMs": 40025.3,
-      "startFrame": 1184.9,
-      "endFrame": 1200.8,
-      "syllables": [
-        "li",
-        "ma"
-      ]
+      "startMs": 26303,
+      "endMs": 26655,
+      "startFrame": 789.09,
+      "endFrame": 799.65
     },
     {
       "lineId": "vo4",
-      "word": "pintu.",
-      "startMs": 40051.3,
-      "endMs": 40619.3,
-      "startFrame": 1201.5,
-      "endFrame": 1218.6,
-      "syllables": [
-        "pi",
-        "ntu"
-      ]
+      "word": "pintu",
+      "startMs": 26655,
+      "endMs": 27481,
+      "startFrame": 799.65,
+      "endFrame": 824.43
     },
     {
       "lineId": "vo4",
       "word": "Malam",
-      "startMs": 40645.3,
-      "endMs": 41167.3,
-      "startFrame": 1219.4,
-      "endFrame": 1235.0,
-      "syllables": [
-        "ma",
-        "lam"
-      ]
+      "startMs": 27481,
+      "endMs": 27866,
+      "startFrame": 824.43,
+      "endFrame": 835.98
     },
     {
       "lineId": "vo4",
-      "word": "itu,",
-      "startMs": 41193.3,
-      "endMs": 41635.3,
-      "startFrame": 1235.8,
-      "endFrame": 1249.1,
-      "syllables": [
-        "i",
-        "tu"
-      ]
+      "word": "itu",
+      "startMs": 27866,
+      "endMs": 28405,
+      "startFrame": 835.98,
+      "endFrame": 852.15
     },
     {
       "lineId": "vo4",
       "word": "aku",
-      "startMs": 41661.3,
-      "endMs": 42103.3,
-      "startFrame": 1249.8,
-      "endFrame": 1263.1,
-      "syllables": [
-        "a",
-        "ku"
-      ]
+      "startMs": 28405,
+      "endMs": 28712,
+      "startFrame": 852.15,
+      "endFrame": 861.36
     },
     {
       "lineId": "vo4",
-      "word": "menghitung",
-      "startMs": 42129.3,
-      "endMs": 43219.3,
-      "startFrame": 1263.9,
-      "endFrame": 1296.6,
-      "syllables": [
-        "me",
-        "nghi",
-        "tung"
-      ]
+      "word": "hitung",
+      "startMs": 28712,
+      "endMs": 30139,
+      "startFrame": 861.36,
+      "endFrame": 904.17
     },
     {
       "lineId": "vo4",
-      "word": "enam.",
-      "startMs": 43245.3,
-      "endMs": 43681.3,
-      "startFrame": 1297.4,
-      "endFrame": 1310.4,
-      "syllables": [
-        "e",
-        "nam"
-      ]
+      "word": "enam",
+      "startMs": 30139,
+      "endMs": 31307,
+      "startFrame": 904.17,
+      "endFrame": 939.21
     },
     {
       "lineId": "vo5",
       "word": "Yang",
-      "startMs": 54000,
-      "endMs": 54380.0,
-      "startFrame": 1620.0,
-      "endFrame": 1631.4,
-      "syllables": [
-        "yang"
-      ]
+      "startMs": 33207,
+      "endMs": 33501,
+      "startFrame": 996.21,
+      "endFrame": 1005.03
     },
     {
       "lineId": "vo5",
       "word": "mengetuk",
-      "startMs": 54406.0,
-      "endMs": 55370.0,
-      "startFrame": 1632.2,
-      "endFrame": 1661.1,
-      "syllables": [
-        "me",
-        "nge",
-        "tuk"
-      ]
+      "startMs": 33501,
+      "endMs": 34219,
+      "startFrame": 1005.03,
+      "endFrame": 1026.57
     },
     {
       "lineId": "vo5",
       "word": "bukan",
-      "startMs": 55396.0,
-      "endMs": 55918.0,
-      "startFrame": 1661.9,
-      "endFrame": 1677.5,
-      "syllables": [
-        "bu",
-        "kan"
-      ]
+      "startMs": 34219,
+      "endMs": 34795,
+      "startFrame": 1026.57,
+      "endFrame": 1043.85
     },
     {
       "lineId": "vo5",
       "word": "dari",
-      "startMs": 55944.0,
-      "endMs": 56472.0,
-      "startFrame": 1678.3,
-      "endFrame": 1694.2,
-      "syllables": [
-        "da",
-        "ri"
-      ]
+      "startMs": 34795,
+      "endMs": 35247,
+      "startFrame": 1043.85,
+      "endFrame": 1057.41
     },
     {
       "lineId": "vo5",
-      "word": "dinding.",
-      "startMs": 56498.0,
-      "endMs": 57258.0,
-      "startFrame": 1694.9,
-      "endFrame": 1717.7,
-      "syllables": [
-        "di",
-        "nding"
-      ]
+      "word": "dinding",
+      "startMs": 35247,
+      "endMs": 36989,
+      "startFrame": 1057.41,
+      "endFrame": 1109.67
     },
     {
       "lineId": "vo5",
       "word": "Dia",
-      "startMs": 57284.0,
-      "endMs": 57726.0,
-      "startFrame": 1718.5,
-      "endFrame": 1731.8,
-      "syllables": [
-        "di",
-        "a"
-      ]
+      "startMs": 36989,
+      "endMs": 37566,
+      "startFrame": 1109.67,
+      "endFrame": 1126.98
     },
     {
       "lineId": "vo5",
       "word": "dari",
-      "startMs": 57752.0,
-      "endMs": 58280.0,
-      "startFrame": 1732.6,
-      "endFrame": 1748.4,
-      "syllables": [
-        "da",
-        "ri"
-      ]
+      "startMs": 37566,
+      "endMs": 38259,
+      "startFrame": 1126.98,
+      "endFrame": 1147.77
     },
     {
       "lineId": "vo5",
       "word": "dalam",
-      "startMs": 58306.0,
-      "endMs": 58828.0,
-      "startFrame": 1749.2,
-      "endFrame": 1764.8,
-      "syllables": [
-        "da",
-        "lam"
-      ]
+      "startMs": 38259,
+      "endMs": 38958,
+      "startFrame": 1147.77,
+      "endFrame": 1168.74
     },
     {
       "lineId": "vo5",
-      "word": "kepalaku.",
-      "startMs": 58854.0,
-      "endMs": 59870.0,
-      "startFrame": 1765.6,
-      "endFrame": 1796.1,
-      "syllables": [
-        "ke",
-        "pa",
-        "la",
-        "ku"
-      ]
+      "word": "kepalaku",
+      "startMs": 38958,
+      "endMs": 40667,
+      "startFrame": 1168.74,
+      "endFrame": 1220.01
     },
     {
       "lineId": "vo6",
-      "word": "Sekarang,",
-      "startMs": 68000,
-      "endMs": 68964.0,
-      "startFrame": 2040.0,
-      "endFrame": 2068.9,
-      "syllables": [
-        "se",
-        "ka",
-        "rang"
-      ]
+      "word": "Sekarang",
+      "startMs": 42367,
+      "endMs": 43588,
+      "startFrame": 1271.01,
+      "endFrame": 1307.64
     },
     {
       "lineId": "vo6",
-      "word": "kalau",
-      "startMs": 68990.0,
-      "endMs": 69650.0,
-      "startFrame": 2069.7,
-      "endFrame": 2089.5,
-      "syllables": [
-        "ka",
-        "lau"
-      ]
+      "word": "tiap",
+      "startMs": 43588,
+      "endMs": 44061,
+      "startFrame": 1307.64,
+      "endFrame": 1321.83
     },
     {
       "lineId": "vo6",
-      "word": "kamu",
-      "startMs": 69676.0,
-      "endMs": 70204.0,
-      "startFrame": 2090.3,
-      "endFrame": 2106.1,
-      "syllables": [
-        "ka",
-        "mu"
-      ]
+      "word": "aku",
+      "startMs": 44061,
+      "endMs": 44431,
+      "startFrame": 1321.83,
+      "endFrame": 1332.93
     },
     {
       "lineId": "vo6",
-      "word": "menutup",
-      "startMs": 70230.0,
-      "endMs": 70995.0,
-      "startFrame": 2106.9,
-      "endFrame": 2129.9,
-      "syllables": [
-        "me",
-        "nu",
-        "tup"
-      ]
+      "word": "pejamkan",
+      "startMs": 44431,
+      "endMs": 45164,
+      "startFrame": 1332.93,
+      "endFrame": 1354.92
     },
     {
       "lineId": "vo6",
-      "word": "mata,",
-      "startMs": 71021.0,
-      "endMs": 71549.0,
-      "startFrame": 2130.6,
-      "endFrame": 2146.5,
-      "syllables": [
-        "ma",
-        "ta"
-      ]
+      "word": "mata",
+      "startMs": 45164,
+      "endMs": 46338,
+      "startFrame": 1354.92,
+      "endFrame": 1390.14
     },
     {
       "lineId": "vo6",
       "word": "pintu",
-      "startMs": 71575.0,
-      "endMs": 72143.0,
-      "startFrame": 2147.2,
-      "endFrame": 2164.3,
-      "syllables": [
-        "pi",
-        "ntu"
-      ]
+      "startMs": 46338,
+      "endMs": 46903,
+      "startFrame": 1390.14,
+      "endFrame": 1407.09
     },
     {
       "lineId": "vo6",
       "word": "itu",
-      "startMs": 72169.0,
-      "endMs": 72611.0,
-      "startFrame": 2165.1,
-      "endFrame": 2178.3,
-      "syllables": [
-        "i",
-        "tu"
-      ]
+      "startMs": 46903,
+      "endMs": 47338,
+      "startFrame": 1407.09,
+      "endFrame": 1420.14
     },
     {
       "lineId": "vo6",
       "word": "ada",
-      "startMs": 72637.0,
-      "endMs": 73079.0,
-      "startFrame": 2179.1,
-      "endFrame": 2192.4,
-      "syllables": [
-        "a",
-        "da"
-      ]
+      "startMs": 47338,
+      "endMs": 47796,
+      "startFrame": 1420.14,
+      "endFrame": 1433.88
     },
     {
       "lineId": "vo6",
       "word": "di",
-      "startMs": 73105.0,
-      "endMs": 73389.0,
-      "startFrame": 2193.2,
-      "endFrame": 2201.7,
-      "syllables": [
-        "di"
-      ]
+      "startMs": 47796,
+      "endMs": 48018,
+      "startFrame": 1433.88,
+      "endFrame": 1440.54
     },
     {
       "lineId": "vo6",
-      "word": "belakangmu.",
-      "startMs": 73415.0,
-      "endMs": 74557.0,
-      "startFrame": 2202.5,
-      "endFrame": 2236.7,
-      "syllables": [
-        "be",
-        "la",
-        "ka",
-        "ngmu"
-      ]
+      "word": "belakangku",
+      "startMs": 48018,
+      "endMs": 49628,
+      "startFrame": 1440.54,
+      "endFrame": 1488.84
+    }
+  ],
+  "lines": [
+    {
+      "id": "vo1",
+      "text": "Kontrakan ini murah. Terlalu murah untuk kota ini.",
+      "emotion": "curious → wary",
+      "rate": 148,
+      "pitch": 38,
+      "range": 62
+    },
+    {
+      "id": "vo2",
+      "text": "Malam pertama, ada yang mengetuk. Bukan dari pintu. Dari dalam dinding.",
+      "emotion": "suspense",
+      "rate": 136,
+      "pitch": 34,
+      "range": 70
+    },
+    {
+      "id": "vo3",
+      "text": "Pagi harinya, tanda kapurku pindah. Sendiri.",
+      "emotion": "cold, flat",
+      "rate": 145,
+      "pitch": 36,
+      "range": 46
+    },
+    {
+      "id": "vo4",
+      "text": "Denahnya cuma lima pintu. Malam itu, aku hitung enam.",
+      "emotion": "counting → dread",
+      "rate": 152,
+      "pitch": 36,
+      "range": 58
+    },
+    {
+      "id": "vo5",
+      "text": "Yang mengetuk bukan dari dinding. Dia dari dalam kepalaku.",
+      "emotion": "whispered reveal",
+      "rate": 128,
+      "pitch": 30,
+      "range": 44
+    },
+    {
+      "id": "vo6",
+      "text": "Sekarang, tiap aku pejamkan mata, pintu itu ada di belakangku.",
+      "emotion": "fading away",
+      "rate": 124,
+      "pitch": 28,
+      "range": 52
     }
   ]
 }
