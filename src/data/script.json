@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "title": "KAMAR 07",
+  "logline": "Seorang penyewa kos tua melanggar satu-satunya aturan: jangan buka mata saat lampu berkedip tiga kali.",
+  "language": "id-ID",
+  "targetDurationSec": 86,
+  "note": "Naskah dipecah per-kalimat supaya tiap klip VO bisa diukur durasinya oleh scripts/build_horror_audio.mjs (audio-first). windowStart/windowEnd adalah slot rencana; durasi asli klip VO yang menang.",
+  "lines": [
+    { "id": "vo_01", "scene": "A", "windowStart": 2.4,  "windowEnd": 10.5, "text": "Kalau malam-malam kamu mendengar jam berdentang satu kali, jangan pernah menoleh ke cermin." },
+    { "id": "vo_02", "scene": "A", "windowStart": 10.8, "windowEnd": 14.0, "text": "Itu bukan jam. Itu sesuatu yang sedang menghitung." },
+    { "id": "vo_03", "scene": "B", "windowStart": 15.6, "windowEnd": 21.5, "text": "Aku tinggal di kos tua dekat stasiun. Kamar nomor tujuh." },
+    { "id": "vo_04", "scene": "B", "windowStart": 22.2, "windowEnd": 30.5, "text": "Pemiliknya cuma berpesan satu aturan. Kalau lampu berkedip tiga kali, tutup matamu sampai pagi." },
+    { "id": "vo_05", "scene": "C", "windowStart": 32.0, "windowEnd": 35.6, "text": "Malam ketujuh, lampu itu berkedip sekali." },
+    { "id": "vo_06", "scene": "C", "windowStart": 36.6, "windowEnd": 39.4, "text": "Dua kali." },
+    { "id": "vo_07", "scene": "C", "windowStart": 40.6, "windowEnd": 43.4, "text": "Tiga kali." },
+    { "id": "vo_08", "scene": "D", "windowStart": 45.2, "windowEnd": 49.2, "text": "Dan aku tetap membuka mata." },
+    { "id": "vo_09", "scene": "D", "windowStart": 50.0, "windowEnd": 57.6, "text": "Di cermin, ada yang berdiri di belakangku. Padahal kamarku kosong." },
+    { "id": "vo_10", "scene": "F", "windowStart": 73.6, "windowEnd": 84.0, "text": "Sekarang, setiap malam, jam itu masih berdentang. Satu kali. Tepat pukul dua lewat tujuh belas." },
+    { "id": "vo_11", "scene": "F", "windowStart": 84.2, "windowEnd": 87.6, "text": "Kalau nanti malam kamu mendengar dentangnya, jangan jawab." }
+  ]
+}

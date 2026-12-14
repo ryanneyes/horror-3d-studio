@@ -1,0 +1,464 @@
+/* ==========================================================================
+   src/styles.css — arsip malam / KAMAR 07
+   Komposisi 1080 × 1920 (9:16), 30 fps. Semua ukuran dalam px komposisi.
+   Nilai merek & palet di-set ulang oleh src/main.js dari
+   src/config/horrorConfig.js (satu sumber kebenaran), dengan fallback di sini.
+   ========================================================================== */
+
+@font-face {
+  font-family: "HF Garamond";
+  src: url("../assets/fonts/EBGaramond-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: "HF Garamond";
+  src: url("../assets/fonts/EBGaramond-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
+@font-face {
+  font-family: "HF Sans";
+  src: url("../assets/fonts/Inter-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: "HF Sans";
+  src: url("../assets/fonts/Inter-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
+
+:root {
+  /* fallback — ditimpa main.js dari horrorConfig.js */
+  --ink: #ffffff;
+  --brand-first: #ffffff;
+  --brand-second: #dc2626;
+  --pill-bg: #111318;
+  --pill-border: rgba(255, 255, 255, 0.1);
+  --cream: #fff6e8;
+  --highlight: #facc15;
+  --danger: #ef4444;
+  --font-display: "HF Garamond", Georgia, serif;
+  --font-ui: "HF Sans", Inter, system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #030405;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-ui);
+  color: var(--ink);
+}
+
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #030405;
+  isolation: isolate;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 1 — THREE.JS STAGE
+   -------------------------------------------------------------------------- */
+#stage-3d {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  display: block;
+  z-index: 0;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 2 — ATMOSPHERIC PARTICLES
+   -------------------------------------------------------------------------- */
+#atmospheric-particles {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  display: block;
+  z-index: 10;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0.85;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 3 — HUD
+   -------------------------------------------------------------------------- */
+/* Catatan: #hud-layer sengaja TANPA z-index (tidak membuat stacking context)
+   supaya subtitle & cover bisa naik di atas color-grade (z 55) dan grain (z 70)
+   dan tetap terbaca — lihat FASE 5 "pencahayaan terlalu gelap hingga tidak terbaca". */
+#hud-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* 3a. Thumbnail cover 00:00 ------------------------------------------------- */
+#thumbnail-cover-00 {
+  position: absolute;
+  inset: 0;
+  z-index: 84;
+}
+#thumbnail-cover-inner {
+  position: absolute;
+  inset: 0;
+}
+.cover-scrim-top {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 620px;
+  background: linear-gradient(to bottom, rgba(2, 3, 5, 0.92) 0%, rgba(2, 3, 5, 0.55) 38%, rgba(2, 3, 5, 0) 100%);
+}
+.cover-scrim-bottom {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 1180px;
+  background: linear-gradient(
+    to top,
+    rgba(2, 3, 5, 0.98) 0%,
+    rgba(2, 3, 5, 0.88) 26%,
+    rgba(2, 3, 5, 0.42) 62%,
+    rgba(2, 3, 5, 0) 100%
+  );
+}
+.cover-content {
+  position: absolute;
+  left: 84px;
+  right: 84px;
+  bottom: 300px;
+}
+.cover-kicker {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+.cover-kicker-rule {
+  display: block;
+  width: 76px;
+  height: 3px;
+  background: var(--brand-second);
+  box-shadow: 0 0 18px rgba(220, 38, 38, 0.65);
+}
+.cover-kicker-text {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 30px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.9);
+}
+.cover-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 152px;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  color: #fffaf2;
+  text-shadow: 0 6px 60px rgba(0, 0, 0, 0.95), 0 1px 0 rgba(0, 0, 0, 0.9);
+}
+.cover-title-accent {
+  color: var(--brand-second);
+  text-shadow: 0 0 44px rgba(220, 38, 38, 0.55), 0 6px 60px rgba(0, 0, 0, 0.9);
+}
+.cover-sub {
+  margin-top: 30px;
+  max-width: 760px;
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 1.34;
+  color: rgba(255, 246, 232, 0.78);
+  text-shadow: 0 2px 28px rgba(0, 0, 0, 0.95);
+}
+.cover-meta {
+  margin-top: 34px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.44);
+}
+.cover-meta-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--brand-second);
+  box-shadow: 0 0 14px rgba(220, 38, 38, 0.9);
+}
+
+/* 3b. Badge kanal (permanen) ------------------------------------------------ */
+#top-brand-pill {
+  position: absolute;
+  top: 64px;
+  right: 44px;
+  z-index: 86;
+}
+#top-brand-pill-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 62px;
+  padding: 0 24px;
+  border-radius: 31px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 30px;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+#pill-word-first {
+  color: var(--brand-first);
+}
+#pill-word-second {
+  color: var(--brand-second);
+  text-shadow: 0 0 24px rgba(220, 38, 38, 0.45);
+}
+#pill-live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-left: 4px;
+  background: var(--brand-second);
+  box-shadow: 0 0 12px rgba(220, 38, 38, 0.95);
+  opacity: 0.9;
+}
+
+/* 3c. Watermark tengah-samping ---------------------------------------------- */
+#center-social-watermark {
+  position: absolute;
+  top: 44%;
+  right: 32px;
+  transform: translateY(-50%);
+  z-index: 81;
+  opacity: 0.22;
+}
+#center-social-watermark-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.85));
+}
+#watermark-handle {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: #ffffff;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  opacity: 0.9;
+}
+#watermark-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.wm-icon {
+  width: 30px;
+  height: 30px;
+  fill: #ffffff;
+  opacity: 0.95;
+}
+
+/* 3d. Subtitle kata-per-kata ----------------------------------------------- */
+#subtitle-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 260px;
+  z-index: 80;
+  display: flex;
+  justify-content: center;
+}
+#subtitle-inner {
+  position: relative;
+  max-width: 880px;
+  padding: 26px 34px;
+  border-radius: 24px;
+  background: rgba(10, 12, 16, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+#subtitle-phrases {
+  position: relative;
+  min-width: 460px;
+}
+.subtitle-phrase {
+  position: relative;
+  display: none;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.34;
+  letter-spacing: 0.005em;
+  color: var(--cream);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85), 0 0 34px rgba(0, 0, 0, 0.55);
+}
+.subtitle-phrase.is-active {
+  display: block;
+}
+/* frase aktif mengukur sendiri tinggi & lebar kapsul */
+#subtitle-phrases {
+  min-height: 68px;
+}
+.subtitle-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(6px);
+  margin: 0 0.24em;
+  will-change: opacity, transform;
+}
+.subtitle-word.is-danger {
+  color: var(--danger);
+}
+.subtitle-word.is-spoken {
+  color: var(--highlight);
+}
+.subtitle-word.is-danger.is-spoken {
+  color: var(--danger);
+  text-shadow: 0 0 26px rgba(239, 68, 68, 0.55);
+}
+
+/* 3e. End card -------------------------------------------------------------- */
+#end-card {
+  position: absolute;
+  inset: 0;
+  z-index: 82;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+}
+#end-card-inner {
+  position: absolute;
+  left: 84px;
+  right: 84px;
+  bottom: 300px;
+  text-align: left;
+}
+#end-card-rule {
+  width: 96px;
+  height: 3px;
+  background: var(--brand-second);
+  box-shadow: 0 0 20px rgba(220, 38, 38, 0.7);
+  margin-bottom: 26px;
+}
+#end-card-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 92px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+#end-card-first {
+  color: var(--brand-first);
+}
+#end-card-second {
+  color: var(--brand-second);
+}
+#end-card-cta {
+  margin-top: 20px;
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 246, 232, 0.62);
+}
+#end-card-handle {
+  margin-top: 12px;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 29px;
+  letter-spacing: 0.22em;
+  color: rgba(255, 255, 255, 0.38);
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 4 — COLOR GRADE
+   -------------------------------------------------------------------------- */
+#color-grade-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 55;
+  pointer-events: none;
+}
+#grade-cold {
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 44, 68, 0.3);
+  mix-blend-mode: soft-light;
+}
+#grade-shadow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 42%, rgba(10, 26, 34, 0) 30%, rgba(10, 26, 34, 0.55) 100%);
+  mix-blend-mode: multiply;
+}
+#grade-highlight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 38%, rgba(223, 166, 100, 0.1) 0%, rgba(223, 166, 100, 0) 58%);
+  mix-blend-mode: screen;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 5 — GRAIN + VIGNETTE
+   -------------------------------------------------------------------------- */
+#film-grain-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+}
+#grain-canvas {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  opacity: 0.085;
+  mix-blend-mode: overlay;
+}
+#vignette-layer {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 46%, rgba(0, 0, 0, 0) 42%, rgba(0, 0, 0, 0.88) 100%);
+}
+#bottom-crush {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 520px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%);
+}

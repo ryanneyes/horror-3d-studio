@@ -1,0 +1,1780 @@
+{
+  "generatedBy": "scripts/build_horror_audio.mjs",
+  "fps": 30,
+  "totalDurationSec": 91,
+  "sources": [
+    "local-arena-tts",
+    "placeholder-wav"
+  ],
+  "lines": [
+    {
+      "id": "vo_01",
+      "scene": "A",
+      "startSec": 2.4,
+      "endSec": 9.816,
+      "text": "Kalau malam-malam kamu mendengar jam berdentang satu kali, jangan pernah menoleh ke cermin.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_02",
+      "scene": "A",
+      "startSec": 10.8,
+      "endSec": 15.576,
+      "text": "Itu bukan jam. Itu sesuatu yang sedang menghitung.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_03",
+      "scene": "B",
+      "startSec": 15.916,
+      "endSec": 20.692,
+      "text": "Aku tinggal di kos tua dekat stasiun. Kamar nomor tujuh.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_04",
+      "scene": "B",
+      "startSec": 22.2,
+      "endSec": 30.768,
+      "text": "Pemiliknya cuma berpesan satu aturan. Kalau lampu berkedip tiga kali, tutup matamu sampai pagi.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_05",
+      "scene": "C",
+      "startSec": 32,
+      "endSec": 35.768,
+      "text": "Malam ketujuh, lampu itu berkedip sekali.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_06",
+      "scene": "C",
+      "startSec": 36.6,
+      "endSec": 38.184,
+      "text": "Dua kali.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_07",
+      "scene": "C",
+      "startSec": 40.6,
+      "endSec": 42.208,
+      "text": "Tiga kali.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_08",
+      "scene": "D",
+      "startSec": 45.2,
+      "endSec": 48.248,
+      "text": "Dan aku tetap membuka mata.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_09",
+      "scene": "D",
+      "startSec": 50,
+      "endSec": 56.504,
+      "text": "Di cermin, ada yang berdiri di belakangku. Padahal kamarku kosong.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_10",
+      "scene": "F",
+      "startSec": 73.6,
+      "endSec": 82.648,
+      "text": "Sekarang, setiap malam, jam itu masih berdentang. Satu kali. Tepat pukul dua lewat tujuh belas.",
+      "source": "local-arena-tts"
+    },
+    {
+      "id": "vo_11",
+      "scene": "F",
+      "startSec": 84.2,
+      "endSec": 89.176,
+      "text": "Kalau nanti malam kamu mendengar dentangnya, jangan jawab.",
+      "source": "placeholder-wav"
+    }
+  ],
+  "phrases": [
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "startSec": 2.47,
+      "endSec": 6.364,
+      "text": "Kalau malam-malam kamu mendengar jam berdentang",
+      "words": [
+        {
+          "word": "Kalau",
+          "startSec": 2.47,
+          "endSec": 2.898
+        },
+        {
+          "word": "malam-malam",
+          "startSec": 2.991,
+          "endSec": 3.674
+        },
+        {
+          "word": "kamu",
+          "startSec": 3.824,
+          "endSec": 4.252
+        },
+        {
+          "word": "mendengar",
+          "startSec": 4.346,
+          "endSec": 4.901
+        },
+        {
+          "word": "jam",
+          "startSec": 5.023,
+          "endSec": 5.323
+        },
+        {
+          "word": "berdentang",
+          "startSec": 5.389,
+          "endSec": 5.944
+        }
+      ]
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "startSec": 6.066,
+      "endSec": 9.549,
+      "text": "satu kali, jangan pernah menoleh ke",
+      "words": [
+        {
+          "word": "satu",
+          "startSec": 6.066,
+          "endSec": 6.493
+        },
+        {
+          "word": "kali,",
+          "startSec": 6.587,
+          "endSec": 7.015
+        },
+        {
+          "word": "jangan",
+          "startSec": 7.109,
+          "endSec": 7.536
+        },
+        {
+          "word": "pernah",
+          "startSec": 7.63,
+          "endSec": 8.058
+        },
+        {
+          "word": "menoleh",
+          "startSec": 8.152,
+          "endSec": 8.707
+        },
+        {
+          "word": "ke",
+          "startSec": 8.829,
+          "endSec": 9.129
+        }
+      ]
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "startSec": 9.195,
+      "endSec": 10.042,
+      "text": "cermin.",
+      "words": [
+        {
+          "word": "cermin.",
+          "startSec": 9.195,
+          "endSec": 9.622
+        }
+      ]
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "startSec": 10.87,
+      "endSec": 14.5,
+      "text": "Itu bukan jam. Itu sesuatu yang",
+      "words": [
+        {
+          "word": "Itu",
+          "startSec": 10.87,
+          "endSec": 11.342
+        },
+        {
+          "word": "bukan",
+          "startSec": 11.446,
+          "endSec": 11.918
+        },
+        {
+          "word": "jam.",
+          "startSec": 12.021,
+          "endSec": 12.353
+        },
+        {
+          "word": "Itu",
+          "startSec": 12.425,
+          "endSec": 12.897
+        },
+        {
+          "word": "sesuatu",
+          "startSec": 13.001,
+          "endSec": 13.614
+        },
+        {
+          "word": "yang",
+          "startSec": 13.749,
+          "endSec": 14.08
+        }
+      ]
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "startSec": 14.153,
+      "endSec": 15.761,
+      "text": "sedang menghitung.",
+      "words": [
+        {
+          "word": "sedang",
+          "startSec": 14.153,
+          "endSec": 14.625
+        },
+        {
+          "word": "menghitung.",
+          "startSec": 14.728,
+          "endSec": 15.341
+        }
+      ]
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "startSec": 15.986,
+      "endSec": 18.818,
+      "text": "Aku tinggal di kos tua dekat",
+      "words": [
+        {
+          "word": "Aku",
+          "startSec": 15.986,
+          "endSec": 16.388
+        },
+        {
+          "word": "tinggal",
+          "startSec": 16.476,
+          "endSec": 16.878
+        },
+        {
+          "word": "di",
+          "startSec": 16.966,
+          "endSec": 17.247
+        },
+        {
+          "word": "kos",
+          "startSec": 17.309,
+          "endSec": 17.591
+        },
+        {
+          "word": "tua",
+          "startSec": 17.653,
+          "endSec": 17.935
+        },
+        {
+          "word": "dekat",
+          "startSec": 17.997,
+          "endSec": 18.398
+        }
+      ]
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "startSec": 18.486,
+      "endSec": 20.924,
+      "text": "stasiun. Kamar nomor tujuh.",
+      "words": [
+        {
+          "word": "stasiun.",
+          "startSec": 18.486,
+          "endSec": 19.008
+        },
+        {
+          "word": "Kamar",
+          "startSec": 19.122,
+          "endSec": 19.524
+        },
+        {
+          "word": "nomor",
+          "startSec": 19.612,
+          "endSec": 20.014
+        },
+        {
+          "word": "tujuh.",
+          "startSec": 20.102,
+          "endSec": 20.504
+        }
+      ]
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "startSec": 22.27,
+      "endSec": 26.42,
+      "text": "Pemiliknya cuma berpesan satu aturan. Kalau",
+      "words": [
+        {
+          "word": "Pemiliknya",
+          "startSec": 22.27,
+          "endSec": 22.966
+        },
+        {
+          "word": "cuma",
+          "startSec": 23.119,
+          "endSec": 23.555
+        },
+        {
+          "word": "berpesan",
+          "startSec": 23.651,
+          "endSec": 24.217
+        },
+        {
+          "word": "satu",
+          "startSec": 24.342,
+          "endSec": 24.778
+        },
+        {
+          "word": "aturan.",
+          "startSec": 24.874,
+          "endSec": 25.44
+        },
+        {
+          "word": "Kalau",
+          "startSec": 25.564,
+          "endSec": 26
+        }
+      ]
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "startSec": 26.096,
+      "endSec": 29.9,
+      "text": "lampu berkedip tiga kali, tutup matamu",
+      "words": [
+        {
+          "word": "lampu",
+          "startSec": 26.096,
+          "endSec": 26.532
+        },
+        {
+          "word": "berkedip",
+          "startSec": 26.628,
+          "endSec": 27.194
+        },
+        {
+          "word": "tiga",
+          "startSec": 27.318,
+          "endSec": 27.754
+        },
+        {
+          "word": "kali,",
+          "startSec": 27.85,
+          "endSec": 28.286
+        },
+        {
+          "word": "tutup",
+          "startSec": 28.382,
+          "endSec": 28.818
+        },
+        {
+          "word": "matamu",
+          "startSec": 28.914,
+          "endSec": 29.48
+        }
+      ]
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "startSec": 29.604,
+      "endSec": 30.992,
+      "text": "sampai pagi.",
+      "words": [
+        {
+          "word": "sampai",
+          "startSec": 29.604,
+          "endSec": 30.04
+        },
+        {
+          "word": "pagi.",
+          "startSec": 30.136,
+          "endSec": 30.572
+        }
+      ]
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "startSec": 32.07,
+      "endSec": 35.966,
+      "text": "Malam ketujuh, lampu itu berkedip sekali.",
+      "words": [
+        {
+          "word": "Malam",
+          "startSec": 32.07,
+          "endSec": 32.498
+        },
+        {
+          "word": "ketujuh,",
+          "startSec": 32.592,
+          "endSec": 33.147
+        },
+        {
+          "word": "lampu",
+          "startSec": 33.269,
+          "endSec": 33.697
+        },
+        {
+          "word": "itu",
+          "startSec": 33.791,
+          "endSec": 34.219
+        },
+        {
+          "word": "berkedip",
+          "startSec": 34.313,
+          "endSec": 34.868
+        },
+        {
+          "word": "sekali.",
+          "startSec": 34.99,
+          "endSec": 35.546
+        }
+      ]
+    },
+    {
+      "line": "vo_06",
+      "scene": "C",
+      "startSec": 36.67,
+      "endSec": 38.354,
+      "text": "Dua kali.",
+      "words": [
+        {
+          "word": "Dua",
+          "startSec": 36.67,
+          "endSec": 37.148
+        },
+        {
+          "word": "kali.",
+          "startSec": 37.253,
+          "endSec": 37.934
+        }
+      ]
+    },
+    {
+      "line": "vo_07",
+      "scene": "C",
+      "startSec": 40.67,
+      "endSec": 42.399,
+      "text": "Tiga kali.",
+      "words": [
+        {
+          "word": "Tiga",
+          "startSec": 40.67,
+          "endSec": 41.26
+        },
+        {
+          "word": "kali.",
+          "startSec": 41.389,
+          "endSec": 41.979
+        }
+      ]
+    },
+    {
+      "line": "vo_08",
+      "scene": "D",
+      "startSec": 45.27,
+      "endSec": 48.464,
+      "text": "Dan aku tetap membuka mata.",
+      "words": [
+        {
+          "word": "Dan",
+          "startSec": 45.27,
+          "endSec": 45.601
+        },
+        {
+          "word": "aku",
+          "startSec": 45.674,
+          "endSec": 46.146
+        },
+        {
+          "word": "tetap",
+          "startSec": 46.249,
+          "endSec": 46.721
+        },
+        {
+          "word": "membuka",
+          "startSec": 46.825,
+          "endSec": 47.438
+        },
+        {
+          "word": "mata.",
+          "startSec": 47.572,
+          "endSec": 48.044
+        }
+      ]
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "startSec": 50.07,
+      "endSec": 53.644,
+      "text": "Di cermin, ada yang berdiri di",
+      "words": [
+        {
+          "word": "Di",
+          "startSec": 50.07,
+          "endSec": 50.414
+        },
+        {
+          "word": "cermin,",
+          "startSec": 50.489,
+          "endSec": 50.979
+        },
+        {
+          "word": "ada",
+          "startSec": 51.087,
+          "endSec": 51.577
+        },
+        {
+          "word": "yang",
+          "startSec": 51.685,
+          "endSec": 52.029
+        },
+        {
+          "word": "berdiri",
+          "startSec": 52.104,
+          "endSec": 52.74
+        },
+        {
+          "word": "di",
+          "startSec": 52.88,
+          "endSec": 53.224
+        }
+      ]
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "startSec": 53.299,
+      "endSec": 56.716,
+      "text": "belakangku. Padahal kamarku kosong.",
+      "words": [
+        {
+          "word": "belakangku.",
+          "startSec": 53.299,
+          "endSec": 54.082
+        },
+        {
+          "word": "Padahal",
+          "startSec": 54.254,
+          "endSec": 54.89
+        },
+        {
+          "word": "kamarku",
+          "startSec": 55.03,
+          "endSec": 55.667
+        },
+        {
+          "word": "kosong.",
+          "startSec": 55.806,
+          "endSec": 56.296
+        }
+      ]
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "startSec": 73.67,
+      "endSec": 77.535,
+      "text": "Sekarang, setiap malam, jam itu masih",
+      "words": [
+        {
+          "word": "Sekarang,",
+          "startSec": 73.67,
+          "endSec": 74.3
+        },
+        {
+          "word": "setiap",
+          "startSec": 74.439,
+          "endSec": 74.924
+        },
+        {
+          "word": "malam,",
+          "startSec": 75.03,
+          "endSec": 75.516
+        },
+        {
+          "word": "jam",
+          "startSec": 75.622,
+          "endSec": 75.963
+        },
+        {
+          "word": "itu",
+          "startSec": 76.037,
+          "endSec": 76.523
+        },
+        {
+          "word": "masih",
+          "startSec": 76.629,
+          "endSec": 77.115
+        }
+      ]
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "startSec": 77.221,
+      "endSec": 81.118,
+      "text": "berdentang. Satu kali. Tepat pukul dua",
+      "words": [
+        {
+          "word": "berdentang.",
+          "startSec": 77.221,
+          "endSec": 77.851
+        },
+        {
+          "word": "Satu",
+          "startSec": 77.99,
+          "endSec": 78.475
+        },
+        {
+          "word": "kali.",
+          "startSec": 78.582,
+          "endSec": 79.067
+        },
+        {
+          "word": "Tepat",
+          "startSec": 79.173,
+          "endSec": 79.659
+        },
+        {
+          "word": "pukul",
+          "startSec": 79.765,
+          "endSec": 80.251
+        },
+        {
+          "word": "dua",
+          "startSec": 80.357,
+          "endSec": 80.698
+        }
+      ]
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "startSec": 80.772,
+      "endSec": 82.861,
+      "text": "lewat tujuh belas.",
+      "words": [
+        {
+          "word": "lewat",
+          "startSec": 80.772,
+          "endSec": 81.258
+        },
+        {
+          "word": "tujuh",
+          "startSec": 81.364,
+          "endSec": 81.85
+        },
+        {
+          "word": "belas.",
+          "startSec": 81.956,
+          "endSec": 82.441
+        }
+      ]
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "startSec": 84.27,
+      "endSec": 88.247,
+      "text": "Kalau nanti malam kamu mendengar dentangnya,",
+      "words": [
+        {
+          "word": "Kalau",
+          "startSec": 84.27,
+          "endSec": 84.728
+        },
+        {
+          "word": "nanti",
+          "startSec": 84.829,
+          "endSec": 85.287
+        },
+        {
+          "word": "malam",
+          "startSec": 85.388,
+          "endSec": 85.846
+        },
+        {
+          "word": "kamu",
+          "startSec": 85.947,
+          "endSec": 86.405
+        },
+        {
+          "word": "mendengar",
+          "startSec": 86.506,
+          "endSec": 87.101
+        },
+        {
+          "word": "dentangnya,",
+          "startSec": 87.232,
+          "endSec": 87.827
+        }
+      ]
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "startSec": 87.958,
+      "endSec": 89.395,
+      "text": "jangan jawab.",
+      "words": [
+        {
+          "word": "jangan",
+          "startSec": 87.958,
+          "endSec": 88.416
+        },
+        {
+          "word": "jawab.",
+          "startSec": 88.517,
+          "endSec": 88.975
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "Kalau",
+      "startSec": 2.47,
+      "endSec": 2.898,
+      "startFrame": 74,
+      "endFrame": 87,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "malam-malam",
+      "startSec": 2.991,
+      "endSec": 3.674,
+      "startFrame": 90,
+      "endFrame": 110,
+      "syllables": 4,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "kamu",
+      "startSec": 3.824,
+      "endSec": 4.252,
+      "startFrame": 115,
+      "endFrame": 128,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "mendengar",
+      "startSec": 4.346,
+      "endSec": 4.901,
+      "startFrame": 130,
+      "endFrame": 147,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "jam",
+      "startSec": 5.023,
+      "endSec": 5.323,
+      "startFrame": 151,
+      "endFrame": 160,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "berdentang",
+      "startSec": 5.389,
+      "endSec": 5.944,
+      "startFrame": 162,
+      "endFrame": 178,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "satu",
+      "startSec": 6.066,
+      "endSec": 6.493,
+      "startFrame": 182,
+      "endFrame": 195,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "kali,",
+      "startSec": 6.587,
+      "endSec": 7.015,
+      "startFrame": 198,
+      "endFrame": 210,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "jangan",
+      "startSec": 7.109,
+      "endSec": 7.536,
+      "startFrame": 213,
+      "endFrame": 226,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "pernah",
+      "startSec": 7.63,
+      "endSec": 8.058,
+      "startFrame": 229,
+      "endFrame": 242,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "menoleh",
+      "startSec": 8.152,
+      "endSec": 8.707,
+      "startFrame": 245,
+      "endFrame": 261,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "ke",
+      "startSec": 8.829,
+      "endSec": 9.129,
+      "startFrame": 265,
+      "endFrame": 274,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_01",
+      "scene": "A",
+      "word": "cermin.",
+      "startSec": 9.195,
+      "endSec": 9.622,
+      "startFrame": 276,
+      "endFrame": 289,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "Itu",
+      "startSec": 10.87,
+      "endSec": 11.342,
+      "startFrame": 326,
+      "endFrame": 340,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "bukan",
+      "startSec": 11.446,
+      "endSec": 11.918,
+      "startFrame": 343,
+      "endFrame": 358,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "jam.",
+      "startSec": 12.021,
+      "endSec": 12.353,
+      "startFrame": 361,
+      "endFrame": 371,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "Itu",
+      "startSec": 12.425,
+      "endSec": 12.897,
+      "startFrame": 373,
+      "endFrame": 387,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "sesuatu",
+      "startSec": 13.001,
+      "endSec": 13.614,
+      "startFrame": 390,
+      "endFrame": 408,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "yang",
+      "startSec": 13.749,
+      "endSec": 14.08,
+      "startFrame": 412,
+      "endFrame": 422,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "sedang",
+      "startSec": 14.153,
+      "endSec": 14.625,
+      "startFrame": 425,
+      "endFrame": 439,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_02",
+      "scene": "A",
+      "word": "menghitung.",
+      "startSec": 14.728,
+      "endSec": 15.341,
+      "startFrame": 442,
+      "endFrame": 460,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "Aku",
+      "startSec": 15.986,
+      "endSec": 16.388,
+      "startFrame": 480,
+      "endFrame": 492,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "tinggal",
+      "startSec": 16.476,
+      "endSec": 16.878,
+      "startFrame": 494,
+      "endFrame": 506,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "di",
+      "startSec": 16.966,
+      "endSec": 17.247,
+      "startFrame": 509,
+      "endFrame": 517,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "kos",
+      "startSec": 17.309,
+      "endSec": 17.591,
+      "startFrame": 519,
+      "endFrame": 528,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "tua",
+      "startSec": 17.653,
+      "endSec": 17.935,
+      "startFrame": 530,
+      "endFrame": 538,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "dekat",
+      "startSec": 17.997,
+      "endSec": 18.398,
+      "startFrame": 540,
+      "endFrame": 552,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "stasiun.",
+      "startSec": 18.486,
+      "endSec": 19.008,
+      "startFrame": 555,
+      "endFrame": 570,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "Kamar",
+      "startSec": 19.122,
+      "endSec": 19.524,
+      "startFrame": 574,
+      "endFrame": 586,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "nomor",
+      "startSec": 19.612,
+      "endSec": 20.014,
+      "startFrame": 588,
+      "endFrame": 600,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_03",
+      "scene": "B",
+      "word": "tujuh.",
+      "startSec": 20.102,
+      "endSec": 20.504,
+      "startFrame": 603,
+      "endFrame": 615,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "Pemiliknya",
+      "startSec": 22.27,
+      "endSec": 22.966,
+      "startFrame": 668,
+      "endFrame": 689,
+      "syllables": 4,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "cuma",
+      "startSec": 23.119,
+      "endSec": 23.555,
+      "startFrame": 694,
+      "endFrame": 707,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "berpesan",
+      "startSec": 23.651,
+      "endSec": 24.217,
+      "startFrame": 710,
+      "endFrame": 727,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "satu",
+      "startSec": 24.342,
+      "endSec": 24.778,
+      "startFrame": 730,
+      "endFrame": 743,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "aturan.",
+      "startSec": 24.874,
+      "endSec": 25.44,
+      "startFrame": 746,
+      "endFrame": 763,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "Kalau",
+      "startSec": 25.564,
+      "endSec": 26,
+      "startFrame": 767,
+      "endFrame": 780,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "lampu",
+      "startSec": 26.096,
+      "endSec": 26.532,
+      "startFrame": 783,
+      "endFrame": 796,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "berkedip",
+      "startSec": 26.628,
+      "endSec": 27.194,
+      "startFrame": 799,
+      "endFrame": 816,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "tiga",
+      "startSec": 27.318,
+      "endSec": 27.754,
+      "startFrame": 820,
+      "endFrame": 833,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "kali,",
+      "startSec": 27.85,
+      "endSec": 28.286,
+      "startFrame": 836,
+      "endFrame": 849,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "tutup",
+      "startSec": 28.382,
+      "endSec": 28.818,
+      "startFrame": 851,
+      "endFrame": 865,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "matamu",
+      "startSec": 28.914,
+      "endSec": 29.48,
+      "startFrame": 867,
+      "endFrame": 884,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "sampai",
+      "startSec": 29.604,
+      "endSec": 30.04,
+      "startFrame": 888,
+      "endFrame": 901,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_04",
+      "scene": "B",
+      "word": "pagi.",
+      "startSec": 30.136,
+      "endSec": 30.572,
+      "startFrame": 904,
+      "endFrame": 917,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "word": "Malam",
+      "startSec": 32.07,
+      "endSec": 32.498,
+      "startFrame": 962,
+      "endFrame": 975,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "word": "ketujuh,",
+      "startSec": 32.592,
+      "endSec": 33.147,
+      "startFrame": 978,
+      "endFrame": 994,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "word": "lampu",
+      "startSec": 33.269,
+      "endSec": 33.697,
+      "startFrame": 998,
+      "endFrame": 1011,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "word": "itu",
+      "startSec": 33.791,
+      "endSec": 34.219,
+      "startFrame": 1014,
+      "endFrame": 1027,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "word": "berkedip",
+      "startSec": 34.313,
+      "endSec": 34.868,
+      "startFrame": 1029,
+      "endFrame": 1046,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_05",
+      "scene": "C",
+      "word": "sekali.",
+      "startSec": 34.99,
+      "endSec": 35.546,
+      "startFrame": 1050,
+      "endFrame": 1066,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_06",
+      "scene": "C",
+      "word": "Dua",
+      "startSec": 36.67,
+      "endSec": 37.148,
+      "startFrame": 1100,
+      "endFrame": 1114,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_06",
+      "scene": "C",
+      "word": "kali.",
+      "startSec": 37.253,
+      "endSec": 37.934,
+      "startFrame": 1118,
+      "endFrame": 1138,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_07",
+      "scene": "C",
+      "word": "Tiga",
+      "startSec": 40.67,
+      "endSec": 41.26,
+      "startFrame": 1220,
+      "endFrame": 1238,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_07",
+      "scene": "C",
+      "word": "kali.",
+      "startSec": 41.389,
+      "endSec": 41.979,
+      "startFrame": 1242,
+      "endFrame": 1259,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_08",
+      "scene": "D",
+      "word": "Dan",
+      "startSec": 45.27,
+      "endSec": 45.601,
+      "startFrame": 1358,
+      "endFrame": 1368,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_08",
+      "scene": "D",
+      "word": "aku",
+      "startSec": 45.674,
+      "endSec": 46.146,
+      "startFrame": 1370,
+      "endFrame": 1384,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_08",
+      "scene": "D",
+      "word": "tetap",
+      "startSec": 46.249,
+      "endSec": 46.721,
+      "startFrame": 1387,
+      "endFrame": 1402,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_08",
+      "scene": "D",
+      "word": "membuka",
+      "startSec": 46.825,
+      "endSec": 47.438,
+      "startFrame": 1405,
+      "endFrame": 1423,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_08",
+      "scene": "D",
+      "word": "mata.",
+      "startSec": 47.572,
+      "endSec": 48.044,
+      "startFrame": 1427,
+      "endFrame": 1441,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "Di",
+      "startSec": 50.07,
+      "endSec": 50.414,
+      "startFrame": 1502,
+      "endFrame": 1512,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "cermin,",
+      "startSec": 50.489,
+      "endSec": 50.979,
+      "startFrame": 1515,
+      "endFrame": 1529,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "ada",
+      "startSec": 51.087,
+      "endSec": 51.577,
+      "startFrame": 1533,
+      "endFrame": 1547,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "yang",
+      "startSec": 51.685,
+      "endSec": 52.029,
+      "startFrame": 1551,
+      "endFrame": 1561,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "berdiri",
+      "startSec": 52.104,
+      "endSec": 52.74,
+      "startFrame": 1563,
+      "endFrame": 1582,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "di",
+      "startSec": 52.88,
+      "endSec": 53.224,
+      "startFrame": 1586,
+      "endFrame": 1597,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "belakangku.",
+      "startSec": 53.299,
+      "endSec": 54.082,
+      "startFrame": 1599,
+      "endFrame": 1622,
+      "syllables": 4,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "Padahal",
+      "startSec": 54.254,
+      "endSec": 54.89,
+      "startFrame": 1628,
+      "endFrame": 1647,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "kamarku",
+      "startSec": 55.03,
+      "endSec": 55.667,
+      "startFrame": 1651,
+      "endFrame": 1670,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_09",
+      "scene": "D",
+      "word": "kosong.",
+      "startSec": 55.806,
+      "endSec": 56.296,
+      "startFrame": 1674,
+      "endFrame": 1689,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "Sekarang,",
+      "startSec": 73.67,
+      "endSec": 74.3,
+      "startFrame": 2210,
+      "endFrame": 2229,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "setiap",
+      "startSec": 74.439,
+      "endSec": 74.924,
+      "startFrame": 2233,
+      "endFrame": 2248,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "malam,",
+      "startSec": 75.03,
+      "endSec": 75.516,
+      "startFrame": 2251,
+      "endFrame": 2265,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "jam",
+      "startSec": 75.622,
+      "endSec": 75.963,
+      "startFrame": 2269,
+      "endFrame": 2279,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "itu",
+      "startSec": 76.037,
+      "endSec": 76.523,
+      "startFrame": 2281,
+      "endFrame": 2296,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "masih",
+      "startSec": 76.629,
+      "endSec": 77.115,
+      "startFrame": 2299,
+      "endFrame": 2313,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "berdentang.",
+      "startSec": 77.221,
+      "endSec": 77.851,
+      "startFrame": 2317,
+      "endFrame": 2336,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "Satu",
+      "startSec": 77.99,
+      "endSec": 78.475,
+      "startFrame": 2340,
+      "endFrame": 2354,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "kali.",
+      "startSec": 78.582,
+      "endSec": 79.067,
+      "startFrame": 2357,
+      "endFrame": 2372,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "Tepat",
+      "startSec": 79.173,
+      "endSec": 79.659,
+      "startFrame": 2375,
+      "endFrame": 2390,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "pukul",
+      "startSec": 79.765,
+      "endSec": 80.251,
+      "startFrame": 2393,
+      "endFrame": 2408,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "dua",
+      "startSec": 80.357,
+      "endSec": 80.698,
+      "startFrame": 2411,
+      "endFrame": 2421,
+      "syllables": 1,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "lewat",
+      "startSec": 80.772,
+      "endSec": 81.258,
+      "startFrame": 2423,
+      "endFrame": 2438,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "tujuh",
+      "startSec": 81.364,
+      "endSec": 81.85,
+      "startFrame": 2441,
+      "endFrame": 2456,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_10",
+      "scene": "F",
+      "word": "belas.",
+      "startSec": 81.956,
+      "endSec": 82.441,
+      "startFrame": 2459,
+      "endFrame": 2473,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "Kalau",
+      "startSec": 84.27,
+      "endSec": 84.728,
+      "startFrame": 2528,
+      "endFrame": 2542,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "nanti",
+      "startSec": 84.829,
+      "endSec": 85.287,
+      "startFrame": 2545,
+      "endFrame": 2559,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "malam",
+      "startSec": 85.388,
+      "endSec": 85.846,
+      "startFrame": 2562,
+      "endFrame": 2575,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "kamu",
+      "startSec": 85.947,
+      "endSec": 86.405,
+      "startFrame": 2578,
+      "endFrame": 2592,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "mendengar",
+      "startSec": 86.506,
+      "endSec": 87.101,
+      "startFrame": 2595,
+      "endFrame": 2613,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "dentangnya,",
+      "startSec": 87.232,
+      "endSec": 87.827,
+      "startFrame": 2617,
+      "endFrame": 2635,
+      "syllables": 3,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "jangan",
+      "startSec": 87.958,
+      "endSec": 88.416,
+      "startFrame": 2639,
+      "endFrame": 2652,
+      "syllables": 2,
+      "estimated": true
+    },
+    {
+      "line": "vo_11",
+      "scene": "F",
+      "word": "jawab.",
+      "startSec": 88.517,
+      "endSec": 88.975,
+      "startFrame": 2656,
+      "endFrame": 2669,
+      "syllables": 2,
+      "estimated": true
+    }
+  ]
+}

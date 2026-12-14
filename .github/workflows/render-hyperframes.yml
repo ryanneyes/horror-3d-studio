@@ -1,0 +1,90 @@
+name: Render HyperFrames — KAMAR 07
+
+on:
+  workflow_dispatch:
+    inputs:
+      quality:
+        description: 'Kualitas render HyperFrames'
+        required: false
+        default: delivery
+        type: choice
+        options: [draft, looks, delivery]
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'src/**'
+      - 'public/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/render-hyperframes.yml'
+
+concurrency:
+  group: hyperframes-render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    name: Render vertikal 1080x1920
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+
+      - name: Pastikan Chrome headless-shell tersedia
+        run: npx hyperframes browser ensure
+
+      - name: Doctor (info lingkungan)
+        run: npx hyperframes doctor --json
+        continue-on-error: true
+
+      - name: Build timeline dari audio + word timestamps
+        run: node scripts/build_timeline.mjs
+
+      - name: HyperFrames check (gerbang kualitas)
+        run: npx hyperframes check
+
+      - name: Render MP4
+        run: npx hyperframes render --quality "${{ inputs.quality || 'delivery' }}" -o out/kamar-07.mp4
+
+      - name: Verifikasi hasil render
+        run: |
+          test -s out/kamar-07.mp4 || { echo "::error::out/kamar-07.mp4 kosong"; exit 1; }
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate \
+            -show_entries format=duration -of default=noprint_wrappers=1 out/kamar-07.mp4
+          ls -lh out/kamar-07.mp4
+
+      - name: Unggah MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: kamar-07-mp4
+          path: out/kamar-07.mp4
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Unggah frame audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: kamar-07-audit
+          path: out/audit_*.png
+          if-no-files-found: warn
+          retention-days: 14

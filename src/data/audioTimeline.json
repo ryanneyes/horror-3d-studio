@@ -1,0 +1,147 @@
+{
+  "generatedBy": "scripts/build_horror_audio.mjs",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 89.21,
+  "voSources": [
+    "local-arena-tts",
+    "placeholder-wav"
+  ],
+  "lines": [
+    {
+      "id": "vo_01",
+      "scene": "A",
+      "startSec": 2.4,
+      "endSec": 9.816,
+      "durationSec": 7.416,
+      "source": "local-arena-tts",
+      "text": "Kalau malam-malam kamu mendengar jam berdentang satu kali, jangan pernah menoleh ke cermin."
+    },
+    {
+      "id": "vo_02",
+      "scene": "A",
+      "startSec": 10.8,
+      "endSec": 15.576,
+      "durationSec": 4.776,
+      "source": "local-arena-tts",
+      "text": "Itu bukan jam. Itu sesuatu yang sedang menghitung."
+    },
+    {
+      "id": "vo_03",
+      "scene": "B",
+      "startSec": 15.916,
+      "endSec": 20.692,
+      "durationSec": 4.776,
+      "source": "local-arena-tts",
+      "text": "Aku tinggal di kos tua dekat stasiun. Kamar nomor tujuh."
+    },
+    {
+      "id": "vo_04",
+      "scene": "B",
+      "startSec": 22.2,
+      "endSec": 30.768,
+      "durationSec": 8.568,
+      "source": "local-arena-tts",
+      "text": "Pemiliknya cuma berpesan satu aturan. Kalau lampu berkedip tiga kali, tutup matamu sampai pagi."
+    },
+    {
+      "id": "vo_05",
+      "scene": "C",
+      "startSec": 32,
+      "endSec": 35.768,
+      "durationSec": 3.768,
+      "source": "local-arena-tts",
+      "text": "Malam ketujuh, lampu itu berkedip sekali."
+    },
+    {
+      "id": "vo_06",
+      "scene": "C",
+      "startSec": 36.6,
+      "endSec": 38.184,
+      "durationSec": 1.584,
+      "source": "local-arena-tts",
+      "text": "Dua kali."
+    },
+    {
+      "id": "vo_07",
+      "scene": "C",
+      "startSec": 40.6,
+      "endSec": 42.208,
+      "durationSec": 1.608,
+      "source": "local-arena-tts",
+      "text": "Tiga kali."
+    },
+    {
+      "id": "vo_08",
+      "scene": "D",
+      "startSec": 45.2,
+      "endSec": 48.248,
+      "durationSec": 3.048,
+      "source": "local-arena-tts",
+      "text": "Dan aku tetap membuka mata."
+    },
+    {
+      "id": "vo_09",
+      "scene": "D",
+      "startSec": 50,
+      "endSec": 56.504,
+      "durationSec": 6.504,
+      "source": "local-arena-tts",
+      "text": "Di cermin, ada yang berdiri di belakangku. Padahal kamarku kosong."
+    },
+    {
+      "id": "vo_10",
+      "scene": "F",
+      "startSec": 73.6,
+      "endSec": 82.648,
+      "durationSec": 9.048,
+      "source": "local-arena-tts",
+      "text": "Sekarang, setiap malam, jam itu masih berdentang. Satu kali. Tepat pukul dua lewat tujuh belas."
+    },
+    {
+      "id": "vo_11",
+      "scene": "F",
+      "startSec": 84.2,
+      "endSec": 89.176,
+      "durationSec": 4.976,
+      "source": "placeholder-wav",
+      "text": "Kalau nanti malam kamu mendengar dentangnya, jangan jawab."
+    }
+  ],
+  "events": {
+    "bellsSec": [
+      2.55,
+      86.4
+    ],
+    "risersSec": [
+      {
+        "start": 37.4,
+        "dur": 6.6
+      },
+      {
+        "start": 55.4,
+        "dur": 8.2
+      }
+    ],
+    "stingsSec": [
+      {
+        "start": 43.2,
+        "dur": 3.6
+      },
+      {
+        "start": 62,
+        "dur": 5
+      },
+      {
+        "start": 85,
+        "dur": 3.2
+      }
+    ],
+    "ticksCount": 25
+  },
+  "mix": {
+    "targetLufs": -14,
+    "truePeakDb": -1.5
+  }
+}

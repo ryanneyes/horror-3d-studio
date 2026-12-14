@@ -1,0 +1,159 @@
+<!doctype html>
+<html
+  lang="id"
+  data-composition-variables='[
+    {"id":"channelFirst","type":"string","label":"Nama kanal (putih)","default":"arsip"},
+    {"id":"channelSecond","type":"string","label":"Nama kanal (aksen)","default":"malam"},
+    {"id":"handle","type":"string","label":"Handle sosial","default":"@arsipmalam"},
+    {"id":"title","type":"string","label":"Judul film","default":"KAMAR 07"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>arsip malam — KAMAR 07 | HyperFrames horror vertical</title>
+
+    <!-- Font display & UI dikirim lokal (assets/fonts) supaya render offline identik. -->
+    <link rel="stylesheet" href="src/styles.css" />
+
+    <!-- GSAP klasik (dipakai runtime HyperFrames untuk seek timeline). -->
+    <script src="lib/gsap.min.js"></script>
+
+    <!-- Three.js sebagai ES module lokal. -->
+    <script type="importmap">
+      { "imports": { "three": "./lib/three/three.module.js" } }
+    </script>
+  </head>
+
+  <body>
+    <!--
+      ROOT COMPOSITION
+      data-duration disinkronkan otomatis oleh `npm run build:timeline`
+      (scripts/sync_duration.mjs) dari durasi audio master.
+    -->
+    <div
+      id="root"
+      data-composition-id="arsip-malam"
+      data-start="0"
+      data-duration="92.61"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+      data-track-kind="graphics"
+    >
+      <!-- ============ LAYER 1 — THREE.JS STAGE (satu canvas, satu kamera) ============ -->
+      <canvas
+        id="stage-3d"
+        class="clip"
+        data-start="0"
+        data-duration="88"
+        data-track-index="0"
+        width="1080"
+        height="1920"
+      ></canvas>
+
+      <!-- ============ LAYER 2 — ATMOSPHERIC PARTICLES (kabut & debu 2D) ============ -->
+      <canvas
+        id="atmospheric-particles"
+        class="clip"
+        data-start="0"
+        data-duration="88"
+        data-track-index="1"
+        width="1080"
+        height="1920"
+      ></canvas>
+
+      <!-- ============ LAYER 3 — HUD ============ -->
+      <div id="hud-layer" class="clip" data-start="0" data-duration="88" data-track-index="2" data-track-kind="graphics">
+        <!-- 3a. THUMBNAIL COVER 00:00 — hanya frame 0 & 1 (t < 0.07 s) -->
+        <div id="thumbnail-cover-00" class="clip" data-start="0" data-duration="0.07" data-track-index="0">
+          <div id="thumbnail-cover-inner">
+            <div class="cover-scrim-top"></div>
+            <div class="cover-scrim-bottom"></div>
+            <div class="cover-content">
+              <div class="cover-kicker">
+                <span class="cover-kicker-rule"></span>
+                <span class="cover-kicker-text">ARSIP MALAM · URBAN LEGEND</span>
+              </div>
+              <h1 class="cover-title"><span class="cover-title-main">KAMAR</span> <span class="cover-title-accent">07</span></h1>
+              <p class="cover-sub">Kos tua dekat stasiun. Satu aturan. Satu dentang.</p>
+              <div class="cover-meta">
+                <span class="cover-meta-dot"></span>
+                <span>ARSIP 07 · 88 DETIK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3b. BADGE CHANNEL (permanen, pojok kanan atas) -->
+        <div id="top-brand-pill" data-layout-allow-safe-zone>
+          <div id="top-brand-pill-inner">
+            <span id="pill-word-first">arsip</span><span id="pill-word-second">malam</span>
+            <span id="pill-live-dot"></span>
+          </div>
+        </div>
+
+        <!-- 3c. WATERMARK TENGAH-SAMPING + 4 IKON SOSIAL -->
+        <div id="center-social-watermark" data-layout-allow-safe-zone>
+          <div id="center-social-watermark-inner">
+            <span id="watermark-handle">@arsipmalam</span>
+            <div id="watermark-icons">
+              <!-- TikTok -->
+              <svg class="wm-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16.6 5.82A5.6 5.6 0 0 1 15.3 2h-3.2v13.06a2.63 2.63 0 1 1-2.63-2.63c.24 0 .47.03.7.09V9.24a5.94 5.94 0 0 0-.7-.04 5.86 5.86 0 1 0 5.86 5.86V8.6a8.77 8.77 0 0 0 4.6 1.3V6.72a5.5 5.5 0 0 1-3.33-.9Z" />
+              </svg>
+              <!-- YouTube -->
+              <svg class="wm-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.9 12 4.9 12 4.9s-6 0-7.7.4A2.7 2.7 0 0 0 2.4 7.2 28.4 28.4 0 0 0 2 12a28.4 28.4 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.4 7.7.4 7.7.4s6 0 7.7-.4a2.7 2.7 0 0 0 1.9-1.9A28.4 28.4 0 0 0 22 12a28.4 28.4 0 0 0-.4-4.8ZM10 15.2V8.8l5.4 3.2Z" />
+              </svg>
+              <!-- Instagram -->
+              <svg class="wm-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.96.24 2.65.51.71.28 1.31.65 1.9 1.24.6.6.96 1.19 1.25 1.9.27.7.46 1.49.5 2.66.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.04 1.17-.23 1.96-.5 2.65a5.2 5.2 0 0 1-1.25 1.9c-.59.6-1.19.96-1.9 1.25-.69.27-1.48.46-2.65.5-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.04-1.96-.23-2.66-.5a5.2 5.2 0 0 1-1.9-1.25 5.2 5.2 0 0 1-1.24-1.9c-.27-.69-.46-1.48-.51-2.65C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.24-1.96.51-2.66.28-.71.65-1.3 1.24-1.9.6-.59 1.19-.96 1.9-1.24.7-.27 1.49-.46 2.66-.51C8.85 2.21 9.23 2.2 12 2.2Zm0 1.8c-3.14 0-3.5.01-4.74.07-.94.04-1.45.2-1.79.33-.45.17-.77.38-1.11.72-.34.34-.55.66-.72 1.11-.13.34-.29.85-.33 1.79-.06 1.24-.07 1.6-.07 4.74s.01 3.5.07 4.74c.04.94.2 1.45.33 1.79.17.45.38.77.72 1.11.34.34.66.55 1.11.72.34.13.85.29 1.79.33 1.24.06 1.6.07 4.74.07s3.5-.01 4.74-.07c.94-.04 1.45-.2 1.79-.33.45-.17.77-.38 1.11-.72.34-.34.55-.66.72-1.11.13-.34.29-.85.33-1.79.06-1.24.07-1.6.07-4.74s-.01-3.5-.07-4.74c-.04-.94-.2-1.45-.33-1.79a2.98 2.98 0 0 0-.72-1.11 2.98 2.98 0 0 0-1.11-.72c-.34-.13-.85-.29-1.79-.33C15.5 4.01 15.14 4 12 4Zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88Zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28Zm5.15-3.09a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z" />
+              </svg>
+              <!-- Facebook -->
+              <svg class="wm-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.45 2.9h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3d. SUBTITLE KATA-PER-KATA (diisi dari timeline audio) -->
+        <div id="subtitle-container" data-layout-allow-safe-zone>
+          <div id="subtitle-inner">
+            <div id="subtitle-phrases"></div>
+          </div>
+        </div>
+
+        <!-- 3e. END CARD -->
+        <div id="end-card">
+          <div id="end-card-inner">
+            <div id="end-card-rule"></div>
+            <div id="end-card-brand"><span id="end-card-first">arsip</span><span id="end-card-second">malam</span></div>
+            <div id="end-card-cta">Ikuti untuk arsip berikutnya</div>
+            <div id="end-card-handle">@arsipmalam</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ LAYER 4 — COLOR GRADE ============ -->
+      <div id="color-grade-overlay" class="clip" data-start="0" data-duration="88" data-track-index="3">
+        <div id="grade-cold"></div>
+        <div id="grade-shadow"></div>
+        <div id="grade-highlight"></div>
+      </div>
+
+      <!-- ============ LAYER 5 — GRAIN + VIGNETTE ============ -->
+      <div id="film-grain-vignette" class="clip" data-start="0" data-duration="88" data-track-index="4">
+        <canvas id="grain-canvas" width="1080" height="1920"></canvas>
+        <div id="vignette-layer"></div>
+        <div id="bottom-crush"></div>
+      </div>
+    </div>
+
+    <!-- Audio master (id wajib: ikut masuk ke mix HyperFrames). -->
+    <audio id="horror-master-mix" src="public/audio/horror_master_mix.mp3" data-start="0"></audio>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
