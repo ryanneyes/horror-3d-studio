@@ -1,0 +1,44 @@
+{
+  "name": "blocky-story-studio",
+  "version": "1.0.0",
+  "description": "Blocky-Toy 3D Absurd Storytelling Studio — vertical 9:16 Remotion + React Three Fiber deterministic pipeline",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync_timeline.mjs",
+    "predev": "npm run sync",
+    "dev": "remotion studio",
+    "prebuild": "npm run sync",
+    "build": "remotion bundle",
+    "prerender": "npm run sync",
+    "render": "remotion render ep01_turtle_town out/final_episode.mp4",
+    "pretypecheck": "npm run sync",
+    "typecheck": "tsc --noEmit",
+    "render:chunked": "npm run sync && node scripts/render_chunked.ts",
+    "stills": "node scripts/qa_stills.mjs",
+    "qa": "python3 scripts/qa_audit.py",
+    "vo": "python3 scripts/generate_vo_and_timestamps.py",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "yaml": "2.9.1"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

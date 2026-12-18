@@ -1,0 +1,254 @@
+{
+  "$schema": "design-tokens-v1",
+  "project": {
+    "name": "Blocky Story Studio",
+    "version": "1.0.0",
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30
+    },
+    "safeArea": {
+      "topPx": 180,
+      "bottomPx": 260,
+      "leftPx": 72,
+      "rightPx": 72,
+      "captionSafeYRangePx": [1260, 1480]
+    }
+  },
+  "palette": {
+    "characters": {
+      "riko": {
+        "skin": "#F2C199",
+        "skinShadow": "#D9A077",
+        "hair": "#6B3E26",
+        "shirt": "#1E88FF",
+        "emblem": "#FFD43B",
+        "pants": "#2B3A55",
+        "shoes": "#D93829",
+        "shoeSole": "#F5F7FA",
+        "winterJacket": "#0E74E8",
+        "winterScarf": "#E62E2D",
+        "winterMittens": "#D62828"
+      },
+      "kimo_dog": {
+        "furMain": "#C9966B",
+        "furSnout": "#EAD2B5",
+        "earInner": "#9C6B43",
+        "collar": "#E52B2B",
+        "nose": "#1F1B18"
+      },
+      "grandma": {
+        "skin": "#EBC0A2",
+        "hair": "#DDE2E8",
+        "sweater": "#8A5CC2",
+        "pearls": "#FFFFFF",
+        "glasses": "#8C5832"
+      },
+      "mayor": {
+        "skin": "#ECC2A0",
+        "suit": "#24344D",
+        "topHat": "#181B20",
+        "hatBand": "#FFD43B",
+        "sash": "#D92626",
+        "mustache": "#F1F5F9"
+      },
+      "townsfolkSwatches": [
+        "#FF595E",
+        "#FFCA3A",
+        "#8AC926",
+        "#1982C4",
+        "#9B5DE5",
+        "#F15BB5",
+        "#00BBF9"
+      ]
+    },
+    "environment": {
+      "grassVibrant": "#42C429",
+      "grassShadow": "#268C18",
+      "woodWarm": "#B87338",
+      "woodDark": "#6E401B",
+      "turtleShellBase": "#4B6B4F",
+      "turtleShellRim": "#C7A66B",
+      "waterTeal": "#18B4C9",
+      "snowPure": "#F4F9FF",
+      "snowShadow": "#BFD8F2",
+      "metalChrome": "#CBD5E1",
+      "goldHero": "#FFCA28",
+      "dangerRed": "#F03E3E",
+      "outlineInk": "#12151C"
+    },
+    "ui": {
+      "captionActiveFill": "#FFE600",
+      "captionSecondaryFill": "#FFFFFF",
+      "captionStroke": "#0F1117",
+      "heroTitleFill": "#FFFFFF",
+      "heroTitleAccent": "#FFE600",
+      "creditsBg": "#07090D",
+      "creditsText": "#F8FAFC",
+      "signWoodBg": "#D29B64",
+      "signBlueBg": "#0B5ED7",
+      "signAlertRed": "#E03131"
+    }
+  },
+  "materials": {
+    "toyPlastic": { "roughness": 0.28, "metalness": 0.02, "clearcoat": 0.35 },
+    "glossyBall": { "roughness": 0.12, "metalness": 0.08, "clearcoat": 0.9 },
+    "skinVinyl": { "roughness": 0.52, "metalness": 0.0 },
+    "matteFabric": { "roughness": 0.85, "metalness": 0.0 },
+    "brushedMetal": { "roughness": 0.25, "metalness": 0.88 },
+    "heroGold": { "roughness": 0.18, "metalness": 0.92, "emissive": "#FFAA00", "emissiveIntensity": 0.45 },
+    "chalkWood": { "roughness": 0.78, "metalness": 0.0 }
+  },
+  "lightingPresets": {
+    "daylight_toy": {
+      "skyTop": "#0066FF",
+      "skyBottom": "#7CC7FF",
+      "fogColor": "#B8E1FF",
+      "fogNear": 28,
+      "fogFar": 120,
+      "ambientColor": "#DDF2FF",
+      "ambientIntensity": 0.72,
+      "hemiSky": "#9AD5FF",
+      "hemiGround": "#6BA353",
+      "hemiIntensity": 0.65,
+      "keyColor": "#FFF6DF",
+      "keyIntensity": 2.1,
+      "keyPosition": [18, 28, 16],
+      "rimColor": "#80D8FF",
+      "rimIntensity": 0.6,
+      "exposure": 1.05
+    },
+    "golden_bloom": {
+      "skyTop": "#7A3EC8",
+      "skyBottom": "#FFB347",
+      "fogColor": "#FFD58A",
+      "fogNear": 22,
+      "fogFar": 95,
+      "ambientColor": "#FFE0A3",
+      "ambientIntensity": 0.55,
+      "hemiSky": "#FFC470",
+      "hemiGround": "#663B20",
+      "hemiIntensity": 0.5,
+      "keyColor": "#FFD166",
+      "keyIntensity": 2.5,
+      "keyPosition": [-12, 14, 10],
+      "rimColor": "#FFF3B0",
+      "rimIntensity": 1.1,
+      "exposure": 1.08
+    },
+    "night_purple": {
+      "skyTop": "#0B1033",
+      "skyBottom": "#3F1E75",
+      "fogColor": "#2D1C59",
+      "fogNear": 16,
+      "fogFar": 75,
+      "ambientColor": "#5368B8",
+      "ambientIntensity": 0.42,
+      "hemiSky": "#6C4AB6",
+      "hemiGround": "#151936",
+      "hemiIntensity": 0.38,
+      "keyColor": "#A5C9FF",
+      "keyIntensity": 1.25,
+      "keyPosition": [-14, 24, 12],
+      "rimColor": "#C084FC",
+      "rimIntensity": 0.9,
+      "exposure": 1.02
+    },
+    "vault_specular": {
+      "skyTop": "#090B10",
+      "skyBottom": "#1A1E28",
+      "fogColor": "#0D1016",
+      "fogNear": 18,
+      "fogFar": 60,
+      "ambientColor": "#454B59",
+      "ambientIntensity": 0.25,
+      "hemiSky": "#FFD54F",
+      "hemiGround": "#23252C",
+      "hemiIntensity": 0.3,
+      "keyColor": "#FFE082",
+      "keyIntensity": 2.6,
+      "keyPosition": [4, 10, 6],
+      "rimColor": "#4FC3F7",
+      "rimIntensity": 0.85,
+      "exposure": 1.0
+    },
+    "sunset_emotional": {
+      "skyTop": "#9D65A9",
+      "skyBottom": "#FFA36C",
+      "fogColor": "#F8C291",
+      "fogNear": 20,
+      "fogFar": 90,
+      "ambientColor": "#FFD8BE",
+      "ambientIntensity": 0.62,
+      "hemiSky": "#F8A5C2",
+      "hemiGround": "#596E36",
+      "hemiIntensity": 0.55,
+      "keyColor": "#FFBE76",
+      "keyIntensity": 2.2,
+      "keyPosition": [-18, 9, -12],
+      "rimColor": "#FFEAA7",
+      "rimIntensity": 1.0,
+      "exposure": 1.06
+    },
+    "void_credits": {
+      "skyTop": "#07090D",
+      "skyBottom": "#07090D",
+      "fogColor": "#07090D",
+      "fogNear": 30,
+      "fogFar": 80,
+      "ambientColor": "#283040",
+      "ambientIntensity": 0.22,
+      "hemiSky": "#64748B",
+      "hemiGround": "#0B0D14",
+      "hemiIntensity": 0.2,
+      "keyColor": "#FFFFFF",
+      "keyIntensity": 2.2,
+      "keyPosition": [4, 8, 8],
+      "rimColor": "#38BDF8",
+      "rimIntensity": 0.9,
+      "exposure": 1.0
+    }
+  },
+  "typography": {
+    "caption": {
+      "fontFamily": "'Fredoka', 'Plus Jakarta Sans', 'Arial Rounded MT Bold', sans-serif",
+      "fontWeight": 800,
+      "fontSizePx": 86,
+      "lineHeight": 1.05,
+      "strokeWidthPx": 16,
+      "dropShadow": "0px 8px 0px rgba(0,0,0,0.65)",
+      "defaultYPercent": 72,
+      "maxWordsPerBeat": 1
+    },
+    "heroTitle": {
+      "fontFamily": "'Fredoka', 'Montserrat Black', sans-serif",
+      "fontWeight": 900,
+      "fontSizePx": 124,
+      "lineHeight": 0.95,
+      "strokeWidthPx": 18
+    },
+    "credits": {
+      "roleFontSizePx": 28,
+      "nameFontSizePx": 56,
+      "letterSpacingEm": 0.14
+    },
+    "diegeticSign": {
+      "fontFamily": "'Montserrat ExtraBold', 'Arial Black', sans-serif",
+      "canvasResolution": [1024, 512]
+    }
+  },
+  "motion": {
+    "cameraDefaultEasing": "cubicInOut",
+    "popSpring": { "damping": 13, "stiffness": 240, "mass": 0.7 },
+    "bounceSpring": { "damping": 9, "stiffness": 180, "mass": 0.9 },
+    "walkCycleFramesPerStep": 10,
+    "blinkIntervalFrames": 96,
+    "blinkDurationFrames": 5,
+    "handheldMicroShakeAmp": 0.035,
+    "dutchRollDegMax": 14,
+    "cutTransitionFrames": 0,
+    "whipFlashFrames": 3
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "$schema": "storyboard-v1",
+  "episodeId": "ep01_turtle_town",
+  "shots": [
+    {
+      "id": "SH01",
+      "sceneId": "S01_hook_giant_turtle",
+      "shotType": "extreme_wide",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [0, 14, 42],
+        "to": [0, 10, 30],
+        "lookAt": [0, 4, 0],
+        "fov": 42,
+        "rollDeg": 0,
+        "shakeAmp": 0.02
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [0, 4.0, 7.5], "rotYDeg": 0, "anim": "wave", "face": "happy" }
+      ],
+      "props": ["env_turtle_island", "env_house_pack"],
+      "signs": [
+        { "id": "sign_city_limit", "text": "KOTA PENYU\nEST. 1912", "bg": "#0B5ED7", "pos": [-4.2, 5.2, 8.2] }
+      ],
+      "vfx": ["puffy_clouds_drift", "dust_puff_on_thud"],
+      "captionYPercent": 74,
+      "visualNote": "Show full colossal turtle walking across bright meadow while colorful houses ride its shell."
+    },
+    {
+      "id": "SH02",
+      "sceneId": "S02_hero_intro_riko",
+      "shotType": "medium_tracking",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [0.8, 5.4, 12.6],
+        "to": [-0.6, 5.1, 10.8],
+        "lookAt": [0, 5.0, 6.0],
+        "fov": 38,
+        "rollDeg": 0,
+        "shakeAmp": 0.03
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [0, 4.0, 6.2], "rotYDeg": 8, "anim": "walk", "face": "neutral" }
+      ],
+      "props": ["env_turtle_island"],
+      "signs": [
+        { "id": "sign_speed_board", "text": "KECEPATAN\n2 M/JAM", "bg": "#D29B64", "pos": [2.8, 5.3, 4.5] }
+      ],
+      "vfx": ["contact_shadow"],
+      "captionYPercent": 72,
+      "visualNote": "Ground-level walk bob synced with tiny shell bounce every step."
+    },
+    {
+      "id": "SH03",
+      "sceneId": "S03_angle_gag_coffee",
+      "shotType": "dutch_angle",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [-3.8, 6.2, 10.5],
+        "to": [-2.2, 5.8, 8.8],
+        "lookAt": [0, 5.0, 4.0],
+        "fov": 44,
+        "rollDeg": 11,
+        "shakeAmp": 0.08
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [-1.2, 4.0, 4.6], "rotYDeg": 22, "anim": "shock", "face": "shock" }
+      ],
+      "props": ["env_house_pack"],
+      "signs": [
+        { "id": "sign_tilted_status", "text": "STATUS:\nBERGUNCANG!", "bg": "#E03131", "pos": [1.5, 5.4, 3.6] }
+      ],
+      "vfx": ["radial_speed_lines", "contact_shadow"],
+      "captionYPercent": 74,
+      "visualNote": "Brief tilted shake synced precisely to giant_thud SFX at 11.4s."
+    },
+    {
+      "id": "SH04",
+      "sceneId": "S04_kimo_intro",
+      "shotType": "low_angle_hero",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [1.8, 4.7, 9.8],
+        "to": [1.2, 4.8, 8.2],
+        "lookAt": [0.4, 4.7, 6.0],
+        "fov": 36,
+        "rollDeg": -4,
+        "shakeAmp": 0.015
+      },
+      "characters": [
+        { "id": "char_kimo_dog", "pos": [0.9, 4.0, 6.5], "rotYDeg": -25, "anim": "jump_happy", "face": "happy" },
+        { "id": "char_riko", "pos": [-0.8, 4.0, 5.6], "rotYDeg": 16, "anim": "idle", "face": "happy" }
+      ],
+      "props": ["env_turtle_island"],
+      "signs": [],
+      "vfx": ["falling_leaf_particles", "contact_shadow"],
+      "captionYPercent": 73,
+      "visualNote": "Floppy ears bounce rhythmically as Kimo leaps excitedly on the shell rail."
+    },
+    {
+      "id": "SH05",
+      "sceneId": "S05_mayor_speed_rule",
+      "shotType": "medium_tracking",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [0.0, 5.9, 10.6],
+        "to": [0.4, 5.5, 8.6],
+        "lookAt": [0, 5.2, 4.2],
+        "fov": 38,
+        "rollDeg": 0,
+        "shakeAmp": 0.02
+      },
+      "characters": [
+        { "id": "char_mayor", "pos": [0, 4.0, 4.8], "rotYDeg": 0, "anim": "speech_megaphone", "face": "angry" }
+      ],
+      "props": ["env_house_pack"],
+      "signs": [
+        { "id": "sign_mayor_plan", "text": "RENCANA:\nSABAR AJA", "bg": "#FFFFFF", "pos": [2.2, 5.4, 4.0] }
+      ],
+      "vfx": ["contact_shadow"],
+      "captionYPercent": 73,
+      "visualNote": "Mayor delivers dry bureaucratic speech next to wooden easel sign."
+    },
+    {
+      "id": "SH06",
+      "sceneId": "S06_grandma_garden",
+      "shotType": "tight_closeup",
+      "lighting": "sunset_emotional",
+      "camera": {
+        "from": [-2.2, 5.6, 8.8],
+        "to": [-1.2, 5.3, 7.6],
+        "lookAt": [0, 5.0, 4.4],
+        "fov": 34,
+        "rollDeg": 0,
+        "shakeAmp": 0.01
+      },
+      "characters": [
+        { "id": "char_grandma", "pos": [0, 4.0, 4.6], "rotYDeg": -12, "anim": "idle", "face": "sad" }
+      ],
+      "props": ["env_house_pack"],
+      "signs": [
+        { "id": "sign_missing_veg", "text": "TUKANG SAYUR\nHILANG 2025", "bg": "#D29B64", "pos": [2.0, 5.1, 4.2] }
+      ],
+      "vfx": ["golden_bokeh_particles", "contact_shadow"],
+      "captionYPercent": 75,
+      "visualNote": "Warm sunset backlight hits grandma's silver bun and glasses gently."
+    },
+    {
+      "id": "SH07",
+      "sceneId": "S07_night_crisis_turn",
+      "shotType": "dutch_angle",
+      "lighting": "night_purple",
+      "camera": {
+        "from": [12, 11, 24],
+        "to": [6, 9, 18],
+        "lookAt": [0, 4, -4],
+        "fov": 45,
+        "rollDeg": -12,
+        "shakeAmp": 0.09
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [0, 4.0, 6.2], "rotYDeg": 0, "anim": "panic_run", "face": "shock", "holding": "prop_brass_lantern" }
+      ],
+      "props": ["env_turtle_island", "prop_brass_lantern"],
+      "signs": [],
+      "vfx": ["radial_speed_lines", "purple_clouds_rush"],
+      "captionYPercent": 72,
+      "visualNote": "Mood snaps sharply to night purple; lantern casts warm cone around Riko."
+    },
+    {
+      "id": "SH08",
+      "sceneId": "S08_town_chaos_dutch",
+      "shotType": "medium_tracking",
+      "lighting": "night_purple",
+      "camera": {
+        "from": [-3.0, 6.0, 11.2],
+        "to": [2.4, 6.4, 10.2],
+        "lookAt": [0, 5.0, 4.2],
+        "fov": 40,
+        "rollDeg": 10,
+        "shakeAmp": 0.07
+      },
+      "characters": [
+        { "id": "char_mayor", "pos": [-0.9, 4.0, 4.6], "rotYDeg": 30, "anim": "cry_hold_hat", "face": "cry_sweat" },
+        { "id": "char_grandma", "pos": [1.3, 4.0, 5.0], "rotYDeg": -22, "anim": "shock", "face": "shock" }
+      ],
+      "props": ["env_house_pack"],
+      "signs": [
+        { "id": "sign_red_ropes", "text": "DARURAT!", "bg": "#E03131", "pos": [0, 6.2, 3.6] }
+      ],
+      "vfx": ["sweat_drop_icon", "red_rope_straps"],
+      "captionYPercent": 74,
+      "visualNote": "Red seatbelts/ropes strapped diagonally across toy houses."
+    },
+    {
+      "id": "SH09",
+      "sceneId": "S09_cliff_edge_sprint",
+      "shotType": "low_angle_hero",
+      "lighting": "night_purple",
+      "camera": {
+        "from": [0.4, 4.6, 12.2],
+        "to": [0.0, 4.9, 9.2],
+        "lookAt": [0, 5.0, 2.0],
+        "fov": 42,
+        "rollDeg": 0,
+        "shakeAmp": 0.06
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [-0.7, 4.0, 6.5], "rotYDeg": 180, "anim": "panic_run", "face": "shock", "holding": "prop_brass_lantern" },
+        { "id": "char_kimo_dog", "pos": [0.9, 4.0, 6.8], "rotYDeg": 180, "anim": "trot", "face": "shock" }
+      ],
+      "props": ["prop_brass_lantern"],
+      "signs": [],
+      "vfx": ["radial_speed_lines", "contact_shadow"],
+      "captionYPercent": 72,
+      "visualNote": "Over-the-shoulder sprint toward the edge before hard silence beat."
+    },
+    {
+      "id": "SH10",
+      "sceneId": "S10_golden_reveal",
+      "shotType": "extreme_wide",
+      "lighting": "golden_bloom",
+      "camera": {
+        "from": [0, 7.5, 22],
+        "to": [0, 12.5, 34],
+        "lookAt": [0, 4, -8],
+        "fov": 44,
+        "rollDeg": 0,
+        "shakeAmp": 0.0
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [-0.8, 4.0, 7.2], "rotYDeg": 180, "anim": "wave", "face": "happy" },
+        { "id": "char_kimo_dog", "pos": [0.9, 4.0, 7.2], "rotYDeg": 180, "anim": "jump_happy", "face": "happy" }
+      ],
+      "props": ["prop_golden_lettuce", "env_turtle_island"],
+      "signs": [],
+      "vfx": ["volumetric_god_rays_clamped", "golden_bokeh_particles"],
+      "captionYPercent": 76,
+      "visualNote": "Sun rays burst cleanly without washing out hero faces (ACES clamped)."
+    },
+    {
+      "id": "SH11",
+      "sceneId": "S11_peaceful_stillness",
+      "shotType": "medium_tracking",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [2.2, 5.2, 10.6],
+        "to": [-1.8, 5.4, 11.2],
+        "lookAt": [0, 4.9, 5.2],
+        "fov": 38,
+        "rollDeg": 0,
+        "shakeAmp": 0.0
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [-1.2, 4.0, 5.6], "rotYDeg": 10, "anim": "idle", "face": "happy" },
+        { "id": "char_mayor", "pos": [1.3, 4.0, 5.4], "rotYDeg": -12, "anim": "idle", "face": "happy" },
+        { "id": "char_grandma", "pos": [0.1, 4.0, 4.5], "rotYDeg": 0, "anim": "sleep", "face": "sleep" }
+      ],
+      "props": ["env_turtle_island"],
+      "signs": [],
+      "vfx": ["zzz_floating_icons", "contact_shadow"],
+      "captionYPercent": 74,
+      "visualNote": "Total stillness comedy beat — tiny snail slides lazily past foreground."
+    },
+    {
+      "id": "SH12",
+      "sceneId": "S12_punchline_kicker",
+      "shotType": "low_angle_hero",
+      "lighting": "daylight_toy",
+      "camera": {
+        "from": [0, 5.0, 10.5],
+        "to": [0, 7.2, 16.5],
+        "lookAt": [0, 5.0, 4.5],
+        "fov": 42,
+        "rollDeg": 0,
+        "shakeAmp": 0.03
+      },
+      "characters": [
+        { "id": "char_riko", "pos": [-0.8, 4.0, 5.6], "rotYDeg": 0, "anim": "wave", "face": "happy" },
+        { "id": "char_kimo_dog", "pos": [1.0, 4.0, 5.8], "rotYDeg": 0, "anim": "jump_happy", "face": "happy" }
+      ],
+      "props": ["env_turtle_island"],
+      "signs": [
+        { "id": "sign_hero_end", "text": "KOTA PENYU #2\nSEGERA HADIR!", "bg": "#0B5ED7", "pos": [0, 6.8, 2.0] }
+      ],
+      "vfx": ["dust_puff_on_thud", "hero_title_overlay"],
+      "captionYPercent": 78,
+      "visualNote": "Fast crane pull-back revealing a SECOND giant turtle tethered in front; hard stinger end."
+    }
+  ]
+}

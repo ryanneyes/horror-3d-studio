@@ -1,0 +1,207 @@
+episode:
+  id: ep01_turtle_town
+  title: "Di Kota Ini, Kami Tinggal di Atas Kura-Kura Raksasa"
+  language: id-ID
+  resolution: [1080, 1920]
+  fps: 30
+  totalDurationSec: 75.0
+  totalFrames: 2250
+  voiceProfile:
+    narratorEngine: "edge-tts"
+    narratorVoice: "id-ID-ArdiNeural"
+    defaultRate: "+8%"
+    defaultPitch: "+1Hz"
+    characterVoices:
+      riko: { voice: "id-ID-ArdiNeural", rate: "+11%", pitch: "+3Hz" }
+      mayor: { voice: "id-ID-ArdiNeural", rate: "+2%", pitch: "-5Hz" }
+      kimo: { type: "sfx_only", assetId: "sfx_dog_yap" }
+
+tracks:
+  bgm:
+    - id: bgm_1
+      assetId: bgm_quirky_town
+      startSec: 0.0
+      endSec: 34.5
+      fadeInSec: 0.2
+      fadeOutSec: 0.8
+    - id: bgm_2
+      assetId: bgm_tense_chase
+      startSec: 34.8
+      endSec: 53.0
+      fadeInSec: 0.3
+      fadeOutSec: 0.3
+    - id: silence_beat_twist
+      type: silence
+      startSec: 53.0
+      endSec: 53.8
+    - id: bgm_3
+      assetId: bgm_heartwarming
+      startSec: 53.8
+      endSec: 71.2
+      fadeInSec: 0.4
+      fadeOutSec: 0.4
+    - id: silence_beat_punchline
+      type: silence
+      startSec: 71.2
+      endSec: 72.0
+    - id: outro_stinger
+      type: sfx
+      assetId: sfx_boing_punchline
+      startSec: 72.0
+      endSec: 75.0
+
+scenes:
+  - id: S01_hook_giant_turtle
+    storyboardRef: SH01
+    startSec: 0.0
+    endSec: 4.5
+    startFrame: 0
+    endFrame: 135
+    lighting: daylight_toy
+    voText: "Di kota ini, seluruh rumah kami berdiri di atas punggung kura-kura raksasa."
+    sfx:
+      - { assetId: sfx_whoosh_cut, atSec: 0.0 }
+      - { assetId: sfx_thud_step, atSec: 2.1 }
+
+  - id: S02_hero_intro_riko
+    storyboardRef: SH02
+    startSec: 4.5
+    endSec: 10.5
+    startFrame: 135
+    endFrame: 315
+    lighting: daylight_toy
+    voText: "Namaku Riko, dan aku nggak pernah tahu kapan terakhir kali kota kami berhenti jalan."
+    sfx:
+      - { assetId: sfx_thud_step, atSec: 7.4 }
+
+  - id: S03_angle_gag_coffee
+    storyboardRef: SH03
+    startSec: 10.5
+    endSec: 16.5
+    startFrame: 315
+    endFrame: 495
+    lighting: daylight_toy
+    voText: "Tiap kali dia melangkah, semua rumah bergetar dan papan di alun-alun ganti status."
+    sfx:
+      - { assetId: sfx_thud_step, atSec: 11.4 }
+      - { assetId: sfx_whoosh_cut, atSec: 14.2 }
+
+  - id: S04_kimo_intro
+    storyboardRef: SH04
+    startSec: 16.5
+    endSec: 22.0
+    startFrame: 495
+    endFrame: 660
+    lighting: daylight_toy
+    voText: "Oh, ini anjingku Kimo. Dia hobi banget nunggu di pinggir cangkang sambil nyari daun jatuh."
+    sfx:
+      - { assetId: sfx_dog_yap, atSec: 18.6 }
+
+  - id: S05_mayor_speed_rule
+    storyboardRef: SH05
+    startSec: 22.0
+    endSec: 28.5
+    startFrame: 660
+    endFrame: 855
+    lighting: daylight_toy
+    voText: "Pak Wali Kota bilang kami bergerak cuma dua meter per jam. Itu pun sudah bikin tetangga mabuk darat."
+    sfx:
+      - { assetId: sfx_alarm_bell, atSec: 25.0 }
+
+  - id: S06_grandma_garden
+    storyboardRef: SH06
+    startSec: 28.5
+    endSec: 34.5
+    startFrame: 855
+    endFrame: 1035
+    lighting: sunset_emotional
+    voText: "Nenekku sudah 70 tahun tinggal di sini dan masih nunggu tukang sayur yang ketinggalan tahun lalu."
+    sfx:
+      - { assetId: sfx_whoosh_cut, atSec: 28.5 }
+
+  - id: S07_night_crisis_turn
+    storyboardRef: SH07
+    startSec: 34.5
+    endSec: 41.0
+    startFrame: 1035
+    endFrame: 1230
+    lighting: night_purple
+    voText: "Tapi tadi malam, sesuatu aneh terjadi. Kura-kura itu tiba-tiba berlari kencang ke arah tebing!"
+    sfx:
+      - { assetId: sfx_alarm_bell, atSec: 35.1 }
+      - { assetId: sfx_thud_step, atSec: 38.0 }
+      - { assetId: sfx_thud_step, atSec: 39.2 }
+
+  - id: S08_town_chaos_dutch
+    storyboardRef: SH08
+    startSec: 41.0
+    endSec: 47.0
+    startFrame: 1230
+    endFrame: 1410
+    lighting: night_purple
+    voText: "Semua warga panik! Pak Wali Kota langsung mengikat tiap rumah pakai tali merah sekuat tenaga."
+    sfx:
+      - { assetId: sfx_whoosh_cut, atSec: 41.2 }
+      - { assetId: sfx_thud_step, atSec: 44.3 }
+
+  - id: S09_cliff_edge_sprint
+    storyboardRef: SH09
+    startSec: 47.0
+    endSec: 53.0
+    startFrame: 1410
+    endFrame: 1590
+    lighting: night_purple
+    voText: "Aku dan Kimo lari ke bagian paling depan buat lihat apa yang ada di kegelapan!"
+    sfx:
+      - { assetId: sfx_dog_yap, atSec: 49.4 }
+      - { assetId: sfx_vinyl_stop, atSec: 52.8 }
+
+  - id: S10_golden_reveal
+    storyboardRef: SH10
+    startSec: 53.8
+    endSec: 62.5
+    startFrame: 1614
+    endFrame: 1875
+    lighting: golden_bloom
+    voText: "Ternyata bukan jurang... matahari terbit menyinari satu ladang selada raksasa seukuran provinsi."
+    sfx:
+      - { assetId: sfx_gold_chime, atSec: 54.0 }
+
+  - id: S11_peaceful_stillness
+    storyboardRef: SH11
+    startSec: 62.5
+    endSec: 69.5
+    startFrame: 1875
+    endFrame: 2085
+    lighting: daylight_toy
+    voText: "Akhirnya, untuk pertama kali dalam hidupku, seluruh kota kami berhenti total dan diam tenang."
+    sfx:
+      - { assetId: sfx_whoosh_cut, atSec: 62.5 }
+
+  - id: S12_punchline_kicker
+    storyboardRef: SH12
+    startSec: 69.5
+    endSec: 75.0
+    startFrame: 2085
+    endFrame: 2250
+    lighting: daylight_toy
+    voText: "Tapi baru sepuluh menit diam, warga bosan lagi. Jadi besok... kami ikat kura-kura kedua!"
+    sfx:
+      - { assetId: sfx_dog_yap, atSec: 72.1 }
+      - { assetId: sfx_boing_punchline, atSec: 72.6 }
+
+postProcess:
+  captionStyle:
+    source: "design_tokens.json#/typography/caption"
+    highlightColor: "#FFE600"
+    strokeColor: "#0F1117"
+    defaultYPercent: 72
+  export:
+    codec: "libx264"
+    pixFmt: "yuv420p"
+    crf: 19
+    gop: 30
+    audioCodec: "aac"
+    audioBitrate: "192k"
+    audioSampleRate: 48000
+    faststart: true

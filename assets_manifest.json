@@ -1,0 +1,141 @@
+{
+  "$schema": "assets-manifest-v1",
+  "baseDir": "public",
+  "missingAssetPolicy": "use_procedural_fallback_and_log_warning",
+  "models": [
+    {
+      "id": "char_riko",
+      "type": "character",
+      "format": "glb",
+      "path": "models/characters/hero_base.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "BlockyCharacter(variant='riko')",
+      "scale": 1.0,
+      "pivot": "bottom_center",
+      "expectedBounds": { "w": 1.25, "h": 2.25, "d": 0.75 },
+      "animationClips": ["idle", "walk", "run", "wave", "jump", "shock", "panic_run"],
+      "faceMaterialSlot": "FaceDecalMat",
+      "notes": "Spiky brown hair, blue tee with yellow star circle, navy pants, red/white sneakers. Supports outfit='default'|'winter'."
+    },
+    {
+      "id": "char_kimo_dog",
+      "type": "character",
+      "format": "glb",
+      "path": "models/characters/dog_buddy.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "BlockyCharacter(variant='kimo_dog')",
+      "scale": 0.65,
+      "pivot": "bottom_center",
+      "expectedBounds": { "w": 0.55, "h": 0.9, "d": 0.95 },
+      "animationClips": ["idle", "trot", "jump_happy", "float_panic", "sniff", "sit"],
+      "notes": "Floppy ears hinged for vertical bounce, red collar, expressive snout."
+    },
+    {
+      "id": "char_grandma",
+      "type": "character",
+      "format": "glb",
+      "path": "models/characters/grandma_rig.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "BlockyCharacter(variant='grandma')",
+      "scale": 0.96,
+      "pivot": "bottom_center",
+      "expectedBounds": { "w": 1.2, "h": 2.15, "d": 0.72 },
+      "animationClips": ["idle", "walk", "search", "sleep", "wave"],
+      "faceMaterialSlot": "FaceDecalMat",
+      "notes": "Gray bun hair, purple sweater, white pearl necklace, brown round glasses."
+    },
+    {
+      "id": "char_mayor",
+      "type": "character",
+      "format": "glb",
+      "path": "models/characters/mayor_rig.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "BlockyCharacter(variant='mayor')",
+      "scale": 1.06,
+      "pivot": "bottom_center",
+      "expectedBounds": { "w": 1.32, "h": 2.55, "d": 0.78 },
+      "animationClips": ["idle", "speech_megaphone", "cry_hold_hat", "point_board"],
+      "faceMaterialSlot": "FaceDecalMat",
+      "notes": "Black top hat with yellow band, white mustache, navy suit, red diagonal sash."
+    },
+    {
+      "id": "env_turtle_island",
+      "type": "environment",
+      "format": "glb",
+      "path": "models/environments/turtle_island.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "ProceduralTurtleTown()",
+      "scale": 1.0,
+      "pivot": "center_ground",
+      "expectedBounds": { "w": 36.0, "h": 14.0, "d": 48.0 },
+      "notes": "Colossal stylized stone/moss turtle carrying a colorful miniature village, wooden railings, trees, cobblestone plaza."
+    },
+    {
+      "id": "env_house_pack",
+      "type": "environment",
+      "format": "gltf",
+      "path": "models/environments/stylized_house_pack.gltf",
+      "status": "external_optional",
+      "fallbackProcedural": "ProceduralHouseCluster()",
+      "scale": 1.0,
+      "pivot": "bottom_center",
+      "variants": ["house_red", "house_blue", "house_yellow", "bakery_shop"],
+      "notes": "Modular toy houses with beveled roofs, recessed window glow planes, flower boxes."
+    },
+    {
+      "id": "prop_brass_lantern",
+      "type": "prop",
+      "format": "glb",
+      "path": "models/props/lantern.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "ProceduralLantern()",
+      "scale": 0.45,
+      "pivot": "handle_top",
+      "notes": "Attached to rightHand socket during night scenes; carries warm pointLight (#FFCA28)."
+    },
+    {
+      "id": "prop_golden_lettuce",
+      "type": "prop",
+      "format": "glb",
+      "path": "models/props/golden_prop.glb",
+      "status": "external_optional",
+      "fallbackProcedural": "ProceduralHeroOrb()",
+      "scale": 0.85,
+      "pivot": "center",
+      "notes": "Glowing MacGuffin prop for climax reveal (used with ACES clamped emissive glow)."
+    }
+  ],
+  "hdri": [
+    {
+      "id": "hdri_daylight_park",
+      "path": "hdri/daylight_park.hdr",
+      "status": "external_optional",
+      "fallbackProcedural": "WorldLighting(preset='daylight_toy')",
+      "intensity": 0.65
+    }
+  ],
+  "audio": {
+    "bgm": [
+      { "id": "bgm_quirky_town", "path": "audio/bgm/quirky_pizzicato.mp3", "bpm": 124, "mood": "playful_absurd", "volumeDb": -17 },
+      { "id": "bgm_tense_chase", "path": "audio/bgm/tense_marimba.mp3", "bpm": 138, "mood": "escalation", "volumeDb": -15 },
+      { "id": "bgm_heartwarming", "path": "audio/bgm/piano_strings_warm.mp3", "bpm": 88, "mood": "reveal_warm", "volumeDb": -14 }
+    ],
+    "sfx": [
+      { "id": "sfx_whoosh_cut", "path": "audio/sfx/whoosh_snappy.wav", "volumeDb": -8 },
+      { "id": "sfx_pop_caption", "path": "audio/sfx/pop_soft.wav", "volumeDb": -24 },
+      { "id": "sfx_thud_step", "path": "audio/sfx/giant_thud.wav", "volumeDb": -6 },
+      { "id": "sfx_dog_yap", "path": "audio/sfx/dog_happy_yap.wav", "volumeDb": -7 },
+      { "id": "sfx_gold_chime", "path": "audio/sfx/magic_chime_burst.wav", "volumeDb": -5 },
+      { "id": "sfx_vinyl_stop", "path": "audio/sfx/record_scratch_stop.wav", "volumeDb": -6 },
+      { "id": "sfx_alarm_bell", "path": "audio/sfx/town_bell_clang.wav", "volumeDb": -9 },
+      { "id": "sfx_boing_punchline", "path": "audio/sfx/comic_boom_stinger.wav", "volumeDb": -4 }
+    ]
+  },
+  "fonts": [
+    { "id": "font_fredoka_bold", "family": "Fredoka", "weight": 700, "path": "fonts/Fredoka-Bold.ttf", "status": "required" }
+  ],
+  "externalTextures": [
+    { "id": "tex_grass_tile", "path": "textures/grass_stylized.png", "status": "external_optional", "fallbackProcedural": "solid_plus_noise_canvas" },
+    { "id": "tex_cobble_plaza", "path": "textures/cobble_plaza.png", "status": "external_optional", "fallbackProcedural": "tile_grid_canvas" }
+  ]
+}
