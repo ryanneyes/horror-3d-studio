@@ -1,0 +1,272 @@
+{
+  "manifestVersion": "1.0.0",
+  "episodeId": "ep01_nyamuk_pilih_kamu",
+  "baseDir": "public/assets",
+  "models": [
+    {
+      "id": "char_human_male_a",
+      "file": "models/human_male_casual.glb",
+      "format": "glb",
+      "category": "character",
+      "rigged": true,
+      "skeletonStandard": "Mixamo",
+      "targetHeightMeters": 1.72,
+      "pivotAlign": "bottom_center",
+      "animations": [
+        "Sleep_Idle",
+        "Sit_Bed",
+        "Slap_Arm_Safe",
+        "Point_Surprise"
+      ],
+      "antiClipProfile": {
+        "torsoColliderRadius": 0.21,
+        "minHandToChestDist": 0.24
+      },
+      "sourcePolicy": "Mixamo / Microsoft Rocketbox (CC0/licensed) or local verified asset",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "char_human_male_b",
+      "file": "models/human_friend_casual.glb",
+      "format": "glb",
+      "category": "character",
+      "rigged": true,
+      "skeletonStandard": "Mixamo",
+      "targetHeightMeters": 1.68,
+      "pivotAlign": "bottom_center",
+      "animations": [
+        "Sleep_Peaceful"
+      ],
+      "antiClipProfile": {
+        "torsoColliderRadius": 0.2,
+        "minHandToChestDist": 0.24
+      },
+      "sourcePolicy": "Mixamo / Microsoft Rocketbox (CC0/licensed)",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "insect_mosquito_hero",
+      "file": "models/mosquito_realistic.glb",
+      "format": "glb",
+      "category": "hero_creature",
+      "rigged": true,
+      "targetHeightMeters": 0.04,
+      "macroRenderScaleMultiplier": 18,
+      "pivotAlign": "center",
+      "animations": [
+        "Hover_Wings",
+        "Land_Skin",
+        "Feed_Proboscis"
+      ],
+      "materialsOverride": {
+        "abdomenXrayMeshName": "Abdomen_Mesh"
+      },
+      "sourcePolicy": "Sketchfab CC0/CC-BY verified download",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "env_bedroom_set",
+      "file": "models/indonesian_bedroom_interior.gltf",
+      "format": "gltf",
+      "category": "environment",
+      "rigged": false,
+      "targetHeightMeters": 3,
+      "pivotAlign": "bottom_center",
+      "subMeshes": [
+        "Bed_Double_Wood",
+        "Pillow_L",
+        "Pillow_R",
+        "Window_Frames",
+        "Ceiling_Lamp_LED",
+        "Tile_Floor"
+      ],
+      "sourcePolicy": "Local Blender build or CC0 interior kit",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "prop_fan_standing",
+      "file": "models/standing_fan.glb",
+      "format": "glb",
+      "category": "prop",
+      "rigged": true,
+      "targetHeightMeters": 1.25,
+      "pivotAlign": "bottom_center",
+      "animations": [
+        "Blades_Spin",
+        "Oscillate_Head"
+      ],
+      "sourcePolicy": "Poly Haven / Sketchfab CC0",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "prop_skin_block",
+      "file": "models/macro_skin_cutaway.glb",
+      "format": "glb",
+      "category": "diagram",
+      "rigged": false,
+      "targetHeightMeters": 0.85,
+      "pivotAlign": "bottom_center",
+      "subMeshes": [
+        "Epidermis",
+        "Dermis",
+        "Capillary_Vessels",
+        "Hair_Follicles"
+      ],
+      "sourcePolicy": "Procedural Blender cutaway or verified medical CC0 .glb",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    }
+  ],
+  "textures": [
+    {
+      "id": "tex_plaster_wall",
+      "albedo": "textures/plaster_albedo.jpg",
+      "normal": "textures/plaster_normal.jpg",
+      "roughness": "textures/plaster_rough.jpg",
+      "tileScale": [
+        3,
+        3
+      ],
+      "license": "CC0 AmbientCG",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "tex_tile_floor",
+      "albedo": "textures/tile_ceramic_albedo.jpg",
+      "normal": "textures/tile_ceramic_normal.jpg",
+      "roughness": "textures/tile_ceramic_rough.jpg",
+      "tileScale": [
+        6,
+        6
+      ],
+      "license": "CC0 AmbientCG",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "tex_wood_bed",
+      "albedo": "textures/wood_oak_albedo.jpg",
+      "normal": "textures/wood_oak_normal.jpg",
+      "roughness": "textures/wood_oak_rough.jpg",
+      "tileScale": [
+        2,
+        2
+      ],
+      "license": "CC0 Poly Haven",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "tex_skin_macro",
+      "albedo": "textures/skin_pore_albedo.jpg",
+      "normal": "textures/skin_pore_normal.jpg",
+      "roughness": "textures/skin_pore_rough.jpg",
+      "tileScale": [
+        4,
+        4
+      ],
+      "license": "CC0",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    }
+  ],
+  "hdri": [
+    {
+      "id": "hdri_night_room",
+      "file": "hdri/night_interior_1k.hdr",
+      "rotationY": 0.4,
+      "license": "CC0 Poly Haven",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    },
+    {
+      "id": "hdri_morning_sun",
+      "file": "hdri/morning_window_1k.hdr",
+      "rotationY": 1.1,
+      "license": "CC0 Poly Haven",
+      "status": "FALLBACK_PROCEDURAL",
+      "onDisk": false,
+      "fallbackNote": "Sandbox tanpa akses host aset; scene memakai stand-in prosedural ter-tag."
+    }
+  ],
+  "audio": [
+    {
+      "id": "vo_full",
+      "file": "audio/vo_full.wav",
+      "sampleRateHz": 48000,
+      "role": "narration",
+      "onDisk": true
+    },
+    {
+      "id": "amb_night",
+      "file": "audio/amb_bedroom_night.wav",
+      "sampleRateHz": 48000,
+      "gainDb": -26,
+      "role": "ambience",
+      "onDisk": true
+    },
+    {
+      "id": "sfx_buzz",
+      "file": "audio/sfx_mosquito_buzz.wav",
+      "sampleRateHz": 48000,
+      "gainDb": -14,
+      "role": "foley",
+      "onDisk": true
+    },
+    {
+      "id": "sfx_whip",
+      "file": "audio/sfx_whip_whoosh.wav",
+      "sampleRateHz": 48000,
+      "gainDb": -12,
+      "role": "transition",
+      "onDisk": true
+    },
+    {
+      "id": "sfx_slap",
+      "file": "audio/sfx_hand_slap_miss.wav",
+      "sampleRateHz": 48000,
+      "gainDb": -10,
+      "role": "foley",
+      "onDisk": true
+    },
+    {
+      "id": "sfx_blip",
+      "file": "audio/sfx_pill_blip.wav",
+      "sampleRateHz": 48000,
+      "gainDb": -16,
+      "role": "ui",
+      "onDisk": true
+    }
+  ],
+  "fonts": [
+    {
+      "id": "font_ui",
+      "file": "fonts/PlusJakartaSans-SemiBold.ttf",
+      "weight": 600,
+      "onDisk": true
+    },
+    {
+      "id": "font_pill",
+      "file": "fonts/Inter-ExtraBold.ttf",
+      "weight": 800,
+      "onDisk": true
+    }
+  ]
+}

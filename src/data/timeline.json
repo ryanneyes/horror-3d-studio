@@ -1,0 +1,247 @@
+{
+  "project": {
+    "id": "ep01_nyamuk_pilih_kamu",
+    "title": "Kenapa Nyamuk Selalu Milih Gigit Kamu?",
+    "fps": 30,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "audioSampleRate": 48000
+  },
+  "scenes": [
+    {
+      "id": "s00_hook_thumbnail",
+      "startSec": 0.0,
+      "durationSec": 5.58,
+      "voText": "Dua orang tidur sekamar, tapi yang bentol satu badan cuma kamu doang.",
+      "transitionOut": "whip_pan_right",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_buzz",
+          "atOffsetSec": 0.2
+        }
+      ],
+      "calloutPill": null,
+      "targetRing": {
+        "enabled": true,
+        "targetAsset": "insect_mosquito_hero",
+        "doubleRing": true
+      }
+    },
+    {
+      "id": "s01_co2_magnet",
+      "startSec": 5.58,
+      "durationSec": 7.18,
+      "voText": "Masalahnya bukan karena kamu kurang mandi, tapi karena napas kamu ngeluarin karbon dioksida lebih banyak.",
+      "transitionOut": "whip_pan_left",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        },
+        {
+          "asset": "sfx_blip",
+          "atOffsetSec": 2.0
+        }
+      ],
+      "calloutPill": {
+        "text": "CO₂ • 50 METER",
+        "showAtSec": 2.0,
+        "durationSec": 3.2
+      },
+      "targetRing": null
+    },
+    {
+      "id": "s02_radar_antenna",
+      "startSec": 12.76,
+      "durationSec": 7.54,
+      "voText": "Dari jarak sampai lima puluh meter, sensor antena nyamuk langsung ngunci jejak gas CO₂ itu di udara.",
+      "transitionOut": "macro_dive",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        },
+        {
+          "asset": "sfx_buzz",
+          "atOffsetSec": 0.6
+        }
+      ],
+      "calloutPill": null,
+      "targetRing": {
+        "enabled": true,
+        "targetAsset": "insect_mosquito_hero",
+        "doubleRing": false
+      }
+    },
+    {
+      "id": "s03_slap_miss",
+      "startSec": 20.3,
+      "durationSec": 6.58,
+      "voText": "Kamu reflek nepak tangan, tapi angin dorongan telapakmu bikin nyamuknya sudah kabur duluan.",
+      "transitionOut": "whip_pan_down",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_slap",
+          "atOffsetSec": 1.8
+        }
+      ],
+      "calloutPill": null,
+      "targetRing": null
+    },
+    {
+      "id": "s04_thermal_and_lactic",
+      "startSec": 26.88,
+      "durationSec": 9.5,
+      "voText": "Begitu dekat, nyamuk ganti radar ke panas tubuh dan bau keringat. Asam laktat di kulitmu itu kayak parfum undangan makan.",
+      "transitionOut": "macro_cutaway",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        },
+        {
+          "asset": "sfx_blip",
+          "atOffsetSec": 3.4
+        }
+      ],
+      "calloutPill": {
+        "text": "ASAM LAKTAT",
+        "showAtSec": 3.4,
+        "durationSec": 3.5
+      },
+      "targetRing": null
+    },
+    {
+      "id": "s05_skin_cutaway",
+      "startSec": 36.38,
+      "durationSec": 8.74,
+      "voText": "Di bawah mikroskop, bakteri alami kulitmu memecah keringat jadi zat kimia unik. Jadi baumu beda banget sama temanmu.",
+      "transitionOut": "whip_pan_right",
+      "mood": "studioComparison",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        }
+      ],
+      "calloutPill": {
+        "text": "BAKTERI KULIT",
+        "showAtSec": 2.2,
+        "durationSec": 3.2
+      },
+      "targetRing": null
+    },
+    {
+      "id": "s06_blood_type_compare",
+      "startSec": 45.12,
+      "durationSec": 7.86,
+      "voText": "Plus, beberapa riset juga bilang pemilik golongan darah O lebih sering diserbu dibanding golongan darah A.",
+      "transitionOut": "whip_pan_left",
+      "mood": "studioComparison",
+      "sfxCues": [
+        {
+          "asset": "sfx_blip",
+          "atOffsetSec": 1.6
+        }
+      ],
+      "calloutPill": {
+        "text": "GOLONGAN O vs A",
+        "showAtSec": 1.6,
+        "durationSec": 3.8
+      },
+      "targetRing": null
+    },
+    {
+      "id": "s07_only_female",
+      "startSec": 52.98,
+      "durationSec": 9.02,
+      "voText": "Fakta lainnya, nyamuk jantan nggak pernah gigit manusia. Yang nyedot darah cuma nyamuk betina buat nutrisi telurnya.",
+      "transitionOut": "macro_dive",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        }
+      ],
+      "calloutPill": null,
+      "targetRing": {
+        "enabled": true,
+        "targetAsset": "insect_mosquito_hero",
+        "doubleRing": true
+      }
+    },
+    {
+      "id": "s08_dark_clothes",
+      "startSec": 62.0,
+      "durationSec": 7.78,
+      "voText": "Kalau kamu tidur pakai baju gelap warna hitam atau biru tua, nyamuk makin gampang ngeliat siluet tubuhmu.",
+      "transitionOut": "whip_pan_up",
+      "mood": "indoorNightBedroom",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        }
+      ],
+      "calloutPill": {
+        "text": "WARNA GELAP",
+        "showAtSec": 1.8,
+        "durationSec": 3.0
+      },
+      "targetRing": null
+    },
+    {
+      "id": "s09_fan_solution",
+      "startSec": 69.78,
+      "durationSec": 9.74,
+      "voText": "Cara paling murah ngakalinnya gampang: nyalain kipas angin. Arus angin bikin nyamuk susah terbang dan langsung memecah jejak CO₂-mu.",
+      "transitionOut": "whip_pan_right",
+      "mood": "morningTransition",
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "atOffsetSec": 0.0
+        },
+        {
+          "asset": "sfx_blip",
+          "atOffsetSec": 2.0
+        }
+      ],
+      "calloutPill": {
+        "text": "KIPAS ANGIN",
+        "showAtSec": 2.0,
+        "durationSec": 3.2
+      },
+      "targetRing": null
+    },
+    {
+      "id": "s10_punchline_outro",
+      "startSec": 79.52,
+      "durationSec": 6.8,
+      "voText": "Jadi kalau tiap malam cuma kamu yang garuk-garuk, bukan salah nasib. Kamu memang menu favorit satu kamar.",
+      "transitionOut": "fade_out",
+      "mood": "morningWindow",
+      "sfxCues": [
+        {
+          "asset": "sfx_buzz",
+          "atOffsetSec": 3.5
+        }
+      ],
+      "calloutPill": null,
+      "targetRing": {
+        "enabled": true,
+        "targetAsset": "insect_mosquito_hero",
+        "doubleRing": false
+      }
+    }
+  ],
+  "totalDurationInFrames": 2590
+}

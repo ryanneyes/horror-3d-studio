@@ -1,0 +1,169 @@
+project:
+  id: ep01_nyamuk_pilih_kamu
+  title: "Kenapa Nyamuk Selalu Milih Gigit Kamu?"
+  fps: 30
+  resolution: [1080, 1920]
+  audio_sample_rate: 48000
+  voice_profile:
+    provider: edge-tts
+    voice_id: id-ID-GadisNeural
+    rate: "+4%"
+    pitch: "+1Hz"
+  watermark:
+    enabled: true
+    position: top_right
+    contrast_mode: auto
+    hide_on_frame_0: false
+  thumbnail_frame: 0
+
+scenes:
+  - id: s00_hook_thumbnail
+    start_sec: 0.000
+    duration_sec: 5.580
+    vo_text: "Dua orang tidur sekamar, tapi yang bentol satu badan cuma kamu doang."
+    transition_out: whip_pan_right
+    mood: indoorNightBedroom
+    camera_preset: hero_push_macro
+    target_ring:
+      enabled: true
+      target_asset: insect_mosquito_hero
+      double_ring: true
+    callout_pill: null
+    sfx_cues:
+      - { asset: sfx_buzz, at_offset_sec: 0.2 }
+
+  - id: s01_co2_magnet
+    start_sec: 5.580
+    duration_sec: 7.180
+    vo_text: "Masalahnya bukan karena kamu kurang mandi, tapi karena napas kamu ngeluarin karbon dioksida lebih banyak."
+    transition_out: whip_pan_left
+    mood: indoorNightBedroom
+    camera_preset: pull_reveal_two_sleepers
+    shader_overlay: co2_plume_particles
+    callout_pill: { text: "CO₂ • 50 METER", show_at_sec: 2.0, duration_sec: 3.2 }
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+      - { asset: sfx_blip, at_offset_sec: 2.0 }
+
+  - id: s02_radar_antenna
+    start_sec: 12.760
+    duration_sec: 7.540
+    vo_text: "Dari jarak sampai lima puluh meter, sensor antena nyamuk langsung ngunci jejak gas CO₂ itu di udara."
+    transition_out: macro_dive
+    mood: indoorNightBedroom
+    camera_preset: track_mosquito_flight
+    shader_overlay: sonar_emission_lines
+    target_ring:
+      enabled: true
+      target_asset: insect_mosquito_hero
+      double_ring: false
+    callout_pill: null
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+      - { asset: sfx_buzz, at_offset_sec: 0.6 }
+
+  - id: s03_slap_miss
+    start_sec: 20.300
+    duration_sec: 6.580
+    vo_text: "Kamu reflek nepak tangan, tapi angin dorongan telapakmu bikin nyamuknya sudah kabur duluan."
+    transition_out: whip_pan_down
+    mood: indoorNightBedroom
+    camera_preset: slowmo_slap_dodge
+    anti_clip_guard: human_slap_clearance_0.24m
+    callout_pill: null
+    sfx_cues:
+      - { asset: sfx_slap, at_offset_sec: 1.8 }
+
+  - id: s04_thermal_and_lactic
+    start_sec: 26.880
+    duration_sec: 9.500
+    vo_text: "Begitu dekat, nyamuk ganti radar ke panas tubuh dan bau keringat. Asam laktat di kulitmu itu kayak parfum undangan makan."
+    transition_out: macro_cutaway
+    mood: indoorNightBedroom
+    camera_preset: orbit_thermal_human
+    shader_overlay: thermal_xray_body
+    callout_pill: { text: "ASAM LAKTAT", show_at_sec: 3.4, duration_sec: 3.5 }
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+      - { asset: sfx_blip, at_offset_sec: 3.4 }
+
+  - id: s05_skin_cutaway
+    start_sec: 36.380
+    duration_sec: 8.740
+    vo_text: "Di bawah mikroskop, bakteri alami kulitmu memecah keringat jadi zat kimia unik. Jadi baumu beda banget sama temanmu."
+    transition_out: whip_pan_right
+    mood: studioComparison
+    camera_preset: dolly_skin_cross_section
+    callout_pill: { text: "BAKTERI KULIT", show_at_sec: 2.2, duration_sec: 3.2 }
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+
+  - id: s06_blood_type_compare
+    start_sec: 45.120
+    duration_sec: 7.860
+    vo_text: "Plus, beberapa riset juga bilang pemilik golongan darah O lebih sering diserbu dibanding golongan darah A."
+    transition_out: whip_pan_left
+    mood: studioComparison
+    camera_preset: studio_split_compare
+    callout_pill: { text: "GOLONGAN O vs A", show_at_sec: 1.6, duration_sec: 3.8 }
+    sfx_cues:
+      - { asset: sfx_blip, at_offset_sec: 1.6 }
+
+  - id: s07_only_female
+    start_sec: 52.980
+    duration_sec: 9.020
+    vo_text: "Fakta lainnya, nyamuk jantan nggak pernah gigit manusia. Yang nyedot darah cuma nyamuk betina buat nutrisi telurnya."
+    transition_out: macro_dive
+    mood: indoorNightBedroom
+    camera_preset: xray_abdomen_closeup
+    shader_overlay: xray_glow_abdomen
+    target_ring:
+      enabled: true
+      target_asset: insect_mosquito_hero
+      double_ring: true
+    callout_pill: null
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+
+  - id: s08_dark_clothes
+    start_sec: 62.000
+    duration_sec: 7.780
+    vo_text: "Kalau kamu tidur pakai baju gelap warna hitam atau biru tua, nyamuk makin gampang ngeliat siluet tubuhmu."
+    transition_out: whip_pan_up
+    mood: indoorNightBedroom
+    camera_preset: overhead_contrast_pan
+    callout_pill: { text: "WARNA GELAP", show_at_sec: 1.8, duration_sec: 3.0 }
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+
+  - id: s09_fan_solution
+    start_sec: 69.780
+    duration_sec: 9.740
+    vo_text: "Cara paling murah ngakalinnya gampang: nyalain kipas angin. Arus angin bikin nyamuk susah terbang dan langsung memecah jejak CO₂-mu."
+    transition_out: whip_pan_right
+    mood: morningTransition
+    camera_preset: fan_wind_sweep
+    shader_overlay: cool_air_streaks
+    callout_pill: { text: "KIPAS ANGIN", show_at_sec: 2.0, duration_sec: 3.2 }
+    sfx_cues:
+      - { asset: sfx_whip, at_offset_sec: 0.0 }
+      - { asset: sfx_blip, at_offset_sec: 2.0 }
+
+  - id: s10_punchline_outro
+    start_sec: 79.520
+    duration_sec: 6.800
+    vo_text: "Jadi kalau tiap malam cuma kamu yang garuk-garuk, bukan salah nasib. Kamu memang menu favorit satu kamar."
+    transition_out: fade_out
+    mood: morningWindow
+    camera_preset: final_pull_out_smile
+    target_ring:
+      enabled: true
+      target_asset: insect_mosquito_hero
+      double_ring: false
+    callout_pill: null
+    sfx_cues:
+      - { asset: sfx_buzz, at_offset_sec: 3.5 }
+
+# Catatan Audio-First: setelah scripts/generate_vo_and_timestamps.py dijalankan,
+# nilai start_sec & duration_sec di atas WAJIB diperbarui otomatis dari durasi
+# WAV hasil TTS agar selisih A/V <= 0.05s (Gate 3).

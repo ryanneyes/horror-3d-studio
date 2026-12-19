@@ -1,0 +1,191 @@
+{
+  "phrases": [
+    {
+      "startFrame": 0,
+      "endFrame": 55,
+      "line1": "Dua orang tidur sekamar,"
+    },
+    {
+      "startFrame": 57,
+      "endFrame": 157,
+      "line1": "tapi yang bentol satu",
+      "line2": "badan cuma kamu doang."
+    },
+    {
+      "startFrame": 167,
+      "endFrame": 249,
+      "line1": "Masalahnya bukan karena",
+      "line2": "kamu kurang mandi,"
+    },
+    {
+      "startFrame": 251,
+      "endFrame": 354,
+      "line1": "tapi karena napas kamu",
+      "line2": "ngeluarin karbon dioksida lebih"
+    },
+    {
+      "startFrame": 354,
+      "endFrame": 372,
+      "line1": "banyak."
+    },
+    {
+      "startFrame": 383,
+      "endFrame": 459,
+      "line1": "Dari jarak sampai",
+      "line2": "lima puluh meter,"
+    },
+    {
+      "startFrame": 460,
+      "endFrame": 568,
+      "line1": "sensor antena nyamuk langsung",
+      "line2": "ngunci jejak gas CO₂"
+    },
+    {
+      "startFrame": 569,
+      "endFrame": 599,
+      "line1": "itu di udara."
+    },
+    {
+      "startFrame": 609,
+      "endFrame": 660,
+      "line1": "Kamu reflek nepak tangan,"
+    },
+    {
+      "startFrame": 662,
+      "endFrame": 777,
+      "line1": "tapi angin dorongan telapakmu",
+      "line2": "bikin nyamuknya sudah kabur"
+    },
+    {
+      "startFrame": 777,
+      "endFrame": 796,
+      "line1": "duluan."
+    },
+    {
+      "startFrame": 806,
+      "endFrame": 911,
+      "line1": "Begitu dekat, nyamuk ganti",
+      "line2": "radar ke panas tubuh"
+    },
+    {
+      "startFrame": 912,
+      "endFrame": 953,
+      "line1": "dan bau keringat."
+    },
+    {
+      "startFrame": 955,
+      "endFrame": 1061,
+      "line1": "Asam laktat di kulitmu",
+      "line2": "itu kayak parfum undangan"
+    },
+    {
+      "startFrame": 1062,
+      "endFrame": 1080,
+      "line1": "makan."
+    },
+    {
+      "startFrame": 1091,
+      "endFrame": 1217,
+      "line1": "Di bawah mikroskop, bakteri",
+      "line2": "alami kulitmu memecah keringat"
+    },
+    {
+      "startFrame": 1218,
+      "endFrame": 1263,
+      "line1": "jadi zat kimia unik."
+    },
+    {
+      "startFrame": 1264,
+      "endFrame": 1342,
+      "line1": "Jadi baumu beda",
+      "line2": "banget sama temanmu."
+    },
+    {
+      "startFrame": 1354,
+      "endFrame": 1472,
+      "line1": "Plus, beberapa riset juga",
+      "line2": "bilang pemilik golongan darah"
+    },
+    {
+      "startFrame": 1472,
+      "endFrame": 1580,
+      "line1": "O lebih sering diserbu",
+      "line2": "dibanding golongan darah A."
+    },
+    {
+      "startFrame": 1589,
+      "endFrame": 1716,
+      "line1": "Fakta lainnya, nyamuk jantan",
+      "line2": "nggak pernah gigit manusia."
+    },
+    {
+      "startFrame": 1718,
+      "endFrame": 1823,
+      "line1": "Yang nyedot darah cuma",
+      "line2": "nyamuk betina buat nutrisi"
+    },
+    {
+      "startFrame": 1824,
+      "endFrame": 1848,
+      "line1": "telurnya."
+    },
+    {
+      "startFrame": 1860,
+      "endFrame": 1952,
+      "line1": "Kalau kamu tidur pakai",
+      "line2": "baju gelap warna hitam"
+    },
+    {
+      "startFrame": 1953,
+      "endFrame": 2060,
+      "line1": "atau biru tua, nyamuk",
+      "line2": "makin gampang ngeliat siluet"
+    },
+    {
+      "startFrame": 2061,
+      "endFrame": 2083,
+      "line1": "tubuhmu."
+    },
+    {
+      "startFrame": 2093,
+      "endFrame": 2175,
+      "line1": "Cara paling murah",
+      "line2": "ngakalinnya gampang:"
+    },
+    {
+      "startFrame": 2177,
+      "endFrame": 2222,
+      "line1": "nyalain kipas angin."
+    },
+    {
+      "startFrame": 2224,
+      "endFrame": 2325,
+      "line1": "Arus angin bikin nyamuk",
+      "line2": "susah terbang dan langsung"
+    },
+    {
+      "startFrame": 2327,
+      "endFrame": 2375,
+      "line1": "memecah jejak CO₂-mu."
+    },
+    {
+      "startFrame": 2386,
+      "endFrame": 2474,
+      "line1": "Jadi kalau tiap malam",
+      "line2": "cuma kamu yang garuk-garuk,"
+    },
+    {
+      "startFrame": 2476,
+      "endFrame": 2511,
+      "line1": "bukan salah nasib."
+    },
+    {
+      "startFrame": 2513,
+      "endFrame": 2580,
+      "line1": "Kamu memang menu",
+      "line2": "favorit satu kamar."
+    }
+  ],
+  "timestampSource": "external-tts-proportional,silent-placeholder-proportional",
+  "voiceId": "id-ID-GadisNeural"
+}

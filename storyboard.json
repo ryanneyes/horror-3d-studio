@@ -1,0 +1,525 @@
+{
+  "storyboardVersion": "1.0.0",
+  "episodeId": "ep01_nyamuk_pilih_kamu",
+  "totalDurationSec": 86.32,
+  "shots": [
+    {
+      "shotId": "s00_hook_thumbnail",
+      "frameRange": [
+        0,
+        167
+      ],
+      "shotType": "Hero Close-Up / Built-In Thumbnail",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 40,
+        "startPos": [
+          0.18,
+          1.38,
+          1.12
+        ],
+        "endPos": [
+          0.08,
+          1.3,
+          0.85
+        ],
+        "startTarget": [
+          0.0,
+          1.05,
+          -0.35
+        ],
+        "endTarget": [
+          0.02,
+          1.02,
+          -0.45
+        ],
+        "whipBlurOnExit": true
+      },
+      "thumbnailOverlay": {
+        "enabledOnFrameRange": [
+          0,
+          42
+        ],
+        "headlineTop": "KENAPA NYAMUK",
+        "headlineAccent": "SELALU MILIH KAMU?"
+      },
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": true,
+          "radius": 0.14
+        }
+      ],
+      "qaCheck": "Pastikan Frame 0 tajam, wajah sleeper terlihat jelas, dan headline thumbnail tidak menutupi nyamuk."
+    },
+    {
+      "shotId": "s01_co2_magnet",
+      "frameRange": [
+        167,
+        383
+      ],
+      "shotType": "Elevated Two-Shot Reveal",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 42,
+        "startPos": [
+          -0.95,
+          2.25,
+          2.15
+        ],
+        "endPos": [
+          0.55,
+          2.05,
+          1.85
+        ],
+        "startTarget": [
+          0.0,
+          0.9,
+          -0.4
+        ],
+        "endTarget": [
+          -0.25,
+          0.95,
+          -0.4
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "co2_plume_from_mouth_male_a_3x_denser"
+      ],
+      "pills": [
+        {
+          "text": "CO₂ • 50 METER",
+          "localFrameStart": 60,
+          "localFrameEnd": 156
+        }
+      ],
+      "qaCheck": "Arah aliran CO₂ keluar tepat dari posisi tulang kepala karakter A dan tidak menembus bantal."
+    },
+    {
+      "shotId": "s02_radar_antenna",
+      "frameRange": [
+        383,
+        609
+      ],
+      "shotType": "Dynamic Aerial Chase Macro",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 38,
+        "startPos": [
+          0.8,
+          1.65,
+          1.4
+        ],
+        "endPos": [
+          0.1,
+          1.25,
+          0.55
+        ],
+        "startTarget": [
+          0.0,
+          1.2,
+          0.0
+        ],
+        "endTarget": [
+          0.0,
+          1.15,
+          -0.15
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "antenna_glow_xray_yellow"
+      ],
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": false,
+          "radius": 0.16
+        }
+      ],
+      "qaCheck": "Sayap nyamuk bergetar berbasis sin(frame * freq) dan antena menyala halus."
+    },
+    {
+      "shotId": "s03_slap_miss",
+      "frameRange": [
+        609,
+        806
+      ],
+      "shotType": "Low-Angle Slow-Motion Action",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 44,
+        "startPos": [
+          0.42,
+          1.15,
+          0.92
+        ],
+        "endPos": [
+          0.35,
+          1.05,
+          0.78
+        ],
+        "startTarget": [
+          -0.2,
+          1.02,
+          -0.35
+        ],
+        "endTarget": [
+          -0.2,
+          1.0,
+          -0.35
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "cool_air_pressure_streaks_vertical"
+      ],
+      "qaCheck": "WAJIB FIX video_4 00:35: Jarak tangan kanan ke dada minimal >= 0.24m (nol arm-torso clipping)."
+    },
+    {
+      "shotId": "s04_thermal_and_lactic",
+      "frameRange": [
+        806,
+        1091
+      ],
+      "shotType": "Orbital Thermal Scan",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 40,
+        "startPos": [
+          -1.2,
+          1.8,
+          1.6
+        ],
+        "endPos": [
+          1.1,
+          1.5,
+          1.5
+        ],
+        "startTarget": [
+          -0.25,
+          0.95,
+          -0.3
+        ],
+        "endTarget": [
+          -0.25,
+          0.95,
+          -0.3
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "fresnel_thermal_orange_on_male_a"
+      ],
+      "pills": [
+        {
+          "text": "ASAM LAKTAT",
+          "localFrameStart": 102,
+          "localFrameEnd": 207
+        }
+      ],
+      "qaCheck": "Karakter A bersinar oranye-merah lebih panas dibanding karakter B (biru redup)."
+    },
+    {
+      "shotId": "s05_skin_cutaway",
+      "frameRange": [
+        1091,
+        1354
+      ],
+      "shotType": "Studio Macro Cross-Section",
+      "visibleAssets": [
+        "prop_skin_block"
+      ],
+      "camera": {
+        "fov": 36,
+        "startPos": [
+          0.0,
+          0.95,
+          2.25
+        ],
+        "endPos": [
+          0.22,
+          0.72,
+          1.65
+        ],
+        "startTarget": [
+          0.0,
+          0.35,
+          0.0
+        ],
+        "endTarget": [
+          0.0,
+          0.35,
+          0.0
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "sweat_droplet_microbe_glow"
+      ],
+      "pills": [
+        {
+          "text": "BAKTERI KULIT",
+          "localFrameStart": 66,
+          "localFrameEnd": 162
+        }
+      ],
+      "qaCheck": "Lapisan epidermis/dermis/kapiler bersih tanpa Z-fighting."
+    },
+    {
+      "shotId": "s06_blood_type_compare",
+      "frameRange": [
+        1354,
+        1589
+      ],
+      "shotType": "Studio Clean Slate Comparison (Ala video_6 00:10)",
+      "visibleAssets": [
+        "char_human_male_a",
+        "char_human_male_b"
+      ],
+      "camera": {
+        "fov": 38,
+        "startPos": [
+          0.0,
+          1.15,
+          3.1
+        ],
+        "endPos": [
+          0.0,
+          1.12,
+          2.7
+        ],
+        "startTarget": [
+          0.0,
+          0.95,
+          0.0
+        ],
+        "endTarget": [
+          0.0,
+          0.95,
+          0.0
+        ],
+        "whipBlurOnExit": true
+      },
+      "pills": [
+        {
+          "text": "GOLONGAN O vs A",
+          "localFrameStart": 48,
+          "localFrameEnd": 162
+        }
+      ],
+      "qaCheck": "Latar belakang solid #374269 bersih; sebaran ikon nyamuk lebih banyak mengelilingi sisi O."
+    },
+    {
+      "shotId": "s07_only_female",
+      "frameRange": [
+        1589,
+        1860
+      ],
+      "shotType": "Macro X-Ray Side Profile (Ala video_4 00:25)",
+      "visibleAssets": [
+        "insect_mosquito_hero",
+        "prop_skin_block"
+      ],
+      "camera": {
+        "fov": 34,
+        "startPos": [
+          0.95,
+          0.58,
+          0.65
+        ],
+        "endPos": [
+          0.68,
+          0.52,
+          0.45
+        ],
+        "startTarget": [
+          0.0,
+          0.48,
+          0.0
+        ],
+        "endTarget": [
+          0.0,
+          0.48,
+          0.0
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "xray_abdomen_yellow_glow"
+      ],
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": true,
+          "radius": 0.12
+        }
+      ],
+      "qaCheck": "Kaki nyamuk menyentuh permukaan kulit prop_skin_block tanpa menembus/melayang."
+    },
+    {
+      "shotId": "s08_dark_clothes",
+      "frameRange": [
+        1860,
+        2093
+      ],
+      "shotType": "Overhead Silhouette Contrast",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b"
+      ],
+      "camera": {
+        "fov": 44,
+        "startPos": [
+          0.0,
+          3.1,
+          1.2
+        ],
+        "endPos": [
+          0.0,
+          2.75,
+          0.95
+        ],
+        "startTarget": [
+          0.0,
+          0.6,
+          -0.3
+        ],
+        "endTarget": [
+          0.0,
+          0.6,
+          -0.3
+        ],
+        "whipBlurOnExit": true
+      },
+      "pills": [
+        {
+          "text": "WARNA GELAP",
+          "localFrameStart": 54,
+          "localFrameEnd": 144
+        }
+      ],
+      "qaCheck": "Kontras baju hitam (A) vs kaos putih (B) jelas terlihat dari atas."
+    },
+    {
+      "shotId": "s09_fan_solution",
+      "frameRange": [
+        2093,
+        2386
+      ],
+      "shotType": "Side Tracking Wind Sweep",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "prop_fan_standing",
+        "char_human_male_a",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 42,
+        "startPos": [
+          -1.45,
+          1.35,
+          1.85
+        ],
+        "endPos": [
+          1.15,
+          1.45,
+          1.85
+        ],
+        "startTarget": [
+          0.0,
+          0.95,
+          -0.2
+        ],
+        "endTarget": [
+          0.0,
+          0.95,
+          -0.2
+        ],
+        "whipBlurOnExit": true
+      },
+      "shaders": [
+        "cool_air_streamlines_blowing_co2_away"
+      ],
+      "pills": [
+        {
+          "text": "KIPAS ANGIN",
+          "localFrameStart": 60,
+          "localFrameEnd": 156
+        }
+      ],
+      "qaCheck": "Dasar kipas angin menyentuh lantai keramik (y_min == 0.000m) dan baling-baling berputar deterministik."
+    },
+    {
+      "shotId": "s10_punchline_outro",
+      "frameRange": [
+        2386,
+        2590
+      ],
+      "shotType": "Warm Morning Pull-Back",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "prop_fan_standing",
+        "insect_mosquito_hero"
+      ],
+      "camera": {
+        "fov": 42,
+        "startPos": [
+          0.25,
+          1.25,
+          1.2
+        ],
+        "endPos": [
+          -0.35,
+          2.05,
+          2.6
+        ],
+        "startTarget": [
+          0.0,
+          0.95,
+          -0.35
+        ],
+        "endTarget": [
+          0.0,
+          0.9,
+          -0.4
+        ],
+        "whipBlurOnExit": false
+      },
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": false,
+          "radius": 0.14
+        }
+      ],
+      "qaCheck": "Transisi cahaya pagi masuk lewat jendela dengan bayangan gobo garis rapi (ala video_3 00:00)."
+    }
+  ]
+}

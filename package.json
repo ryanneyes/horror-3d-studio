@@ -1,0 +1,39 @@
+{
+  "name": "pbr-3d-docu-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Semi-Realistic PBR 3D Science & Documentary Shorts Engine (9:16, 1080x1920@30) — Remotion + React Three Fiber. Episode 01: Kenapa Nyamuk Selalu Milih Gigit Kamu?",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit",
+    "vo": "python3 scripts/generate_vo_and_timestamps.py",
+    "sfx": "python3 scripts/synthesize_sfx.py",
+    "verify": "node scripts/verify_assets_and_sync.mjs",
+    "verify:write": "node scripts/verify_assets_and_sync.mjs --write",
+    "qa:still": "node scripts/render_qa.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0",
+    "three-stdlib": "2.36.1"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "yaml": "2.9.1"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

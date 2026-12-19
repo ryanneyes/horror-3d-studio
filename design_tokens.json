@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "styleName": "Semi-Realistic PBR 3D Documentary Shorts",
+    "version": "1.0.0",
+    "referenceFiles": [
+      "1000673257.mp4",
+      "1000673258.mp4",
+      "1000673259.mp4",
+      "1000673260.mp4",
+      "1000673261.mp4",
+      "1000673262.mp4",
+      "1000673263.mp4"
+    ]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "safeZonesPx": {
+      "topHeaderMaxY": 192,
+      "focus3DStartY": 230,
+      "focus3DEndY": 1267,
+      "subtitleCenterY": 1410,
+      "bottomPlatformUiStartY": 1536,
+      "horizontalMarginX": 72
+    }
+  },
+  "palette": {
+    "brand": {
+      "watermarkLight": "#FFFFFF",
+      "watermarkAccent": "#F59E0B",
+      "targetRingPrimary": "#FACC15",
+      "targetRingGlow": "#FDE047",
+      "targetRingOuterAlpha": 0.45
+    },
+    "environmentMoods": {
+      "daytimeOutdoor": {
+        "skyTop": "#5D9CE6",
+        "skyHorizon": "#DCEAF8",
+        "sunColor": "#FFF4DC",
+        "fogColor": "#C9DAEB",
+        "groundSoil": "#8C583B",
+        "grassAccent": "#4B6F36"
+      },
+      "goldenHour": {
+        "skyTop": "#3B4268",
+        "skyHorizon": "#F0A85B",
+        "sunColor": "#FFAE5C",
+        "fogColor": "#B87A4B"
+      },
+      "indoorNightBedroom": {
+        "wallPlaster": "#C9BEB0",
+        "tileFloor": "#D8D4CC",
+        "ambientDark": "#141824",
+        "ceilingBulbWarm": "#FFE9C4",
+        "sheetFabric": "#E2E8F0",
+        "blanketStripe": "#7C93B0"
+      },
+      "morningTransition": {
+        "wallPlaster": "#D8CEC2",
+        "tileFloor": "#E2DDD6",
+        "ambientTint": "#4D607D",
+        "windowBeamColor": "#FFDDA6"
+      },
+      "morningWindow": {
+        "wallPlaster": "#E6DDD2",
+        "tileFloor": "#ECE8E1",
+        "ambientTint": "#9BBCE0",
+        "windowBeamColor": "#FFF1D0",
+        "goboShadowAlpha": 0.36
+      },
+      "studioComparison": {
+        "backdrop": "#374269",
+        "highlightWarm": "#F4C430",
+        "neutralWhite": "#F5F7FA"
+      },
+      "acidTurquoiseWater": {
+        "surfaceDeep": "#185D66",
+        "surfaceShallow": "#2FA5A8",
+        "underwaterFog": "#195A62",
+        "riverMuddyContrast": "#7C5E3E"
+      }
+    },
+    "scientificOverlays": {
+      "co2GasCyan": "#38BDF8",
+      "thermalHeatOrange": "#FF6B2B",
+      "thermalCoreRed": "#EF4444",
+      "xrayToxinYellow": "#FFF066",
+      "coolAirStreak": "#BAE6FD",
+      "genePurple": "#9370DB",
+      "geneOrange": "#F59E0B"
+    },
+    "ui": {
+      "subtitleText": "#FFFFFF",
+      "subtitleStroke": "rgba(0, 0, 0, 0.55)",
+      "subtitleShadow": "0 2px 10px rgba(0, 0, 0, 0.90)",
+      "pillBackground": "#FFFFFF",
+      "pillText": "#111827",
+      "pillShadow": "0 6px 20px rgba(0, 0, 0, 0.28)"
+    }
+  },
+  "typography": {
+    "subtitle": {
+      "fontFamily": "Plus Jakarta Sans, Inter, system-ui, sans-serif",
+      "fontWeight": 600,
+      "fontSizePx": 40,
+      "lineHeight": 1.28,
+      "maxLines": 2,
+      "maxWordsPerLine": 4,
+      "textTransform": "none",
+      "letterSpacing": "-0.01em"
+    },
+    "calloutPill": {
+      "fontFamily": "Inter, Plus Jakarta Sans, sans-serif",
+      "fontWeight": 800,
+      "fontSizePx": 34,
+      "paddingX": 26,
+      "paddingY": 12,
+      "borderRadiusPx": 10,
+      "textTransform": "uppercase",
+      "letterSpacing": "0.04em"
+    },
+    "thumbnailTitle": {
+      "fontFamily": "Plus Jakarta Sans, Montserrat, sans-serif",
+      "fontWeight": 800,
+      "fontSizePx": 68,
+      "lineHeight": 1.08,
+      "accentColor": "#FACC15"
+    }
+  },
+  "lighting": {
+    "toneMapping": "ACESFilmic",
+    "exposure": 1.05,
+    "shadowMapSize": 2048,
+    "defaultIndoor": {
+      "hemisphereIntensity": 0.62,
+      "keyLightIntensity": 3.4,
+      "keyLightTemp": "#FFE9C4",
+      "rimLightIntensity": 1.0,
+      "rimLightTemp": "#7DA7D9"
+    },
+    "defaultOutdoor": {
+      "hemisphereIntensity": 0.75,
+      "sunIntensity": 3.1,
+      "sunElevationDeg": 42,
+      "environmentIntensity": 0.8
+    }
+  },
+  "motion": {
+    "defaultEasing": [0.22, 1, 0.36, 1],
+    "whipPan": {
+      "durationFrames": 8,
+      "maxDirectionalBlurPx": 22,
+      "fovKickDeg": 7
+    },
+    "targetRing": {
+      "pulsePeriodFrames": 42,
+      "scaleStart": 0.82,
+      "scaleEnd": 1.38
+    },
+    "calloutPill": {
+      "popInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    "subtitle": {
+      "fadeInFrames": 4,
+      "fadeOutFrames": 4
+    }
+  }
+}

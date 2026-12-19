@@ -1,0 +1,986 @@
+{
+  "scenes": [
+    {
+      "id": "s00_hook_thumbnail",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 5.28,
+      "words": [
+        {
+          "text": "Dua",
+          "offsetSec": 0.0,
+          "durationSec": 0.24127152317880798
+        },
+        {
+          "text": "orang",
+          "offsetSec": 0.2622516556291391,
+          "durationSec": 0.4021192052980133
+        },
+        {
+          "text": "tidur",
+          "offsetSec": 0.699337748344371,
+          "durationSec": 0.4021192052980133
+        },
+        {
+          "text": "sekamar,",
+          "offsetSec": 1.1364238410596028,
+          "durationSec": 0.7077298013245035
+        },
+        {
+          "text": "tapi",
+          "offsetSec": 1.905695364238411,
+          "durationSec": 0.3216953642384106
+        },
+        {
+          "text": "yang",
+          "offsetSec": 2.2553642384105963,
+          "durationSec": 0.3216953642384106
+        },
+        {
+          "text": "bentol",
+          "offsetSec": 2.605033112582782,
+          "durationSec": 0.48254304635761597
+        },
+        {
+          "text": "satu",
+          "offsetSec": 3.12953642384106,
+          "durationSec": 0.3216953642384106
+        },
+        {
+          "text": "badan",
+          "offsetSec": 3.4792052980132455,
+          "durationSec": 0.4021192052980133
+        },
+        {
+          "text": "cuma",
+          "offsetSec": 3.9162913907284773,
+          "durationSec": 0.3216953642384106
+        },
+        {
+          "text": "kamu",
+          "offsetSec": 4.265960264900663,
+          "durationSec": 0.3216953642384106
+        },
+        {
+          "text": "doang.",
+          "offsetSec": 4.6156291390728486,
+          "durationSec": 0.6112211920529802
+        }
+      ]
+    },
+    {
+      "id": "s01_co2_magnet",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 6.88,
+      "words": [
+        {
+          "text": "Masalahnya",
+          "offsetSec": 0.0,
+          "durationSec": 0.6776873661670236
+        },
+        {
+          "text": "bukan",
+          "offsetSec": 0.7366167023554604,
+          "durationSec": 0.3388436830835118
+        },
+        {
+          "text": "karena",
+          "offsetSec": 1.1049250535331905,
+          "durationSec": 0.40661241970021417
+        },
+        {
+          "text": "kamu",
+          "offsetSec": 1.5468950749464667,
+          "durationSec": 0.27107494646680946
+        },
+        {
+          "text": "kurang",
+          "offsetSec": 1.8415417558886509,
+          "durationSec": 0.40661241970021417
+        },
+        {
+          "text": "mandi,",
+          "offsetSec": 2.283511777301927,
+          "durationSec": 0.4608274089935761
+        },
+        {
+          "text": "tapi",
+          "offsetSec": 2.7844111349036402,
+          "durationSec": 0.27107494646680946
+        },
+        {
+          "text": "karena",
+          "offsetSec": 3.0790578158458244,
+          "durationSec": 0.40661241970021417
+        },
+        {
+          "text": "napas",
+          "offsetSec": 3.5210278372591004,
+          "durationSec": 0.3388436830835118
+        },
+        {
+          "text": "kamu",
+          "offsetSec": 3.8893361884368307,
+          "durationSec": 0.27107494646680946
+        },
+        {
+          "text": "ngeluarin",
+          "offsetSec": 4.183982869379015,
+          "durationSec": 0.6099186295503213
+        },
+        {
+          "text": "karbon",
+          "offsetSec": 4.846937901498929,
+          "durationSec": 0.40661241970021417
+        },
+        {
+          "text": "dioksida",
+          "offsetSec": 5.288907922912205,
+          "durationSec": 0.5421498929336189
+        },
+        {
+          "text": "lebih",
+          "offsetSec": 5.878201284796574,
+          "durationSec": 0.3388436830835118
+        },
+        {
+          "text": "banyak.",
+          "offsetSec": 6.246509635974304,
+          "durationSec": 0.5828111349036402
+        }
+      ]
+    },
+    {
+      "id": "s02_radar_antenna",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 7.24,
+      "words": [
+        {
+          "text": "Dari",
+          "offsetSec": 0.0,
+          "durationSec": 0.30837037037037046
+        },
+        {
+          "text": "jarak",
+          "offsetSec": 0.33518518518518525,
+          "durationSec": 0.38546296296296306
+        },
+        {
+          "text": "sampai",
+          "offsetSec": 0.7541666666666669,
+          "durationSec": 0.46255555555555555
+        },
+        {
+          "text": "lima",
+          "offsetSec": 1.2569444444444446,
+          "durationSec": 0.30837037037037046
+        },
+        {
+          "text": "puluh",
+          "offsetSec": 1.59212962962963,
+          "durationSec": 0.38546296296296306
+        },
+        {
+          "text": "meter,",
+          "offsetSec": 2.0111111111111115,
+          "durationSec": 0.5242296296296297
+        },
+        {
+          "text": "sensor",
+          "offsetSec": 2.5809259259259263,
+          "durationSec": 0.46255555555555555
+        },
+        {
+          "text": "antena",
+          "offsetSec": 3.083703703703704,
+          "durationSec": 0.46255555555555555
+        },
+        {
+          "text": "nyamuk",
+          "offsetSec": 3.586481481481482,
+          "durationSec": 0.46255555555555555
+        },
+        {
+          "text": "langsung",
+          "offsetSec": 4.08925925925926,
+          "durationSec": 0.6167407407407409
+        },
+        {
+          "text": "ngunci",
+          "offsetSec": 4.7596296296296305,
+          "durationSec": 0.46255555555555555
+        },
+        {
+          "text": "jejak",
+          "offsetSec": 5.262407407407409,
+          "durationSec": 0.38546296296296306
+        },
+        {
+          "text": "gas",
+          "offsetSec": 5.681388888888891,
+          "durationSec": 0.23127777777777778
+        },
+        {
+          "text": "CO₂",
+          "offsetSec": 5.93277777777778,
+          "durationSec": 0.23127777777777778
+        },
+        {
+          "text": "itu",
+          "offsetSec": 6.184166666666669,
+          "durationSec": 0.23127777777777778
+        },
+        {
+          "text": "di",
+          "offsetSec": 6.435555555555558,
+          "durationSec": 0.15418518518518523
+        },
+        {
+          "text": "udara.",
+          "offsetSec": 6.603148148148151,
+          "durationSec": 0.5859037037037038
+        }
+      ]
+    },
+    {
+      "id": "s03_slap_miss",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 6.28,
+      "words": [
+        {
+          "text": "Kamu",
+          "offsetSec": 0.0,
+          "durationSec": 0.28391154791154793
+        },
+        {
+          "text": "reflek",
+          "offsetSec": 0.30859950859950863,
+          "durationSec": 0.42586732186732196
+        },
+        {
+          "text": "nepak",
+          "offsetSec": 0.7714987714987716,
+          "durationSec": 0.354889434889435
+        },
+        {
+          "text": "tangan,",
+          "offsetSec": 1.1572481572481574,
+          "durationSec": 0.5536275184275185
+        },
+        {
+          "text": "tapi",
+          "offsetSec": 1.7590171990171992,
+          "durationSec": 0.28391154791154793
+        },
+        {
+          "text": "angin",
+          "offsetSec": 2.067616707616708,
+          "durationSec": 0.354889434889435
+        },
+        {
+          "text": "dorongan",
+          "offsetSec": 2.453366093366094,
+          "durationSec": 0.5678230958230959
+        },
+        {
+          "text": "telapakmu",
+          "offsetSec": 3.070565110565111,
+          "durationSec": 0.638800982800983
+        },
+        {
+          "text": "bikin",
+          "offsetSec": 3.7649140049140053,
+          "durationSec": 0.354889434889435
+        },
+        {
+          "text": "nyamuknya",
+          "offsetSec": 4.150663390663391,
+          "durationSec": 0.638800982800983
+        },
+        {
+          "text": "sudah",
+          "offsetSec": 4.845012285012285,
+          "durationSec": 0.354889434889435
+        },
+        {
+          "text": "kabur",
+          "offsetSec": 5.230761670761671,
+          "durationSec": 0.354889434889435
+        },
+        {
+          "text": "duluan.",
+          "offsetSec": 5.616511056511057,
+          "durationSec": 0.6104098280098281
+        }
+      ]
+    },
+    {
+      "id": "s04_thermal_and_lactic",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 9.2,
+      "words": [
+        {
+          "text": "Begitu",
+          "offsetSec": 0.0,
+          "durationSec": 0.47909433962264153
+        },
+        {
+          "text": "dekat,",
+          "offsetSec": 0.5207547169811321,
+          "durationSec": 0.5429735849056604
+        },
+        {
+          "text": "nyamuk",
+          "offsetSec": 1.110943396226415,
+          "durationSec": 0.47909433962264153
+        },
+        {
+          "text": "ganti",
+          "offsetSec": 1.631698113207547,
+          "durationSec": 0.39924528301886797
+        },
+        {
+          "text": "radar",
+          "offsetSec": 2.0656603773584905,
+          "durationSec": 0.39924528301886797
+        },
+        {
+          "text": "ke",
+          "offsetSec": 2.499622641509434,
+          "durationSec": 0.15969811320754718
+        },
+        {
+          "text": "panas",
+          "offsetSec": 2.6732075471698113,
+          "durationSec": 0.39924528301886797
+        },
+        {
+          "text": "tubuh",
+          "offsetSec": 3.107169811320755,
+          "durationSec": 0.39924528301886797
+        },
+        {
+          "text": "dan",
+          "offsetSec": 3.5411320754716984,
+          "durationSec": 0.23954716981132076
+        },
+        {
+          "text": "bau",
+          "offsetSec": 3.8015094339622646,
+          "durationSec": 0.23954716981132076
+        },
+        {
+          "text": "keringat.",
+          "offsetSec": 4.061886792452831,
+          "durationSec": 0.8463999999999998
+        },
+        {
+          "text": "Asam",
+          "offsetSec": 4.981886792452831,
+          "durationSec": 0.31939622641509435
+        },
+        {
+          "text": "laktat",
+          "offsetSec": 5.329056603773585,
+          "durationSec": 0.47909433962264153
+        },
+        {
+          "text": "di",
+          "offsetSec": 5.849811320754718,
+          "durationSec": 0.15969811320754718
+        },
+        {
+          "text": "kulitmu",
+          "offsetSec": 6.0233962264150955,
+          "durationSec": 0.5589433962264151
+        },
+        {
+          "text": "itu",
+          "offsetSec": 6.630943396226416,
+          "durationSec": 0.23954716981132076
+        },
+        {
+          "text": "kayak",
+          "offsetSec": 6.891320754716983,
+          "durationSec": 0.39924528301886797
+        },
+        {
+          "text": "parfum",
+          "offsetSec": 7.325283018867926,
+          "durationSec": 0.47909433962264153
+        },
+        {
+          "text": "undangan",
+          "offsetSec": 7.846037735849058,
+          "durationSec": 0.6387924528301887
+        },
+        {
+          "text": "makan.",
+          "offsetSec": 8.540377358490568,
+          "durationSec": 0.6068528301886792
+        }
+      ]
+    },
+    {
+      "id": "s05_skin_cutaway",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 8.44,
+      "words": [
+        {
+          "text": "Di",
+          "offsetSec": 0.0,
+          "durationSec": 0.15077281553398061
+        },
+        {
+          "text": "bawah",
+          "offsetSec": 0.16388349514563108,
+          "durationSec": 0.37693203883495147
+        },
+        {
+          "text": "mikroskop,",
+          "offsetSec": 0.5735922330097087,
+          "durationSec": 0.8141732038834952
+        },
+        {
+          "text": "bakteri",
+          "offsetSec": 1.4585631067961167,
+          "durationSec": 0.5277048543689322
+        },
+        {
+          "text": "alami",
+          "offsetSec": 2.0321553398058256,
+          "durationSec": 0.37693203883495147
+        },
+        {
+          "text": "kulitmu",
+          "offsetSec": 2.441864077669903,
+          "durationSec": 0.5277048543689322
+        },
+        {
+          "text": "memecah",
+          "offsetSec": 3.015456310679612,
+          "durationSec": 0.5277048543689322
+        },
+        {
+          "text": "keringat",
+          "offsetSec": 3.589048543689321,
+          "durationSec": 0.6030912621359225
+        },
+        {
+          "text": "jadi",
+          "offsetSec": 4.244582524271846,
+          "durationSec": 0.30154563106796123
+        },
+        {
+          "text": "zat",
+          "offsetSec": 4.572349514563108,
+          "durationSec": 0.2261592233009709
+        },
+        {
+          "text": "kimia",
+          "offsetSec": 4.818174757281554,
+          "durationSec": 0.37693203883495147
+        },
+        {
+          "text": "unik.",
+          "offsetSec": 5.227883495145631,
+          "durationSec": 0.4975502912621359
+        },
+        {
+          "text": "Jadi",
+          "offsetSec": 5.768699029126214,
+          "durationSec": 0.30154563106796123
+        },
+        {
+          "text": "baumu",
+          "offsetSec": 6.096466019417476,
+          "durationSec": 0.37693203883495147
+        },
+        {
+          "text": "beda",
+          "offsetSec": 6.506174757281554,
+          "durationSec": 0.30154563106796123
+        },
+        {
+          "text": "banget",
+          "offsetSec": 6.8339417475728155,
+          "durationSec": 0.4523184466019418
+        },
+        {
+          "text": "sama",
+          "offsetSec": 7.325592233009709,
+          "durationSec": 0.30154563106796123
+        },
+        {
+          "text": "temanmu.",
+          "offsetSec": 7.653359223300971,
+          "durationSec": 0.7237095145631068
+        }
+      ]
+    },
+    {
+      "id": "s06_blood_type_compare",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 7.56,
+      "words": [
+        {
+          "text": "Plus,",
+          "offsetSec": 0.0,
+          "durationSec": 0.431907494646681
+        },
+        {
+          "text": "beberapa",
+          "offsetSec": 0.46946466809421844,
+          "durationSec": 0.5957344753747323
+        },
+        {
+          "text": "riset",
+          "offsetSec": 1.1170021413276232,
+          "durationSec": 0.3723340471092077
+        },
+        {
+          "text": "juga",
+          "offsetSec": 1.521713062098501,
+          "durationSec": 0.29786723768736617
+        },
+        {
+          "text": "bilang",
+          "offsetSec": 1.8454817987152035,
+          "durationSec": 0.44680085653104923
+        },
+        {
+          "text": "pemilik",
+          "offsetSec": 2.331134903640257,
+          "durationSec": 0.5212676659528909
+        },
+        {
+          "text": "golongan",
+          "offsetSec": 2.897730192719486,
+          "durationSec": 0.5957344753747323
+        },
+        {
+          "text": "darah",
+          "offsetSec": 3.5452676659528906,
+          "durationSec": 0.3723340471092077
+        },
+        {
+          "text": "O",
+          "offsetSec": 3.9499785867237684,
+          "durationSec": 0.07446680942184154
+        },
+        {
+          "text": "lebih",
+          "offsetSec": 4.030920770877944,
+          "durationSec": 0.3723340471092077
+        },
+        {
+          "text": "sering",
+          "offsetSec": 4.435631691648822,
+          "durationSec": 0.44680085653104923
+        },
+        {
+          "text": "diserbu",
+          "offsetSec": 4.921284796573875,
+          "durationSec": 0.5212676659528909
+        },
+        {
+          "text": "dibanding",
+          "offsetSec": 5.487880085653105,
+          "durationSec": 0.6702012847965739
+        },
+        {
+          "text": "golongan",
+          "offsetSec": 6.216359743040685,
+          "durationSec": 0.5957344753747323
+        },
+        {
+          "text": "darah",
+          "offsetSec": 6.86389721627409,
+          "durationSec": 0.3723340471092077
+        },
+        {
+          "text": "A.",
+          "offsetSec": 7.268608137044968,
+          "durationSec": 0.2680805139186296
+        }
+      ]
+    },
+    {
+      "id": "s07_only_female",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 8.72,
+      "words": [
+        {
+          "text": "Fakta",
+          "offsetSec": 0.0,
+          "durationSec": 0.3856923076923078
+        },
+        {
+          "text": "lainnya,",
+          "offsetSec": 0.4192307692307693,
+          "durationSec": 0.6788184615384616
+        },
+        {
+          "text": "nyamuk",
+          "offsetSec": 1.1570769230769233,
+          "durationSec": 0.46283076923076927
+        },
+        {
+          "text": "jantan",
+          "offsetSec": 1.6601538461538463,
+          "durationSec": 0.46283076923076927
+        },
+        {
+          "text": "nggak",
+          "offsetSec": 2.1632307692307693,
+          "durationSec": 0.3856923076923078
+        },
+        {
+          "text": "pernah",
+          "offsetSec": 2.582461538461539,
+          "durationSec": 0.46283076923076927
+        },
+        {
+          "text": "gigit",
+          "offsetSec": 3.085538461538462,
+          "durationSec": 0.3856923076923078
+        },
+        {
+          "text": "manusia.",
+          "offsetSec": 3.504769230769231,
+          "durationSec": 0.7405292307692307
+        },
+        {
+          "text": "Yang",
+          "offsetSec": 4.309692307692307,
+          "durationSec": 0.30855384615384623
+        },
+        {
+          "text": "nyedot",
+          "offsetSec": 4.645076923076923,
+          "durationSec": 0.46283076923076927
+        },
+        {
+          "text": "darah",
+          "offsetSec": 5.148153846153846,
+          "durationSec": 0.3856923076923078
+        },
+        {
+          "text": "cuma",
+          "offsetSec": 5.567384615384616,
+          "durationSec": 0.30855384615384623
+        },
+        {
+          "text": "nyamuk",
+          "offsetSec": 5.902769230769231,
+          "durationSec": 0.46283076923076927
+        },
+        {
+          "text": "betina",
+          "offsetSec": 6.405846153846155,
+          "durationSec": 0.46283076923076927
+        },
+        {
+          "text": "buat",
+          "offsetSec": 6.908923076923078,
+          "durationSec": 0.30855384615384623
+        },
+        {
+          "text": "nutrisi",
+          "offsetSec": 7.244307692307694,
+          "durationSec": 0.5399692307692309
+        },
+        {
+          "text": "telurnya.",
+          "offsetSec": 7.831230769230771,
+          "durationSec": 0.8176676923076924
+        }
+      ]
+    },
+    {
+      "id": "s08_dark_clothes",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 7.48,
+      "words": [
+        {
+          "text": "Kalau",
+          "offsetSec": 0.0,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "kamu",
+          "offsetSec": 0.40919037199124736,
+          "durationSec": 0.3011641137855581
+        },
+        {
+          "text": "tidur",
+          "offsetSec": 0.7365426695842452,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "pakai",
+          "offsetSec": 1.1457330415754925,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "baju",
+          "offsetSec": 1.5549234135667398,
+          "durationSec": 0.3011641137855581
+        },
+        {
+          "text": "gelap",
+          "offsetSec": 1.8822757111597377,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "warna",
+          "offsetSec": 2.291466083150985,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "hitam",
+          "offsetSec": 2.7006564551422323,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "atau",
+          "offsetSec": 3.1098468271334796,
+          "durationSec": 0.3011641137855581
+        },
+        {
+          "text": "biru",
+          "offsetSec": 3.4371991247264777,
+          "durationSec": 0.3011641137855581
+        },
+        {
+          "text": "tua,",
+          "offsetSec": 3.7645514223194754,
+          "durationSec": 0.36139693654266963
+        },
+        {
+          "text": "nyamuk",
+          "offsetSec": 4.157374179431073,
+          "durationSec": 0.4517461706783371
+        },
+        {
+          "text": "makin",
+          "offsetSec": 4.6484026258205695,
+          "durationSec": 0.3764551422319476
+        },
+        {
+          "text": "gampang",
+          "offsetSec": 5.057592997811817,
+          "durationSec": 0.5270371991247266
+        },
+        {
+          "text": "ngeliat",
+          "offsetSec": 5.630459518599563,
+          "durationSec": 0.5270371991247266
+        },
+        {
+          "text": "siluet",
+          "offsetSec": 6.20332603938731,
+          "durationSec": 0.4517461706783371
+        },
+        {
+          "text": "tubuhmu.",
+          "offsetSec": 6.694354485776807,
+          "durationSec": 0.7227938730853393
+        }
+      ]
+    },
+    {
+      "id": "s09_fan_solution",
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 9.44,
+      "words": [
+        {
+          "text": "Cara",
+          "offsetSec": 0.0,
+          "durationSec": 0.2944
+        },
+        {
+          "text": "paling",
+          "offsetSec": 0.32,
+          "durationSec": 0.4416
+        },
+        {
+          "text": "murah",
+          "offsetSec": 0.8,
+          "durationSec": 0.368
+        },
+        {
+          "text": "ngakalinnya",
+          "offsetSec": 1.2,
+          "durationSec": 0.8096
+        },
+        {
+          "text": "gampang:",
+          "offsetSec": 2.08,
+          "durationSec": 0.64768
+        },
+        {
+          "text": "nyalain",
+          "offsetSec": 2.784,
+          "durationSec": 0.5152
+        },
+        {
+          "text": "kipas",
+          "offsetSec": 3.344,
+          "durationSec": 0.368
+        },
+        {
+          "text": "angin.",
+          "offsetSec": 3.7439999999999998,
+          "durationSec": 0.55936
+        },
+        {
+          "text": "Arus",
+          "offsetSec": 4.351999999999999,
+          "durationSec": 0.2944
+        },
+        {
+          "text": "angin",
+          "offsetSec": 4.672,
+          "durationSec": 0.368
+        },
+        {
+          "text": "bikin",
+          "offsetSec": 5.072,
+          "durationSec": 0.368
+        },
+        {
+          "text": "nyamuk",
+          "offsetSec": 5.472,
+          "durationSec": 0.4416
+        },
+        {
+          "text": "susah",
+          "offsetSec": 5.952,
+          "durationSec": 0.368
+        },
+        {
+          "text": "terbang",
+          "offsetSec": 6.352,
+          "durationSec": 0.5152
+        },
+        {
+          "text": "dan",
+          "offsetSec": 6.912,
+          "durationSec": 0.2208
+        },
+        {
+          "text": "langsung",
+          "offsetSec": 7.152,
+          "durationSec": 0.5888
+        },
+        {
+          "text": "memecah",
+          "offsetSec": 7.792,
+          "durationSec": 0.5152
+        },
+        {
+          "text": "jejak",
+          "offsetSec": 8.352,
+          "durationSec": 0.368
+        },
+        {
+          "text": "CO₂-mu.",
+          "offsetSec": 8.752,
+          "durationSec": 0.63296
+        }
+      ]
+    },
+    {
+      "id": "s10_punchline_outro",
+      "timestampSource": "silent-placeholder-proportional",
+      "voDurationSec": 6.5,
+      "words": [
+        {
+          "text": "Jadi",
+          "offsetSec": 0.0,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "kalau",
+          "offsetSec": 0.2795698924731183,
+          "durationSec": 0.32150537634408605
+        },
+        {
+          "text": "tiap",
+          "offsetSec": 0.6290322580645162,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "malam",
+          "offsetSec": 0.9086021505376345,
+          "durationSec": 0.32150537634408605
+        },
+        {
+          "text": "cuma",
+          "offsetSec": 1.2580645161290325,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "kamu",
+          "offsetSec": 1.5376344086021507,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "yang",
+          "offsetSec": 1.817204301075269,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "garuk-garuk,",
+          "offsetSec": 2.0967741935483875,
+          "durationSec": 0.8230537634408602
+        },
+        {
+          "text": "bukan",
+          "offsetSec": 2.991397849462366,
+          "durationSec": 0.32150537634408605
+        },
+        {
+          "text": "salah",
+          "offsetSec": 3.340860215053764,
+          "durationSec": 0.32150537634408605
+        },
+        {
+          "text": "nasib.",
+          "offsetSec": 3.690322580645162,
+          "durationSec": 0.48868817204301074
+        },
+        {
+          "text": "Kamu",
+          "offsetSec": 4.221505376344086,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "memang",
+          "offsetSec": 4.501075268817204,
+          "durationSec": 0.3858064516129032
+        },
+        {
+          "text": "menu",
+          "offsetSec": 4.920430107526881,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "favorit",
+          "offsetSec": 5.199999999999999,
+          "durationSec": 0.45010752688172045
+        },
+        {
+          "text": "satu",
+          "offsetSec": 5.689247311827956,
+          "durationSec": 0.25720430107526887
+        },
+        {
+          "text": "kamar.",
+          "offsetSec": 5.968817204301074,
+          "durationSec": 0.48868817204301074
+        }
+      ]
+    }
+  ]
+}
