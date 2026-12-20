@@ -23,7 +23,7 @@ const HOUSES: HouseSpec[] = [
   { x: -5.6, z: 2.4, rotY: 1.1, w: 2.6, h: 2.0, d: 2.4, body: '#FFCA3A', roof: '#C9971B' },
   { x: 5.4, z: 3.0, rotY: -1.0, w: 2.8, h: 2.3, d: 2.4, body: '#F15BB5', roof: '#B03A84', bakery: true },
   { x: -1.6, z: -6.2, rotY: 0.1, w: 2.0, h: 1.9, d: 2.0, body: '#8AC926', roof: '#5C8C13' },
-  { x: 1.9, z: 6.0, rotY: Math.PI + 0.2, w: 2.3, h: 2.1, d: 2.1, body: '#00BBF9', roof: '#0685A8' },
+  { x: 3.3, z: 6.7, rotY: Math.PI + 0.2, w: 2.3, h: 2.1, d: 2.1, body: '#00BBF9', roof: '#0685A8' },
 ];
 
 /**

@@ -9,7 +9,8 @@ const E = tokens.palette.environment;
 /**
  * Procedural props:
  *  - LettuceField  — the province-sized lettuce field beyond the cliff (always present).
- *  - GoldenReveal  — `prop_golden_lettuce` orb + clamped god rays for SH10.
+ *  - GoldenReveal  — `prop_golden_lettuce` orb + soft glow sprites + gradient light
+ *                    shafts for SH10 (no flat stripes — alpha-faded textures only).
  *  - Snail         — SH11 deadpan foreground gag.
  * Everything is a pure function of useCurrentFrame().
  */
@@ -49,6 +50,52 @@ export const LettuceField: React.FC = () => {
   );
 };
 
+/** Soft radial glow texture: warm core → transparent edge (no hard shapes). */
+const makeGlowTexture = (): THREE.CanvasTexture => {
+  const cv = document.createElement('canvas');
+  cv.width = 256;
+  cv.height = 256;
+  const ctx = cv.getContext('2d')!;
+  const g = ctx.createRadialGradient(128, 128, 0, 128, 128, 128);
+  g.addColorStop(0, 'rgba(255, 246, 214, 1)');
+  g.addColorStop(0.22, 'rgba(255, 226, 138, 0.6)');
+  g.addColorStop(0.55, 'rgba(255, 196, 60, 0.18)');
+  g.addColorStop(1, 'rgba(255, 196, 0, 0)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, 256, 256);
+  const tex = new THREE.CanvasTexture(cv);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  return tex;
+};
+
+/** Vertical light-shaft texture: alpha fades at left/right AND top/bottom edges. */
+const makeShaftTexture = (): THREE.CanvasTexture => {
+  const cv = document.createElement('canvas');
+  cv.width = 128;
+  cv.height = 512;
+  const ctx = cv.getContext('2d')!;
+  const h = ctx.createLinearGradient(0, 0, 128, 0);
+  h.addColorStop(0, 'rgba(255, 238, 178, 0)');
+  h.addColorStop(0.5, 'rgba(255, 238, 178, 0.95)');
+  h.addColorStop(1, 'rgba(255, 238, 178, 0)');
+  ctx.fillStyle = h;
+  ctx.fillRect(0, 0, 128, 512);
+  ctx.globalCompositeOperation = 'destination-out';
+  const v = ctx.createLinearGradient(0, 0, 0, 512);
+  v.addColorStop(0, 'rgba(0, 0, 0, 1)');
+  v.addColorStop(0.3, 'rgba(0, 0, 0, 0)');
+  v.addColorStop(0.72, 'rgba(0, 0, 0, 0)');
+  v.addColorStop(1, 'rgba(0, 0, 0, 1)');
+  ctx.fillStyle = v;
+  ctx.fillRect(0, 0, 128, 512);
+  ctx.globalCompositeOperation = 'source-over';
+  const tex = new THREE.CanvasTexture(cv);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  return tex;
+};
+
 export const GoldenReveal: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -56,21 +103,23 @@ export const GoldenReveal: React.FC = () => {
 
   const geos = useMemo(
     () => ({
-      orb: new THREE.SphereGeometry(1.3, 24, 18),
-      ray: new THREE.PlaneGeometry(1, 1),
+      orb: new THREE.SphereGeometry(1.7, 28, 20),
+      shaft: new THREE.PlaneGeometry(1, 1),
     }),
     []
   );
+  const glowTex = useMemo(makeGlowTexture, []);
+  const shaftTex = useMemo(makeShaftTexture, []);
 
-  // peak emissive burst < 1.5s, then settle — never blows out faces (ACES clamped)
-  const burst = Math.max(0, 1 - t / 1.5);
-  const orbEmissive = 0.9 + burst * 0.5; // ≤ 1.4
-  const lightIntensity = 6 + burst * 14;
-  const rayOpacity = 0.1 + burst * 0.22; // ≤ 0.32
+  // peak emissive burst < 1.6s, then settle — never blows out faces (ACES clamped)
+  const burst = Math.max(0, 1 - t / 1.6);
+  const orbEmissive = 0.85 + burst * 0.45; // ≤ 1.3
+  const lightIntensity = 7 + burst * 13;
+  const shaftOpacity = 0.1 + burst * 0.1; // ≤ 0.20
 
   return (
     <group>
-      {/* glowing MacGuffin floating over the field */}
+      {/* glowing MacGuffin floating over the field — layered soft glow, no flat ball */}
       <group position={[0, 7.5, -22]}>
         <mesh geometry={geos.orb}>
           <meshStandardMaterial
@@ -82,22 +131,44 @@ export const GoldenReveal: React.FC = () => {
             toneMapped={false}
           />
         </mesh>
+        <sprite scale={[13 + burst * 5, 13 + burst * 5, 1]}>
+          <spriteMaterial
+            map={glowTex}
+            transparent
+            opacity={0.8}
+            depthWrite={false}
+            blending={THREE.AdditiveBlending}
+            toneMapped={false}
+            fog={false}
+          />
+        </sprite>
+        <sprite scale={[26, 26, 1]}>
+          <spriteMaterial
+            map={glowTex}
+            transparent
+            opacity={0.3}
+            depthWrite={false}
+            blending={THREE.AdditiveBlending}
+            toneMapped={false}
+            fog={false}
+          />
+        </sprite>
         <pointLight color={E.goldHero} intensity={lightIntensity} distance={40} decay={2} />
       </group>
 
-      {/* volumetric god rays — additive, clamped opacity (never > 1.5s burst) */}
-      {[-9, -4.5, 0, 4.5, 9].map((x, i) => (
+      {/* volumetric light shafts — gradient-textured, alpha-faded, clamped opacity */}
+      {[-3, -2, -1, 0, 1, 2, 3].map((i) => (
         <mesh
           key={i}
-          geometry={geos.ray}
-          position={[x * 1.6, 14, -34]}
-          rotation={[0.5, 0, x * 0.02]}
-          scale={[2.4 + (i % 2), 46, 1]}
+          geometry={geos.shaft}
+          position={[i * 3.6, 14, -30]}
+          rotation={[0.45, 0, i * 0.05]}
+          scale={[3.2 + (Math.abs(i) % 2) * 1.6, 44, 1]}
         >
           <meshBasicMaterial
-            color="#FFF3B0"
+            map={shaftTex}
             transparent
-            opacity={rayOpacity}
+            opacity={shaftOpacity}
             depthWrite={false}
             blending={THREE.AdditiveBlending}
             side={THREE.DoubleSide}

@@ -157,8 +157,8 @@ export const SceneVfx: React.FC<{ scene: SceneDef; shot: ShotDef }> = ({ scene, 
               key={i}
               style={{
                 position: 'absolute',
-                left: `${44 + i * 6}%`,
-                top: `${34 - cycle / 14}%`,
+                left: `${27 + i * 6}%`,
+                top: `${30 - cycle / 16}%`,
                 fontFamily: tokens.typography.heroTitle.fontFamily,
                 fontWeight: 800,
                 fontSize: 44 + i * 16,

@@ -78,7 +78,11 @@ export const TurtleTownEpisode: React.FC = () => {
           from={scene.startFrame}
           durationInFrames={scene.endFrame - scene.startFrame}
         >
-          <KineticCaption words={WORDS[scene.id] ?? []} yPercent={scene.captionYPercent} />
+          <KineticCaption
+            words={WORDS[scene.id] ?? []}
+            yPercent={scene.captionYPercent}
+            startMs={scene.startSec * 1000}
+          />
         </Sequence>
       ))}
 

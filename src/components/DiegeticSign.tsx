@@ -8,6 +8,8 @@ interface DiegeticSignProps {
   bg: string;
   position: [number, number, number];
   rotationYDeg?: number;
+  /** Uniform scale — smaller boards for tight framings. */
+  scale?: number;
   /** World Y the posts stand on (turtle plaza = 4.0 by default). */
   groundY?: number;
 }
@@ -21,6 +23,7 @@ export const DiegeticSign: React.FC<DiegeticSignProps> = ({
   bg,
   position,
   rotationYDeg = 0,
+  scale = 1,
   groundY = 4.0,
 }) => {
   const [resW, resH] = tokens.typography.diegeticSign.canvasResolution;
@@ -67,11 +70,12 @@ export const DiegeticSign: React.FC<DiegeticSignProps> = ({
   const postGeo = useMemo(() => new RoundedBoxGeometry(0.14, 1, 0.14, 2, 0.04), []);
 
   const signBottom = position[1] - 0.6;
-  const postLen = Math.max(0.05, signBottom - groundY);
+  // under group scale the post must still reach the plaza: (0.6 + postLen) * scale
+  const postLen = Math.max(0.05, (position[1] - groundY) / scale - 0.6);
   const rot = (rotationYDeg * Math.PI) / 180;
 
   return (
-    <group position={position} rotation={[0, rot, 0]}>
+    <group position={position} rotation={[0, rot, 0]} scale={[scale, scale, scale]}>
       {/* board */}
       <mesh geometry={boardGeo} castShadow>
         <meshStandardMaterial color={bg} roughness={tokens.materials.chalkWood.roughness} />

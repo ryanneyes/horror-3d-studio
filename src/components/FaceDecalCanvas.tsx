@@ -103,8 +103,8 @@ export function useFaceDecalTexture({
       ctx.fill();
     };
 
-    drawEye(178, 250);
-    drawEye(334, 250);
+    drawEye(166, 246);
+    drawEye(346, 246);
 
     // Eyebrows
     ctx.strokeStyle = '#2B1B12';
@@ -152,14 +152,14 @@ export function useFaceDecalTexture({
       ctx.strokeStyle = '#7C4D2A';
       ctx.lineWidth = 12;
       ctx.beginPath();
-      ctx.arc(178, 250, 56, 0, Math.PI * 2);
+      ctx.arc(166, 246, 56, 0, Math.PI * 2);
       ctx.stroke();
       ctx.beginPath();
-      ctx.arc(334, 250, 56, 0, Math.PI * 2);
+      ctx.arc(346, 246, 56, 0, Math.PI * 2);
       ctx.stroke();
       ctx.beginPath();
-      ctx.moveTo(234, 250);
-      ctx.lineTo(278, 250);
+      ctx.moveTo(226, 246);
+      ctx.lineTo(286, 246);
       ctx.stroke();
     }
 

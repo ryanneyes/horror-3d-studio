@@ -24,6 +24,8 @@ export interface ShotSignDef {
   text: string;
   bg: string;
   pos: number[];
+  rotYDeg?: number;
+  scale?: number;
 }
 
 export interface ShotDef {

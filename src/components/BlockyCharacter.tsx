@@ -63,20 +63,20 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   // Reusable beveled geometries (never sharp raw cubes!)
   const geos = useMemo(
     () => ({
-      head: new RoundedBoxGeometry(0.68, 0.64, 0.62, 4, 0.14),
+      head: new RoundedBoxGeometry(0.68, 0.64, 0.62, 4, 0.06),
       torso: new RoundedBoxGeometry(0.86, 0.88, 0.44, 4, 0.08),
       arm: new RoundedBoxGeometry(0.32, 0.78, 0.34, 4, 0.07),
       leg: new RoundedBoxGeometry(0.38, 0.72, 0.42, 4, 0.07),
       shoe: new RoundedBoxGeometry(0.4, 0.18, 0.56, 3, 0.06),
       shadow: new THREE.CircleGeometry(0.66, 24),
       // face decal carrier sits proud of the head front plane (anti z-fighting)
-      facePlane: new THREE.PlaneGeometry(0.6, 0.58),
+      facePlane: new THREE.PlaneGeometry(0.58, 0.54),
       // accessories
       hatBrim: new RoundedBoxGeometry(0.5, 0.06, 0.5, 2, 0.02),
       hatCrown: new RoundedBoxGeometry(0.34, 0.3, 0.34, 3, 0.04),
       hatBand: new RoundedBoxGeometry(0.36, 0.08, 0.36, 2, 0.02),
       sash: new RoundedBoxGeometry(0.18, 1.0, 0.05, 2, 0.02),
-      hairCap: new RoundedBoxGeometry(0.54, 0.17, 0.5, 3, 0.07),
+      hairCap: new RoundedBoxGeometry(0.6, 0.17, 0.52, 3, 0.07),
       hairSpike: new RoundedBoxGeometry(0.15, 0.2, 0.15, 2, 0.05),
       scarf: new RoundedBoxGeometry(0.72, 0.14, 0.5, 3, 0.05),
       scarfTail: new RoundedBoxGeometry(0.15, 0.4, 0.09, 2, 0.04),
@@ -95,7 +95,9 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
       dogCollar: new RoundedBoxGeometry(0.5, 0.09, 0.12, 2, 0.035),
       dogEar: new RoundedBoxGeometry(0.1, 0.34, 0.18, 3, 0.045),
       dogLeg: new RoundedBoxGeometry(0.14, 0.28, 0.14, 3, 0.04),
-      dogEye: new THREE.SphereGeometry(0.045, 12, 12),
+      dogEyeWhite: new THREE.SphereGeometry(0.058, 12, 12),
+      dogEyePupil: new THREE.SphereGeometry(0.034, 10, 10),
+      dogEyeGlint: new THREE.SphereGeometry(0.014, 8, 8),
     }),
     []
   );
@@ -127,10 +129,10 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
     const p = tokens.palette.characters.kimo_dog;
     const bounce =
       anim === 'jump_happy'
-        ? Math.abs(Math.sin(t * 7.5)) * 0.45
+        ? Math.abs(Math.sin(t * 7.5)) * 0.055
         : anim === 'trot'
-        ? Math.abs(Math.sin(t * 11)) * 0.12
-        : Math.abs(Math.sin(t * 3.0)) * 0.03;
+        ? Math.abs(Math.sin(t * 11)) * 0.045
+        : Math.abs(Math.sin(t * 3.0)) * 0.01;
     const earFlap = Math.sin(t * (anim === 'jump_happy' ? 14 : 6)) * 0.35;
 
     return (
@@ -169,13 +171,20 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
             <mesh geometry={geos.dogNose} position={[0, -0.02, 0.34]}>
               <meshStandardMaterial color={p.nose} roughness={0.25} />
             </mesh>
-            {/* Eyes */}
-            <mesh geometry={geos.dogEye} position={[-0.12, 0.08, 0.22]}>
-              <meshBasicMaterial color="#111111" />
-            </mesh>
-            <mesh geometry={geos.dogEye} position={[0.12, 0.08, 0.22]}>
-              <meshBasicMaterial color="#111111" />
-            </mesh>
+            {/* Eyes — sclera + inset pupil + catchlight (never hollow black dots) */}
+            {[-0.13, 0.13].map((ex) => (
+              <group key={ex} position={[ex, 0.09, 0.2]}>
+                <mesh geometry={geos.dogEyeWhite}>
+                  <meshStandardMaterial color="#F8FAFC" roughness={0.35} />
+                </mesh>
+                <mesh geometry={geos.dogEyePupil} position={[0, 0, 0.05]}>
+                  <meshBasicMaterial color="#121318" />
+                </mesh>
+                <mesh geometry={geos.dogEyeGlint} position={[-0.012, 0.016, 0.078]}>
+                  <meshBasicMaterial color="#FFFFFF" toneMapped={false} />
+                </mesh>
+              </group>
+            ))}
             {/* Floppy Ears — hinged at the skull, bounce vertically */}
             <group position={[-0.27, 0.0, 0.0]} rotation={[0, 0, 0.3 + earFlap]}>
               <mesh geometry={geos.dogEar} position={[0, -0.17, 0]}>
@@ -188,12 +197,12 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
               </mesh>
             </group>
           </group>
-          {/* 4 Legs — sunk 0.04 so rounded soles kiss the floor at rest */}
+          {/* 4 Legs — counter-bobbed so rounded soles stay planted on the plaza */}
           {[
-            [-0.15, -0.22, 0.22],
-            [0.15, -0.22, 0.22],
-            [-0.15, -0.22, -0.22],
-            [0.15, -0.22, -0.22],
+            [-0.15, -0.22 - bounce, 0.22],
+            [0.15, -0.22 - bounce, 0.22],
+            [-0.15, -0.22 - bounce, -0.22],
+            [0.15, -0.22 - bounce, -0.22],
           ].map((lp, idx) => (
             <mesh key={idx} geometry={geos.dogLeg} position={lp as [number, number, number]} castShadow>
               <meshStandardMaterial color={p.furMain} roughness={0.8} />
@@ -242,17 +251,18 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   let rightArmRotZ = 0;
   let leftArmRotZ = 0;
   let headTiltX = 0;
+  let headTiltZ = 0;
   let rootTiltX = 0;
 
   if (anim === 'walk' || anim === 'trot') {
-    walkAmp = anim === 'walk' ? 0.55 : 0.4;
+    walkAmp = anim === 'walk' ? 0.45 : 0.35;
     speed = anim === 'walk' ? 7.5 : 9.5;
     bodyBob = Math.abs(Math.sin(t * speed)) * 0.06;
     rootTiltX = 0.04;
   } else if (anim === 'panic_run') {
-    walkAmp = 0.95;
-    speed = 13.5;
-    bodyBob = Math.abs(Math.sin(t * speed)) * 0.11;
+    walkAmp = 0.6;
+    speed = 12;
+    bodyBob = Math.abs(Math.sin(t * speed)) * 0.09;
     headTiltX = 0.12;
     rootTiltX = 0.14;
   } else if (anim === 'wave') {
@@ -283,12 +293,20 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
     leftArmRotZ = -0.35;
     headTiltX = 0.18 + Math.sin(t * 12) * 0.03;
   } else if (anim === 'sleep') {
-    headTiltX = 0.26;
-    bodyBob = Math.sin(t * 1.8) * 0.025;
+    headTiltX = 0.34;
+    headTiltZ = 0.15;
+    rootTiltX = 0.1;
+    leftArmRotX = 0.14;
+    rightArmRotX = 0.1;
+    leftArmRotZ = 0.16;
+    rightArmRotZ = -0.13;
+    bodyBob = Math.sin(t * 1.4) * 0.018;
   }
 
+  // Quarter-phase gait: when one leg is at max swing the other is vertical
+  // (planted), so at least one shoe always kisses the floor — no float frames.
   const leftLegRot = Math.sin(t * speed) * walkAmp;
-  const rightLegRot = -Math.sin(t * speed) * walkAmp;
+  const rightLegRot = Math.cos(t * speed) * walkAmp;
   if (anim === 'walk' || anim === 'panic_run' || anim === 'trot') {
     leftArmRotX = -Math.sin(t * speed) * walkAmp * 0.85;
     rightArmRotX = holdingLantern ? -1.15 : Math.sin(t * speed) * walkAmp * 0.85;
@@ -307,27 +325,27 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
         <meshBasicMaterial color="#000000" transparent opacity={0.32} />
       </mesh>
 
-      {/* bodyBob shifts the body only — shoes stay planted at walk contact */}
+      {/* Legs live at the ROOT (never bobbed): soles always kiss the plaza */}
+      <group position={[-0.21, 0.82, 0]} rotation={[leftLegRot, 0, 0]}>
+        <mesh geometry={geos.leg} position={[0, -0.36, 0]} castShadow>
+          <meshStandardMaterial color={pantsColor} roughness={0.62} />
+        </mesh>
+        <mesh geometry={geos.shoe} position={[0, -0.72, 0.08]} castShadow>
+          <meshStandardMaterial color={shoesColor} roughness={0.35} />
+        </mesh>
+      </group>
+
+      <group position={[0.21, 0.82, 0]} rotation={[rightLegRot, 0, 0]}>
+        <mesh geometry={geos.leg} position={[0, -0.36, 0]} castShadow>
+          <meshStandardMaterial color={pantsColor} roughness={0.62} />
+        </mesh>
+        <mesh geometry={geos.shoe} position={[0, -0.72, 0.08]} castShadow>
+          <meshStandardMaterial color={shoesColor} roughness={0.35} />
+        </mesh>
+      </group>
+
+      {/* bodyBob shifts torso + head + arms only — feet stay planted */}
       <group position={[0, bodyBob, 0]} rotation={[rootTiltX, 0, 0]}>
-        {/* Legs pivoted at hips (y = 0.82, overlapping the torso seam) */}
-        <group position={[-0.21, 0.82, 0]} rotation={[leftLegRot, 0, 0]}>
-          <mesh geometry={geos.leg} position={[0, -0.36, 0]} castShadow>
-            <meshStandardMaterial color={pantsColor} roughness={0.62} />
-          </mesh>
-          <mesh geometry={geos.shoe} position={[0, -0.72, 0.08]} castShadow>
-            <meshStandardMaterial color={shoesColor} roughness={0.35} />
-          </mesh>
-        </group>
-
-        <group position={[0.21, 0.82, 0]} rotation={[rightLegRot, 0, 0]}>
-          <mesh geometry={geos.leg} position={[0, -0.36, 0]} castShadow>
-            <meshStandardMaterial color={pantsColor} roughness={0.62} />
-          </mesh>
-          <mesh geometry={geos.shoe} position={[0, -0.72, 0.08]} castShadow>
-            <meshStandardMaterial color={shoesColor} roughness={0.35} />
-          </mesh>
-        </group>
-
         {/* Torso (spans y 0.80 .. 1.68 — shoulders and neck live inside this volume) */}
         <group position={[0, 1.24, 0]}>
           <mesh geometry={geos.torso} castShadow receiveShadow>
@@ -360,13 +378,13 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
             </mesh>
           )}
 
-          {/* Grandma pearl necklace — ring radius 0.30 clears the head's bottom bevel */}
+          {/* Grandma pearl necklace — rests on the upper chest, clear of the chin */}
           {variant === 'grandma' &&
             [-1.0, -0.5, 0, 0.5, 1.0].map((a, i) => (
               <mesh
                 key={i}
                 geometry={geos.pearl}
-                position={[Math.sin(a) * 0.3, 0.45, Math.cos(a) * 0.3]}
+                position={[Math.sin(a) * 0.31, 0.36, Math.cos(a) * 0.31]}
               >
                 <meshStandardMaterial
                   color={tokens.palette.characters.grandma.pearls}
@@ -469,16 +487,16 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
         </group>
 
         {/* Head — neck overlaps torso top by 0.01 so there is never a gap */}
-        <group position={[0, 1.99, 0]} rotation={[headTiltX, 0, 0]}>
+        <group position={[0, 1.99, 0]} rotation={[headTiltX, 0, headTiltZ]}>
           <mesh geometry={geos.head} castShadow>
             <meshStandardMaterial color={skinColor} roughness={tokens.materials.skinVinyl.roughness} />
           </mesh>
 
           {/* Face decal: plane proud of the head front (z=0.31) by 0.006 + polygonOffset */}
           <mesh geometry={geos.facePlane} position={[0, -0.01, 0.316]}>
-            <meshBasicMaterial
+            <meshStandardMaterial
               map={faceTexture}
-              toneMapped={false}
+              roughness={tokens.materials.skinVinyl.roughness}
               polygonOffset
               polygonOffsetFactor={-2}
               polygonOffsetUnits={-2}

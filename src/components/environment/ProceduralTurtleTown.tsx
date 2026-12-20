@@ -12,7 +12,10 @@ const E = tokens.palette.environment;
  * the standing plane every storyboard character uses (pos.y = 4.0).
  * All motion is frame-derived (cloud drift) — no delta timers.
  */
-export const ProceduralTurtleTown: React.FC<{ lighting: string }> = ({ lighting }) => {
+export const ProceduralTurtleTown: React.FC<{ lighting: string; hideArcs?: number[] }> = ({
+  lighting,
+  hideArcs = [],
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -26,8 +29,9 @@ export const ProceduralTurtleTown: React.FC<{ lighting: string }> = ({ lighting 
       leg: new RoundedBoxGeometry(3.2, 3.6, 5.2, 3, 0.5),
       head: new RoundedBoxGeometry(4.2, 3.4, 4.6, 3, 0.6),
       neck: new RoundedBoxGeometry(2.6, 2.2, 3.0, 3, 0.4),
-      eye: new THREE.SphereGeometry(0.42, 14, 14),
-      pupil: new THREE.SphereGeometry(0.2, 10, 10),
+      eye: new THREE.SphereGeometry(0.66, 16, 16),
+      pupil: new THREE.SphereGeometry(0.33, 12, 12),
+      mouth: new RoundedBoxGeometry(2.0, 0.34, 0.22, 3, 0.1),
       post: new RoundedBoxGeometry(0.14, 0.9, 0.14, 2, 0.04),
       rail: new RoundedBoxGeometry(0.1, 0.1, 1, 2, 0.03),
       trunk: new THREE.CylinderGeometry(0.24, 0.3, 1.4, 10),
@@ -152,42 +156,56 @@ export const ProceduralTurtleTown: React.FC<{ lighting: string }> = ({ lighting 
       ))}
 
       {/* head (front = +Z, faces the opening wide shot & the pull-back punchline) */}
-      <group position={[0, 0.6, 19.5]}>
+      <group position={[0, 0.85, 19.5]}>
         <mesh geometry={geos.neck} position={[0, 0, -2.4]} castShadow>
           <meshStandardMaterial color={E.turtleShellBase} roughness={0.9} />
         </mesh>
         <mesh geometry={geos.head} position={[0, 0.4, 1.2]} castShadow>
           <meshStandardMaterial color={E.turtleShellBase} roughness={0.9} />
         </mesh>
-        {[-1.15, 1.15].map((x) => (
-          <group key={x} position={[x, 1.5, 2.9]}>
+        {[-1.3, 1.3].map((x) => (
+          <group key={x} position={[x, 1.25, 3.22]}>
             <mesh geometry={geos.eye}>
               <meshStandardMaterial color="#F8FAFC" roughness={0.3} />
             </mesh>
-            <mesh geometry={geos.pupil} position={[0, 0, 0.3]}>
+            <mesh geometry={geos.pupil} position={[0, 0, 0.56]}>
               <meshBasicMaterial color="#12151C" />
             </mesh>
           </group>
         ))}
+        {/* wide friendly mouth proud of the front plane (head front = group z 3.5) */}
+        <mesh geometry={geos.mouth} position={[0, -0.1, 3.42]}>
+          <meshStandardMaterial color="#1C2B21" roughness={0.9} />
+        </mesh>
       </group>
 
       {/* ---------- railings around the plaza ---------- */}
-      {railings.map((seg) => (
-        <group key={seg.key}>
-          <mesh geometry={geos.post} position={seg.postA} castShadow>
-            <meshStandardMaterial color={E.woodWarm} roughness={tokens.materials.chalkWood.roughness} />
-          </mesh>
-          <mesh
-            geometry={geos.rail}
-            position={seg.rail.pos}
-            rotation={[0, seg.rail.rotY, 0]}
-            scale={[1, 1, seg.rail.len]}
-            castShadow
-          >
-            <meshStandardMaterial color={E.woodWarm} roughness={tokens.materials.chalkWood.roughness} />
-          </mesh>
-        </group>
-      ))}
+      {railings.map((seg) => {
+        // hide rail segments sitting between the camera and the subject (anti-lens-block)
+        const postAz = Math.atan2(seg.postA[0], seg.postA[2]);
+        const railAz = Math.atan2(seg.rail.pos[0], seg.rail.pos[2]);
+        const near = (az: number, half: number) =>
+          hideArcs.some((a) => Math.abs(Math.atan2(Math.sin(az - a), Math.cos(az - a))) < half);
+        if (near(railAz, 0.45)) return null;
+        return (
+          <group key={seg.key}>
+            {!near(postAz, 0.24) && (
+              <mesh geometry={geos.post} position={seg.postA} castShadow>
+                <meshStandardMaterial color={E.woodWarm} roughness={tokens.materials.chalkWood.roughness} />
+              </mesh>
+            )}
+            <mesh
+              geometry={geos.rail}
+              position={seg.rail.pos}
+              rotation={[0, seg.rail.rotY, 0]}
+              scale={[1, 1, seg.rail.len]}
+              castShadow
+            >
+              <meshStandardMaterial color={E.woodWarm} roughness={tokens.materials.chalkWood.roughness} />
+            </mesh>
+          </group>
+        );
+      })}
 
       {/* ---------- plaza trees ---------- */}
       {trees.map((tr) => (
