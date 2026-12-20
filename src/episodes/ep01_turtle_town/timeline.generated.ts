@@ -31,6 +31,9 @@ export interface AudioTrackDef {
   fadeOutSec: number;
 }
 
+/** Remotion composition ids may only contain a-z A-Z 0-9 CJK and "-" (no underscores). */
+export const COMPOSITION_ID = "ep01-turtle-town";
+
 export const EPISODE = {
   id: "ep01_turtle_town",
   title: "Di Kota Ini, Kami Tinggal di Atas Kura-Kura Raksasa",

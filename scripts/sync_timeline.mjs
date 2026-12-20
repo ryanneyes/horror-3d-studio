@@ -299,6 +299,9 @@ export interface AudioTrackDef {
   fadeOutSec: number;
 }
 
+/** Remotion composition ids may only contain a-z A-Z 0-9 CJK and "-" (no underscores). */
+export const COMPOSITION_ID = ${JSON.stringify(EPISODE_ID.replace(/_/g, "-"))};
+
 export const EPISODE = {
   id: ${JSON.stringify(EPISODE_ID)},
   title: ${JSON.stringify(timeline.episode.title)},

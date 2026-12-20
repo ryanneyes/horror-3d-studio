@@ -127,8 +127,9 @@ export const ProceduralTurtleTown: React.FC<{ lighting: string }> = ({ lighting 
       <mesh geometry={geos.shell} position={[0, -2.9, 0]} scale={[14, 6.5, 17]} receiveShadow castShadow>
         <meshStandardMaterial color={E.turtleShellBase} roughness={0.88} />
       </mesh>
-      {/* plaza skirt + cobble top → flat standing plane at y = 4.0 */}
-      <mesh geometry={geos.plazaSkirt} position={[0, 3.0, 0]} receiveShadow castShadow>
+      {/* plaza skirt + cobble top → flat standing plane at y = 4.0
+          (skirt cap sits 0.10 BELOW the cobble top to avoid coplanar z-fighting) */}
+      <mesh geometry={geos.plazaSkirt} position={[0, 2.95, 0]} receiveShadow castShadow>
         <meshStandardMaterial color={E.turtleShellBase} roughness={0.9} />
       </mesh>
       <mesh geometry={geos.plazaTop} position={[0, 3.94, 0]} receiveShadow>

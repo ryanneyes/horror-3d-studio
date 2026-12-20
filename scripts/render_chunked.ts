@@ -6,7 +6,7 @@
  * --disable-dev-shm-usage), then concatenates with a single uniform re-encode:
  *   libx264 -pix_fmt yuv420p -r 30 -g 30 -crf 19 -movflags +faststart
  *
- *   node scripts/render_chunked.ts --chunk-size=180 --composition=ep01_turtle_town
+ *   node scripts/render_chunked.ts --chunk-size=180 --composition=ep01-turtle-town
  *
  * Node >= 22 runs this .ts directly (type stripping).
  */
@@ -20,10 +20,14 @@ const opt = (name: string, fallback: string): string => {
   const hit = argv.find((a) => a.startsWith(`--${name}=`));
   return hit ? hit.slice(name.length + 3) : fallback;
 };
+/** Optional flags forwarded to every `remotion render` (e.g. --browser-executable, --gl). */
+const passthrough = argv.filter(
+  (a) => a.startsWith("--browser-executable=") || a.startsWith("--gl=") || a.startsWith("--browser=")
+);
 
 const root = process.cwd();
 const entry = "src/index.ts";
-const composition = opt("composition", "ep01_turtle_town");
+const composition = opt("composition", "ep01-turtle-town");
 const chunkSize = Number(opt("chunk-size", "180")); // 150–240 per SKILL.md
 const concurrency = opt("concurrency", "1");
 const outPath = opt("out", "out/final_episode.mp4");
@@ -61,6 +65,7 @@ for (let start = 0; start < totalFrames; start += chunkSize) {
       "--image-format=jpeg",
       "--crf=18",
       "--log=info",
+      ...passthrough,
     ],
     { cwd: root, stdio: "inherit" }
   );

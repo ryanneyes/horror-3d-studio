@@ -18,7 +18,7 @@
 │   ├── fonts/Fredoka-Bold.ttf      # variabel Fredoka (OFL, dari google/fonts)
 │   └── audio/{vo,sfx,bgm}/         # placeholder silent (npm run sync) / VO asli (npm run vo)
 ├── src/
-│   ├── index.ts · Root.tsx         # registerRoot + <Composition id="ep01_turtle_town">
+│   ├── index.ts · Root.tsx         # registerRoot + <Composition id="ep01-turtle-town">
 │   ├── components/                 # FaceDecal, BlockyCharacter, CameraRig, WorldLighting,
 │   │                               # DiegeticSign, KineticCaption, TownSceneComposer, SceneVfx
 │   ├── components/environment/     # ProceduralTurtleTown, HouseCluster, ProceduralProps

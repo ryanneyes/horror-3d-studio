@@ -11,7 +11,7 @@
     "prebuild": "npm run sync",
     "build": "remotion bundle",
     "prerender": "npm run sync",
-    "render": "remotion render ep01_turtle_town out/final_episode.mp4",
+    "render": "remotion render ep01-turtle-town out/final_episode.mp4",
     "pretypecheck": "npm run sync",
     "typecheck": "tsc --noEmit",
     "render:chunked": "npm run sync && node scripts/render_chunked.ts",
@@ -31,6 +31,7 @@
     "three": "0.187.0"
   },
   "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
     "@types/node": "^22.10.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",

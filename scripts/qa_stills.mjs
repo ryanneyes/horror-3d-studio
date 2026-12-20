@@ -43,9 +43,11 @@ for (const shot of shots) {
     : Math.floor((scene.startFrame + scene.endFrame - 1) / 2);
   const out = path.join(root, "out", "qa", `${shot.id}.png`);
   console.log(`→ ${shot.id} frame ${mid} (${shot.shotType})`);
+  // Remotion composition ids may only contain a-z A-Z 0-9 CJK and "-" (no underscores)
+  const compositionId = timeline.episode.id.replace(/_/g, "-");
   const res = spawnSync(
     "npx",
-    ["remotion", "still", "src/index.ts", timeline.episode.id, out, `--frame=${mid}`, "--log=error"],
+    ["remotion", "still", "src/index.ts", compositionId, out, `--frame=${mid}`, "--log=error"],
     { cwd: root, stdio: "inherit" }
   );
   if (res.status !== 0) {
