@@ -1,0 +1,35 @@
+{
+  "name": "pbr-3d-docu-shorts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blender-first deterministic 9:16 science/documentary shorts with Remotion UI compositing",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts out/remotion",
+    "typecheck": "tsc --noEmit",
+    "storyboard:build": "node scripts/build_storyboard.mjs",
+    "assets:audit": "node scripts/verify_assets_and_sync.mjs",
+    "render:ui": "remotion render src/index.ts MainVideo out/ui-preview.mp4 --gl=swangle",
+    "still:thumbnail": "remotion still src/index.ts MainVideo out/thumbnail.png --frame=0 --gl=swangle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/three": "^4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "^0.187.0",
+    "yaml": "2.9.1"
+  },
+  "overrides": {
+    "semver": "7.8.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "^0.185.0",
+    "typescript": "5.9.3"
+  }
+}

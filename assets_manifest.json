@@ -1,0 +1,27 @@
+{
+  "manifestVersion": "1.1.0",
+  "episodeId": "ep01_nyamuk_pilih_kamu",
+  "baseDir": "public/assets",
+  "models": [
+    {"id":"char_human_male_a","file":"models/human_male_casual.glb","format":"glb","category":"character","rigged":true,"targetHeightMeters":1.72,"pivotAlign":"bottom_center","antiClipProfile":{"minHandToChestDist":0.24},"sourcePolicy":"Verified licensed asset only","status":"MISSING_PROCEDURAL_FALLBACK","fallback":"schematic primitive sleeper, not a realistic model"},
+    {"id":"char_human_male_b","file":"models/human_friend_casual.glb","format":"glb","category":"character","rigged":true,"targetHeightMeters":1.68,"pivotAlign":"bottom_center","sourcePolicy":"Verified licensed asset only","status":"MISSING_PROCEDURAL_FALLBACK","fallback":"schematic primitive sleeper, not a realistic model"},
+    {"id":"insect_mosquito_hero","file":"models/mosquito_realistic.glb","format":"glb","category":"hero_creature","rigged":true,"targetHeightMeters":0.04,"macroRenderScaleMultiplier":18,"pivotAlign":"center","sourcePolicy":"Sketchfab CC0/CC-BY verified per file","status":"MISSING_PROCEDURAL_FALLBACK","fallback":"procedural low-detail mosquito geometry, not a scan"},
+    {"id":"env_bedroom_set","file":"models/indonesian_bedroom_interior.gltf","format":"gltf","category":"environment","rigged":false,"targetHeightMeters":3.0,"pivotAlign":"bottom_center","sourcePolicy":"Locally authored procedural geometry","status":"PROCEDURAL_ALLOWED","fallback":"simple room/bed meshes in Blender script"},
+    {"id":"prop_fan_standing","file":"models/standing_fan.glb","format":"glb","category":"prop","rigged":false,"targetHeightMeters":1.25,"pivotAlign":"bottom_center","sourcePolicy":"Locally authored procedural geometry","status":"PROCEDURAL_ALLOWED","fallback":"simple stand/blade meshes in Blender script"},
+    {"id":"prop_skin_block","file":"models/macro_skin_cutaway.glb","format":"glb","category":"diagram","rigged":false,"targetHeightMeters":0.85,"sourcePolicy":"Locally authored procedural geometry","status":"PROCEDURAL_ALLOWED","fallback":"layered boxes and microbe particles in Blender script"}
+  ],
+  "textures": [],
+  "hdri": [],
+  "audio": [
+    {"id":"vo_full","file":"audio/vo_full.wav","sampleRateHz":48000,"role":"narration","status":"NOT_GENERATED"},
+    {"id":"amb_night","file":"audio/amb_bedroom_night.wav","sampleRateHz":48000,"gainDb":-26,"role":"ambience","status":"GENERATED_PROCEDURAL"},
+    {"id":"sfx_buzz","file":"audio/sfx_mosquito_buzz.wav","sampleRateHz":48000,"gainDb":-14,"role":"foley","status":"GENERATED_PROCEDURAL"},
+    {"id":"sfx_whip","file":"audio/sfx_whip_whoosh.wav","sampleRateHz":48000,"gainDb":-12,"role":"transition","status":"GENERATED_PROCEDURAL"},
+    {"id":"sfx_slap","file":"audio/sfx_hand_slap_miss.wav","sampleRateHz":48000,"gainDb":-10,"role":"foley","status":"GENERATED_PROCEDURAL"},
+    {"id":"sfx_blip","file":"audio/sfx_pill_blip.wav","sampleRateHz":48000,"gainDb":-16,"role":"ui","status":"GENERATED_PROCEDURAL"}
+  ],
+  "fonts": [
+    {"id":"font_ui","family":"Plus Jakarta Sans","source":"system/browser fallback; local font file not bundled","status":"SYSTEM_FALLBACK"},
+    {"id":"font_pill","family":"Inter","source":"system/browser fallback; local font file not bundled","status":"SYSTEM_FALLBACK"}
+  ]
+}

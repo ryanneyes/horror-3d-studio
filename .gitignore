@@ -1,0 +1,14 @@
+node_modules/
+out/
+build/
+.cache/
+public/assets/renders/
+public/renders/
+public/assets/audio/vo_*.mp3
+public/assets/audio/vo_*.wav
+public/assets/audio/vo_full.wav
+public/assets/audio/word_boundaries.json
+*.blend
+*.blend1
+__pycache__/
+.venv/

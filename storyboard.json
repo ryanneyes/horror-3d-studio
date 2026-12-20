@@ -1,0 +1,854 @@
+{
+  "storyboardVersion": "1.1.0",
+  "episodeId": "ep01_nyamuk_pilih_kamu",
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "totalDurationSec": 74,
+  "totalFrames": 4440,
+  "shots": [
+    {
+      "shotId": "s00_hook_thumbnail",
+      "frameRange": [
+        0,
+        216
+      ],
+      "shotType": "Hook / macro bedroom",
+      "visualKey": "mosquito_target",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "insect_mosquito_hero"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "hero_push_macro",
+      "camera": {
+        "fov": 40,
+        "startPos": [
+          0.18,
+          1.38,
+          1.12
+        ],
+        "endPos": [
+          0.08,
+          1.3,
+          0.85
+        ],
+        "target": [
+          0,
+          1.03,
+          -0.4
+        ]
+      },
+      "voText": "Dua orang tidur sekamar, tapi yang bentol satu badan cuma kamu doang.",
+      "subtitles": [
+        {
+          "startFrame": 0,
+          "endFrame": 143,
+          "line1": "Dua orang tidur sekamar,",
+          "line2": "tapi yang bentol satu"
+        },
+        {
+          "startFrame": 143,
+          "endFrame": 216,
+          "line1": "badan cuma kamu doang."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_right",
+      "whipBlurOnExit": true,
+      "shaderOverlay": null,
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": false,
+          "radius": 0.14
+        }
+      ],
+      "pills": [],
+      "sfxCues": [
+        {
+          "asset": "sfx_buzz",
+          "at_offset_sec": 0.2
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s01_co2_magnet",
+      "frameRange": [
+        216,
+        648
+      ],
+      "shotType": "Elevated two-sleeper reveal",
+      "visualKey": "co2_plume",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "insect_mosquito_hero"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "pull_reveal_two_sleepers",
+      "camera": {
+        "fov": 42,
+        "startPos": [
+          -0.95,
+          2.25,
+          2.15
+        ],
+        "endPos": [
+          0.55,
+          2.05,
+          1.85
+        ],
+        "target": [
+          -0.12,
+          0.95,
+          -0.4
+        ]
+      },
+      "voText": "Masalahnya bukan karena kamu kurang mandi, tapi karena napas kamu ngeluarin karbon dioksida lebih banyak.",
+      "subtitles": [
+        {
+          "startFrame": 216,
+          "endFrame": 440,
+          "line1": "Masalahnya bukan karena kamu",
+          "line2": "kurang mandi, tapi karena"
+        },
+        {
+          "startFrame": 440,
+          "endFrame": 648,
+          "line1": "napas kamu ngeluarin karbon",
+          "line2": "dioksida lebih banyak."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_left",
+      "whipBlurOnExit": true,
+      "shaderOverlay": "co2_plume_particles",
+      "rings": [],
+      "pills": [
+        {
+          "text": "CO₂ • 50 METER",
+          "localFrameStart": 120,
+          "localFrameEnd": 312
+        }
+      ],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        },
+        {
+          "asset": "sfx_blip",
+          "at_offset_sec": 2
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s02_radar_antenna",
+      "frameRange": [
+        648,
+        1056
+      ],
+      "shotType": "Mosquito antenna macro",
+      "visualKey": "antenna_radar",
+      "visibleAssets": [
+        "insect_mosquito_hero"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "track_mosquito_flight",
+      "camera": {
+        "fov": 38,
+        "startPos": [
+          0.8,
+          1.65,
+          1.4
+        ],
+        "endPos": [
+          0.1,
+          1.25,
+          0.55
+        ],
+        "target": [
+          0,
+          1.18,
+          -0.08
+        ]
+      },
+      "voText": "Dari jarak sampai lima puluh meter, sensor antena nyamuk langsung ngunci jejak gas CO₂ itu di udara.",
+      "subtitles": [
+        {
+          "startFrame": 648,
+          "endFrame": 846,
+          "line1": "Dari jarak sampai lima",
+          "line2": "puluh meter, sensor antena"
+        },
+        {
+          "startFrame": 846,
+          "endFrame": 1021,
+          "line1": "nyamuk langsung ngunci jejak",
+          "line2": "gas CO₂ itu di"
+        },
+        {
+          "startFrame": 1021,
+          "endFrame": 1056,
+          "line1": "udara."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "macro_dive",
+      "whipBlurOnExit": false,
+      "shaderOverlay": "sonar_emission_lines",
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": false,
+          "radius": 0.14
+        }
+      ],
+      "pills": [],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        },
+        {
+          "asset": "sfx_buzz",
+          "at_offset_sec": 0.6
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s03_slap_miss",
+      "frameRange": [
+        1056,
+        1386
+      ],
+      "shotType": "Slow-motion slap dodge",
+      "visualKey": "airflow_dodge",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "insect_mosquito_hero"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "slowmo_slap_dodge",
+      "camera": {
+        "fov": 44,
+        "startPos": [
+          0.42,
+          1.15,
+          0.92
+        ],
+        "endPos": [
+          0.35,
+          1.05,
+          0.78
+        ],
+        "target": [
+          -0.2,
+          1.01,
+          -0.35
+        ]
+      },
+      "voText": "Kamu reflek nepak tangan, tapi angin dorongan telapakmu bikin nyamuknya sudah kabur duluan.",
+      "subtitles": [
+        {
+          "startFrame": 1056,
+          "endFrame": 1255,
+          "line1": "Kamu reflek nepak tangan,",
+          "line2": "tapi angin dorongan telapakmu"
+        },
+        {
+          "startFrame": 1255,
+          "endFrame": 1386,
+          "line1": "bikin nyamuknya sudah kabur",
+          "line2": "duluan."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_down",
+      "whipBlurOnExit": true,
+      "shaderOverlay": null,
+      "rings": [],
+      "pills": [],
+      "sfxCues": [
+        {
+          "asset": "sfx_slap",
+          "at_offset_sec": 1.8
+        }
+      ],
+      "antiClip": {
+        "guard": "human_slap_clearance_0.24m",
+        "minHandToChestM": 0.24,
+        "status": "proxy-only"
+      },
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production.",
+        "Hand-to-chest clearance must remain >= 0.24 m; current procedural proxy is not a skinned-rig collision test."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s04_thermal_and_lactic",
+      "frameRange": [
+        1386,
+        1890
+      ],
+      "shotType": "Thermal body scan",
+      "visualKey": "thermal_fresnel",
+      "visibleAssets": [
+        "char_human_male_a",
+        "char_human_male_b",
+        "insect_mosquito_hero"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "orbit_thermal_human",
+      "camera": {
+        "fov": 40,
+        "startPos": [
+          -1.2,
+          1.8,
+          1.6
+        ],
+        "endPos": [
+          1.1,
+          1.5,
+          1.5
+        ],
+        "target": [
+          -0.25,
+          0.95,
+          -0.3
+        ]
+      },
+      "voText": "Begitu dekat, nyamuk ganti radar ke panas tubuh dan bau keringat. Asam laktat di kulitmu itu kayak parfum undangan makan.",
+      "subtitles": [
+        {
+          "startFrame": 1386,
+          "endFrame": 1583,
+          "line1": "Begitu dekat, nyamuk ganti",
+          "line2": "radar ke panas tubuh"
+        },
+        {
+          "startFrame": 1583,
+          "endFrame": 1768,
+          "line1": "dan bau keringat. Asam",
+          "line2": "laktat di kulitmu itu"
+        },
+        {
+          "startFrame": 1768,
+          "endFrame": 1890,
+          "line1": "kayak parfum undangan makan."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "macro_cutaway",
+      "whipBlurOnExit": false,
+      "shaderOverlay": "thermal_xray_body",
+      "rings": [],
+      "pills": [
+        {
+          "text": "ASAM LAKTAT",
+          "localFrameStart": 204,
+          "localFrameEnd": 414
+        }
+      ],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        },
+        {
+          "asset": "sfx_blip",
+          "at_offset_sec": 3.4
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s05_skin_cutaway",
+      "frameRange": [
+        1890,
+        2358
+      ],
+      "shotType": "Skin microbiome cross-section",
+      "visualKey": "layered_cutaway",
+      "visibleAssets": [
+        "prop_skin_block"
+      ],
+      "mood": "studioComparison",
+      "cameraPreset": "dolly_skin_cross_section",
+      "camera": {
+        "fov": 36,
+        "startPos": [
+          0,
+          0.95,
+          2.25
+        ],
+        "endPos": [
+          0.22,
+          0.72,
+          1.65
+        ],
+        "target": [
+          0,
+          0.35,
+          0
+        ]
+      },
+      "voText": "Di bawah mikroskop, bakteri alami kulitmu memecah keringat jadi zat kimia unik. Jadi baumu beda banget sama temanmu.",
+      "subtitles": [
+        {
+          "startFrame": 1890,
+          "endFrame": 2122,
+          "line1": "Di bawah mikroskop, bakteri",
+          "line2": "alami kulitmu memecah keringat"
+        },
+        {
+          "startFrame": 2122,
+          "endFrame": 2297,
+          "line1": "jadi zat kimia unik.",
+          "line2": "Jadi baumu beda banget"
+        },
+        {
+          "startFrame": 2297,
+          "endFrame": 2358,
+          "line1": "sama temanmu."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_right",
+      "whipBlurOnExit": true,
+      "shaderOverlay": null,
+      "rings": [],
+      "pills": [
+        {
+          "text": "BAKTERI KULIT",
+          "localFrameStart": 132,
+          "localFrameEnd": 324
+        }
+      ],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production.",
+        "Avoid coplanar cutaway faces and z-fighting."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s06_blood_type_compare",
+      "frameRange": [
+        2358,
+        2808
+      ],
+      "shotType": "Blood group comparison",
+      "visualKey": "comparison_labels",
+      "visibleAssets": [
+        "char_human_male_a",
+        "char_human_male_b"
+      ],
+      "mood": "studioComparison",
+      "cameraPreset": "studio_split_compare",
+      "camera": {
+        "fov": 38,
+        "startPos": [
+          0,
+          1.15,
+          3.1
+        ],
+        "endPos": [
+          0,
+          1.12,
+          2.7
+        ],
+        "target": [
+          0,
+          0.95,
+          0
+        ]
+      },
+      "voText": "Plus, beberapa riset juga bilang pemilik golongan darah O lebih sering diserbu dibanding golongan darah A.",
+      "subtitles": [
+        {
+          "startFrame": 2358,
+          "endFrame": 2593,
+          "line1": "Plus, beberapa riset juga",
+          "line2": "bilang pemilik golongan darah"
+        },
+        {
+          "startFrame": 2593,
+          "endFrame": 2808,
+          "line1": "O lebih sering diserbu",
+          "line2": "dibanding golongan darah A."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_left",
+      "whipBlurOnExit": true,
+      "shaderOverlay": null,
+      "rings": [],
+      "pills": [
+        {
+          "text": "GOLONGAN O vs A",
+          "localFrameStart": 96,
+          "localFrameEnd": 324
+        }
+      ],
+      "sfxCues": [
+        {
+          "asset": "sfx_blip",
+          "at_offset_sec": 1.6
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s07_only_female",
+      "frameRange": [
+        2808,
+        3240
+      ],
+      "shotType": "Female mosquito abdomen macro",
+      "visualKey": "xray_abdomen",
+      "visibleAssets": [
+        "insect_mosquito_hero",
+        "prop_skin_block"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "xray_abdomen_closeup",
+      "camera": {
+        "fov": 34,
+        "startPos": [
+          0.95,
+          0.58,
+          0.65
+        ],
+        "endPos": [
+          0.68,
+          0.52,
+          0.45
+        ],
+        "target": [
+          0,
+          0.48,
+          0
+        ]
+      },
+      "voText": "Fakta lainnya, nyamuk jantan nggak pernah gigit manusia. Yang nyedot darah cuma nyamuk betina buat nutrisi telurnya.",
+      "subtitles": [
+        {
+          "startFrame": 2808,
+          "endFrame": 3015,
+          "line1": "Fakta lainnya, nyamuk jantan",
+          "line2": "nggak pernah gigit manusia."
+        },
+        {
+          "startFrame": 3015,
+          "endFrame": 3198,
+          "line1": "Yang nyedot darah cuma",
+          "line2": "nyamuk betina buat nutrisi"
+        },
+        {
+          "startFrame": 3198,
+          "endFrame": 3240,
+          "line1": "telurnya."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "macro_dive",
+      "whipBlurOnExit": false,
+      "shaderOverlay": "xray_glow_abdomen",
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": false,
+          "radius": 0.14
+        }
+      ],
+      "pills": [],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s08_dark_clothes",
+      "frameRange": [
+        3240,
+        3624
+      ],
+      "shotType": "Dark-clothes silhouette contrast",
+      "visualKey": "silhouette_compare",
+      "visibleAssets": [
+        "char_human_male_a",
+        "char_human_male_b"
+      ],
+      "mood": "indoorNightBedroom",
+      "cameraPreset": "overhead_contrast_pan",
+      "camera": {
+        "fov": 44,
+        "startPos": [
+          0,
+          3.1,
+          1.2
+        ],
+        "endPos": [
+          0,
+          2.75,
+          0.95
+        ],
+        "target": [
+          0,
+          0.6,
+          -0.3
+        ]
+      },
+      "voText": "Kalau kamu tidur pakai baju gelap warna hitam atau biru tua, nyamuk makin gampang ngeliat siluet tubuhmu.",
+      "subtitles": [
+        {
+          "startFrame": 3240,
+          "endFrame": 3405,
+          "line1": "Kalau kamu tidur pakai",
+          "line2": "baju gelap warna hitam"
+        },
+        {
+          "startFrame": 3405,
+          "endFrame": 3587,
+          "line1": "atau biru tua, nyamuk",
+          "line2": "makin gampang ngeliat siluet"
+        },
+        {
+          "startFrame": 3587,
+          "endFrame": 3624,
+          "line1": "tubuhmu."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_up",
+      "whipBlurOnExit": true,
+      "shaderOverlay": null,
+      "rings": [],
+      "pills": [
+        {
+          "text": "WARNA GELAP",
+          "localFrameStart": 108,
+          "localFrameEnd": 288
+        }
+      ],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s09_fan_solution",
+      "frameRange": [
+        3624,
+        4068
+      ],
+      "shotType": "Fan airflow solution",
+      "visualKey": "airflow_solution",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "prop_fan_standing",
+        "char_human_male_a",
+        "insect_mosquito_hero"
+      ],
+      "mood": "morningTransition",
+      "cameraPreset": "fan_wind_sweep",
+      "camera": {
+        "fov": 42,
+        "startPos": [
+          -1.45,
+          1.35,
+          1.85
+        ],
+        "endPos": [
+          1.15,
+          1.45,
+          1.85
+        ],
+        "target": [
+          0,
+          0.95,
+          -0.2
+        ]
+      },
+      "voText": "Cara paling murah ngakalinnya gampang: nyalain kipas angin. Arus angin bikin nyamuk susah terbang dan langsung memecah jejak CO₂-mu.",
+      "subtitles": [
+        {
+          "startFrame": 3624,
+          "endFrame": 3822,
+          "line1": "Cara paling murah ngakalinnya",
+          "line2": "gampang: nyalain kipas angin."
+        },
+        {
+          "startFrame": 3822,
+          "endFrame": 3991,
+          "line1": "Arus angin bikin nyamuk",
+          "line2": "susah terbang dan langsung"
+        },
+        {
+          "startFrame": 3991,
+          "endFrame": 4068,
+          "line1": "memecah jejak CO₂-mu."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "whip_pan_right",
+      "whipBlurOnExit": true,
+      "shaderOverlay": "cool_air_streaks",
+      "rings": [],
+      "pills": [
+        {
+          "text": "KIPAS ANGIN",
+          "localFrameStart": 120,
+          "localFrameEnd": 312
+        }
+      ],
+      "sfxCues": [
+        {
+          "asset": "sfx_whip",
+          "at_offset_sec": 0
+        },
+        {
+          "asset": "sfx_blip",
+          "at_offset_sec": 2
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production.",
+        "Fan base must be at y=0; rotation must be frame-derived."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    },
+    {
+      "shotId": "s10_punchline_outro",
+      "frameRange": [
+        4068,
+        4440
+      ],
+      "shotType": "Warm morning pull-back",
+      "visualKey": "outro",
+      "visibleAssets": [
+        "env_bedroom_set",
+        "char_human_male_a",
+        "char_human_male_b",
+        "prop_fan_standing",
+        "insect_mosquito_hero"
+      ],
+      "mood": "morningWindow",
+      "cameraPreset": "final_pull_out_smile",
+      "camera": {
+        "fov": 42,
+        "startPos": [
+          0.25,
+          1.25,
+          1.2
+        ],
+        "endPos": [
+          -0.35,
+          2.05,
+          2.6
+        ],
+        "target": [
+          0,
+          0.92,
+          -0.38
+        ]
+      },
+      "voText": "Jadi kalau tiap malam cuma kamu yang garuk-garuk, bukan salah nasib. Kamu memang menu favorit satu kamar.",
+      "subtitles": [
+        {
+          "startFrame": 4068,
+          "endFrame": 4241,
+          "line1": "Jadi kalau tiap malam",
+          "line2": "cuma kamu yang garuk-garuk,"
+        },
+        {
+          "startFrame": 4241,
+          "endFrame": 4410,
+          "line1": "bukan salah nasib. Kamu",
+          "line2": "memang menu favorit satu"
+        },
+        {
+          "startFrame": 4410,
+          "endFrame": 4440,
+          "line1": "kamar."
+        }
+      ],
+      "subtitleTimingSource": "proportional-estimate",
+      "transitionOut": "fade_out",
+      "whipBlurOnExit": false,
+      "shaderOverlay": null,
+      "rings": [
+        {
+          "assetId": "insect_mosquito_hero",
+          "double": false,
+          "radius": 0.14
+        }
+      ],
+      "pills": [],
+      "sfxCues": [
+        {
+          "asset": "sfx_buzz",
+          "at_offset_sec": 3.5
+        }
+      ],
+      "antiClip": null,
+      "qaCheck": [
+        "Procedural geometry is a visual placeholder; inspect bounds and contact before production."
+      ],
+      "fallbackStatus": "PROCEDURAL_PLACEHOLDER"
+    }
+  ]
+}
