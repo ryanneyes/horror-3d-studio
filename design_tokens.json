@@ -16,7 +16,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9:16",
-    "fps": 30,
+    "fps": 60,
     "safeZonesPx": {
       "topHeaderMaxY": 192,
       "focus3DStartY": 230,
@@ -150,22 +150,22 @@
   "motion": {
     "defaultEasing": [0.22, 1, 0.36, 1],
     "whipPan": {
-      "durationFrames": 8,
+      "durationFrames": 16,
       "maxDirectionalBlurPx": 22,
       "fovKickDeg": 7
     },
     "targetRing": {
-      "pulsePeriodFrames": 42,
+      "pulsePeriodFrames": 84,
       "scaleStart": 0.82,
       "scaleEnd": 1.38
     },
     "calloutPill": {
-      "popInFrames": 6,
-      "fadeOutFrames": 6
+      "popInFrames": 12,
+      "fadeOutFrames": 12
     },
     "subtitle": {
-      "fadeInFrames": 4,
-      "fadeOutFrames": 4
+      "fadeInFrames": 8,
+      "fadeOutFrames": 8
     }
   }
 }

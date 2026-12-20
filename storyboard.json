@@ -1,13 +1,13 @@
 {
   "storyboardVersion": "1.0.0",
   "episodeId": "ep01_nyamuk_pilih_kamu",
-  "totalDurationSec": 86.32,
+  "totalDurationSec": 87.54,
   "shots": [
     {
       "shotId": "s00_hook_thumbnail",
       "frameRange": [
         0,
-        167
+        335
       ],
       "shotType": "Hero Close-Up / Built-In Thumbnail",
       "visibleAssets": [
@@ -43,7 +43,7 @@
       "thumbnailOverlay": {
         "enabledOnFrameRange": [
           0,
-          42
+          84
         ],
         "headlineTop": "KENAPA NYAMUK",
         "headlineAccent": "SELALU MILIH KAMU?"
@@ -60,8 +60,8 @@
     {
       "shotId": "s01_co2_magnet",
       "frameRange": [
-        167,
-        383
+        335,
+        766
       ],
       "shotType": "Elevated Two-Shot Reveal",
       "visibleAssets": [
@@ -100,8 +100,8 @@
       "pills": [
         {
           "text": "CO₂ • 50 METER",
-          "localFrameStart": 60,
-          "localFrameEnd": 156
+          "localFrameStart": 120,
+          "localFrameEnd": 312
         }
       ],
       "qaCheck": "Arah aliran CO₂ keluar tepat dari posisi tulang kepala karakter A dan tidak menembus bantal."
@@ -109,8 +109,8 @@
     {
       "shotId": "s02_radar_antenna",
       "frameRange": [
-        383,
-        609
+        766,
+        1218
       ],
       "shotType": "Dynamic Aerial Chase Macro",
       "visibleAssets": [
@@ -156,8 +156,8 @@
     {
       "shotId": "s03_slap_miss",
       "frameRange": [
-        609,
-        806
+        1218,
+        1613
       ],
       "shotType": "Low-Angle Slow-Motion Action",
       "visibleAssets": [
@@ -197,8 +197,8 @@
     {
       "shotId": "s04_thermal_and_lactic",
       "frameRange": [
-        806,
-        1091
+        1613,
+        2183
       ],
       "shotType": "Orbital Thermal Scan",
       "visibleAssets": [
@@ -237,8 +237,8 @@
       "pills": [
         {
           "text": "ASAM LAKTAT",
-          "localFrameStart": 102,
-          "localFrameEnd": 207
+          "localFrameStart": 204,
+          "localFrameEnd": 414
         }
       ],
       "qaCheck": "Karakter A bersinar oranye-merah lebih panas dibanding karakter B (biru redup)."
@@ -246,8 +246,8 @@
     {
       "shotId": "s05_skin_cutaway",
       "frameRange": [
-        1091,
-        1354
+        2183,
+        2707
       ],
       "shotType": "Studio Macro Cross-Section",
       "visibleAssets": [
@@ -283,8 +283,8 @@
       "pills": [
         {
           "text": "BAKTERI KULIT",
-          "localFrameStart": 66,
-          "localFrameEnd": 162
+          "localFrameStart": 132,
+          "localFrameEnd": 324
         }
       ],
       "qaCheck": "Lapisan epidermis/dermis/kapiler bersih tanpa Z-fighting."
@@ -292,8 +292,8 @@
     {
       "shotId": "s06_blood_type_compare",
       "frameRange": [
-        1354,
-        1589
+        2707,
+        3179
       ],
       "shotType": "Studio Clean Slate Comparison (Ala video_6 00:10)",
       "visibleAssets": [
@@ -327,8 +327,8 @@
       "pills": [
         {
           "text": "GOLONGAN O vs A",
-          "localFrameStart": 48,
-          "localFrameEnd": 162
+          "localFrameStart": 96,
+          "localFrameEnd": 324
         }
       ],
       "qaCheck": "Latar belakang solid #374269 bersih; sebaran ikon nyamuk lebih banyak mengelilingi sisi O."
@@ -336,8 +336,8 @@
     {
       "shotId": "s07_only_female",
       "frameRange": [
-        1589,
-        1860
+        3179,
+        3720
       ],
       "shotType": "Macro X-Ray Side Profile (Ala video_4 00:25)",
       "visibleAssets": [
@@ -383,8 +383,8 @@
     {
       "shotId": "s08_dark_clothes",
       "frameRange": [
-        1860,
-        2093
+        3720,
+        4187
       ],
       "shotType": "Overhead Silhouette Contrast",
       "visibleAssets": [
@@ -419,8 +419,8 @@
       "pills": [
         {
           "text": "WARNA GELAP",
-          "localFrameStart": 54,
-          "localFrameEnd": 144
+          "localFrameStart": 108,
+          "localFrameEnd": 288
         }
       ],
       "qaCheck": "Kontras baju hitam (A) vs kaos putih (B) jelas terlihat dari atas."
@@ -428,8 +428,8 @@
     {
       "shotId": "s09_fan_solution",
       "frameRange": [
-        2093,
-        2386
+        4187,
+        4771
       ],
       "shotType": "Side Tracking Wind Sweep",
       "visibleAssets": [
@@ -468,8 +468,8 @@
       "pills": [
         {
           "text": "KIPAS ANGIN",
-          "localFrameStart": 60,
-          "localFrameEnd": 156
+          "localFrameStart": 120,
+          "localFrameEnd": 312
         }
       ],
       "qaCheck": "Dasar kipas angin menyentuh lantai keramik (y_min == 0.000m) dan baling-baling berputar deterministik."
@@ -477,8 +477,8 @@
     {
       "shotId": "s10_punchline_outro",
       "frameRange": [
-        2386,
-        2590
+        4771,
+        5252
       ],
       "shotType": "Warm Morning Pull-Back",
       "visibleAssets": [

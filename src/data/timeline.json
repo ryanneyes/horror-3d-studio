@@ -2,7 +2,7 @@
   "project": {
     "id": "ep01_nyamuk_pilih_kamu",
     "title": "Kenapa Nyamuk Selalu Milih Gigit Kamu?",
-    "fps": 30,
+    "fps": 60,
     "resolution": [
       1080,
       1920
@@ -225,7 +225,7 @@
     {
       "id": "s10_punchline_outro",
       "startSec": 79.52,
-      "durationSec": 6.8,
+      "durationSec": 8.02,
       "voText": "Jadi kalau tiap malam cuma kamu yang garuk-garuk, bukan salah nasib. Kamu memang menu favorit satu kamar.",
       "transitionOut": "fade_out",
       "mood": "morningWindow",
@@ -243,5 +243,5 @@
       }
     }
   ],
-  "totalDurationInFrames": 2590
+  "totalDurationInFrames": 5252
 }

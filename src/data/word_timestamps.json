@@ -892,93 +892,93 @@
     },
     {
       "id": "s10_punchline_outro",
-      "timestampSource": "silent-placeholder-proportional",
-      "voDurationSec": 6.5,
+      "timestampSource": "external-tts-proportional",
+      "voDurationSec": 7.72,
       "words": [
         {
           "text": "Jadi",
           "offsetSec": 0.0,
-          "durationSec": 0.25720430107526887
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "kalau",
-          "offsetSec": 0.2795698924731183,
-          "durationSec": 0.32150537634408605
+          "offsetSec": 0.33204301075268816,
+          "durationSec": 0.3818494623655914
         },
         {
           "text": "tiap",
-          "offsetSec": 0.6290322580645162,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 0.7470967741935484,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "malam",
-          "offsetSec": 0.9086021505376345,
-          "durationSec": 0.32150537634408605
+          "offsetSec": 1.0791397849462365,
+          "durationSec": 0.3818494623655914
         },
         {
           "text": "cuma",
-          "offsetSec": 1.2580645161290325,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 1.4941935483870967,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "kamu",
-          "offsetSec": 1.5376344086021507,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 1.8262365591397849,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "yang",
-          "offsetSec": 1.817204301075269,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 2.158279569892473,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "garuk-garuk,",
-          "offsetSec": 2.0967741935483875,
-          "durationSec": 0.8230537634408602
+          "offsetSec": 2.490322580645161,
+          "durationSec": 0.977534623655914
         },
         {
           "text": "bukan",
-          "offsetSec": 2.991397849462366,
-          "durationSec": 0.32150537634408605
+          "offsetSec": 3.552860215053763,
+          "durationSec": 0.3818494623655914
         },
         {
           "text": "salah",
-          "offsetSec": 3.340860215053764,
-          "durationSec": 0.32150537634408605
+          "offsetSec": 3.9679139784946234,
+          "durationSec": 0.3818494623655914
         },
         {
           "text": "nasib.",
-          "offsetSec": 3.690322580645162,
-          "durationSec": 0.48868817204301074
+          "offsetSec": 4.3829677419354836,
+          "durationSec": 0.5804111827956989
         },
         {
           "text": "Kamu",
-          "offsetSec": 4.221505376344086,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 5.013849462365591,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "memang",
-          "offsetSec": 4.501075268817204,
-          "durationSec": 0.3858064516129032
+          "offsetSec": 5.345892473118279,
+          "durationSec": 0.4582193548387097
         },
         {
           "text": "menu",
-          "offsetSec": 4.920430107526881,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 5.843956989247311,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "favorit",
-          "offsetSec": 5.199999999999999,
-          "durationSec": 0.45010752688172045
+          "offsetSec": 6.175999999999999,
+          "durationSec": 0.534589247311828
         },
         {
           "text": "satu",
-          "offsetSec": 5.689247311827956,
-          "durationSec": 0.25720430107526887
+          "offsetSec": 6.7570752688172036,
+          "durationSec": 0.3054795698924731
         },
         {
           "text": "kamar.",
-          "offsetSec": 5.968817204301074,
-          "durationSec": 0.48868817204301074
+          "offsetSec": 7.089118279569892,
+          "durationSec": 0.5804111827956989
         }
       ]
     }

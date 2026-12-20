@@ -37,7 +37,6 @@ SRC_DATA = ROOT / "src" / "data"
 TIMELINE_YAML = ROOT / "timeline.yaml"
 STORYBOARD_JSON = ROOT / "storyboard.json"
 
-FPS = 30
 SAMPLE_RATE = 48000
 PAD_SEC = 0.30          # napas antar-scene (durasi scene = vo + pad)
 CLIP_PEAK = 10 ** (-3 / 20)   # -3 dBFS (SKILL.md §5.3)
@@ -268,9 +267,9 @@ def main() -> int:
     tl = yaml.safe_load(TIMELINE_YAML.read_text(encoding="utf-8"))
     scenes = tl["scenes"]
     voice = tl["project"]["voice_profile"]
-    fps = int(tl["project"]["fps"])
+    fps = int(tl["project"]["fps"])  # 30 / 60 bebas — semua frame dihitung dari fps timeline
     sample_rate = int(tl["project"]["audio_sample_rate"])
-    assert fps == FPS and sample_rate == SAMPLE_RATE
+    assert sample_rate == SAMPLE_RATE
 
     # ---- 1) sumber VO -------------------------------------------------------
     edge_words: dict[str, list[dict]] | None = None
