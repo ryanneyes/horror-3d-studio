@@ -1,0 +1,9 @@
+node_modules/
+build/
+out/
+.cache/
+.DS_Store
+*.log
+public/audio/generated/
+src/data/voiceover-manifest.generated.json
+/QA_PREVIEW_motion_review_phone.mp4

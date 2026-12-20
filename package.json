@@ -1,0 +1,35 @@
+{
+  "name": "sriwijaya-vertical-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An 8-scene, frame-deterministic 9:16 Remotion explainer set in an explicitly fictional alternate-history 1509.",
+  "scripts": {
+    "dev": "remotion studio src/index.ts --port 3000",
+    "build": "remotion bundle src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "qa": "python3 scripts/qa_audit.py && tsx scripts/qa-audit.ts",
+    "qa:stills": "tsx scripts/render-stills.ts",
+    "qa:motion": "tsx scripts/render-motion-review.ts",
+    "tts": "tsx scripts/generate-vo-and-timestamps.ts",
+    "render:final": "tsx scripts/render-final.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@remotion/cli": "4.0.549",
+    "music-metadata": "13.6.1",
+    "node-edge-tts": "1.2.12",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.549",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

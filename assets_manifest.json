@@ -1,0 +1,17 @@
+{
+  "$schema": "assets-manifest-v1",
+  "project": "sriwijaya_vertical_explainer",
+  "missingAssetPolicy": "procedural_svg_art_and_project_local_tts_manifest",
+  "generatedAssets": {
+    "voiceover": { "provider": "node-edge-tts", "voice": "id-ID-ArdiNeural", "pathPattern": "public/audio/generated/{beatId}.mp3", "wordBoundaryPath": "src/data/voiceover-manifest.json", "requiredForNarratedFinal": true },
+    "stills": { "pathPattern": "out/qa/{sceneId}-{entry|action|hold|caption|exit}.png", "phoneReviewPath": "out/qa/phone/{sceneId}-{sample}.png", "contactSheet": "out/qa/phone/action-contact-sheet.png", "generatedBy": "npm run qa:stills" }
+  },
+  "fonts": [
+    { "family": "DM Sans Variable", "package": "@fontsource-variable/dm-sans", "version": "5.3.1", "license": "OFL-1.1", "use": "captions, labels, UI copy" },
+    { "family": "Fraunces Variable", "package": "@fontsource-variable/fraunces", "version": "5.3.2", "license": "OFL-1.1", "use": "scene headlines and editorial display type" }
+  ],
+  "externalOptional": [
+    { "id": "music_bed", "type": "audio", "path": "public/audio/bgm/alternate-timeline.wav", "status": "not_provided", "fallback": "narration-only mix" },
+    { "id": "sfx_portal", "type": "audio", "path": "public/audio/sfx/portal-pulse.wav", "status": "not_provided", "fallback": "visual pulse only" }
+  ]
+}

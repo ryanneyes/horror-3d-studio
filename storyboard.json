@@ -1,0 +1,17 @@
+{
+  "$schema": "storyboard-v1",
+  "episodeId": "sriwijaya_alternate_timeline",
+  "fictionDisclaimer": "Fiksi sejarah alternatif yang spekulatif; kapal uap Sriwijaya, anomali, pelabuhan beton 1509, dan pertemuan armada dalam cerita ini bukan klaim sejarah.",
+  "canvas": { "width": 1080, "height": 1920, "fps": 30, "durationInFrames": 2250 },
+  "safeArea": { "titleMaxWidthPx": 920, "titleY": 180, "captionY": 1520, "captionMaxWords": 3 },
+  "shots": [
+    { "id": "SH01", "sceneId": "S01", "art": "hook", "shotType": "extreme_wide", "title": "Jika Kapal Masa Depan?", "fromFrame": 0, "heroFrame": 82, "durationInFrames": 255, "hud": ["1509", "TAHUN DALAM SKENARIO"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH02", "sceneId": "S02", "art": "portal", "shotType": "wide_to_close", "title": "Gerbang di Rawa Musi", "fromFrame": 255, "heroFrame": 92, "durationInFrames": 255, "hud": ["SUNGAI MUSI", "LOKASI PEMINDAIAN"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH03", "sceneId": "S03", "art": "medical", "shotType": "infographic_push", "title": "Jamur Mengubah Wabah", "fromFrame": 510, "heroFrame": 188, "durationInFrames": 285, "hud": ["100 → 42", "INDEKS INFEKSI SIMULASI"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH04", "sceneId": "S04", "art": "furnace", "shotType": "cutaway_tracking", "title": "Tanur 1.500°C", "fromFrame": 795, "heroFrame": 122, "durationInFrames": 255, "hud": ["1.500°C", "1.538°C • TITIK LELEH BESI MURNI"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH05", "sceneId": "S05", "art": "steamship", "shotType": "low_angle_reveal", "title": "Kapal Uap Sriwijaya", "fromFrame": 1050, "heroFrame": 108, "durationInFrames": 270, "hud": ["UAP • BESI • CADIK", "TIGA GAGASAN UTAMA"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH06", "sceneId": "S06", "art": "port", "shotType": "harbor_pan", "title": "Pelabuhan Masa Depan", "fromFrame": 1320, "heroFrame": 120, "durationInFrames": 270, "hud": ["ARMADA BESI", "BERHADAPAN DENGAN KAPAL LAYAR PORTUGIS"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH07", "sceneId": "S07", "art": "ceasefire", "shotType": "cinematic_standoff", "title": "Suar, Bukan Serangan", "fromFrame": 1590, "heroFrame": 150, "durationInFrames": 330, "hud": ["SUAR ≠ PELURU", "PILIH GENCATAN SENJATA"], "layers": ["background", "midground", "foreground"] },
+    { "id": "SH08", "sceneId": "S08", "art": "loop", "shotType": "top_down_loop", "title": "Sejarah Berulang?", "fromFrame": 1920, "heroFrame": 292, "durationInFrames": 330, "hud": ["PORTAL: PADAM?", "RADAR MASIH BERDETAK"], "layers": ["background", "midground", "foreground"] }
+  ]
+}

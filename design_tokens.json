@@ -1,0 +1,40 @@
+{
+  "$schema": "design-tokens-v1",
+  "project": {
+    "name": "Sriwijaya: Alternate Timeline",
+    "canvas": { "width": 1080, "height": 1920, "aspectRatio": "9:16", "fps": 30, "targetDurationSec": 75 },
+    "safeArea": { "leftPx": 80, "rightPx": 80, "titleTopPx": 72, "captionTopPx": 1454, "captionBottomPx": 1618 }
+  },
+  "palette": {
+    "ink": "#07121B",
+    "deep": "#102B35",
+    "paper": "#F5F0E4",
+    "muted": "#9FB2AE",
+    "river": "#1A6970",
+    "verdigris": "#70D8CC",
+    "violet": "#A879E6",
+    "brass": "#C99B59",
+    "ember": "#FF8D4E",
+    "moss": "#A9C97C",
+    "steel": "#9BB5B2",
+    "captionActive": "#F1C65F",
+    "captionText": "#FFFFFF"
+  },
+  "typography": {
+    "sceneTitle": { "fontFamily": "Fraunces Variable", "fontWeight": 690, "fontSizePx": 70, "maxWidthPx": 920, "maxWords": 4 },
+    "body": { "fontFamily": "DM Sans Variable", "fontWeight": 700 },
+    "eyebrow": { "fontFamily": "DM Sans Variable", "fontWeight": 800, "fontSizePx": 16, "letterSpacingPx": 2.8 },
+    "caption": { "fontFamily": "DM Sans Variable", "fontWeight": 800, "fontSizePx": 46, "maxWords": 3, "outlinePx": 7, "yPx": 1567 }
+  },
+  "motion": {
+    "fps": 30,
+    "cameraMovement": "Frame-deterministic SVG parallax, hero action, settle/hold, and scene-specific movement",
+    "sceneKeyframes": "entry, explicit hero action, one-second hold, caption-safe sample, exit",
+    "captionPopFrames": 5,
+    "captionPopScale": 1.065,
+    "transitionFrames": 12,
+    "beatGapMs": [250, 450],
+    "maxStaticShotSec": 4.5
+  },
+  "export": { "container": "mp4", "codec": "h264", "pixelFormat": "yuv420p", "audioCodec": "aac", "audioSampleRate": 48000, "crf": 19, "concurrency": 1 }
+}

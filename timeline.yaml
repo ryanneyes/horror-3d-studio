@@ -1,0 +1,81 @@
+episode:
+  id: sriwijaya_alternate_timeline
+  title: "Sriwijaya — Sejarah Alternatif 1509"
+  language: id-ID
+  resolution: [1080, 1920]
+  fps: 30
+  totalDurationSec: 75
+  totalFrames: 2250
+  voice:
+    provider: node-edge-tts
+    voice: id-ID-ArdiNeural
+    rateByEmotion:
+      curious: "+2%"
+      tense: "+8%"
+      wonder: "-2%"
+      epic: "+4%"
+      calm: "-2%"
+    pitchByEmotion:
+      curious: "+1Hz"
+      tense: "+2Hz"
+      wonder: "+1Hz"
+      epic: "-1Hz"
+      calm: "-1Hz"
+    breathPauseMs: [250, 450]
+scenes:
+  - id: S01
+    title: "Jika Kapal Masa Depan?"
+    art: hook
+    startFrame: 0
+    endFrame: 255
+    durationSec: 8.5
+    heroFrame: 82
+  - id: S02
+    title: "Gerbang di Rawa Musi"
+    art: portal
+    startFrame: 255
+    endFrame: 510
+    durationSec: 8.5
+    heroFrame: 92
+  - id: S03
+    title: "Jamur Mengubah Wabah"
+    art: medical
+    startFrame: 510
+    endFrame: 795
+    durationSec: 9.5
+    heroFrame: 188
+  - id: S04
+    title: "Tanur 1.500°C"
+    art: furnace
+    startFrame: 795
+    endFrame: 1050
+    durationSec: 8.5
+    heroFrame: 122
+  - id: S05
+    title: "Kapal Uap Sriwijaya"
+    art: steamship
+    startFrame: 1050
+    endFrame: 1320
+    durationSec: 9
+    heroFrame: 108
+  - id: S06
+    title: "Pelabuhan Masa Depan"
+    art: port
+    startFrame: 1320
+    endFrame: 1590
+    durationSec: 9
+    heroFrame: 120
+  - id: S07
+    title: "Suar, Bukan Serangan"
+    art: ceasefire
+    startFrame: 1590
+    endFrame: 1920
+    durationSec: 11
+    heroFrame: 150
+  - id: S08
+    title: "Sejarah Berulang?"
+    art: loop
+    startFrame: 1920
+    endFrame: 2250
+    durationSec: 11
+    heroFrame: 292
