@@ -72,7 +72,15 @@ def material(name, color, roughness=0.68, metallic=0.0, emission=None, alpha=1.0
             if "Emission Strength" in bsdf.inputs:
                 bsdf.inputs["Emission Strength"].default_value = 1.6
         if alpha < 1.0:
-            mat.blend_method = "BLEND" if hasattr(mat, "blend_method") else None
+            # Blender 4.2+ exposes surface_render_method; older releases use blend_method.
+            if hasattr(mat, "surface_render_method"):
+                prop = mat.bl_rna.properties.get("surface_render_method")
+                choices = {item.identifier for item in prop.enum_items} if prop else set()
+                method = "BLENDED" if "BLENDED" in choices else ("DITHERED" if "DITHERED" in choices else None)
+                if method:
+                    mat.surface_render_method = method
+            elif hasattr(mat, "blend_method"):
+                mat.blend_method = "BLEND"
             bsdf.inputs["Alpha"].default_value = alpha
     return mat
 
@@ -205,13 +213,22 @@ def make_mosquito(col, mats, start_frame, end_frame):
         wing.rotation_euler[1] = math.radians(28 if wing == left else -28)
     for obj in [body, abdomen, head, proboscis, left, right]:
         key_hide(obj, start_frame, end_frame)
-    # Deterministic, frame-authored hover path; no useFrame/real-time deltas.
-    for frame in range(start_frame, end_frame + 1, max(1, (end_frame-start_frame)//8)):
+    # Deterministic, absolute frame-authored hover path; no accumulated per-frame offsets.
+    flying_parts = [body, abdomen, head, proboscis, left, right]
+    base_positions = {obj: obj.location.copy() for obj in flying_parts}
+    hover_step = max(1, (end_frame - start_frame) // 24)
+    for frame in range(start_frame, end_frame + 1, hover_step):
         phase = (frame - start_frame) / max(1, end_frame - start_frame)
-        for obj in [body, abdomen, head, proboscis, left, right]:
+        for obj in flying_parts:
+            base = base_positions[obj]
+            obj.location = (base.x + math.sin(phase * math.tau) * .22,
+                           base.y + math.cos(phase * math.tau) * .06,
+                           base.z + math.sin(phase * math.tau * 2) * .12)
             obj.keyframe_insert(data_path="location", frame=frame)
-            obj.location.x += math.sin(phase * math.pi * 2) * .22
-            obj.location.z += math.sin(phase * math.pi * 4) * .12
+    for obj in flying_parts:
+        base = base_positions[obj]
+        obj.location = (base.x, base.y, base.z)
+        obj.keyframe_insert(data_path="location", frame=end_frame)
     for wing in [left, right]:
         for frame in range(start_frame, end_frame + 1, 2):
             wing.rotation_euler[0] = math.sin((frame / 60.0) * math.tau * 30) * .12
@@ -224,21 +241,79 @@ def make_fan(col, mats, start_frame, end_frame):
     foot = add_cylinder("Fan foot fallback", (x,y,.09), .42, .18, mats["metal"], col)
     snap_to_terrain(foot, x, y)
     add_rod("Fan pole fallback", (x,y,.18), (x,y,1.6), .07, mats["metal"], col)
-    add_sphere("Fan hub fallback", (x,y,1.72), (.17,.17,.17), mats["metal"], col)
+    hub = add_sphere("Fan hub fallback", (x,y,1.72), (.17,.17,.17), mats["metal"], col)
+    rotor = bpy.data.objects.new("Fan rotor [PROCEDURAL]", None)
+    col.objects.link(rotor)
+    rotor.location = (x, y, 1.72)
+    bpy.context.view_layer.update()
     blades = []
     for angle in [0, 2*math.pi/3, 4*math.pi/3]:
         blade = add_sphere("Fan blade fallback", (x + math.sin(angle)*.45, y, 1.72 + math.cos(angle)*.45), (.12,.1,.48), mats["metal"], col)
-        blade.rotation_euler[1] = angle
+        blade.parent = rotor
+        blade.matrix_parent_inverse = rotor.matrix_world.inverted()
         blades.append(blade)
     guard = add_torus("Fan guard fallback", (x,y,1.72), .62, .025, mats["metal"], col)
     guard.rotation_euler[0] = math.radians(90)
-    for frame in [start_frame, end_frame]:
-        spin = (frame - start_frame) / 60.0 * 18.0
-        for blade in blades:
-            blade.rotation_euler[2] = spin
-            blade.keyframe_insert(data_path="rotation_euler", frame=frame)
-        guard.keyframe_insert(data_path="location", frame=frame)
-    for obj in [*blades, guard]: key_hide(obj, start_frame, end_frame)
+    spin_step = 2
+    for frame in range(start_frame, end_frame + 1, spin_step):
+        rotor.rotation_euler[1] = (frame - start_frame) / 60.0 * math.tau * 18.0
+        rotor.keyframe_insert(data_path="rotation_euler", frame=frame)
+    rotor.keyframe_insert(data_path="rotation_euler", frame=end_frame)
+    for obj in [hub, rotor, *blades, guard]:
+        key_hide(obj, start_frame, end_frame)
+
+
+def make_co2_plume(col, mats, start_frame, end_frame):
+    """Stylized 3D CO2 trail particles, explicitly a procedural visualization."""
+    step = max(1, (end_frame - start_frame) // 12)
+    for i in range(28):
+        phase = i / 27.0
+        base = Vector((-.55 + math.sin(i * 1.7) * .42, -.55 + math.cos(i * 1.3) * .18, 1.15 + phase * 1.8))
+        size = .035 + .035 * (1.0 - phase)
+        particle = add_sphere(f"CO2 trail particle {i:02d} [FALLBACK]", base, (size, size, size), mats["co2"], col, 12, 8)
+        for frame in range(start_frame, end_frame + 1, step):
+            t = (frame - start_frame) / 60.0
+            particle.location = (base.x + math.sin(t * 1.2 + i) * .12,
+                                 base.y + math.cos(t * .9 + i * .4) * .08,
+                                 base.z + t * .035)
+            particle.keyframe_insert(data_path="location", frame=frame)
+        key_hide(particle, start_frame, end_frame)
+
+
+def make_antenna_radar(col, mats, start_frame, end_frame):
+    """Macro antennae and expanding radar rings around the procedural insect proxy."""
+    head = Vector((.42, -1.31, 2.2))
+    for side in (-1, 1):
+        antenna = add_rod(f"Mosquito antenna {side:+d} [FALLBACK]", head,
+                          (head.x + side * .19, head.y - .015, head.z + .25), .012, mats["bug"], col, 8)
+        key_hide(antenna, start_frame, end_frame)
+    for i in range(3):
+        ring = add_torus(f"Antenna radar wave {i+1} [FALLBACK]", (head.x, head.y - .08, head.z), .22 + i * .13, .009, mats["ring"], col)
+        ring.rotation_euler[0] = math.radians(90)
+        for frame in range(start_frame, end_frame + 1, 6):
+            phase = ((frame - start_frame) / max(1, end_frame - start_frame) + i / 3) % 1.0
+            ring.scale = (.55 + phase * .9, .55 + phase * .9, .55 + phase * .9)
+            ring.keyframe_insert(data_path="scale", frame=frame)
+        key_hide(ring, start_frame, end_frame)
+
+
+def make_airflow_solution(col, mats, start_frame, end_frame):
+    """Deterministic airflow particle lanes between the fan and mosquito proxy."""
+    step = max(1, (end_frame - start_frame) // 18)
+    origin = Vector((1.45, -.48, 1.78))
+    target = Vector((.12, -1.22, 2.12))
+    for lane in range(5):
+        for i in range(5):
+            phase = i / 5.0
+            particle = add_sphere(f"Airflow lane {lane} particle {i} [FALLBACK]",
+                                  origin, (.022, .022, .022), mats["airflow"], col, 10, 6)
+            for frame in range(start_frame, end_frame + 1, step):
+                t = ((frame - start_frame) / max(1, end_frame - start_frame) + phase) % 1.0
+                particle.location = (origin.x + (target.x - origin.x) * t,
+                                     origin.y + (target.y - origin.y) * t + math.sin(t * math.pi * 4 + lane) * .08,
+                                     origin.z + (target.z - origin.z) * t + (lane - 2) * .09)
+                particle.keyframe_insert(data_path="location", frame=frame)
+            key_hide(particle, start_frame, end_frame)
 
 
 def make_scene_shot(shot, mats, qa):
@@ -260,8 +335,18 @@ def make_scene_shot(shot, mats, qa):
         minimum = min((Vector(loc)-chest).length for _,loc in [(start_frame+1,(.72,-.46,1.2)),(start_frame+(end_frame-start_frame)//2,(.9,-.42,1.72)),(end_frame,(1.15,-.35,1.88))])
         qa[shot["shotId"]] = {"handToChestProxyMinM": round(minimum,3), "requiredMinM": .24, "status": "PASS_PROXY_ONLY" if minimum >= .24 else "FAIL"}
         key_hide(hand, start_frame+1, end_frame)
+    if key == "co2_plume":
+        make_co2_plume(col, mats, start_frame + 1, end_frame)
+    if key == "antenna_radar":
+        make_antenna_radar(col, mats, start_frame + 1, end_frame)
+    if key == "airflow_solution":
+        make_airflow_solution(col, mats, start_frame + 1, end_frame)
     if key == "thermal_fresnel":
         add_sphere("Thermal contour proxy", (-.95,-.5,1.1), (.08,.9,.38), mats["heat"], col)
+        for i in range(3):
+            contour = add_torus(f"Thermal contour ring {i+1} [FALLBACK]", (-.95,-.51,1.1), .38 + i*.12, .012, mats["heat"], col)
+            contour.rotation_euler[0] = math.radians(90)
+            key_hide(contour, start_frame + 1, end_frame)
     if key == "layered_cutaway":
         for i, (z, h, mat) in enumerate([(1.0,.25,mats["skin_top"]),(.45,.75,mats["skin_mid"]),(-.25,.65,mats["skin_low"])]):
             add_box(f"Skin cross-section layer {i+1}", (0,-.1,z), (3.8,1.2,h), mat, col, .06)
@@ -410,7 +495,9 @@ def main():
         "metal": material("fan metal",(.28,.39,.45),.24,.75), "ring": material("sonar yellow",(1,.65,.02),.25,.0,emission=(1,.65,.02)),
         "heat": material("thermal orange",(1,.15,.02),.3,emission=(1,.08,.01)), "toxin": material("xray toxin",(1,.92,.07),.2,emission=(1,.8,.01)),
         "skin_top": material("epidermis",(.72,.31,.24)), "skin_mid": material("dermis",(.52,.16,.14)), "skin_low": material("subcutis",(.82,.55,.2)),
-        "microbe": material("microbe glow",(.12,.78,.48),.2,emission=(.04,.65,.25)), "studio": material("slate studio",(.07,.11,.22))
+        "microbe": material("microbe glow",(.12,.78,.48),.2,emission=(.04,.65,.25)), "studio": material("slate studio",(.07,.11,.22)),
+        "co2": material("CO2 visualization cyan",(.08,.56,.82),.32,emission=(.02,.32,.72)),
+        "airflow": material("airflow visualization",(.16,.72,.92),.28,emission=(.03,.5,.9))
     }
     world = bpy.data.worlds.new("Night documentary world") if not bpy.data.worlds else bpy.data.worlds[0]
     bpy.context.scene.world = world

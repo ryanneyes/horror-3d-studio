@@ -27,7 +27,8 @@ export const MainVideo: React.FC<MainVideoProps> = ({hasBlenderPlate = false, in
   return <AbsoluteFill style={{background: '#101825', opacity: localOpacity, overflow: 'hidden'}}>
     {hasBlenderPlate ? <OffthreadVideo src={staticFile(`renders/${blenderPlatePath}`)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover'}} /> : <SceneIllustration visualKey={shot.visualKey} sceneIndex={sceneIndex} localFrame={local} />}
     {includeAudio ? <>
-      <Audio src={staticFile('assets/audio/vo_full.wav')} />
+      <Audio src={staticFile('assets/audio/vo_full.wav')} durationInFrames={storyboard.totalFrames} />
+      <Audio src={staticFile('assets/audio/amb_bedroom_night.wav')} loop durationInFrames={storyboard.totalFrames} volume={0.075} />
       {storyboard.shots.flatMap((audioShot) => audioShot.sfxCues.map((cue, cueIndex) => {
         const sourceById: Record<string, {file: string; gain: number; duration: number}> = {
           sfx_buzz: {file: 'sfx_mosquito_buzz.wav', gain: 0.2, duration: 1.2},
