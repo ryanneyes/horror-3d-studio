@@ -12,8 +12,8 @@
 ## Local 3D feasibility test
 - Added `src/components/ProceduralBedroom3D.tsx`, a headless Remotion/Three.js proof scene using lit 3D geometry, `MeshStandardMaterial` roughness/metalness, emissive practical lighting, and frame-derived mosquito motion. It is procedural blockout geometry, not an external or photoreal asset set.
 - **Still test passed:** `preview/procedural_3d_test_frame_1080x1920.png`, 1080×1920.
-- **Short clip passed:** `preview/procedural_3d_test_4s_1080x1920_60fps.mp4`, 4.00 s, 1080×1920, H.264, 60 fps. It was rendered by Remotion in headless Chromium with `--gl=swangle` (software SwiftShader); 240 frames took about **92 seconds**. The test clip is a silent 3D render-only proof, not the 74-second episode, not Blender, and not the required final audio mix.
-- Linear extrapolation for that exact small proof scene is about **28 minutes** for 4,440 frames, excluding scene complexity and post-processing. This is not an estimate for the Blender production render. Rendering 74 seconds of the same single-scene proof would not satisfy the shot plan, VO, synchronized sound, or QA requirements, so it was intentionally not used as a fake final.
+- **Short A/V clip passed:** `preview/procedural_3d_test_4s_1080x1920_60fps.mp4`, 4.01 s, 1080×1920, H.264, 60 fps, AAC stereo 48 kHz. It was rendered by Remotion in headless Chromium with `--gl=swangle` (software SwiftShader); 240 frames took about **107 seconds**. The test includes procedural ambience from frame 0 and mosquito buzz from frame 12 (0.2 s); it does not include VO or validate final narration timing.
+- Linear extrapolation for that exact small proof scene and audio is about **33 minutes** for 4,440 frames, excluding scene complexity and post-processing. This is not an estimate for the Blender production render. Rendering 74 seconds of the same single-scene proof would not satisfy the shot plan, VO, synchronized narration, or QA requirements, so it was intentionally not used as a fake final.
 - The still and clip are workspace test artifacts only; they have not been uploaded to Drive.
 
 ## Production status
