@@ -1,0 +1,15 @@
+{
+  "name": "konoha-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Engine pixel-art deterministik untuk episode satir 'Simulasi 365 Hari' (Republik Birokratia, 100% fiktif)",
+  "scripts": {
+    "still": "node engine/render.mjs --still",
+    "render": "bash scripts/render_in_codespaces.sh",
+    "audit": "node engine/audit.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}

@@ -1,0 +1,751 @@
+{
+"id": 2,
+"name": "PERANG AKRONIM",
+"frames": 3995,
+"fps": 30,
+"missing": 3,
+"scenes": [
+{
+"type": "rapat",
+"props": {
+"title": "DEWAN AKRONIM NASIONAL",
+"screen": "tanya"
+},
+"hud": {
+"day": 14,
+"a": 97000,
+"r": 470,
+"bb": 0,
+"br": 7,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 0,
+"end": 514,
+"lines": [
+{
+"sp": "N",
+"text": "Hari kesebelas. Muncul masalah besar: aplikasinya belum punya nama. Aplikasinya juga belum ada, tapi itu urusan nanti.",
+"b": null,
+"t": 1.5,
+"d": 7.969,
+"subs": [
+[
+"Hari kesebelas.",
+0.027,
+1.009
+],
+[
+"Muncul masalah besar:",
+1.009,
+2.618
+],
+[
+"aplikasinya belum punya nama.",
+2.618,
+4.818
+],
+[
+"Aplikasinya juga belum ada,",
+4.818,
+6.745
+],
+[
+"tapi itu urusan nanti.",
+6.745,
+8.219
+]
+],
+"fx": "boom"
+},
+{
+"sp": "N",
+"text": "Maka dibentuklah Dewan Akronim Nasional. Tugasnya: cari singkatan dulu, kepanjangannya menyusul.",
+"b": [
+"hendro",
+"Yang penting keren."
+],
+"t": 9.919,
+"d": 6.402,
+"subs": [
+[
+"Maka dibentuklah Dewan Akronim Nasional.",
+0.027,
+2.682
+],
+[
+"Tugasnya: cari singkatan dulu,",
+2.682,
+5.009
+],
+[
+"kepanjangannya menyusul.",
+5.009,
+6.652
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "parch",
+"props": {
+"kind": "akronim"
+},
+"hud": {
+"day": 22,
+"a": 93500,
+"r": 462,
+"bb": 0,
+"br": 9,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 514,
+"end": 1162,
+"lines": [
+{
+"sp": "N",
+"text": "Kandidat pertama: SI LEMOT. Sistem Informasi Layanan Elektronik Masyarakat Online Terpadu. Ditolak. Terlalu jujur.",
+"b": null,
+"t": 0.4,
+"d": 7.904,
+"subs": [
+[
+"Kandidat pertama: SI LEMOT.",
+0.027,
+1.718
+],
+[
+"Sistem Informasi Layanan Elektronik",
+1.718,
+4.205
+],
+[
+"Masyarakat Online Terpadu.",
+4.205,
+5.627
+],
+[
+"Ditolak. Terlalu jujur.",
+5.627,
+8.154
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "N",
+"text": "Kedua: SI MANTAN. Sistem Manajemen Antrean Nasional. Ditolak juga, warga takut diajak balikan.",
+"b": null,
+"t": 8.754,
+"d": 6.768,
+"subs": [
+[
+"Kedua: SI MANTAN.",
+0.027,
+1.464
+],
+[
+"Sistem Manajemen Antrean Nasional.",
+1.464,
+3.782
+],
+[
+"Ditolak juga, warga takut diajak balikan.",
+3.782,
+7.018
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "N",
+"text": "Ketiga: PUSING. Pusat Urusan Sinergi Gabungan. Yang ini hampir menang.",
+"b": null,
+"t": 15.971,
+"d": 5.045,
+"subs": [
+[
+"Ketiga: PUSING.",
+0.027,
+1.255
+],
+[
+"Pusat Urusan Sinergi Gabungan.",
+1.255,
+3.473
+],
+[
+"Yang ini hampir menang.",
+3.473,
+5.295
+]
+],
+"fx": "stamp"
+}
+]
+},
+{
+"type": "stage",
+"props": {
+"screen": "nama"
+},
+"hud": {
+"day": 26,
+"a": 90000,
+"r": 455,
+"bb": 0,
+"br": 11,
+"pb": 0,
+"pr": 0
+},
+"pop": {
+"line": 0,
+"title": "ITEM TERBUKA!",
+"sub": "KITAB AKRONIM Lv.99",
+"icon": "book"
+},
+"start": 1162,
+"end": 1538,
+"lines": [
+{
+"sp": "O",
+"text": "Dengan bangga, kami umumkan nama resminya: SI PALING SINERGI!",
+"b": [
+"hendro",
+"SI PALING SINERGI!"
+],
+"t": 0.4,
+"d": 4.185,
+"subs": [
+[
+"Dengan bangga, kami umumkan nama resminya:",
+0.0,
+2.903
+],
+[
+"SI PALING SINERGI!",
+2.903,
+4.435
+]
+],
+"fx": "fanfare"
+},
+{
+"sp": "N",
+"text": "Kepanjangannya? Empat halaman. Dilampirkan terpisah.",
+"b": null,
+"t": 4.985,
+"d": 3.426,
+"subs": [
+[
+"Kepanjangannya?",
+0.027,
+0.627
+],
+[
+"Empat halaman.",
+0.627,
+2.018
+],
+[
+"Dilampirkan terpisah.",
+2.018,
+3.676
+]
+],
+"fx": "scratch"
+},
+{
+"sp": "S",
+"text": "Namanya sih bagus, Pak. Aplikasinya mana?",
+"b": null,
+"t": 8.912,
+"d": 2.957,
+"subs": [
+[
+"Namanya sih bagus, Pak.",
+0.027,
+1.956
+],
+[
+"Aplikasinya mana?",
+1.956,
+3.207
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "rapat",
+"props": {
+"title": "RAPAT WARNA LOGO",
+"screen": "warna"
+},
+"hud": {
+"day": 27,
+"a": 89600,
+"r": 453,
+"bb": 0,
+"br": 12,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 1538,
+"end": 1997,
+"lines": [
+{
+"sp": "N",
+"text": "Berikutnya, logo. Biru dianggap terlalu dingin, merah terlalu berani. Setelah enam rapat, diputuskan warnanya: abu-abu optimis.",
+"b": null,
+"t": 0.4,
+"d": 9.148,
+"subs": [
+[
+"Berikutnya, logo.",
+0.027,
+1.236
+],
+[
+"Biru dianggap terlalu dingin,",
+1.236,
+3.282
+],
+[
+"merah terlalu berani.",
+3.282,
+4.6
+],
+[
+"Setelah enam rapat, diputuskan warnanya:",
+4.6,
+7.4
+],
+[
+"abu-abu optimis.",
+7.4,
+9.398
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "O",
+"text": "Abu-abu ini punya filosofi. Sebelas halaman, belum termasuk lampiran.",
+"b": [
+"hendro",
+"Abu-abu OPTIMIS."
+],
+"t": 9.948,
+"d": 4.702,
+"subs": [
+[
+"Abu-abu ini punya filosofi.",
+0.0,
+1.881
+],
+[
+"Sebelas halaman, belum termasuk lampiran.",
+1.881,
+4.952
+]
+],
+"fx": "mic"
+}
+]
+},
+{
+"type": "kosan",
+"props": {
+"mode": "code"
+},
+"hud": {
+"day": 27,
+"a": 89500,
+"r": 452,
+"bb": 0,
+"br": 14,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 1997,
+"end": 2507,
+"lines": [
+{
+"sp": "N",
+"text": "Di kosan, Raka juga menamai filenya: aplikasi, final, final dua, final banget. Selesai dalam empat detik.",
+"b": [
+"raka",
+"app_final_BANGET.zip"
+],
+"t": 0.4,
+"d": 7.528,
+"subs": [
+[
+"Di kosan, Raka juga menamai filenya:",
+0.027,
+2.036
+],
+[
+"aplikasi, final, final dua,",
+2.036,
+4.882
+],
+[
+"final banget.",
+4.882,
+5.745
+],
+[
+"Selesai dalam empat detik.",
+5.745,
+7.778
+]
+],
+"fx": "type"
+},
+{
+"sp": "N",
+"text": "Logonya? Huruf L. Pakai font bawaan laptop.",
+"b": null,
+"t": 8.228,
+"d": 2.936,
+"subs": [
+[
+"Logonya? Huruf L.",
+0.027,
+1.434
+],
+[
+"Pakai font bawaan laptop.",
+1.434,
+3.186
+]
+],
+"fx": "blip"
+},
+{
+"sp": "S",
+"text": "Mas Raka! Kipasnya masih hidup? Warung saya dikira landasan helikopter!",
+"b": null,
+"t": 11.564,
+"d": 4.806,
+"subs": [
+[
+"Mas Raka! Kipasnya masih hidup?",
+0.027,
+2.491
+],
+[
+"Warung saya dikira landasan helikopter!",
+2.491,
+5.056
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "city",
+"props": {
+"focus": "hotel"
+},
+"hud": {
+"day": 30,
+"a": 88000,
+"r": 446,
+"bb": 0,
+"br": 18,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 2507,
+"end": 2879,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-28, turun surat edaran: efisiensi anggaran! Rapat di hotel bintang lima, dilarang.",
+"b": null,
+"t": 0.4,
+"d": 6.452,
+"subs": [
+[
+"Hari ke-28, turun surat edaran:",
+0.027,
+2.345
+],
+[
+"efisiensi anggaran!",
+2.345,
+4.036
+],
+[
+"Rapat di hotel bintang lima, dilarang.",
+4.036,
+6.702
+]
+],
+"fx": "boom"
+},
+{
+"sp": "N",
+"text": "Semua setuju. Rapat pindah ke halaman kantor. Hemat, kan? Sebentar.",
+"b": null,
+"t": 7.252,
+"d": 4.423,
+"subs": [
+[
+"Semua setuju.",
+0.027,
+0.709
+],
+[
+"Rapat pindah ke halaman kantor.",
+0.709,
+2.364
+],
+[
+"Hemat, kan?",
+2.364,
+4.103
+],
+[
+"Sebentar.",
+4.103,
+4.673
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "tenda",
+"props": {},
+"hud": {
+"day": 38,
+"a": 80500,
+"r": 430,
+"bb": 0,
+"br": 24,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 2879,
+"end": 3491,
+"lines": [
+{
+"sp": "N",
+"text": "Halamannya panas, jadi sewa tenda. Tendanya panas, jadi sewa pendingin. Pendinginnya berisik, jadi sewa sound system.",
+"b": null,
+"t": 0.4,
+"d": 7.308,
+"subs": [
+[
+"Halamannya panas, jadi sewa tenda.",
+0.027,
+1.964
+],
+[
+"Tendanya panas, jadi sewa pendingin.",
+1.964,
+4.536
+],
+[
+"Pendinginnya berisik,",
+4.536,
+5.909
+],
+[
+"jadi sewa sound system.",
+5.909,
+7.558
+]
+],
+"fx": "tick"
+},
+{
+"sp": "N",
+"text": "Karena ini rapat efisiensi, kateringnya prasmanan efisien: 14 jenis.",
+"b": [
+"konsultan",
+"Yang ke-15 menyusul."
+],
+"t": 8.058,
+"d": 4.338,
+"subs": [
+[
+"Karena ini rapat efisiensi,",
+0.027,
+1.273
+],
+[
+"kateringnya prasmanan efisien: 14 jenis.",
+1.273,
+4.588
+]
+],
+"fx": "tick"
+},
+{
+"sp": "N",
+"text": "Total biaya rapat hemat: hampir dua kali lipat harga hotel.",
+"b": null,
+"t": 12.796,
+"d": 3.023,
+"subs": [
+[
+"Total biaya rapat hemat:",
+0.027,
+1.064
+],
+[
+"hampir dua kali lipat harga hotel.",
+1.064,
+3.273
+]
+],
+"fx": "scratch"
+},
+{
+"sp": "O",
+"text": "Ini bukan pemborosan. Ini investasi penghematan.",
+"b": [
+"hendro",
+"Investasi penghematan!"
+],
+"t": 16.318,
+"d": 3.347,
+"subs": [
+[
+"Ini bukan pemborosan.",
+0.0,
+1.503
+],
+[
+"Ini investasi penghematan.",
+1.503,
+3.597
+]
+],
+"fx": "mic"
+}
+]
+},
+{
+"type": "split",
+"props": {
+"l": [
+"swarm",
+{
+"mode": "map",
+"bare": true
+}
+],
+"r": [
+"kosan",
+{
+"mode": "code"
+}
+],
+"lt": "BARIS KODE: 0",
+"rt": "BARIS KODE: 4.200"
+},
+"hud": {
+"day": 45,
+"a": 78000,
+"r": 412,
+"bb": 0,
+"br": 31,
+"pb": 0,
+"pr": 4
+},
+"pop": null,
+"start": 3491,
+"end": 3995,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-45. Sisa anggaran Tim Birokrasi: Rp 78 miliar. Baris kode: nol.",
+"b": null,
+"t": 0.4,
+"d": 6.035,
+"subs": [
+[
+"Hari ke-45.",
+0.027,
+1.073
+],
+[
+"Sisa anggaran Tim Birokrasi:",
+1.073,
+2.818
+],
+[
+"Rp 78 miliar.",
+2.818,
+4.218
+],
+[
+"Baris kode: nol.",
+4.218,
+6.285
+]
+],
+"fx": "tick"
+},
+{
+"sp": "N",
+"text": "Baris kode Raka: 4.200. Uang terpakai: Rp 88 ribu. Enam puluh persennya kopi.",
+"b": null,
+"t": 6.835,
+"d": 6.208,
+"subs": [
+[
+"Baris kode Raka: 4.200.",
+0.027,
+2.091
+],
+[
+"Uang terpakai: Rp 88 ribu.",
+2.091,
+4.555
+],
+[
+"Enam puluh persennya kopi.",
+4.555,
+6.458
+]
+],
+"fx": "tick"
+},
+{
+"sp": "S",
+"text": "Kopinya masih utang dua ya, Mas.",
+"b": null,
+"t": 13.842,
+"d": 2.018,
+"subs": [
+[
+"Kopinya masih utang dua ya, Mas.",
+0.027,
+2.268
+]
+],
+"fx": null
+}
+]
+}
+]
+}

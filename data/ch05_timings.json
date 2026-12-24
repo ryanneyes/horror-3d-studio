@@ -1,0 +1,731 @@
+{
+"id": 5,
+"name": "KRISIS GAS HIJAU",
+"frames": 3984,
+"fps": 30,
+"missing": 18,
+"scenes": [
+{
+"type": "city",
+"props": {
+"focus": "gas",
+"gas": true
+},
+"hud": {
+"day": 156,
+"a": 40500,
+"r": 348,
+"bb": 1,
+"br": 127,
+"pb": 3,
+"pr": 81
+},
+"pop": null,
+"start": 0,
+"end": 471,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-156. Kebijakan baru turun tengah malam: warung dilarang jual gas hijau tiga kilo. Paginya, antrean sepanjang jalan.",
+"b": null,
+"t": 1.5,
+"d": 9.411,
+"subs": [
+[
+"Hari ke-156.",
+0.0,
+2.106
+],
+[
+"Kebijakan baru turun tengah malam:",
+2.106,
+4.409
+],
+[
+"warung dilarang jual gas hijau tiga kilo.",
+4.409,
+7.174
+],
+[
+"Paginya, antrean sepanjang jalan.",
+7.174,
+9.661
+]
+],
+"fx": "boom"
+},
+{
+"sp": "S",
+"text": "Saya antre dari subuh. Ini antre gas apa antre konser?",
+"b": null,
+"t": 11.261,
+"d": 3.555,
+"subs": [
+[
+"Saya antre dari subuh.",
+0.027,
+1.373
+],
+[
+"Ini antre gas apa antre konser?",
+1.373,
+3.805
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "phone",
+"props": {
+"screen": "face"
+},
+"hud": {
+"day": 160,
+"a": 36000,
+"r": 346,
+"bb": 9,
+"br": 129,
+"pb": 3,
+"pr": 81
+},
+"pop": null,
+"start": 471,
+"end": 979,
+"lines": [
+{
+"sp": "N",
+"text": "Solusinya? Digital! Beli gas wajib lewat SI PALING SINERGI. Verifikasi wajah dulu, lalu foto sambil memeluk tabung.",
+"b": null,
+"t": 0.4,
+"d": 7.669,
+"subs": [
+[
+"Solusinya?",
+0.0,
+0.727
+],
+[
+"Digital! Beli gas wajib lewat SI PALING",
+0.727,
+3.372
+],
+[
+"SINERGI. Verifikasi wajah dulu,",
+3.372,
+5.488
+],
+[
+"lalu foto sambil memeluk tabung.",
+5.488,
+7.919
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Senyum boleh. Tapi jangan terlalu bahagia, nanti dianggap mampu.",
+"b": null,
+"t": 8.419,
+"d": 4.379,
+"subs": [
+[
+"Senyum boleh.",
+0.0,
+0.943
+],
+[
+"Tapi jangan terlalu bahagia,",
+0.943,
+2.897
+],
+[
+"nanti dianggap mampu.",
+2.897,
+4.629
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Wajah tidak dikenali. Silakan ganti wajah.",
+"b": [
+"sari",
+"Ganti sama siapa?!"
+],
+"t": 13.198,
+"d": 2.96,
+"subs": [
+[
+"Wajah tidak dikenali.",
+0.0,
+1.514
+],
+[
+"Silakan ganti wajah.",
+1.514,
+3.21
+]
+],
+"fx": "error"
+}
+]
+},
+{
+"type": "phone",
+"props": {
+"screen": "captcha"
+},
+"hud": {
+"day": 163,
+"a": 34500,
+"r": 345,
+"bb": 23,
+"br": 131,
+"pb": 2,
+"pr": 82
+},
+"pop": null,
+"start": 979,
+"end": 1353,
+"lines": [
+{
+"sp": "N",
+"text": "Lalu captcha: pilih semua gambar lampu merah. Ada sembilan gambar. Delapan di antaranya foto potong pita.",
+"b": null,
+"t": 0.4,
+"d": 7.024,
+"subs": [
+[
+"Lalu captcha: pilih semua gambar lampu",
+0.0,
+2.584
+],
+[
+"merah. Ada sembilan gambar.",
+2.584,
+4.44
+],
+[
+"Delapan di antaranya foto potong pita.",
+4.44,
+7.274
+]
+],
+"fx": "tick"
+},
+{
+"sp": "N",
+"text": "Bu Sari gagal tujuh kali. Kompornya sudah menyerah duluan.",
+"b": null,
+"t": 7.824,
+"d": 3.992,
+"subs": [
+[
+"Bu Sari gagal tujuh kali.",
+0.0,
+1.759
+],
+[
+"Kompornya sudah menyerah duluan.",
+1.759,
+4.242
+]
+],
+"fx": "error"
+}
+]
+},
+{
+"type": "server",
+"props": {
+"mode": "boom"
+},
+"hud": {
+"day": 165,
+"a": 31000,
+"r": 344,
+"bb": 503,
+"br": 132,
+"pb": 1,
+"pr": 82
+},
+"pop": null,
+"start": 1353,
+"end": 1846,
+"lines": [
+{
+"sp": "N",
+"text": "Jam delapan lewat satu menit, dua juta orang login bersamaan. Jam delapan lewat dua...",
+"b": null,
+"t": 0.4,
+"d": 5.798,
+"subs": [
+[
+"Jam delapan lewat satu menit,",
+0.0,
+1.999
+],
+[
+"dua juta orang login bersamaan.",
+1.999,
+4.132
+],
+[
+"Jam delapan lewat dua...",
+4.132,
+6.048
+]
+],
+"fx": "alarm"
+},
+{
+"sp": "O",
+"text": "Error 503. Layanan sedang rapat.",
+"b": null,
+"t": 6.698,
+"d": 3.153,
+"subs": [
+[
+"Error 503.",
+0.0,
+1.645
+],
+[
+"Layanan sedang rapat.",
+1.645,
+3.403
+]
+],
+"fx": "glitch"
+},
+{
+"sp": "N",
+"text": "Servernya gosong. Harfiah. Ternyata ruangannya dipakai buat menghangatkan lemper.",
+"b": null,
+"t": 10.302,
+"d": 5.476,
+"subs": [
+[
+"Servernya gosong.",
+0.0,
+1.202
+],
+[
+"Harfiah. Ternyata ruangannya dipakai buat",
+1.202,
+4.007
+],
+[
+"menghangatkan lemper.",
+4.007,
+5.726
+]
+],
+"fx": "scratch"
+}
+]
+},
+{
+"type": "loket",
+"props": {},
+"hud": {
+"day": 172,
+"a": 29000,
+"r": 343,
+"bb": 640,
+"br": 135,
+"pb": 1,
+"pr": 83
+},
+"pop": null,
+"start": 1846,
+"end": 2177,
+"lines": [
+{
+"sp": "N",
+"text": "Warga protes. Loket menempel pengumuman: untuk melaporkan gangguan aplikasi, silakan gunakan aplikasi.",
+"b": null,
+"t": 0.4,
+"d": 6.831,
+"subs": [
+[
+"Warga protes.",
+0.0,
+0.928
+],
+[
+"Loket menempel pengumuman:",
+0.928,
+2.719
+],
+[
+"untuk melaporkan gangguan aplikasi,",
+2.719,
+5.106
+],
+[
+"silakan gunakan aplikasi.",
+5.106,
+7.081
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "S",
+"text": "Pak! Kompor saya sudah kangen api!",
+"b": [
+"sari",
+"Kompor saya kangen api!"
+],
+"t": 7.631,
+"d": 2.772,
+"subs": [
+[
+"Pak! Kompor saya sudah kangen api!",
+0.027,
+3.022
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "stage",
+"props": {
+"screen": "klarif"
+},
+"hud": {
+"day": 180,
+"a": 26000,
+"r": 342,
+"bb": 690,
+"br": 138,
+"pb": 1,
+"pr": 83
+},
+"pop": null,
+"start": 2177,
+"end": 2860,
+"lines": [
+{
+"sp": "N",
+"text": "Tim Birokrasi langsung menggelar klarifikasi. Pertama: server tidak gosong, hanya terlalu bersemangat.",
+"b": null,
+"t": 0.4,
+"d": 6.831,
+"subs": [
+[
+"Tim Birokrasi langsung menggelar",
+0.0,
+2.188
+],
+[
+"klarifikasi.",
+2.188,
+3.051
+],
+[
+"Pertama: server tidak gosong,",
+3.051,
+5.04
+],
+[
+"hanya terlalu bersemangat.",
+5.04,
+7.081
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "N",
+"text": "Klarifikasi kedua: yang gosong itu bukan server kami. Klarifikasi ketiga: klarifikasi kedua, mohon diabaikan.",
+"b": null,
+"t": 7.581,
+"d": 7.282,
+"subs": [
+[
+"Klarifikasi kedua: yang gosong itu bukan",
+0.0,
+2.714
+],
+[
+"server kami.",
+2.714,
+3.575
+],
+[
+"Klarifikasi ketiga: klarifikasi kedua,",
+3.575,
+6.157
+],
+[
+"mohon diabaikan.",
+6.157,
+7.532
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "O",
+"text": "Klarifikasi keempat, sedang kami rapatkan.",
+"b": [
+"hendro",
+"Sedang dirapatkan."
+],
+"t": 15.263,
+"d": 2.96,
+"subs": [
+[
+"Klarifikasi keempat, sedang kami rapatkan.",
+0.0,
+3.21
+]
+],
+"fx": "mic"
+},
+{
+"sp": "S",
+"text": "Saya cuma mau masak air, Pak. Bukan masak alasan!",
+"b": [
+"sari",
+"Mau masak air, Pak!"
+],
+"t": 18.623,
+"d": 3.489,
+"subs": [
+[
+"Saya cuma mau masak air,",
+0.027,
+1.818
+],
+[
+"Pak. Bukan masak alasan!",
+1.818,
+3.739
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "klas",
+"props": {},
+"hud": {
+"day": 190,
+"a": 23000,
+"r": 341,
+"bb": 702,
+"br": 141,
+"pb": 1,
+"pr": 84
+},
+"pop": null,
+"start": 2860,
+"end": 3366,
+"lines": [
+{
+"sp": "N",
+"text": "Sementara itu, klasemen anggaran makin panas. Divisi Rapat memimpin, disusul Perjalanan Dinas, lalu Divisi Trailer.",
+"b": null,
+"t": 0.4,
+"d": 7.669,
+"subs": [
+[
+"Sementara itu, klasemen anggaran makin",
+0.0,
+2.578
+],
+[
+"panas. Divisi Rapat memimpin,",
+2.578,
+4.562
+],
+[
+"disusul Perjalanan Dinas,",
+4.562,
+6.281
+],
+[
+"lalu Divisi Trailer.",
+6.281,
+7.919
+]
+],
+"fx": "tick"
+},
+{
+"sp": "N",
+"text": "Divisi Programmer? Juru kunci. Anggarannya nol, karena lupa dibentuk.",
+"b": null,
+"t": 8.469,
+"d": 4.702,
+"subs": [
+[
+"Divisi Programmer?",
+0.0,
+1.276
+],
+[
+"Juru kunci.",
+1.276,
+2.082
+],
+[
+"Anggarannya nol, karena lupa dibentuk.",
+2.082,
+4.952
+]
+],
+"fx": "scratch"
+},
+{
+"sp": "S",
+"text": "Lho, yang buat gasnya di urutan berapa?",
+"b": null,
+"t": 13.671,
+"d": 2.55,
+"subs": [
+[
+"Lho, yang buat gasnya di urutan berapa?",
+0.027,
+2.8
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "split",
+"props": {
+"l": [
+"rapat",
+{
+"title": "EVALUASI ERROR",
+"screen": "error",
+"mood": "panic"
+}
+],
+"r": [
+"warung",
+{
+"who": [
+"sari",
+"raka"
+],
+"hp": true,
+"gas": true
+}
+],
+"lt": "KLARIFIKASI: 6x",
+"rt": "STOK GAS: ADA"
+},
+"hud": {
+"day": 215,
+"a": 19000,
+"r": 338,
+"bb": 711,
+"br": 150,
+"pb": 2,
+"pr": 88
+},
+"pop": null,
+"start": 3366,
+"end": 3984,
+"lines": [
+{
+"sp": "N",
+"text": "Raka menambah satu fitur: cek stok gas terdekat. Tanpa wajah, tanpa captcha, tanpa pelukan tabung.",
+"b": null,
+"t": 0.4,
+"d": 6.573,
+"subs": [
+[
+"Raka menambah satu fitur:",
+0.0,
+1.726
+],
+[
+"cek stok gas terdekat.",
+1.726,
+3.253
+],
+[
+"Tanpa wajah, tanpa captcha,",
+3.253,
+5.112
+],
+[
+"tanpa pelukan tabung.",
+5.112,
+6.823
+]
+],
+"fx": "chime"
+},
+{
+"sp": "N",
+"text": "Warung lapor stok, warga lihat peta, kompor menyala lagi. Selesai dalam satu malam.",
+"b": null,
+"t": 7.323,
+"d": 5.605,
+"subs": [
+[
+"Warung lapor stok, warga lihat peta,",
+0.0,
+2.469
+],
+[
+"kompor menyala lagi.",
+2.469,
+3.87
+],
+[
+"Selesai dalam satu malam.",
+3.87,
+5.855
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Hari ke-215. Larangan warung dicabut. Katanya, itu memang bagian dari rencana.",
+"b": [
+"hendro",
+"Sesuai rencana."
+],
+"t": 13.327,
+"d": 6.314,
+"subs": [
+[
+"Hari ke-215.",
+0.0,
+1.928
+],
+[
+"Larangan warung dicabut.",
+1.928,
+3.589
+],
+[
+"Katanya, itu memang bagian dari rencana.",
+3.589,
+6.564
+]
+],
+"fx": "scratch"
+}
+]
+}
+]
+}

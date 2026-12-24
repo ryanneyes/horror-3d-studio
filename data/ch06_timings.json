@@ -1,0 +1,768 @@
+{
+"id": 6,
+"name": "KABUR AJA DULU",
+"frames": 4159,
+"fps": 30,
+"missing": 21,
+"scenes": [
+{
+"type": "phone",
+"props": {
+"screen": "feed"
+},
+"hud": {
+"day": 218,
+"a": 18500,
+"r": 337,
+"bb": 711,
+"br": 152,
+"pb": 2,
+"pr": 88
+},
+"pop": null,
+"start": 0,
+"end": 603,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-216. Warganet capek marah, jadi ganti strategi: bercanda.",
+"b": null,
+"t": 1.5,
+"d": 5.476,
+"subs": [
+[
+"Hari ke-216.",
+0.0,
+1.937
+],
+[
+"Warganet capek marah,",
+1.937,
+3.406
+],
+[
+"jadi ganti strategi: bercanda.",
+3.406,
+5.726
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Tagar #KaburAjaDulu naik ke posisi satu. Isinya tips visa, tutorial las bawah air, dan curhat.",
+"b": null,
+"t": 7.326,
+"d": 6.379,
+"subs": [
+[
+"Tagar #KaburAjaDulu naik ke posisi satu.",
+0.0,
+2.791
+],
+[
+"Isinya tips visa, tutorial las bawah air,",
+2.791,
+5.582
+],
+[
+"dan curhat.",
+5.582,
+6.629
+]
+],
+"fx": "tick"
+},
+{
+"sp": "N",
+"text": "Ada yang jual kaus. Tulisannya: saya masih di sini, karena paspornya antre.",
+"b": null,
+"t": 14.155,
+"d": 5.089,
+"subs": [
+[
+"Ada yang jual kaus.",
+0.0,
+1.339
+],
+[
+"Tulisannya: saya masih di sini,",
+1.339,
+3.482
+],
+[
+"karena paspornya antre.",
+3.482,
+5.339
+]
+],
+"fx": "blip"
+}
+]
+},
+{
+"type": "map",
+"props": {
+"from": [
+380,
+70
+],
+"to": [
+600,
+60
+],
+"exodus": true
+},
+"hud": {
+"day": 226,
+"a": 16000,
+"r": 336,
+"bb": 705,
+"br": 155,
+"pb": 2,
+"pr": 88
+},
+"pop": null,
+"start": 603,
+"end": 1011,
+"lines": [
+{
+"sp": "N",
+"text": "Perahu mulai berangkat ke Pulau Tetangga. Perawat, tukang las, dan satu barista lulusan teknik nuklir.",
+"b": null,
+"t": 0.4,
+"d": 6.831,
+"subs": [
+[
+"Perahu mulai berangkat ke Pulau Tetangga.",
+0.0,
+2.785
+],
+[
+"Perawat, tukang las, dan satu barista",
+2.785,
+5.305
+],
+[
+"lulusan teknik nuklir.",
+5.305,
+7.081
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Anak saya pamit. Katanya, di sana jalan rusak nggak bisa dilaporkan. Soalnya nggak ada.",
+"b": null,
+"t": 7.581,
+"d": 5.273,
+"subs": [
+[
+"Anak saya pamit.",
+0.027,
+0.982
+],
+[
+"Katanya, di sana jalan rusak nggak bisa",
+0.982,
+3.485
+],
+[
+"dilaporkan.",
+3.485,
+3.955
+],
+[
+"Soalnya nggak ada.",
+3.955,
+5.523
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "stage",
+"props": {
+"screen": "satgas"
+},
+"hud": {
+"day": 234,
+"a": 9000,
+"r": 335,
+"bb": 700,
+"br": 158,
+"pb": 2,
+"pr": 88
+},
+"pop": null,
+"start": 1011,
+"end": 1466,
+"lines": [
+{
+"sp": "N",
+"text": "Pemerintah merespons serius: membentuk Satgas Anti Kabur. Rapat perdananya, di luar negeri.",
+"b": null,
+"t": 0.4,
+"d": 6.121,
+"subs": [
+[
+"Pemerintah merespons serius:",
+0.0,
+1.929
+],
+[
+"membentuk Satgas Anti Kabur.",
+1.929,
+3.859
+],
+[
+"Rapat perdananya, di luar negeri.",
+3.859,
+6.371
+]
+],
+"fx": "boom"
+},
+{
+"sp": "O",
+"text": "Kami studi banding, kenapa orang betah di sini.",
+"b": [
+"hendro",
+"Studi banding!"
+],
+"t": 6.971,
+"d": 3.282,
+"subs": [
+[
+"Kami studi banding, kenapa orang betah di",
+0.0,
+2.872
+],
+[
+"sini.",
+2.872,
+3.532
+]
+],
+"fx": "mic"
+},
+{
+"sp": "N",
+"text": "Hasilnya: memang betah. Tiga anggota satgas belum pulang.",
+"b": null,
+"t": 10.603,
+"d": 3.927,
+"subs": [
+[
+"Hasilnya: memang betah.",
+0.0,
+1.625
+],
+[
+"Tiga anggota satgas belum pulang.",
+1.625,
+4.177
+]
+],
+"fx": "scratch"
+}
+]
+},
+{
+"type": "phone",
+"props": {
+"screen": "izin"
+},
+"hud": {
+"day": 237,
+"a": 7000,
+"r": 335,
+"bb": 699,
+"br": 160,
+"pb": 2,
+"pr": 88
+},
+"pop": null,
+"start": 1466,
+"end": 2102,
+"lines": [
+{
+"sp": "O",
+"text": "Kami tidak melarang siapa pun pergi. Kami hanya menambah formulir.",
+"b": null,
+"t": 0.4,
+"d": 4.508,
+"subs": [
+[
+"Kami tidak melarang siapa pun pergi.",
+0.0,
+2.49
+],
+[
+"Kami hanya menambah formulir.",
+2.49,
+4.758
+]
+],
+"fx": "mic"
+},
+{
+"sp": "N",
+"text": "Satgas lalu merilis fitur Izin Kabur. Mau kabur, wajib isi formulir alasan. Pilihannya cuma satu: salah klik.",
+"b": null,
+"t": 5.308,
+"d": 7.282,
+"subs": [
+[
+"Satgas lalu merilis fitur Izin Kabur.",
+0.0,
+2.516
+],
+[
+"Mau kabur, wajib isi formulir alasan.",
+2.516,
+5.031
+],
+[
+"Pilihannya cuma satu:",
+5.031,
+6.488
+],
+[
+"salah klik.",
+6.488,
+7.532
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Yang mendaftar: nol. Karena servernya masih yang tadi.",
+"b": null,
+"t": 12.99,
+"d": 3.734,
+"subs": [
+[
+"Yang mendaftar: nol.",
+0.0,
+1.426
+],
+[
+"Karena servernya masih yang tadi.",
+1.426,
+3.984
+]
+],
+"fx": "error"
+},
+{
+"sp": "O",
+"text": "Angka nol ini membuktikan, program kami berhasil!",
+"b": null,
+"t": 17.124,
+"d": 3.411,
+"subs": [
+[
+"Angka nol ini membuktikan,",
+0.0,
+1.842
+],
+[
+"program kami berhasil!",
+1.842,
+3.661
+]
+],
+"fx": "fanfare"
+}
+]
+},
+{
+"type": "rapat",
+"props": {
+"title": "RAPAT DARURAT",
+"screen": "brankas",
+"mood": "panic"
+},
+"hud": {
+"day": 240,
+"a": 4000,
+"r": 334,
+"bb": 698,
+"br": 161,
+"pb": 2,
+"pr": 89
+},
+"pop": null,
+"start": 2102,
+"end": 2542,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-240. Bendahara membuka brankas. Isinya tinggal Rp 4 miliar, dan satu lemper.",
+"b": null,
+"t": 0.4,
+"d": 6.831,
+"subs": [
+[
+"Hari ke-240.",
+0.0,
+1.99
+],
+[
+"Bendahara membuka brankas.",
+1.99,
+3.78
+],
+[
+"Isinya tinggal Rp 4 miliar,",
+3.78,
+5.703
+],
+[
+"dan satu lemper.",
+5.703,
+7.081
+]
+],
+"fx": "error"
+},
+{
+"sp": "N",
+"text": "Panik. Aplikasi masih coming soon. Lalu ada yang nyeletuk: anak magang yang itu, siapa namanya?",
+"b": [
+"konsultan",
+"Anak magang yang itu?"
+],
+"t": 7.681,
+"d": 6.379,
+"subs": [
+[
+"Panik. Aplikasi masih coming soon.",
+0.0,
+2.326
+],
+[
+"Lalu ada yang nyeletuk:",
+2.326,
+3.92
+],
+[
+"anak magang yang itu,",
+3.92,
+5.382
+],
+[
+"siapa namanya?",
+5.382,
+6.629
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "kosan",
+"props": {
+"mode": "knock"
+},
+"hud": {
+"day": 250,
+"a": 3600,
+"r": 333,
+"bb": 690,
+"br": 166,
+"pb": 2,
+"pr": 89
+},
+"pop": null,
+"start": 2542,
+"end": 2910,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-250, pintu kosan diketuk. Yang datang 23 orang. Kosannya muat tiga.",
+"b": null,
+"t": 0.4,
+"d": 6.895,
+"subs": [
+[
+"Hari ke-250, pintu kosan diketuk.",
+0.0,
+3.315
+],
+[
+"Yang datang 23 orang.",
+3.315,
+5.569
+],
+[
+"Kosannya muat tiga.",
+5.569,
+7.145
+]
+],
+"fx": "knock"
+},
+{
+"sp": "O",
+"text": "Saudara Raka, negara membutuhkan Anda. Honornya menyusul.",
+"b": [
+"hendro",
+"Honornya menyusul."
+],
+"t": 7.695,
+"d": 3.927,
+"subs": [
+[
+"Saudara Raka, negara membutuhkan Anda.",
+0.0,
+2.641
+],
+[
+"Honornya menyusul.",
+2.641,
+4.177
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "parch",
+"props": {
+"kind": "kontrak"
+},
+"hud": {
+"day": 255,
+"a": 3400,
+"r": 332,
+"bb": 688,
+"br": 170,
+"pb": 2,
+"pr": 89
+},
+"pop": null,
+"start": 2910,
+"end": 3626,
+"lines": [
+{
+"sp": "N",
+"text": "Syaratnya gampang. Satu: ikut 17 rapat sosialisasi.",
+"b": null,
+"t": 0.4,
+"d": 4.121,
+"subs": [
+[
+"Syaratnya gampang.",
+0.0,
+1.284
+],
+[
+"Satu: ikut 17 rapat sosialisasi.",
+1.284,
+4.371
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "N",
+"text": "Dua: nama LAPOR.IN diganti singkatan sembilan huruf.",
+"b": null,
+"t": 4.821,
+"d": 3.605,
+"subs": [
+[
+"Dua: nama LAPOR.IN diganti singkatan",
+0.0,
+2.517
+],
+[
+"sembilan huruf.",
+2.517,
+3.855
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "N",
+"text": "Tiga: server pindah dari bawah kasur ke gedung megah. Gedungnya belum ada, tapi pitanya sudah dipotong.",
+"b": null,
+"t": 8.726,
+"d": 6.895,
+"subs": [
+[
+"Tiga: server pindah dari bawah kasur ke",
+0.0,
+2.652
+],
+[
+"gedung megah.",
+2.652,
+3.58
+],
+[
+"Gedungnya belum ada, tapi pitanya sudah",
+3.58,
+6.232
+],
+[
+"dipotong.",
+6.232,
+7.145
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "N",
+"text": "Dan empat: tombol abu-abunya harus lebih sinergis. Oh ya, Raka juga wajib pakai batik, setiap kali deploy.",
+"b": null,
+"t": 16.121,
+"d": 7.089,
+"subs": [
+[
+"Dan empat: tombol abu-abunya harus lebih",
+0.0,
+2.716
+],
+[
+"sinergis. Oh ya, Raka juga wajib pakai",
+2.716,
+5.3
+],
+[
+"batik, setiap kali deploy.",
+5.3,
+7.339
+]
+],
+"fx": "stamp"
+}
+]
+},
+{
+"type": "warung",
+"props": {
+"who": [
+"sari",
+"raka"
+],
+"night": true
+},
+"hud": {
+"day": 280,
+"a": 3000,
+"r": 320,
+"bb": 680,
+"br": 181,
+"pb": 2,
+"pr": 90
+},
+"pop": null,
+"start": 3626,
+"end": 4159,
+"lines": [
+{
+"sp": "S",
+"text": "Mas, kalau diterima, nanti yang ngurus lubang depan warung siapa?",
+"b": [
+"sari",
+"Lubangnya gimana, Mas?"
+],
+"t": 0.4,
+"d": 3.791,
+"subs": [
+[
+"Mas, kalau diterima, nanti yang ngurus",
+0.027,
+2.647
+],
+[
+"lubang depan warung siapa?",
+2.647,
+4.041
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Itu lubang sudah saya anggap anak sendiri, Mas.",
+"b": null,
+"t": 4.691,
+"d": 2.473,
+"subs": [
+[
+"Itu lubang sudah saya anggap anak sendiri,",
+0.027,
+2.202
+],
+[
+"Mas.",
+2.202,
+2.723
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Raka diam. Kuah mi instannya dingin. Lalu hari ke-280, datang satu surat lagi.",
+"b": [
+"raka",
+"..."
+],
+"t": 7.563,
+"d": 6.508,
+"subs": [
+[
+"Raka diam.",
+0.0,
+0.73
+],
+[
+"Kuah mi instannya dingin.",
+0.73,
+2.457
+],
+[
+"Lalu hari ke-280, datang satu surat lagi.",
+2.457,
+6.758
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Bukan kontrak. Undangan sidang.",
+"b": null,
+"t": 14.472,
+"d": 2.25,
+"subs": [
+[
+"Bukan kontrak.",
+0.0,
+1.055
+],
+[
+"Undangan sidang.",
+1.055,
+2.5
+]
+],
+"fx": "boom"
+}
+]
+}
+]
+}

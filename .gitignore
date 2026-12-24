@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+__pycache__/
+renders/*.mp4
+renders/tmp/
+renders/*.log
+renders/progress.json
+audio/mix/
+audio/cache/
+*.pyc
