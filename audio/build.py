@@ -108,7 +108,10 @@ def subs(raw,W,d):
 def chapter(c):
     cur=.25;scenes=[];ev=[];miss=0;vo=[]
     for si,s in enumerate(c['scenes']):
-        t0=cur;ev.append((t0-.1,'swoosh',.8));cur+=1.5 if (si==(1 if c['id']==1 else 0)) else .4;ls=[]
+        t0=cur
+        if s['type']=='thumb':
+            ev+=[(0,'boom',.9),(.12,'fanfare',1.1),(1.6,'unlock',.6)];n0=0;cur=s['props']['dur'];scenes.append(dict(type='thumb',props=s['props'],hud=s['hud'],pop=None,start=0,end=round(cur*FPS),lines=[]));continue
+        ev.append((t0-.1,'swoosh',.8));cur+=1.5 if (si==(2 if c['id']==1 else 0)) else .4;ls=[]
         for li,l in enumerate(s['lines']):
             if s.get('pop',{}).get('line')==li: ev.append((cur+.25,'unlock',1))
             x,w,eng=voice(l);d=len(x)/SR;miss+=eng=='missing'
@@ -125,7 +128,7 @@ def chapter(c):
         i=max(0,int(t*SR));x=SFX[k][:N-i]*g;fxb[i:i+len(x)]+=x
     M={k:music(k,N) for k in ('lofi','march','tense')};G={k:np.zeros(N) for k in M};noise=filt(nz(N/SR+1)[:N],80,700);tt=np.arange(N)/SR
     for s in scenes:
-        a,b=s['start']*SPF,s['end']*SPF;k=MOOD[s['type']]
+        a,b=s['start']*SPF,s['end']*SPF;k=MOOD.get(s['type'],'march')
         if s['props'].get('focus') in('gas','coast') : k='tense'
         if s['props'].get('mode')=='end': k='lofi'
         G[k][a:b]=1

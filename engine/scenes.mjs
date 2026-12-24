@@ -174,6 +174,7 @@ function split(X) {
   const u = back(seg(t, .3, .8)); for (const [s, x, st, c] of [[p.lt, 160, 'red', 1], [p.rt, 480, 'cyan', 1]]) { const w = tw(s, 12, 'ps') + 20, y = 274 + (1 - u) * 80; G.hi(h => panel(h, x - w / 2, y, w, 26, st)); G.text(s, x + 1, y + 8, { a: 'c', s: 12 }); }
   if (p.ending && X.cur >= 3) { const v = back(seg(X.since(X.L.length - 1), .2, .7)); G.hi(h => panel(h, 380, 60 - (1 - v) * 120, 200, 44, 'red')); G.text('SUBSCRIBE', 480, 74 - (1 - v) * 120, { a: 'c', s: 16 }); }
 }
+import { thumb } from './thumb.mjs';
 import { phone, term, chart, klas, parch } from './screens.mjs';
 CAST.petugas = { ...CAST.p5, hs: 'short' };
-export const SC = { rapat, kosan, stage, warung, tenda, loket, server, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch };
+export const SC = { rapat, kosan, stage, warung, tenda, loket, server, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb };

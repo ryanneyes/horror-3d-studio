@@ -1,7 +1,7 @@
 {
 "id": 7,
 "name": "SIDANG TERBUKA",
-"frames": 4002,
+"frames": 3972,
 "fps": 30,
 "missing": 0,
 "scenes": [
@@ -21,29 +21,29 @@
 },
 "pop": null,
 "start": 0,
-"end": 375,
+"end": 373,
 "lines": [
 {
 "sp": "N",
 "text": "Hari ke-281. Audit terbuka, disiarkan langsung ke seluruh pulau.",
 "b": null,
 "t": 1.5,
-"d": 5.748,
+"d": 5.69,
 "subs": [
 [
 "Hari ke-281.",
-0.027,
-1.92
+0.026,
+1.904
 ],
 [
 "Audit terbuka, disiarkan langsung ke seluruh",
-1.92,
-5.385
+1.904,
+5.338
 ],
 [
 "pulau.",
-5.385,
-5.998
+5.338,
+5.94
 ]
 ],
 "fx": "boom"
@@ -55,23 +55,23 @@
 "host",
 "Uangnya ke mana?"
 ],
-"t": 7.598,
-"d": 4.017,
+"t": 7.54,
+"d": 3.997,
 "subs": [
 [
 "Sidang dibuka.",
-0.027,
-0.752
+0.026,
+0.746
 ],
 [
 "Tim Birokrasi, silakan jelaskan.",
-0.752,
-2.876
+0.746,
+2.851
 ],
 [
 "Uangnya ke mana?",
-2.876,
-4.267
+2.851,
+4.247
 ]
 ],
 "fx": "gavel"
@@ -93,30 +93,30 @@
 "pr": 90
 },
 "pop": null,
-"start": 375,
-"end": 775,
+"start": 373,
+"end": 769,
 "lines": [
 {
 "sp": "N",
 "text": "Mereka membawa presentasi 214 halaman. Halaman pertama: 99,9% sistem berjalan lancar.",
 "b": null,
 "t": 0.4,
-"d": 8.207,
+"d": 8.14,
 "subs": [
 [
 "Mereka membawa presentasi 214 halaman.",
-0.027,
-2.929
+0.026,
+2.904
 ],
 [
 "Halaman pertama: 99,9% sistem berjalan",
-2.929,
-7.797
+2.904,
+7.729
 ],
 [
 "lancar.",
-7.797,
-8.457
+7.729,
+8.39
 ]
 ],
 "fx": "tick"
@@ -128,18 +128,18 @@
 "hendro",
 "Di slide, lancar."
 ],
-"t": 9.007,
-"d": 3.6,
+"t": 8.94,
+"d": 3.572,
 "subs": [
 [
 "Betul, lancar.",
-0.027,
-1.168
+0.026,
+1.158
 ],
 [
 "Di slide ini, lancar sekali.",
-1.168,
-3.85
+1.158,
+3.822
 ]
 ],
 "fx": "mic"
@@ -161,30 +161,30 @@
 "pr": 90
 },
 "pop": null,
-"start": 775,
-"end": 1512,
+"start": 769,
+"end": 1501,
 "lines": [
 {
 "sp": "N",
 "text": "Auditor membuka terminal. Perintah pertama: cek status server. Jawabannya: server yang mana?",
 "b": null,
 "t": 0.4,
-"d": 6.473,
+"d": 6.427,
 "subs": [
 [
 "Auditor membuka terminal.",
-0.027,
-1.274
+0.026,
+1.263
 ],
 [
 "Perintah pertama: cek status server.",
-1.274,
-3.991
+1.263,
+3.956
 ],
 [
 "Jawabannya: server yang mana?",
-3.991,
-6.723
+3.956,
+6.677
 ]
 ],
 "fx": "type"
@@ -193,23 +193,23 @@
 "sp": "N",
 "text": "Perintah kedua: hitung baris kode. Hasilnya satu. Isinya: alert, coming soon.",
 "b": null,
-"t": 7.273,
-"d": 6.491,
+"t": 7.227,
+"d": 6.433,
 "subs": [
 [
 "Perintah kedua: hitung baris kode.",
-0.027,
-2.027
+0.026,
+2.009
 ],
 [
 "Hasilnya satu.",
-2.027,
-3.133
+2.009,
+3.105
 ],
 [
 "Isinya: alert, coming soon.",
-3.133,
-6.741
+3.105,
+6.683
 ]
 ],
 "fx": "error"
@@ -218,23 +218,23 @@
 "sp": "N",
 "text": "Perintah ketiga: lacak anggaran. Layarnya butuh tiga menit buat menggulung struk katering.",
 "b": null,
-"t": 14.214,
-"d": 5.265,
+"t": 14.11,
+"d": 5.22,
 "subs": [
 [
 "Perintah ketiga: lacak anggaran.",
-0.027,
-1.903
+0.026,
+1.886
 ],
 [
 "Layarnya butuh tiga menit buat menggulung",
-1.903,
-4.51
+1.886,
+4.47
 ],
 [
 "struk katering.",
-4.51,
-5.515
+4.47,
+5.47
 ]
 ],
 "fx": "tick"
@@ -243,23 +243,23 @@
 "sp": "N",
 "text": "Dari seratus miliar itu, yang benar-benar jadi: satu tombol.",
 "b": null,
-"t": 19.979,
-"d": 3.937,
+"t": 19.83,
+"d": 3.901,
 "subs": [
 [
 "Dari seratus miliar itu,",
-0.027,
-1.398
+0.026,
+1.386
 ],
 [
 "yang benar-benar jadi:",
-1.398,
-2.743
+1.386,
+2.719
 ],
 [
 "satu tombol.",
-2.743,
-4.187
+2.719,
+4.151
 ]
 ],
 "fx": "blip"
@@ -281,30 +281,30 @@
 "pr": 90
 },
 "pop": null,
-"start": 1512,
-"end": 2114,
+"start": 1501,
+"end": 2099,
 "lines": [
 {
 "sp": "N",
 "text": "Saksi berikutnya: konsultan yang tugasnya mengonsultasikan konsultan lain. Tarifnya Rp 90 juta, sekali duduk.",
 "b": null,
 "t": 0.4,
-"d": 7.411,
+"d": 7.348,
 "subs": [
 [
 "Saksi berikutnya: konsultan yang tugasnya",
-0.027,
-2.528
+0.026,
+2.506
 ],
 [
 "mengonsultasikan konsultan lain.",
-2.528,
-4.142
+2.506,
+4.105
 ],
 [
 "Tarifnya Rp 90 juta, sekali duduk.",
-4.142,
-7.661
+4.105,
+7.598
 ]
 ],
 "fx": "tick"
@@ -316,13 +316,13 @@
 "host",
 "Konkretnya apa?"
 ],
-"t": 8.161,
-"d": 2.568,
+"t": 8.098,
+"d": 2.541,
 "subs": [
 [
 "Hasil kerja Anda, konkretnya apa?",
-0.027,
-2.818
+0.026,
+2.791
 ]
 ],
 "fx": null
@@ -334,18 +334,18 @@
 "konsultan",
 "Tambah konsultan."
 ],
-"t": 11.13,
-"d": 3.093,
+"t": 11.039,
+"d": 3.069,
 "subs": [
 [
 "Saya merekomendasikan,",
-0.027,
-1.274
+0.026,
+1.263
 ],
 [
 "untuk menambah konsultan.",
-1.274,
-3.343
+1.263,
+3.319
 ]
 ],
 "fx": "mic"
@@ -354,23 +354,23 @@
 "sp": "N",
 "text": "Ruang sidang hening. Seseorang di barisan belakang mencatatnya, sebagai ide bagus.",
 "b": null,
-"t": 14.673,
-"d": 4.761,
+"t": 14.558,
+"d": 4.726,
 "subs": [
 [
 "Ruang sidang hening.",
-0.027,
-0.814
+0.026,
+0.807
 ],
 [
 "Seseorang di barisan belakang mencatatnya,",
-0.814,
-3.265
+0.807,
+3.237
 ],
 [
 "sebagai ide bagus.",
-3.265,
-5.011
+3.237,
+4.976
 ]
 ],
 "fx": "scratch"
@@ -390,30 +390,30 @@
 "pr": 91
 },
 "pop": null,
-"start": 2114,
-"end": 2866,
+"start": 2099,
+"end": 2845,
 "lines": [
 {
 "sp": "N",
 "text": "Lalu muncul grafik 365 hari. Garis merah, anggaran terpakai: naik mulus kayak roket.",
 "b": null,
 "t": 0.4,
-"d": 6.566,
+"d": 6.495,
 "subs": [
 [
 "Lalu muncul grafik 365 hari.",
-0.027,
-2.381
+0.026,
+2.36
 ],
 [
 "Garis merah, anggaran terpakai:",
-2.381,
-4.823
+2.36,
+4.781
 ],
 [
 "naik mulus kayak roket.",
-4.823,
-6.816
+4.781,
+6.745
 ]
 ],
 "fx": "chime"
@@ -422,18 +422,18 @@
 "sp": "N",
 "text": "Garis hijau, bug yang diperbaiki Raka: naik pelan, tapi nggak pernah turun.",
 "b": null,
-"t": 7.316,
-"d": 4.648,
+"t": 7.245,
+"d": 4.614,
 "subs": [
 [
 "Garis hijau, bug yang diperbaiki Raka:",
-0.027,
-2.195
+0.026,
+2.175
 ],
 [
 "naik pelan, tapi nggak pernah turun.",
-2.195,
-4.898
+2.175,
+4.864
 ]
 ],
 "fx": "blip"
@@ -442,28 +442,28 @@
 "sp": "N",
 "text": "Garis kuning, kepuasan warga: ikut garis hijau. Hubungannya sama garis merah? Nggak ada.",
 "b": null,
-"t": 12.314,
-"d": 5.927,
+"t": 12.209,
+"d": 5.887,
 "subs": [
 [
 "Garis kuning, kepuasan warga:",
-0.027,
-1.681
+0.026,
+1.667
 ],
 [
 "ikut garis hijau.",
-1.681,
-3.08
+1.667,
+3.053
 ],
 [
 "Hubungannya sama garis merah?",
-3.08,
-5.0
+3.053,
+4.956
 ],
 [
 "Nggak ada.",
-5.0,
-6.177
+4.956,
+6.137
 ]
 ],
 "fx": "blip"
@@ -472,18 +472,18 @@
 "sp": "O",
 "text": "Kalau dilihat dari samping, garis merahnya itu prestasi.",
 "b": null,
-"t": 18.791,
-"d": 3.488,
+"t": 18.647,
+"d": 3.459,
 "subs": [
 [
 "Kalau dilihat dari samping,",
-0.027,
-1.159
+0.026,
+1.149
 ],
 [
 "garis merahnya itu prestasi.",
-1.159,
-3.738
+1.149,
+3.709
 ]
 ],
 "fx": "mic"
@@ -492,13 +492,13 @@
 "sp": "S",
 "text": "Tolong monitornya jangan dimiringkan, Pak.",
 "b": null,
-"t": 22.629,
-"d": 1.766,
+"t": 22.455,
+"d": 1.752,
 "subs": [
 [
 "Tolong monitornya jangan dimiringkan, Pak.",
-0.027,
-2.016
+0.026,
+2.002
 ]
 ],
 "fx": null
@@ -520,8 +520,8 @@
 "pr": 91
 },
 "pop": null,
-"start": 2866,
-"end": 3322,
+"start": 2845,
+"end": 3297,
 "lines": [
 {
 "sp": "S",
@@ -531,17 +531,17 @@
 "Tim Anda berapa?"
 ],
 "t": 0.4,
-"d": 2.363,
+"d": 2.335,
 "subs": [
 [
 "Saudara Raka.",
-0.027,
-0.619
+0.026,
+0.614
 ],
 [
 "Berapa anggota tim Anda?",
-0.619,
-2.613
+0.614,
+2.585
 ]
 ],
 "fx": null
@@ -553,33 +553,33 @@
 "raka",
 "Satu setengah, Bu."
 ],
-"t": 3.163,
-"d": 6.59,
+"t": 3.135,
+"d": 6.522,
 "subs": [
 [
 "Raka berdiri.",
-0.027,
-0.584
+0.026,
+0.579
 ],
 [
 "Hoodie-nya kebalik.",
-0.584,
-1.823
+0.579,
+1.807
 ],
 [
 "Jawabnya: satu, Bu.",
-1.823,
-4.018
+1.807,
+3.982
 ],
 [
 "Kalau kipasnya dihitung,",
-4.018,
-5.637
+3.982,
+5.588
 ],
 [
 "satu setengah.",
-5.637,
-6.84
+5.588,
+6.772
 ]
 ],
 "fx": null
@@ -588,23 +588,23 @@
 "sp": "N",
 "text": "Rapat? Pernah sekali, sama diri sendiri. Hasilnya tetap deadlock.",
 "b": null,
-"t": 10.204,
-"d": 4.368,
+"t": 10.107,
+"d": 4.328,
 "subs": [
 [
 "Rapat? Pernah sekali,",
-0.027,
-1.416
+0.026,
+1.404
 ],
 [
 "sama diri sendiri.",
-1.416,
-2.655
+1.404,
+2.632
 ],
 [
 "Hasilnya tetap deadlock.",
-2.655,
-4.618
+2.632,
+4.578
 ]
 ],
 "fx": "scratch"
@@ -626,30 +626,30 @@
 "pr": 92
 },
 "pop": null,
-"start": 3322,
-"end": 3671,
+"start": 3297,
+"end": 3643,
 "lines": [
 {
 "sp": "N",
 "text": "Tiba-tiba layar berkedip. Ada yang mencabut colokan server, buat mengisi daya mikrofon.",
 "b": null,
 "t": 0.4,
-"d": 4.927,
+"d": 4.875,
 "subs": [
 [
 "Tiba-tiba layar berkedip.",
-0.027,
-1.071
+0.026,
+1.061
 ],
 [
 "Ada yang mencabut colokan server,",
-1.071,
-3.195
+1.061,
+3.167
 ],
 [
 "buat mengisi daya mikrofon.",
-3.195,
-5.177
+3.167,
+5.125
 ]
 ],
 "fx": "glitch"
@@ -658,23 +658,23 @@
 "sp": "N",
 "text": "SI PALING SINERGI mati total. LAPOR.IN? Tetap hidup. Colokannya di bawah kasur.",
 "b": null,
-"t": 5.727,
-"d": 5.26,
+"t": 5.675,
+"d": 5.213,
 "subs": [
 [
 "SI PALING SINERGI mati total.",
-0.027,
-1.558
+0.026,
+1.544
 ],
 [
 "LAPOR.IN? Tetap hidup.",
-1.558,
-3.549
+1.544,
+3.518
 ],
 [
 "Colokannya di bawah kasur.",
-3.549,
-5.51
+3.518,
+5.463
 ]
 ],
 "fx": "chime"
@@ -696,30 +696,30 @@
 "pr": 93
 },
 "pop": null,
-"start": 3671,
-"end": 4002,
+"start": 3643,
+"end": 3972,
 "lines": [
 {
 "sp": "N",
 "text": "Putusannya dibacakan di hari terakhir. Warga berbondong-bondong memilih antrean yang jelas-jelas bergerak.",
 "b": null,
 "t": 0.4,
-"d": 5.456,
+"d": 5.397,
 "subs": [
 [
 "Putusannya dibacakan di hari terakhir.",
-0.027,
-1.726
+0.026,
+1.711
 ],
 [
 "Warga berbondong-bondong memilih antrean",
-1.726,
-4.251
+1.711,
+4.214
 ],
 [
 "yang jelas-jelas bergerak.",
-4.251,
-5.706
+4.214,
+5.647
 ]
 ],
 "fx": null
@@ -728,23 +728,23 @@
 "sp": "O",
 "text": "Interupsi. Untuk sidang berikutnya, mohon disiapkan lemper.",
 "b": null,
-"t": 6.206,
-"d": 3.777,
+"t": 6.147,
+"d": 3.746,
 "subs": [
 [
 "Interupsi.",
-0.027,
-0.398
+0.026,
+0.395
 ],
 [
 "Untuk sidang berikutnya,",
-0.398,
-2.027
+0.395,
+2.009
 ],
 [
 "mohon disiapkan lemper.",
-2.027,
-4.027
+2.009,
+3.996
 ]
 ],
 "fx": "mic"

@@ -1,10 +1,29 @@
 {
 "id": 1,
 "name": "DATA AWAL",
-"frames": 3700,
+"frames": 3742,
 "fps": 30,
 "missing": 0,
 "scenes": [
+{
+"type": "thumb",
+"props": {
+"dur": 2.6
+},
+"hud": {
+"day": 1,
+"a": 100000,
+"r": 500,
+"bb": 0,
+"br": 0,
+"pb": 0,
+"pr": 0
+},
+"pop": null,
+"start": 0,
+"end": 78,
+"lines": []
+},
 {
 "type": "split",
 "props": {
@@ -33,25 +52,25 @@
 "pr": 0
 },
 "pop": null,
-"start": 0,
-"end": 774,
+"start": 78,
+"end": 837,
 "lines": [
 {
 "sp": "N",
 "text": "Seratus pejabat, Rp 100 miliar, satu tahun penuh.",
 "b": null,
 "t": 0.4,
-"d": 4.148,
+"d": 4.11,
 "subs": [
 [
 "Seratus pejabat, Rp 100 miliar,",
-0.027,
-2.779
+0.026,
+2.754
 ],
 [
 "satu tahun penuh.",
-2.779,
-4.398
+2.754,
+4.36
 ]
 ],
 "fx": "boom"
@@ -60,23 +79,23 @@
 "sp": "N",
 "text": "Lawannya? Satu anak magang, Rp 500 ribu, dan kipas angin yang bunyinya kayak helikopter mau mogok.",
 "b": null,
-"t": 4.898,
-"d": 6.565,
+"t": 4.86,
+"d": 6.499,
 "subs": [
 [
 "Lawannya? Satu anak magang,",
-0.027,
-1.991
+0.026,
+1.974
 ],
 [
 "Rp 500 ribu, dan kipas angin yang bunyinya",
-1.991,
-5.222
+1.974,
+5.176
 ],
 [
 "kayak helikopter mau mogok.",
-5.222,
-6.815
+5.176,
+6.749
 ]
 ],
 "fx": null
@@ -85,23 +104,23 @@
 "sp": "N",
 "text": "Tugasnya sama persis: bikin satu aplikasi negara. Siapa yang selesai duluan?",
 "b": null,
-"t": 11.863,
-"d": 4.62,
+"t": 11.759,
+"d": 4.58,
 "subs": [
 [
 "Tugasnya sama persis:",
-0.027,
-1.053
+0.026,
+1.044
 ],
 [
 "bikin satu aplikasi negara.",
-1.053,
-3.0
+1.044,
+2.974
 ],
 [
 "Siapa yang selesai duluan?",
-3.0,
-4.87
+2.974,
+4.83
 ]
 ],
 "fx": null
@@ -113,18 +132,18 @@
 "hendro",
 "Kurang berwibawa."
 ],
-"t": 16.933,
-"d": 3.357,
+"t": 16.79,
+"d": 3.322,
 "subs": [
 [
 "Spoiler: salah satunya butuh 11 hari cuma",
-0.027,
-2.563
+0.026,
+2.54
 ],
 [
 "buat milih font.",
-2.563,
-3.607
+2.54,
+3.572
 ]
 ],
 "fx": "scratch"
@@ -133,18 +152,18 @@
 "sp": "S",
 "text": "Sebelas hari? Saya bikin rendang aja cuma sehari!",
 "b": null,
-"t": 20.889,
-"d": 4.005,
+"t": 20.711,
+"d": 3.952,
 "subs": [
 [
 "Sebelas hari?",
-0.027,
-1.212
+0.026,
+1.202
 ],
 [
 "Saya bikin rendang aja cuma sehari!",
-1.212,
-4.255
+1.202,
+4.202
 ]
 ],
 "fx": null
@@ -174,30 +193,30 @@
 "pr": 0
 },
 "pop": null,
-"start": 774,
-"end": 1355,
+"start": 837,
+"end": 1414,
 "lines": [
 {
 "sp": "N",
 "text": "Selamat datang di Republik Birokratia. Negara fiktif dengan sembilan pulau, dan 27.000 aplikasi.",
 "b": null,
 "t": 1.5,
-"d": 6.421,
+"d": 6.364,
 "subs": [
 [
 "Selamat datang di Republik Birokratia.",
-0.027,
-2.301
+0.026,
+2.281
 ],
 [
 "Negara fiktif dengan sembilan pulau,",
-2.301,
-4.618
+2.281,
+4.577
 ],
 [
 "dan 27.000 aplikasi.",
-4.618,
-6.671
+4.577,
+6.614
 ]
 ],
 "fx": "chime"
@@ -206,18 +225,18 @@
 "sp": "N",
 "text": "Yang jalan? Empat. Itu pun dua di antaranya kalkulator.",
 "b": null,
-"t": 8.271,
-"d": 3.504,
+"t": 8.214,
+"d": 3.471,
 "subs": [
 [
 "Yang jalan?",
-0.027,
-0.478
+0.026,
+0.474
 ],
 [
 "Empat. Itu pun dua di antaranya kalkulator.",
-0.478,
-3.754
+0.474,
+3.721
 ]
 ],
 "fx": "blip"
@@ -226,23 +245,23 @@
 "sp": "N",
 "text": "Suatu pagi, warga cuma minta tiga hal: lapor jalan rusak, cek antrean gas hijau, dan lihat izin pesisir.",
 "b": null,
-"t": 12.325,
-"d": 6.588,
+"t": 12.235,
+"d": 6.525,
 "subs": [
 [
 "Suatu pagi, warga cuma minta tiga hal:",
-0.027,
-2.345
+0.026,
+2.325
 ],
 [
 "lapor jalan rusak, cek antrean gas hijau,",
-2.345,
-5.186
+2.325,
+5.14
 ],
 [
 "dan lihat izin pesisir.",
-5.186,
-6.838
+5.14,
+6.775
 ]
 ],
 "fx": null
@@ -267,8 +286,8 @@
 "pr": 0
 },
 "pop": null,
-"start": 1355,
-"end": 1607,
+"start": 1414,
+"end": 1665,
 "lines": [
 {
 "sp": "S",
@@ -278,17 +297,17 @@
 "Yang penting bisa dibuka!"
 ],
 "t": 0.4,
-"d": 3.357,
+"d": 3.354,
 "subs": [
 [
 "Nggak usah canggih-canggih,",
-0.027,
-1.504
+0.026,
+1.491
 ],
 [
 "Pak. Yang penting bisa dibuka!",
-1.504,
-3.607
+1.491,
+3.604
 ]
 ],
 "fx": null
@@ -297,18 +316,18 @@
 "sp": "S",
 "text": "Sama satu lagi: jangan disuruh daftar pakai mesin faks, ya.",
 "b": null,
-"t": 4.257,
-"d": 3.494,
+"t": 4.254,
+"d": 3.465,
 "subs": [
 [
 "Sama satu lagi: jangan disuruh daftar pakai",
-0.027,
-2.655
+0.026,
+2.632
 ],
 [
 "mesin faks, ya.",
-2.655,
-3.744
+2.632,
+3.715
 ]
 ],
 "fx": null
@@ -330,35 +349,35 @@
 "pr": 0
 },
 "pop": null,
-"start": 1607,
-"end": 2001,
+"start": 1665,
+"end": 2055,
 "lines": [
 {
 "sp": "N",
 "text": "Data awalnya begini. Tim Birokrasi: seratus orang, plus satu konsultan yang tugasnya mengonsultasikan konsultan lain.",
 "b": null,
 "t": 0.4,
-"d": 6.781,
+"d": 6.716,
 "subs": [
 [
 "Data awalnya begini.",
-0.027,
-0.885
+0.026,
+0.877
 ],
 [
 "Tim Birokrasi: seratus orang,",
-0.885,
-3.319
+0.877,
+3.289
 ],
 [
 "plus satu konsultan yang tugasnya",
-3.319,
-5.202
+3.289,
+5.156
 ],
 [
 "mengonsultasikan konsultan lain.",
-5.202,
-7.031
+5.156,
+6.966
 ]
 ],
 "fx": "tick"
@@ -367,23 +386,23 @@
 "sp": "N",
 "text": "Tim Magang: satu orang bernama Raka, dan laptop yang kalau buka dua tab langsung minta maaf.",
 "b": null,
-"t": 7.581,
-"d": 4.946,
+"t": 7.516,
+"d": 4.903,
 "subs": [
 [
 "Tim Magang: satu orang bernama Raka,",
-0.027,
-1.469
+0.026,
+1.456
 ],
 [
 "dan laptop yang kalau buka dua tab langsung",
-1.469,
-4.221
+1.456,
+4.184
 ],
 [
 "minta maaf.",
-4.221,
-5.196
+4.184,
+5.153
 ]
 ],
 "fx": "tick"
@@ -405,8 +424,8 @@
 "pr": 0
 },
 "pop": null,
-"start": 2001,
-"end": 2227,
+"start": 2055,
+"end": 2279,
 "lines": [
 {
 "sp": "N",
@@ -416,32 +435,32 @@
 "npm init... gas."
 ],
 "t": 0.4,
-"d": 6.59,
+"d": 6.519,
 "subs": [
 [
 "Hari pertama.",
-0.027,
-0.664
+0.026,
+0.658
 ],
 [
 "Raka buka laptop, seduh kopi sachet,",
-0.664,
-3.018
+0.658,
+2.991
 ],
 [
 "langsung ngoding.",
-3.018,
-3.965
+2.991,
+3.93
 ],
 [
 "Nggak ada sambutan.",
-3.965,
-5.442
+3.93,
+5.395
 ],
 [
 "Nggak ada potong pita.",
-5.442,
-6.84
+5.395,
+6.769
 ]
 ],
 "fx": "type"
@@ -464,25 +483,25 @@
 "pr": 0
 },
 "pop": null,
-"start": 2227,
-"end": 2804,
+"start": 2279,
+"end": 2852,
 "lines": [
 {
 "sp": "N",
 "text": "Di gedung seberang, hari pertama juga dimulai. Dengan rapat.",
 "b": null,
 "t": 0.4,
-"d": 3.27,
+"d": 3.242,
 "subs": [
 [
 "Di gedung seberang, hari pertama juga",
-0.027,
-1.73
+0.026,
+1.715
 ],
 [
 "dimulai. Dengan rapat.",
-1.73,
-3.52
+1.715,
+3.492
 ]
 ],
 "fx": null
@@ -494,18 +513,18 @@
 "hendro",
 "Agenda: bikin agenda."
 ],
-"t": 3.97,
-"d": 3.721,
+"t": 3.942,
+"d": 3.681,
 "subs": [
 [
 "Agenda tunggal hari ini:",
-0.027,
-1.327
+0.026,
+1.316
 ],
 [
 "menentukan agenda rapat berikutnya.",
-1.327,
-3.971
+1.316,
+3.931
 ]
 ],
 "fx": "mic"
@@ -514,23 +533,23 @@
 "sp": "N",
 "text": "Hari ketiga, mereka akhirnya sepakat soal snack. Lemper menang tipis atas risoles, 51 banding 49.",
 "b": null,
-"t": 8.291,
-"d": 6.634,
+"t": 8.223,
+"d": 6.578,
 "subs": [
 [
 "Hari ketiga, mereka akhirnya sepakat soal",
-0.027,
-2.099
+0.026,
+2.081
 ],
 [
 "snack. Lemper menang tipis atas risoles,",
-2.099,
-4.558
+2.081,
+4.518
 ],
 [
 "51 banding 49.",
-4.558,
-6.884
+4.518,
+6.828
 ]
 ],
 "fx": "fanfare"
@@ -539,18 +558,18 @@
 "sp": "O",
 "text": "Keputusan lemper ini, sudah melalui kajian akademis.",
 "b": null,
-"t": 15.426,
-"d": 3.159,
+"t": 15.301,
+"d": 3.124,
 "subs": [
 [
 "Keputusan lemper ini,",
-0.027,
-1.018
+0.026,
+1.009
 ],
 [
 "sudah melalui kajian akademis.",
-1.018,
-3.409
+1.009,
+3.374
 ]
 ],
 "fx": "mic"
@@ -572,40 +591,40 @@
 "pr": 0
 },
 "pop": null,
-"start": 2804,
-"end": 3193,
+"start": 2852,
+"end": 3238,
 "lines": [
 {
 "sp": "N",
 "text": "Dari atas, beginilah seratus orang bekerja: map merah pindah dari meja A ke meja B, lalu balik lagi ke meja A, buat ditanya kenapa pindah. Rangkap tiga.",
 "b": null,
 "t": 0.4,
-"d": 8.939,
+"d": 8.872,
 "subs": [
 [
 "Dari atas, beginilah seratus orang bekerja:",
-0.027,
-2.168
+0.026,
+2.149
 ],
 [
 "map merah pindah dari meja A ke meja B,",
-2.168,
-4.699
+2.149,
+4.658
 ],
 [
 "lalu balik lagi ke meja A,",
-4.699,
-6.115
+4.658,
+6.061
 ],
 [
 "buat ditanya kenapa pindah.",
-6.115,
-7.69
+6.061,
+7.623
 ],
 [
 "Rangkap tiga.",
-7.69,
-9.189
+7.623,
+9.122
 ]
 ],
 "fx": null
@@ -614,18 +633,18 @@
 "sp": "N",
 "text": "Titik kecil di pojok ini? Sudah bikin halaman login.",
 "b": null,
-"t": 9.689,
-"d": 2.638,
+"t": 9.622,
+"d": 2.621,
 "subs": [
 [
 "Titik kecil di pojok ini?",
-0.027,
-1.062
+0.026,
+1.053
 ],
 [
 "Sudah bikin halaman login.",
-1.062,
-2.888
+1.053,
+2.871
 ]
 ],
 "fx": "blip"
@@ -661,35 +680,35 @@
 "pr": 0
 },
 "pop": null,
-"start": 3193,
-"end": 3700,
+"start": 3238,
+"end": 3742,
 "lines": [
 {
 "sp": "N",
 "text": "Hari kesepuluh. Raka: halaman lapor jalan rusak, jadi. Tim Birokrasi: kop surat, hampir jadi.",
 "b": null,
 "t": 0.4,
-"d": 6.684,
+"d": 6.629,
 "subs": [
 [
 "Hari kesepuluh.",
-0.027,
-0.664
+0.026,
+0.658
 ],
 [
 "Raka: halaman lapor jalan rusak,",
-0.664,
-2.973
+0.658,
+2.947
 ],
 [
 "jadi. Tim Birokrasi: kop surat,",
-2.973,
-5.558
+2.947,
+5.509
 ],
 [
 "hampir jadi.",
-5.558,
-6.934
+5.509,
+6.879
 ]
 ],
 "fx": "chime"
@@ -701,18 +720,18 @@
 "hendro",
 "Terlalu santai."
 ],
-"t": 7.484,
-"d": 4.074,
+"t": 7.429,
+"d": 4.032,
 "subs": [
 [
 "Font yang ini terlalu santai.",
-0.027,
-1.85
+0.026,
+1.833
 ],
 [
 "Yang itu, terlalu asing.",
-1.85,
-4.324
+1.833,
+4.282
 ]
 ],
 "fx": null
@@ -724,18 +743,18 @@
 "hendro",
 "Lempernya enak."
 ],
-"t": 11.958,
-"d": 4.005,
+"t": 11.861,
+"d": 3.964,
 "subs": [
 [
 "Anggaran terpakai: Rp 800 juta.",
-0.027,
-2.044
+0.026,
+2.026
 ],
 [
 "Sebagian besar, lemper.",
-2.044,
-4.255
+2.026,
+4.214
 ]
 ],
 "fx": "scratch"

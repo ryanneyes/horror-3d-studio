@@ -1,9 +1,9 @@
 {
 "id": 8,
 "name": "HARI KE-365",
-"frames": 4175,
+"frames": 4136,
 "fps": 30,
-"missing": 16,
+"missing": 0,
 "scenes": [
 {
 "type": "city",
@@ -22,34 +22,34 @@
 },
 "pop": null,
 "start": 0,
-"end": 418,
+"end": 430,
 "lines": [
 {
 "sp": "N",
 "text": "Hari ke-365. Seluruh Birokratia menonton. Di warung, di ponsel, dan di layar raksasa yang masih coming soon.",
 "b": null,
 "t": 1.5,
-"d": 8.637,
+"d": 9.047,
 "subs": [
 [
 "Hari ke-365.",
-0.0,
-2.308
+0.026,
+2.105
 ],
 [
 "Seluruh Birokratia menonton.",
-2.308,
-4.22
+2.105,
+4.351
 ],
 [
 "Di warung, di ponsel,",
-4.22,
-5.67
+4.351,
+5.535
 ],
 [
 "dan di layar raksasa yang masih coming soon.",
-5.67,
-8.887
+5.535,
+9.297
 ]
 ],
 "fx": "boom"
@@ -58,18 +58,18 @@
 "sp": "S",
 "text": "Geser dikit, Bu! Saya mau lihat yang kalah!",
 "b": null,
-"t": 10.587,
-"d": 2.443,
+"t": 10.997,
+"d": 2.422,
 "subs": [
 [
 "Geser dikit, Bu!",
-0.027,
-1.124
+0.026,
+1.114
 ],
 [
 "Saya mau lihat yang kalah!",
-1.124,
-2.693
+1.114,
+2.672
 ]
 ],
 "fx": null
@@ -91,30 +91,30 @@
 "pr": 95
 },
 "pop": null,
-"start": 418,
-"end": 925,
+"start": 430,
+"end": 975,
 "lines": [
 {
 "sp": "N",
 "text": "Hasil akhir. Tim Birokrasi: Rp 100 miliar habis, 412 rapat, aplikasi berfungsi: nol.",
 "b": null,
 "t": 0.4,
-"d": 6.895,
+"d": 7.989,
 "subs": [
 [
 "Hasil akhir.",
-0.0,
-0.862
+0.026,
+0.675
 ],
 [
 "Tim Birokrasi: Rp 100 miliar habis,",
-0.862,
-3.315
+0.675,
+3.912
 ],
 [
 "412 rapat, aplikasi berfungsi: nol.",
-3.315,
-7.145
+3.912,
+8.239
 ]
 ],
 "fx": "tick"
@@ -123,28 +123,28 @@
 "sp": "N",
 "text": "Tim Magang: nol rapat, 8.900 laporan beres. Sisa uangnya Rp 3.500. Cukup buat satu kopi sachet.",
 "b": null,
-"t": 7.745,
-"d": 8.573,
+"t": 8.839,
+"d": 8.729,
 "subs": [
 [
 "Tim Magang: nol rapat,",
-0.0,
-1.517
+0.026,
+1.649
 ],
 [
 "8.900 laporan beres.",
-1.517,
-4.352
+1.649,
+4.456
 ],
 [
 "Sisa uangnya Rp 3.500.",
-4.352,
-6.66
+4.456,
+5.675
 ],
 [
 "Cukup buat satu kopi sachet.",
-6.66,
-8.823
+5.675,
+8.979
 ]
 ],
 "fx": "tick"
@@ -166,8 +166,8 @@
 "pr": 96
 },
 "pop": null,
-"start": 925,
-"end": 1376,
+"start": 975,
+"end": 1436,
 "lines": [
 {
 "sp": "S",
@@ -177,47 +177,47 @@
 "TIM MAGANG!"
 ],
 "t": 0.4,
-"d": 2.647,
+"d": 2.625,
 "subs": [
 [
 "Dan pemenangnya...",
-0.027,
-1.548
+0.026,
+1.534
 ],
 [
 "Tim Magang!",
-1.548,
-2.897
+1.534,
+2.875
 ]
 ],
 "fx": "fanfare"
 },
 {
 "sp": "N",
-"text": "Warga bersorak. Lubang depan warung Bu Sari akhirnya ditambal. Umurnya tujuh tahun. Ada yang menangis.",
+"text": "Warga bersorak. Lubang depan warung Bu Sari akhirnya ditambal. Umurnya tujuh tahun. Ada yang terharu.",
 "b": null,
-"t": 3.447,
-"d": 6.831,
+"t": 3.425,
+"d": 7.276,
 "subs": [
 [
 "Warga bersorak.",
-0.0,
-1.061
+0.026,
+1.026
 ],
 [
 "Lubang depan warung Bu Sari akhirnya",
-1.061,
-3.515
+1.026,
+3.495
 ],
 [
 "ditambal. Umurnya tujuh tahun.",
-3.515,
-5.571
+3.495,
+5.737
 ],
 [
-"Ada yang menangis.",
-5.571,
-7.081
+"Ada yang terharu.",
+5.737,
+7.526
 ]
 ],
 "fx": null
@@ -226,18 +226,18 @@
 "sp": "O",
 "text": "Juara dua juga kami apresiasi. Yaitu, kami sendiri.",
 "b": null,
-"t": 10.777,
-"d": 3.577,
+"t": 11.2,
+"d": 3.535,
 "subs": [
 [
 "Juara dua juga kami apresiasi.",
-0.027,
-1.673
+0.026,
+1.658
 ],
 [
 "Yaitu, kami sendiri.",
-1.673,
-3.827
+1.658,
+3.785
 ]
 ],
 "fx": "mic"
@@ -264,30 +264,30 @@
 "sub": "APLIKASI JILID 2 - Rp 250 MILIAR",
 "icon": "coin"
 },
-"start": 1376,
-"end": 1896,
+"start": 1436,
+"end": 1931,
 "lines": [
 {
 "sp": "N",
 "text": "Lalu seorang pejabat naik ke panggung, mengambil mikrofon. Semua diam.",
 "b": null,
 "t": 0.4,
-"d": 4.766,
+"d": 4.228,
 "subs": [
 [
 "Lalu seorang pejabat naik ke panggung,",
-0.0,
-2.618
+0.026,
+1.596
 ],
 [
 "mengambil mikrofon.",
-2.618,
-3.961
+1.596,
+2.807
 ],
 [
 "Semua diam.",
-3.961,
-5.016
+2.807,
+4.478
 ]
 ],
 "fx": null
@@ -299,23 +299,23 @@
 "hendro",
 "JILID DUA!"
 ],
-"t": 5.666,
-"d": 6.04,
+"t": 5.128,
+"d": 5.999,
 "subs": [
 [
 "Kami resmikan Aplikasi Jilid Dua!",
-0.027,
-2.0
+0.026,
+1.982
 ],
 [
 "Anggarannya Rp 250 miliar.",
-2.0,
-4.54
+1.982,
+4.5
 ],
 [
 "Untuk integrasi.",
-4.54,
-6.29
+4.5,
+6.249
 ]
 ],
 "fx": "fanfare"
@@ -324,23 +324,23 @@
 "sp": "N",
 "text": "Integrasi dengan apa? Dengan aplikasi jilid satu. Yang belum ada.",
 "b": null,
-"t": 12.157,
-"d": 4.444,
+"t": 11.577,
+"d": 4.16,
 "subs": [
 [
 "Integrasi dengan apa?",
-0.0,
-1.481
+0.026,
+0.974
 ],
 [
 "Dengan aplikasi jilid satu.",
-1.481,
-3.366
+0.974,
+2.974
 ],
 [
 "Yang belum ada.",
-3.366,
-4.694
+2.974,
+4.41
 ]
 ],
 "fx": "scratch"
@@ -363,30 +363,30 @@
 "pr": 96
 },
 "pop": null,
-"start": 1896,
-"end": 2486,
+"start": 1931,
+"end": 2544,
 "lines": [
 {
 "sp": "N",
 "text": "Timnya juga baru: dua ratus pejabat. Seratus yang lama, ditambah seratus lagi, buat mengawasi yang lama.",
 "b": null,
 "t": 0.4,
-"d": 6.96,
+"d": 7.259,
 "subs": [
 [
 "Timnya juga baru: dua ratus pejabat.",
-0.0,
-2.452
+0.026,
+2.439
 ],
 [
 "Seratus yang lama, ditambah seratus lagi,",
-2.452,
-5.236
+2.439,
+5.386
 ],
 [
 "buat mengawasi yang lama.",
-5.236,
-7.21
+5.386,
+7.509
 ]
 ],
 "fx": "tick"
@@ -395,23 +395,23 @@
 "sp": "N",
 "text": "Agenda pertama: mencari nama. Kandidat terkuat sejauh ini: SI PALING SINERGI BANGET.",
 "b": null,
-"t": 7.71,
-"d": 5.669,
+"t": 8.009,
+"d": 6.186,
 "subs": [
 [
 "Agenda pertama: mencari nama.",
-0.0,
-2.001
+0.026,
+1.956
 ],
 [
 "Kandidat terkuat sejauh ini:",
-2.001,
-3.935
+1.956,
+3.237
 ],
 [
 "SI PALING SINERGI BANGET.",
-3.935,
-5.919
+3.237,
+6.436
 ]
 ],
 "fx": "stamp"
@@ -423,13 +423,13 @@
 "hendro",
 "Font sudah siap!"
 ],
-"t": 13.779,
-"d": 2.385,
+"t": 14.595,
+"d": 2.352,
 "subs": [
 [
 "Kali ini, fontnya sudah siap dari sekarang.",
-0.027,
-2.635
+0.026,
+2.602
 ]
 ],
 "fx": "mic"
@@ -438,13 +438,13 @@
 "sp": "S",
 "text": "Lah, yang jilid satu aja belum bisa dibuka!",
 "b": null,
-"t": 16.564,
-"d": 2.44,
+"t": 17.347,
+"d": 2.437,
 "subs": [
 [
 "Lah, yang jilid satu aja belum bisa dibuka!",
-0.027,
-2.69
+0.026,
+2.687
 ]
 ],
 "fx": null
@@ -466,58 +466,58 @@
 "pr": 96
 },
 "pop": null,
-"start": 2486,
-"end": 3217,
+"start": 2544,
+"end": 3238,
 "lines": [
 {
 "sp": "N",
 "text": "Malam itu, di meja Raka ada dua benda: kontrak Jilid Dua, dan tiket perahu ke Pulau Tetangga.",
 "b": null,
 "t": 0.4,
-"d": 6.25,
+"d": 6.049,
 "subs": [
 [
 "Malam itu, di meja Raka ada dua benda:",
-0.0,
-2.593
+0.026,
+2.281
 ],
 [
 "kontrak Jilid Dua, dan tiket perahu ke Pulau",
-2.593,
-5.585
+2.281,
+5.612
 ],
 [
 "Tetangga.",
-5.585,
-6.5
+5.612,
+6.299
 ]
 ],
 "fx": null
 },
 {
 "sp": "N",
-"text": "Kontraknya tebal, honornya besar, rapatnya dua ratus kali. Tiketnya, sekali jalan.",
+"text": "Kontraknya tebal, honornya besar, rapatnya dua ratus kali. Tiketnya cuma selembar.",
 "b": [
 "raka",
 "Hmm..."
 ],
-"t": 7.05,
-"d": 5.54,
+"t": 6.849,
+"d": 6.01,
 "subs": [
 [
 "Kontraknya tebal, honornya besar,",
-0.0,
-2.27
+0.026,
+2.219
 ],
 [
 "rapatnya dua ratus kali.",
-2.27,
-3.938
+2.219,
+3.956
 ],
 [
-"Tiketnya, sekali jalan.",
-3.938,
-5.79
+"Tiketnya cuma selembar.",
+3.956,
+6.26
 ]
 ],
 "fx": null
@@ -526,43 +526,43 @@
 "sp": "N",
 "text": "Di bawah kasur, lampu servernya masih kedip-kedip. Masih ada 12 laporan baru malam itu.",
 "b": null,
-"t": 12.99,
-"d": 6.314,
+"t": 13.259,
+"d": 5.75,
 "subs": [
 [
 "Di bawah kasur, lampu servernya masih",
-0.0,
-2.526
+0.026,
+2.287
 ],
 [
 "kedip-kedip.",
-2.526,
-3.39
+2.287,
+2.868
 ],
 [
 "Masih ada 12 laporan baru malam itu.",
-3.39,
-6.564
+2.868,
+6.0
 ]
 ],
 "fx": "blip"
 },
 {
 "sp": "N",
-"text": "Dan untuk pertama kalinya, kipasnya berhenti berbunyi.",
+"text": "Dan untuk pertama kalinya, kipasnya diam.",
 "b": null,
-"t": 19.705,
-"d": 3.734,
+"t": 19.409,
+"d": 2.782,
 "subs": [
 [
 "Dan untuk pertama kalinya,",
-0.0,
-1.833
+0.026,
+1.404
 ],
 [
-"kipasnya berhenti berbunyi.",
-1.833,
-3.984
+"kipasnya diam.",
+1.404,
+3.032
 ]
 ],
 "fx": null
@@ -591,40 +591,40 @@
 "pr": 96
 },
 "pop": null,
-"start": 3217,
-"end": 3534,
+"start": 3238,
+"end": 3540,
 "lines": [
 {
 "sp": "N",
 "text": "Di Birokratia, yang langka ternyata bukan uang, dan bukan orang pintar. Tapi orang yang ditanya, sudah jalan belum? Lalu menjawab tanpa slide.",
 "b": null,
 "t": 0.4,
-"d": 9.411,
+"d": 8.925,
 "subs": [
 [
 "Di Birokratia, yang langka ternyata bukan",
-0.0,
-2.764
+0.026,
+2.349
 ],
 [
 "uang, dan bukan orang pintar.",
-2.764,
-4.739
+2.349,
+3.842
 ],
 [
 "Tapi orang yang ditanya,",
-4.739,
-6.384
+3.842,
+5.64
 ],
 [
 "sudah jalan belum?",
-6.384,
-7.634
+5.64,
+6.798
 ],
 [
 "Lalu menjawab tanpa slide.",
-7.634,
-9.661
+6.798,
+9.175
 ]
 ],
 "fx": null
@@ -659,35 +659,35 @@
 "pr": 96
 },
 "pop": null,
-"start": 3534,
-"end": 4175,
+"start": 3540,
+"end": 4136,
 "lines": [
 {
 "sp": "N",
 "text": "Jadi, kalau lo jadi Raka: terima kontraknya, atau langsung #KaburAjaDulu? Tulis di kolom komentar.",
 "b": null,
 "t": 0.4,
-"d": 6.637,
+"d": 6.312,
 "subs": [
 [
 "Jadi, kalau lo jadi Raka:",
-0.0,
-1.726
+0.026,
+1.719
 ],
 [
 "terima kontraknya, atau langsung",
-1.726,
-3.916
+1.719,
+3.958
 ],
 [
 "#KaburAjaDulu?",
-3.916,
-4.978
+3.958,
+4.702
 ],
 [
 "Tulis di kolom komentar.",
-4.978,
-6.887
+4.702,
+6.562
 ]
 ],
 "fx": "chime"
@@ -696,13 +696,13 @@
 "sp": "N",
 "text": "Saya tunggu.",
 "b": null,
-"t": 7.537,
-"d": 1.024,
+"t": 7.212,
+"d": 0.549,
 "subs": [
 [
 "Saya tunggu.",
-0.0,
-1.274
+0.026,
+0.799
 ]
 ],
 "fx": null
@@ -714,18 +714,18 @@
 "sari",
 "LUBANGNYA MUNCUL LAGI!"
 ],
-"t": 9.261,
-"d": 3.031,
+"t": 8.461,
+"d": 3.014,
 "subs": [
 [
 "Mas Raka! Sebelum pergi,",
-0.027,
-1.628
+0.026,
+1.614
 ],
 [
 "lubangnya muncul lagi!",
-1.628,
-3.281
+1.614,
+3.264
 ]
 ],
 "fx": "scratch"
@@ -734,23 +734,23 @@
 "sp": "N",
 "text": "Subscribe, biar simulasi berikutnya dapat anggaran. Kami janji: tanpa lemper.",
 "b": null,
-"t": 12.792,
-"d": 5.218,
+"t": 11.975,
+"d": 4.542,
 "subs": [
 [
 "Subscribe, biar simulasi berikutnya dapat",
-0.0,
-2.81
+0.026,
+2.068
 ],
 [
 "anggaran. Kami janji:",
-2.81,
-4.281
+2.068,
+3.482
 ],
 [
 "tanpa lemper.",
-4.281,
-5.468
+3.482,
+4.792
 ]
 ],
 "fx": "chime"

@@ -11,6 +11,22 @@
    ],
    "scenes": [
     {
+     "type": "thumb",
+     "props": {
+      "dur": 2.6
+     },
+     "hud": {
+      "day": 1,
+      "a": 100000,
+      "r": 500,
+      "bb": 0,
+      "br": 0,
+      "pb": 0,
+      "pr": 0
+     },
+     "lines": []
+    },
+    {
      "type": "split",
      "props": {
       "l": [
@@ -2322,7 +2338,7 @@
       },
       {
        "sp": "N",
-       "t": "Warga bersorak. Lubang depan warung Bu Sari akhirnya ditambal. Umurnya tujuh tahun. Ada yang menangis.",
+       "t": "Warga bersorak. Lubang depan warung Bu Sari akhirnya ditambal. Umurnya tujuh tahun. Ada yang terharu.",
        "p": 0.5
       },
       {
@@ -2444,7 +2460,7 @@
       },
       {
        "sp": "N",
-       "t": "Kontraknya tebal, honornya besar, rapatnya dua ratus kali. Tiketnya, sekali jalan.",
+       "t": "Kontraknya tebal, honornya besar, rapatnya dua ratus kali. Tiketnya cuma selembar.",
        "b": [
         "raka",
         "Hmm..."
@@ -2459,7 +2475,7 @@
       },
       {
        "sp": "N",
-       "t": "Dan untuk pertama kalinya, kipasnya berhenti berbunyi.",
+       "t": "Dan untuk pertama kalinya, kipasnya diam.",
        "p": 0.8
       }
      ]

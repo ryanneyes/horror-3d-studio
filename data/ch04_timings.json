@@ -1,9 +1,9 @@
 {
 "id": 4,
 "name": "MISTERI PAGAR BAMBU",
-"frames": 3760,
+"frames": 3718,
 "fps": 30,
-"missing": 2,
+"missing": 0,
 "scenes": [
 {
 "type": "map",
@@ -29,29 +29,29 @@
 },
 "pop": null,
 "start": 0,
-"end": 575,
+"end": 571,
 "lines": [
 {
 "sp": "N",
 "text": "Hari ke-96. Laporan aneh masuk ke LAPOR.IN. Judulnya: Mas, lautnya kok dipagar?",
 "b": null,
 "t": 1.5,
-"d": 6.888,
+"d": 6.834,
 "subs": [
 [
 "Hari ke-96.",
-0.027,
-1.336
+0.026,
+1.325
 ],
 [
 "Laporan aneh masuk ke LAPOR.IN.",
-1.336,
-3.575
+1.325,
+3.544
 ],
 [
 "Judulnya: Mas, lautnya kok dipagar?",
-3.575,
-7.138
+3.544,
+7.084
 ]
 ],
 "fx": "blip"
@@ -60,23 +60,23 @@
 "sp": "N",
 "text": "Raka cek dua kali. Kategorinya nggak ada, jadi dia bikin baru: Absurd.",
 "b": null,
-"t": 8.788,
-"d": 4.729,
+"t": 8.734,
+"d": 4.691,
 "subs": [
 [
 "Raka cek dua kali.",
-0.027,
-0.841
+0.026,
+0.833
 ],
 [
 "Kategorinya nggak ada,",
-0.841,
-2.212
+0.833,
+2.193
 ],
 [
 "jadi dia bikin baru: Absurd.",
-2.212,
-4.979
+2.193,
+4.941
 ]
 ],
 "fx": "type"
@@ -85,23 +85,23 @@
 "sp": "S",
 "text": "Saya mau nyari kepiting, malah ketemu pagar! Panjangnya nggak habis-habis!",
 "b": null,
-"t": 13.866,
-"d": 4.457,
+"t": 13.775,
+"d": 4.4,
 "subs": [
 [
 "Saya mau nyari kepiting,",
-0.027,
-0.929
+0.026,
+0.921
 ],
 [
 "malah ketemu pagar!",
-0.929,
-2.478
+0.921,
+2.456
 ],
 [
 "Panjangnya nggak habis-habis!",
-2.478,
-4.707
+2.456,
+4.65
 ]
 ],
 "fx": null
@@ -124,35 +124,35 @@
 "pr": 72
 },
 "pop": null,
-"start": 575,
-"end": 945,
+"start": 571,
+"end": 938,
 "lines": [
 {
 "sp": "N",
 "text": "Pagar bambu. Di laut. Berkilo-kilometer. Nggak ada papan nama, nggak ada yang merasa bangun.",
 "b": null,
 "t": 0.4,
-"d": 5.949,
+"d": 5.897,
 "subs": [
 [
 "Pagar bambu.",
-0.027,
-0.575
+0.026,
+0.57
 ],
 [
 "Di laut. Berkilo-kilometer.",
-0.575,
-3.088
+0.57,
+3.061
 ],
 [
 "Nggak ada papan nama,",
-3.088,
-4.504
+3.061,
+4.465
 ],
 [
 "nggak ada yang merasa bangun.",
-4.504,
-6.199
+4.465,
+6.147
 ]
 ],
 "fx": "boom"
@@ -161,23 +161,23 @@
 "sp": "N",
 "text": "Seminggu kemudian, pagarnya tambah panjang. Ternyata bambu lebih cepat tumbuh daripada aplikasi.",
 "b": null,
-"t": 6.749,
-"d": 4.942,
+"t": 6.697,
+"d": 4.899,
 "subs": [
 [
 "Seminggu kemudian, pagarnya tambah panjang.",
-0.027,
-2.115
+0.026,
+2.096
 ],
 [
 "Ternyata bambu lebih cepat tumbuh daripada",
-2.115,
-4.526
+2.096,
+4.486
 ],
 [
 "aplikasi.",
-4.526,
-5.192
+4.486,
+5.149
 ]
 ],
 "fx": null
@@ -199,8 +199,8 @@
 "pr": 72
 },
 "pop": null,
-"start": 945,
-"end": 1221,
+"start": 938,
+"end": 1203,
 "lines": [
 {
 "sp": "N",
@@ -210,12 +210,12 @@
 "Ini pagar siapa, Pak?"
 ],
 "t": 0.4,
-"d": 2.398,
+"d": 2.377,
 "subs": [
 [
 "Wartawan bertanya: ini pagar siapa?",
-0.027,
-2.648
+0.026,
+2.627
 ]
 ],
 "fx": null
@@ -227,18 +227,18 @@
 "hendro",
 "Laut yang berdiri."
 ],
-"t": 3.148,
-"d": 5.282,
+"t": 3.127,
+"d": 4.942,
 "subs": [
 [
 "Kami belum bisa memastikan itu pagar.",
-0.0,
-2.541
+0.026,
+1.798
 ],
 [
 "Bisa jadi, itu laut yang sedang berdiri.",
-2.541,
-5.532
+1.798,
+5.192
 ]
 ],
 "fx": "scratch"
@@ -258,35 +258,35 @@
 "pr": 73
 },
 "pop": null,
-"start": 1221,
-"end": 1930,
+"start": 1203,
+"end": 1906,
 "lines": [
 {
 "sp": "N",
 "text": "Dimulailah prosedur resmi. Kementerian Pesisir Seremonial menulis ke Badan Perbambuan: ini bambu, berarti urusan kalian.",
 "b": null,
 "t": 0.4,
-"d": 7.136,
+"d": 7.074,
 "subs": [
 [
 "Dimulailah prosedur resmi.",
-0.027,
-1.133
+0.026,
+1.123
 ],
 [
 "Kementerian Pesisir Seremonial menulis ke",
-1.133,
-3.774
+1.123,
+3.741
 ],
 [
 "Badan Perbambuan: ini bambu,",
-3.774,
-5.814
+3.741,
+5.763
 ],
 [
 "berarti urusan kalian.",
-5.814,
-7.386
+5.763,
+7.324
 ]
 ],
 "fx": "stamp"
@@ -295,23 +295,23 @@
 "sp": "N",
 "text": "Badan Perbambuan membalas: bambunya di laut, silakan ke Direktorat Ombak.",
 "b": null,
-"t": 7.836,
-"d": 4.126,
+"t": 7.774,
+"d": 4.093,
 "subs": [
 [
 "Badan Perbambuan membalas:",
-0.027,
-1.15
+0.026,
+1.14
 ],
 [
 "bambunya di laut, silakan ke Direktorat",
-1.15,
-3.8
+1.14,
+3.767
 ],
 [
 "Ombak.",
-3.8,
-4.376
+3.767,
+4.343
 ]
 ],
 "fx": "stamp"
@@ -320,23 +320,23 @@
 "sp": "N",
 "text": "Direktorat Ombak: ombaknya sehat, yang sakit pagarnya. Teruskan ke Kantor Pagar.",
 "b": null,
-"t": 12.261,
-"d": 5.069,
+"t": 12.167,
+"d": 5.03,
 "subs": [
 [
 "Direktorat Ombak: ombaknya sehat,",
-0.027,
-2.044
+0.026,
+2.026
 ],
 [
 "yang sakit pagarnya.",
-2.044,
-3.336
+2.026,
+3.307
 ],
 [
 "Teruskan ke Kantor Pagar.",
-3.336,
-5.319
+3.307,
+5.28
 ]
 ],
 "fx": "stamp"
@@ -345,28 +345,28 @@
 "sp": "N",
 "text": "Kantor Pagar menjawab: kami cuma pegang pagar darat. Lalu suratnya dikirim balik ke kementerian pertama.",
 "b": null,
-"t": 17.63,
-"d": 5.355,
+"t": 17.497,
+"d": 5.31,
 "subs": [
 [
 "Kantor Pagar menjawab:",
-0.027,
-0.841
+0.026,
+0.833
 ],
 [
 "kami cuma pegang pagar darat.",
-0.841,
-2.673
+0.833,
+2.649
 ],
 [
 "Lalu suratnya dikirim balik ke kementerian",
-2.673,
-4.987
+2.649,
+4.943
 ],
 [
 "pertama.",
-4.987,
-5.605
+4.943,
+5.56
 ]
 ],
 "fx": "stamp"
@@ -388,40 +388,40 @@
 "pr": 73
 },
 "pop": null,
-"start": 1930,
-"end": 2561,
+"start": 1906,
+"end": 2533,
 "lines": [
 {
 "sp": "N",
 "text": "Nelayan yang mau protes, disuruh antre di loket. Syaratnya: surat pengantar, materai, dan pas foto laut ukuran tiga kali empat.",
 "b": null,
 "t": 0.4,
-"d": 7.663,
+"d": 7.595,
 "subs": [
 [
 "Nelayan yang mau protes,",
-0.027,
-1.071
+0.026,
+1.061
 ],
 [
 "disuruh antre di loket.",
-1.071,
-2.283
+1.061,
+2.263
 ],
 [
 "Syaratnya: surat pengantar,",
-2.283,
-4.558
+2.263,
+4.518
 ],
 [
 "materai, dan pas foto laut ukuran tiga kali",
-4.558,
-7.356
+4.518,
+7.291
 ],
 [
 "empat.",
-7.356,
-7.913
+7.291,
+7.845
 ]
 ],
 "fx": "stamp"
@@ -433,13 +433,13 @@
 "sari",
 "Laut pakai kemeja?"
 ],
-"t": 8.463,
-"d": 1.678,
+"t": 8.395,
+"d": 1.669,
 "subs": [
 [
 "Lautnya disuruh pakai kemeja, Pak?",
-0.027,
-1.928
+0.026,
+1.919
 ]
 ],
 "fx": null
@@ -448,23 +448,23 @@
 "sp": "N",
 "text": "Formulir pengaduan pagarnya ada. Tapi harus diambil sendiri. Lokasinya, di balik pagar.",
 "b": null,
-"t": 10.592,
-"d": 5.453,
+"t": 10.514,
+"d": 5.418,
 "subs": [
 [
 "Formulir pengaduan pagarnya ada.",
-0.027,
-1.416
+0.026,
+1.404
 ],
 [
 "Tapi harus diambil sendiri.",
-1.416,
-3.044
+1.404,
+3.018
 ],
 [
 "Lokasinya, di balik pagar.",
-3.044,
-5.703
+3.018,
+5.668
 ]
 ],
 "fx": "scratch"
@@ -473,18 +473,18 @@
 "sp": "O",
 "text": "Formulirnya gratis. Perahu ke sananya, bayar.",
 "b": null,
-"t": 16.445,
-"d": 3.951,
+"t": 16.332,
+"d": 3.912,
 "subs": [
 [
 "Formulirnya gratis.",
-0.027,
-1.398
+0.026,
+1.386
 ],
 [
 "Perahu ke sananya, bayar.",
-1.398,
-4.201
+1.386,
+4.162
 ]
 ],
 "fx": "mic"
@@ -506,30 +506,30 @@
 "pr": 74
 },
 "pop": null,
-"start": 2561,
-"end": 2815,
+"start": 2533,
+"end": 2784,
 "lines": [
 {
 "sp": "N",
 "text": "Surat itu berkeliling 41 hari, dapat 19 stempel, dan sekarang lebih berpengalaman dari sebagian pegawainya.",
 "b": null,
 "t": 0.4,
-"d": 7.402,
+"d": 7.324,
 "subs": [
 [
 "Surat itu berkeliling 41 hari,",
-0.027,
-1.796
+0.026,
+1.781
 ],
 [
 "dapat 19 stempel, dan sekarang lebih",
-1.796,
-5.01
+1.781,
+4.966
 ],
 [
 "berpengalaman dari sebagian pegawainya.",
-5.01,
-7.652
+4.966,
+7.574
 ]
 ],
 "fx": "tick"
@@ -551,30 +551,30 @@
 "pr": 77
 },
 "pop": null,
-"start": 2815,
-"end": 3298,
+"start": 2784,
+"end": 3264,
 "lines": [
 {
 "sp": "N",
 "text": "Raka? Dia bikin peta pagar. Warga foto, titiknya muncul. Dua hari selesai.",
 "b": null,
 "t": 0.4,
-"d": 4.813,
+"d": 4.777,
 "subs": [
 [
 "Raka? Dia bikin peta pagar.",
-0.027,
-1.988
+0.026,
+1.97
 ],
 [
 "Warga foto, titiknya muncul.",
-1.988,
-3.31
+1.97,
+3.281
 ],
 [
 "Dua hari selesai.",
-3.31,
-5.063
+3.281,
+5.027
 ]
 ],
 "fx": "type"
@@ -583,23 +583,23 @@
 "sp": "N",
 "text": "Hasilnya: pagar itu membentuk kotak-kotak rapi. Dan di atas kertas, kotak lautnya ternyata sudah bersertifikat.",
 "b": null,
-"t": 5.563,
-"d": 6.311,
+"t": 5.527,
+"d": 6.25,
 "subs": [
 [
 "Hasilnya: pagar itu membentuk kotak-kotak",
-0.027,
-2.457
+0.026,
+2.435
 ],
 [
 "rapi. Dan di atas kertas,",
-2.457,
-4.177
+2.435,
+4.14
 ],
 [
 "kotak lautnya ternyata sudah bersertifikat.",
-4.177,
-6.561
+4.14,
+6.5
 ]
 ],
 "fx": "scratch"
@@ -608,18 +608,18 @@
 "sp": "S",
 "text": "Lha, sertifikat laut? Ikannya bayar kontrakan?",
 "b": null,
-"t": 12.323,
-"d": 3.144,
+"t": 12.228,
+"d": 3.094,
 "subs": [
 [
 "Lha, sertifikat laut?",
-0.027,
-1.46
+0.026,
+1.447
 ],
 [
 "Ikannya bayar kontrakan?",
-1.46,
-3.394
+1.447,
+3.344
 ]
 ],
 "fx": null
@@ -643,35 +643,35 @@
 "pr": 81
 },
 "pop": null,
-"start": 3298,
-"end": 3760,
+"start": 3264,
+"end": 3718,
 "lines": [
 {
 "sp": "N",
 "text": "Begitu petanya viral, pagarnya dibongkar. Pakai seremoni, ada potong pita. Pitanya diikat di bambu.",
 "b": null,
 "t": 0.4,
-"d": 6.129,
+"d": 6.088,
 "subs": [
 [
 "Begitu petanya viral,",
-0.027,
-0.947
+0.026,
+0.939
 ],
 [
 "pagarnya dibongkar.",
-0.947,
-2.106
+0.939,
+2.088
 ],
 [
 "Pakai seremoni, ada potong pita.",
-2.106,
-4.398
+2.088,
+4.36
 ],
 [
 "Pitanya diikat di bambu.",
-4.398,
-6.379
+4.36,
+6.338
 ]
 ],
 "fx": "fanfare"
@@ -680,18 +680,18 @@
 "sp": "O",
 "text": "Berkat gerak cepat kami, misteri ini selesai.",
 "b": null,
-"t": 6.879,
-"d": 3.153,
+"t": 6.838,
+"d": 2.95,
 "subs": [
 [
 "Berkat gerak cepat kami,",
-0.0,
-1.714
+0.026,
+1.211
 ],
 [
 "misteri ini selesai.",
-1.714,
-3.403
+1.211,
+3.2
 ]
 ],
 "fx": "mic"
@@ -700,28 +700,28 @@
 "sp": "N",
 "text": "Pembuat pagarnya? Masih misteri. Stempelnya? Lengkap.",
 "b": null,
-"t": 10.432,
-"d": 4.007,
+"t": 10.188,
+"d": 3.997,
 "subs": [
 [
 "Pembuat pagarnya?",
-0.027,
-0.708
+0.026,
+0.702
 ],
 [
 "Masih misteri.",
-0.708,
-1.841
+0.702,
+1.825
 ],
 [
 "Stempelnya?",
-1.841,
-3.08
+1.825,
+3.053
 ],
 [
 "Lengkap.",
-3.08,
-4.257
+3.053,
+4.247
 ]
 ],
 "fx": "stamp"
