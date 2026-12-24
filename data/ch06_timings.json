@@ -1,9 +1,9 @@
 {
 "id": 6,
 "name": "KABUR AJA DULU",
-"frames": 4159,
+"frames": 4165,
 "fps": 30,
-"missing": 21,
+"missing": 20,
 "scenes": [
 {
 "type": "phone",
@@ -124,29 +124,29 @@
 },
 "pop": null,
 "start": 603,
-"end": 1011,
+"end": 1000,
 "lines": [
 {
 "sp": "N",
-"text": "Perahu mulai berangkat ke Pulau Tetangga. Perawat, tukang las, dan satu barista lulusan teknik nuklir.",
+"text": "Perahu mulai berangkat ke Pulau Tetangga. Perawat, tukang las, dan satu barista lulusan astronomi.",
 "b": null,
 "t": 0.4,
-"d": 6.831,
+"d": 6.573,
 "subs": [
 [
 "Perahu mulai berangkat ke Pulau Tetangga.",
 0.0,
-2.785
+2.788
 ],
 [
 "Perawat, tukang las, dan satu barista",
-2.785,
-5.305
+2.788,
+5.311
 ],
 [
-"lulusan teknik nuklir.",
-5.305,
-7.081
+"lulusan astronomi.",
+5.311,
+6.823
 ]
 ],
 "fx": null
@@ -155,28 +155,28 @@
 "sp": "S",
 "text": "Anak saya pamit. Katanya, di sana jalan rusak nggak bisa dilaporkan. Soalnya nggak ada.",
 "b": null,
-"t": 7.581,
-"d": 5.273,
+"t": 7.323,
+"d": 5.166,
 "subs": [
 [
 "Anak saya pamit.",
 0.027,
-0.982
+0.956
 ],
 [
 "Katanya, di sana jalan rusak nggak bisa",
-0.982,
-3.485
+0.956,
+3.393
 ],
 [
 "dilaporkan.",
-3.485,
-3.955
+3.393,
+3.85
 ],
 [
 "Soalnya nggak ada.",
-3.955,
-5.523
+3.85,
+5.416
 ]
 ],
 "fx": null
@@ -198,30 +198,30 @@
 "pr": 88
 },
 "pop": null,
-"start": 1011,
-"end": 1466,
+"start": 1000,
+"end": 1461,
 "lines": [
 {
 "sp": "N",
-"text": "Pemerintah merespons serius: membentuk Satgas Anti Kabur. Rapat perdananya, di luar negeri.",
+"text": "Tim Birokrasi merespons serius: membentuk Satgas Anti Kabur. Rapat perdananya, di luar negeri.",
 "b": null,
 "t": 0.4,
-"d": 6.121,
+"d": 6.314,
 "subs": [
 [
-"Pemerintah merespons serius:",
+"Tim Birokrasi merespons serius:",
 0.0,
-1.929
+2.127
 ],
 [
 "membentuk Satgas Anti Kabur.",
-1.929,
-3.859
+2.127,
+4.055
 ],
 [
 "Rapat perdananya, di luar negeri.",
-3.859,
-6.371
+4.055,
+6.564
 ]
 ],
 "fx": "boom"
@@ -233,7 +233,7 @@
 "hendro",
 "Studi banding!"
 ],
-"t": 6.971,
+"t": 7.164,
 "d": 3.282,
 "subs": [
 [
@@ -253,7 +253,7 @@
 "sp": "N",
 "text": "Hasilnya: memang betah. Tiga anggota satgas belum pulang.",
 "b": null,
-"t": 10.603,
+"t": 10.797,
 "d": 3.927,
 "subs": [
 [
@@ -286,8 +286,8 @@
 "pr": 88
 },
 "pop": null,
-"start": 1466,
-"end": 2102,
+"start": 1461,
+"end": 2103,
 "lines": [
 {
 "sp": "O",
@@ -364,17 +364,17 @@
 "text": "Angka nol ini membuktikan, program kami berhasil!",
 "b": null,
 "t": 17.124,
-"d": 3.411,
+"d": 3.635,
 "subs": [
 [
 "Angka nol ini membuktikan,",
-0.0,
-1.842
+0.027,
+1.637
 ],
 [
 "program kami berhasil!",
-1.842,
-3.661
+1.637,
+3.885
 ]
 ],
 "fx": "fanfare"
@@ -398,8 +398,8 @@
 "pr": 89
 },
 "pop": null,
-"start": 2102,
-"end": 2542,
+"start": 2103,
+"end": 2543,
 "lines": [
 {
 "sp": "N",
@@ -481,30 +481,30 @@
 "pr": 89
 },
 "pop": null,
-"start": 2542,
-"end": 2910,
+"start": 2543,
+"end": 2921,
 "lines": [
 {
 "sp": "N",
-"text": "Hari ke-250, pintu kosan diketuk. Yang datang 23 orang. Kosannya muat tiga.",
+"text": "Hari ke-250, kosan Raka kedatangan tamu. Jumlahnya 23 orang. Kosannya muat tiga.",
 "b": null,
 "t": 0.4,
-"d": 6.895,
+"d": 7.218,
 "subs": [
 [
-"Hari ke-250, pintu kosan diketuk.",
+"Hari ke-250, kosan Raka kedatangan tamu.",
 0.0,
-3.315
+3.774
 ],
 [
-"Yang datang 23 orang.",
-3.315,
-5.569
+"Jumlahnya 23 orang.",
+3.774,
+5.893
 ],
 [
 "Kosannya muat tiga.",
-5.569,
-7.145
+5.893,
+7.468
 ]
 ],
 "fx": "knock"
@@ -516,7 +516,7 @@
 "hendro",
 "Honornya menyusul."
 ],
-"t": 7.695,
+"t": 8.018,
 "d": 3.927,
 "subs": [
 [
@@ -549,8 +549,8 @@
 "pr": 89
 },
 "pop": null,
-"start": 2910,
-"end": 3626,
+"start": 2921,
+"end": 3637,
 "lines": [
 {
 "sp": "N",
@@ -668,8 +668,8 @@
 "pr": 90
 },
 "pop": null,
-"start": 3626,
-"end": 4159,
+"start": 3637,
+"end": 4165,
 "lines": [
 {
 "sp": "S",
@@ -679,17 +679,17 @@
 "Lubangnya gimana, Mas?"
 ],
 "t": 0.4,
-"d": 3.791,
+"d": 3.691,
 "subs": [
 [
 "Mas, kalau diterima, nanti yang ngurus",
 0.027,
-2.647
+2.577
 ],
 [
 "lubang depan warung siapa?",
-2.647,
-4.041
+2.577,
+3.941
 ]
 ],
 "fx": null
@@ -698,18 +698,18 @@
 "sp": "S",
 "text": "Itu lubang sudah saya anggap anak sendiri, Mas.",
 "b": null,
-"t": 4.691,
-"d": 2.473,
+"t": 4.591,
+"d": 2.409,
 "subs": [
 [
 "Itu lubang sudah saya anggap anak sendiri,",
 0.027,
-2.202
+2.143
 ],
 [
 "Mas.",
-2.202,
-2.723
+2.143,
+2.659
 ]
 ],
 "fx": null
@@ -721,7 +721,7 @@
 "raka",
 "..."
 ],
-"t": 7.563,
+"t": 7.4,
 "d": 6.508,
 "subs": [
 [
@@ -746,7 +746,7 @@
 "sp": "N",
 "text": "Bukan kontrak. Undangan sidang.",
 "b": null,
-"t": 14.472,
+"t": 14.308,
 "d": 2.25,
 "subs": [
 [

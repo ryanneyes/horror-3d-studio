@@ -1,9 +1,9 @@
 {
 "id": 8,
 "name": "HARI KE-365",
-"frames": 4204,
+"frames": 4175,
 "fps": 30,
-"missing": 19,
+"missing": 16,
 "scenes": [
 {
 "type": "city",
@@ -22,7 +22,7 @@
 },
 "pop": null,
 "start": 0,
-"end": 420,
+"end": 418,
 "lines": [
 {
 "sp": "N",
@@ -59,17 +59,17 @@
 "text": "Geser dikit, Bu! Saya mau lihat yang kalah!",
 "b": null,
 "t": 10.587,
-"d": 2.507,
+"d": 2.443,
 "subs": [
 [
 "Geser dikit, Bu!",
 0.027,
-1.155
+1.124
 ],
 [
 "Saya mau lihat yang kalah!",
-1.155,
-2.757
+1.124,
+2.693
 ]
 ],
 "fx": null
@@ -91,8 +91,8 @@
 "pr": 95
 },
 "pop": null,
-"start": 420,
-"end": 927,
+"start": 418,
+"end": 925,
 "lines": [
 {
 "sp": "N",
@@ -166,8 +166,8 @@
 "pr": 96
 },
 "pop": null,
-"start": 927,
-"end": 1378,
+"start": 925,
+"end": 1376,
 "lines": [
 {
 "sp": "S",
@@ -177,17 +177,17 @@
 "TIM MAGANG!"
 ],
 "t": 0.4,
-"d": 2.713,
+"d": 2.647,
 "subs": [
 [
 "Dan pemenangnya...",
 0.027,
-1.59
+1.548
 ],
 [
 "Tim Magang!",
-1.59,
-2.963
+1.548,
+2.897
 ]
 ],
 "fx": "fanfare"
@@ -196,7 +196,7 @@
 "sp": "N",
 "text": "Warga bersorak. Lubang depan warung Bu Sari akhirnya ditambal. Umurnya tujuh tahun. Ada yang menangis.",
 "b": null,
-"t": 3.513,
+"t": 3.447,
 "d": 6.831,
 "subs": [
 [
@@ -226,18 +226,18 @@
 "sp": "O",
 "text": "Juara dua juga kami apresiasi. Yaitu, kami sendiri.",
 "b": null,
-"t": 10.843,
-"d": 3.54,
+"t": 10.777,
+"d": 3.577,
 "subs": [
 [
 "Juara dua juga kami apresiasi.",
-0.0,
-2.111
+0.027,
+1.673
 ],
 [
 "Yaitu, kami sendiri.",
-2.111,
-3.79
+1.673,
+3.827
 ]
 ],
 "fx": "mic"
@@ -264,8 +264,8 @@
 "sub": "APLIKASI JILID 2 - Rp 250 MILIAR",
 "icon": "coin"
 },
-"start": 1378,
-"end": 1901,
+"start": 1376,
+"end": 1896,
 "lines": [
 {
 "sp": "N",
@@ -300,22 +300,22 @@
 "JILID DUA!"
 ],
 "t": 5.666,
-"d": 6.121,
+"d": 6.04,
 "subs": [
 [
 "Kami resmikan Aplikasi Jilid Dua!",
-0.0,
-2.262
+0.027,
+2.0
 ],
 [
 "Anggarannya Rp 250 miliar.",
-2.262,
-4.99
+2.0,
+4.54
 ],
 [
 "Untuk integrasi.",
-4.99,
-6.371
+4.54,
+6.29
 ]
 ],
 "fx": "fanfare"
@@ -324,7 +324,7 @@
 "sp": "N",
 "text": "Integrasi dengan apa? Dengan aplikasi jilid satu. Yang belum ada.",
 "b": null,
-"t": 12.237,
+"t": 12.157,
 "d": 4.444,
 "subs": [
 [
@@ -363,8 +363,8 @@
 "pr": 96
 },
 "pop": null,
-"start": 1901,
-"end": 2513,
+"start": 1896,
+"end": 2486,
 "lines": [
 {
 "sp": "N",
@@ -424,12 +424,12 @@
 "Font sudah siap!"
 ],
 "t": 13.779,
-"d": 3.024,
+"d": 2.385,
 "subs": [
 [
 "Kali ini, fontnya sudah siap dari sekarang.",
-0.0,
-3.274
+0.027,
+2.635
 ]
 ],
 "fx": "mic"
@@ -438,13 +438,13 @@
 "sp": "S",
 "text": "Lah, yang jilid satu aja belum bisa dibuka!",
 "b": null,
-"t": 17.203,
-"d": 2.527,
+"t": 16.564,
+"d": 2.44,
 "subs": [
 [
 "Lah, yang jilid satu aja belum bisa dibuka!",
 0.027,
-2.777
+2.69
 ]
 ],
 "fx": null
@@ -466,8 +466,8 @@
 "pr": 96
 },
 "pop": null,
-"start": 2513,
-"end": 3244,
+"start": 2486,
+"end": 3217,
 "lines": [
 {
 "sp": "N",
@@ -591,8 +591,8 @@
 "pr": 96
 },
 "pop": null,
-"start": 3244,
-"end": 3561,
+"start": 3217,
+"end": 3534,
 "lines": [
 {
 "sp": "N",
@@ -659,8 +659,8 @@
 "pr": 96
 },
 "pop": null,
-"start": 3561,
-"end": 4204,
+"start": 3534,
+"end": 4175,
 "lines": [
 {
 "sp": "N",
@@ -715,17 +715,17 @@
 "LUBANGNYA MUNCUL LAGI!"
 ],
 "t": 9.261,
-"d": 3.094,
+"d": 3.031,
 "subs": [
 [
 "Mas Raka! Sebelum pergi,",
 0.027,
-1.673
+1.628
 ],
 [
 "lubangnya muncul lagi!",
-1.673,
-3.344
+1.628,
+3.281
 ]
 ],
 "fx": "scratch"
@@ -734,7 +734,7 @@
 "sp": "N",
 "text": "Subscribe, biar simulasi berikutnya dapat anggaran. Kami janji: tanpa lemper.",
 "b": null,
-"t": 12.855,
+"t": 12.792,
 "d": 5.218,
 "subs": [
 [

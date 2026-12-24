@@ -1,9 +1,9 @@
 {
 "id": 3,
 "name": "DEMO vs SERVER KOSAN",
-"frames": 4132,
+"frames": 4326,
 "fps": 30,
-"missing": 22,
+"missing": 1,
 "scenes": [
 {
 "type": "kosan",
@@ -26,7 +26,7 @@
 "icon": "server"
 },
 "start": 0,
-"end": 586,
+"end": 638,
 "lines": [
 {
 "sp": "N",
@@ -36,17 +36,17 @@
 "Bismillah... deploy."
 ],
 "t": 1.5,
-"d": 4.508,
+"d": 5.09,
 "subs": [
 [
 "Hari ke-46, jam dua pagi.",
-0.0,
-2.624
+0.027,
+2.637
 ],
 [
 "Raka menekan tombol deploy.",
-2.624,
-4.758
+2.637,
+5.34
 ]
 ],
 "fx": "type"
@@ -55,23 +55,23 @@
 "sp": "N",
 "text": "Servernya? Laptop bekas di bawah kasur, didinginkan kipas yang sama.",
 "b": null,
-"t": 6.408,
-"d": 4.637,
+"t": 6.99,
+"d": 4.807,
 "subs": [
 [
 "Servernya?",
-0.0,
-0.739
+0.027,
+0.558
 ],
 [
 "Laptop bekas di bawah kasur,",
-0.739,
-2.688
+0.558,
+2.743
 ],
 [
 "didinginkan kipas yang sama.",
-2.688,
-4.887
+2.743,
+5.057
 ]
 ],
 "fx": null
@@ -80,28 +80,28 @@
 "sp": "N",
 "text": "LAPOR.IN, versi 0.1, resmi hidup. Desainnya jelek. Tapi kalau tombolnya dipencet, ada yang terjadi.",
 "b": null,
-"t": 11.445,
-"d": 7.282,
+"t": 12.197,
+"d": 8.286,
 "subs": [
 [
 "LAPOR.IN, versi 0.1, resmi hidup.",
-0.0,
-2.913
+0.027,
+3.274
 ],
 [
 "Desainnya jelek.",
-2.913,
-4.038
+3.274,
+4.947
 ],
 [
 "Tapi kalau tombolnya dipencet,",
-4.038,
-6.091
+4.947,
+6.929
 ],
 [
 "ada yang terjadi.",
-6.091,
-7.532
+6.929,
+8.536
 ]
 ],
 "fx": "fanfare"
@@ -123,8 +123,8 @@
 "pr": 15
 },
 "pop": null,
-"start": 586,
-"end": 988,
+"start": 638,
+"end": 1037,
 "lines": [
 {
 "sp": "S",
@@ -134,22 +134,22 @@
 "Kok ada yang balas?!"
 ],
 "t": 0.4,
-"d": 4.917,
+"d": 4.792,
 "subs": [
 [
 "Lho, ini beneran bisa?",
 0.027,
-1.664
+1.619
 ],
 [
 "Saya foto lubang depan warung,",
-1.664,
-3.445
+1.619,
+3.354
 ],
 [
 "kok ada yang balas!",
-3.445,
-5.167
+3.354,
+5.042
 ]
 ],
 "fx": "blip"
@@ -158,23 +158,23 @@
 "sp": "N",
 "text": "Pengguna pertamanya, Bu Sari. Laporan pertamanya: lubang jalan yang umurnya sudah cukup buat masuk SD.",
 "b": null,
-"t": 5.717,
-"d": 7.024,
+"t": 5.592,
+"d": 7.044,
 "subs": [
 [
 "Pengguna pertamanya, Bu Sari.",
-0.0,
-2.046
+0.027,
+1.887
 ],
 [
 "Laporan pertamanya: lubang jalan yang",
-2.046,
-4.637
+1.887,
+5.202
 ],
 [
 "umurnya sudah cukup buat masuk SD.",
-4.637,
-7.274
+5.202,
+7.294
 ]
 ],
 "fx": null
@@ -197,55 +197,55 @@
 "pr": 44
 },
 "pop": null,
-"start": 988,
-"end": 1367,
+"start": 1037,
+"end": 1473,
 "lines": [
 {
 "sp": "N",
 "text": "Kabar menyebar lewat jaringan tercepat di Birokratia: grup chat ibu-ibu.",
 "b": null,
 "t": 0.4,
-"d": 4.895,
+"d": 4.6,
 "subs": [
 [
 "Kabar menyebar lewat jaringan tercepat di",
-0.0,
-2.816
+0.027,
+2.173
 ],
 [
 "Birokratia: grup chat ibu-ibu.",
-2.816,
-5.145
+2.173,
+4.85
 ]
 ],
 "fx": "blip"
 },
 {
 "sp": "N",
-"text": "Dua minggu, 3.000 warga pakai. Diam-diam. Kayak klub rahasia, tapi isinya laporan selokan.",
+"text": "Dua minggu, 3.000 warga pakai. Dari mulut ke mulut. Kayak resep warisan, tapi isinya laporan selokan.",
 "b": null,
-"t": 5.695,
-"d": 6.314,
+"t": 5.4,
+"d": 8.497,
 "subs": [
 [
 "Dua minggu, 3.000 warga pakai.",
-0.0,
-2.326
+0.027,
+2.301
 ],
 [
-"Diam-diam.",
-2.326,
-3.058
+"Dari mulut ke mulut.",
+2.301,
+4.124
 ],
 [
-"Kayak klub rahasia, tapi isinya laporan",
-3.058,
-5.716
+"Kayak resep warisan, tapi isinya laporan",
+4.124,
+7.873
 ],
 [
 "selokan.",
-5.716,
-6.564
+7.873,
+8.747
 ]
 ],
 "fx": null
@@ -271,35 +271,35 @@
 "pr": 50
 },
 "pop": null,
-"start": 1367,
-"end": 2112,
+"start": 1473,
+"end": 2195,
 "lines": [
 {
 "sp": "N",
 "text": "Yang memperbaiki jalannya siapa? Warga sendiri. LAPOR.IN cuma mempertemukan yang punya semen, sama yang punya waktu.",
 "b": null,
 "t": 0.4,
-"d": 7.734,
+"d": 7.553,
 "subs": [
 [
 "Yang memperbaiki jalannya siapa?",
-0.0,
-2.181
+0.027,
+1.336
 ],
 [
 "Warga sendiri.",
-2.181,
-3.173
+1.336,
+2.867
 ],
 [
 "LAPOR.IN cuma mempertemukan yang punya",
-3.173,
-5.751
+2.867,
+5.948
 ],
 [
 "semen, sama yang punya waktu.",
-5.751,
-7.984
+5.948,
+7.803
 ]
 ],
 "fx": "chime"
@@ -311,18 +311,18 @@
 "sari",
 "Gang sebelah beres!"
 ],
-"t": 8.484,
-"d": 4.661,
+"t": 8.303,
+"d": 4.546,
 "subs": [
 [
 "Lubang gang sebelah beres!",
 0.027,
-1.845
+1.796
 ],
 [
 "Pak RT bawa semen, saya bawa gorengan.",
-1.845,
-4.911
+1.796,
+4.796
 ]
 ],
 "fx": null
@@ -331,23 +331,23 @@
 "sp": "N",
 "text": "Kalau lubang depan warung Bu Sari? Nah, itu jalan resmi. Harus nunggu surat.",
 "b": null,
-"t": 13.545,
-"d": 5.153,
+"t": 13.249,
+"d": 5.16,
 "subs": [
 [
 "Kalau lubang depan warung Bu Sari?",
-0.0,
-2.342
+0.027,
+2.381
 ],
 [
 "Nah, itu jalan resmi.",
-2.342,
-3.815
+2.381,
+3.46
 ],
 [
 "Harus nunggu surat.",
-3.815,
-5.403
+3.46,
+5.41
 ]
 ],
 "fx": "stamp"
@@ -356,18 +356,18 @@
 "sp": "N",
 "text": "Tim Birokrasi pun bereaksi cepat: mengirim surat, menanyakan izin semennya.",
 "b": null,
-"t": 19.098,
-"d": 5.089,
+"t": 18.81,
+"d": 4.578,
 "subs": [
 [
 "Tim Birokrasi pun bereaksi cepat:",
-0.0,
-2.277
+0.027,
+1.54
 ],
 [
 "mengirim surat, menanyakan izin semennya.",
-2.277,
-5.339
+1.54,
+4.828
 ]
 ],
 "fx": "scratch"
@@ -394,30 +394,30 @@
 "sub": "TRAILER 4K (TANPA APLIKASI)",
 "icon": "film"
 },
-"start": 2112,
-"end": 2695,
+"start": 2195,
+"end": 2825,
 "lines": [
 {
 "sp": "N",
 "text": "Tim Birokrasi nggak mau kalah. Hari ke-70, mereka meluncurkan... trailer.",
 "b": null,
 "t": 0.4,
-"d": 5.476,
+"d": 5.825,
 "subs": [
 [
 "Tim Birokrasi nggak mau kalah.",
-0.0,
-2.07
+0.027,
+1.681
 ],
 [
 "Hari ke-70, mereka meluncurkan...",
-2.07,
-4.875
+1.681,
+4.611
 ],
 [
 "trailer.",
-4.875,
-5.726
+4.611,
+6.075
 ]
 ],
 "fx": "boom"
@@ -429,7 +429,7 @@
 "hendro",
 "AKAN. DATANG."
 ],
-"t": 6.276,
+"t": 6.625,
 "d": 3.798,
 "subs": [
 [
@@ -454,28 +454,28 @@
 "sp": "N",
 "text": "Ada drone, ada orkestra, ada elang. Biayanya Rp 7 miliar. Elangnya impor.",
 "b": null,
-"t": 10.474,
-"d": 5.024,
+"t": 10.823,
+"d": 7.036,
 "subs": [
 [
 "Ada drone, ada orkestra,",
-0.0,
-1.675
+0.027,
+2.009
 ],
 [
 "ada elang.",
-1.675,
-2.412
+2.009,
+2.92
 ],
 [
 "Biayanya Rp 7 miliar.",
-2.412,
-3.952
+2.92,
+4.248
 ],
 [
 "Elangnya impor.",
-3.952,
-5.274
+4.248,
+7.286
 ]
 ],
 "fx": null
@@ -484,18 +484,18 @@
 "sp": "O",
 "text": "Tepuk tangan untuk elangnya, Bapak Ibu.",
 "b": null,
-"t": 15.998,
-"d": 2.766,
+"t": 18.359,
+"d": 2.003,
 "subs": [
 [
 "Tepuk tangan untuk elangnya,",
-0.0,
-2.005
+0.027,
+1.343
 ],
 [
 "Bapak Ibu.",
-2.005,
-3.016
+1.343,
+2.253
 ]
 ],
 "fx": "mic"
@@ -517,30 +517,30 @@
 "pr": 60
 },
 "pop": null,
-"start": 2695,
-"end": 3231,
+"start": 2825,
+"end": 3358,
 "lines": [
 {
 "sp": "N",
 "text": "Warga yang penasaran mengunduh aplikasinya, lalu memencet tombol login. Hasilnya?",
 "b": null,
 "t": 0.4,
-"d": 5.476,
+"d": 5.703,
 "subs": [
 [
 "Warga yang penasaran mengunduh aplikasinya,",
-0.0,
-2.938
+0.027,
+2.239
 ],
 [
 "lalu memencet tombol login.",
-2.938,
-4.808
+2.239,
+4.274
 ],
 [
 "Hasilnya?",
-4.808,
-5.726
+4.274,
+5.953
 ]
 ],
 "fx": null
@@ -549,13 +549,13 @@
 "sp": "O",
 "text": "Coming soon.",
 "b": null,
-"t": 6.326,
-"d": 1.024,
+"t": 6.553,
+"d": 0.909,
 "subs": [
 [
 "Coming soon.",
-0.0,
-1.274
+0.027,
+1.159
 ]
 ],
 "fx": "error"
@@ -564,23 +564,23 @@
 "sp": "N",
 "text": "Tombolnya memang belum berfungsi. Tapi warnanya sudah final, lewat enam kali rapat.",
 "b": null,
-"t": 7.7,
-"d": 5.605,
+"t": 7.812,
+"d": 5.516,
 "subs": [
 [
 "Tombolnya memang belum berfungsi.",
-0.0,
-2.269
+0.027,
+1.566
 ],
 [
 "Tapi warnanya sudah final,",
-2.269,
-4.07
+1.566,
+3.54
 ],
 [
 "lewat enam kali rapat.",
-4.07,
-5.855
+3.54,
+5.766
 ]
 ],
 "fx": null
@@ -592,18 +592,18 @@
 "sari",
 "Selamat hari jadi?!"
 ],
-"t": 13.805,
-"d": 3.404,
+"t": 13.828,
+"d": 3.293,
 "subs": [
 [
 "Saya pencet lagi, malah keluar ucapan",
 0.027,
-2.134
+2.077
 ],
 [
 "selamat hari jadi instansi.",
-2.134,
-3.654
+2.077,
+3.543
 ]
 ],
 "fx": null
@@ -625,30 +625,30 @@
 "pr": 66
 },
 "pop": null,
-"start": 3231,
-"end": 3772,
+"start": 3358,
+"end": 3898,
 "lines": [
 {
 "sp": "N",
 "text": "Lalu datang lima puluh komputer spek dewa. Kartu grafis ganda, lampu warna-warni, pendingin cair.",
 "b": null,
 "t": 0.4,
-"d": 6.508,
+"d": 6.605,
 "subs": [
 [
 "Lalu datang lima puluh komputer spek dewa.",
-0.0,
-2.856
+0.027,
+2.496
 ],
 [
 "Kartu grafis ganda, lampu warna-warni,",
-2.856,
-5.446
+2.496,
+5.513
 ],
 [
 "pendingin cair.",
-5.446,
-6.758
+5.513,
+6.855
 ]
 ],
 "fx": "chime"
@@ -660,23 +660,23 @@
 "konsultan",
 "FPS Excel-nya tinggi!"
 ],
-"t": 7.258,
-"d": 4.508,
+"t": 7.355,
+"d": 5.685,
 "subs": [
 [
 "Dipakai buat membuka Excel.",
-0.0,
-1.884
+0.027,
+1.69
 ],
 [
 "Satu sheet.",
-1.884,
-2.691
+1.69,
+2.779
 ],
 [
 "Isinya daftar hadir rapat.",
-2.691,
-4.758
+2.779,
+5.935
 ]
 ],
 "fx": "scratch"
@@ -685,13 +685,13 @@
 "sp": "N",
 "text": "Itu pun kadang macet.",
 "b": null,
-"t": 12.266,
-"d": 1.605,
+"t": 13.54,
+"d": 1.203,
 "subs": [
 [
 "Itu pun kadang macet.",
-0.0,
-1.855
+0.027,
+1.453
 ]
 ],
 "fx": "error"
@@ -700,18 +700,18 @@
 "sp": "O",
 "text": "Excel-nya sekarang dingin sekali, Bapak Ibu.",
 "b": null,
-"t": 14.321,
-"d": 3.089,
+"t": 15.193,
+"d": 2.141,
 "subs": [
 [
 "Excel-nya sekarang dingin sekali,",
-0.0,
-2.334
+0.027,
+1.496
 ],
 [
 "Bapak Ibu.",
-2.334,
-3.339
+1.496,
+2.391
 ]
 ],
 "fx": "mic"
@@ -750,30 +750,30 @@
 "pr": 71
 },
 "pop": null,
-"start": 3772,
-"end": 4132,
+"start": 3898,
+"end": 4326,
 "lines": [
 {
 "sp": "N",
 "text": "Hari ke-95. Kepuasan warga untuk LAPOR.IN: 71%. Untuk SI PALING SINERGI: 2%.",
 "b": null,
 "t": 0.4,
-"d": 7.992,
+"d": 9.578,
 "subs": [
 [
 "Hari ke-95.",
-0.0,
-1.849
+0.027,
+1.142
 ],
 [
 "Kepuasan warga untuk LAPOR.IN:",
-1.849,
-3.897
+1.142,
+3.761
 ],
 [
 "71%. Untuk SI PALING SINERGI: 2%.",
-3.897,
-8.242
+3.761,
+9.828
 ]
 ],
 "fx": "tick"
@@ -785,13 +785,13 @@
 "hendro",
 "Terima kasih, Mah."
 ],
-"t": 8.842,
-"d": 2.185,
+"t": 10.428,
+"d": 2.9,
 "subs": [
 [
 "Dua persen itu, keluarga inti.",
-0.0,
-2.435
+0.027,
+3.15
 ]
 ],
 "fx": "scratch"

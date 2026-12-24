@@ -83,4 +83,7 @@ if __name__=='__main__':
     os.makedirs(os.path.join(ROOT,'audio/cache'),exist_ok=True)
     for n,ls in takes().items():
         if os.path.exists(os.path.join(ROOT,'audio/takes',n+'.flac')): split(n,ls)
-        else: print(n,'BELUM ADA')
+    # rekaman sebagian: parts.json = {file: [take, [nomor baris]]}
+    pj=os.path.join(ROOT,'audio/takes/parts.json')
+    for f,(n,ix) in (json.load(open(pj)) if os.path.exists(pj) else {}).items(): split(f,[takes()[n][i] for i in ix])
+    print('baris tanpa rekaman:',sum(not os.path.exists(os.path.join(ROOT,'audio/cache',key(l[3]['sp'],l[3]['t'])+'.wav')) for l in lines()))

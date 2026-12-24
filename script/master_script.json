@@ -759,7 +759,7 @@
       },
       {
        "sp": "N",
-       "t": "Dua minggu, {3.000 warga|tiga ribu warga} pakai. Diam-diam. Kayak klub rahasia, tapi isinya laporan selokan.",
+       "t": "Dua minggu, {3.000 warga|tiga ribu warga} pakai. Dari mulut ke mulut. Kayak resep warisan, tapi isinya laporan selokan.",
        "p": 0.5
       }
      ]
@@ -1673,7 +1673,7 @@
      "lines": [
       {
        "sp": "N",
-       "t": "Perahu mulai berangkat ke Pulau Tetangga. Perawat, tukang las, dan satu barista lulusan teknik nuklir.",
+       "t": "Perahu mulai berangkat ke Pulau Tetangga. Perawat, tukang las, dan satu barista lulusan astronomi.",
        "p": 0.35
       },
       {
@@ -1700,7 +1700,7 @@
      "lines": [
       {
        "sp": "N",
-       "t": "Pemerintah merespons serius: membentuk Satgas Anti Kabur. Rapat perdananya, di luar negeri.",
+       "t": "Tim Birokrasi merespons serius: membentuk Satgas Anti Kabur. Rapat perdananya, di luar negeri.",
        "fx": "boom",
        "p": 0.45
       },
@@ -1814,7 +1814,7 @@
      "lines": [
       {
        "sp": "N",
-       "t": "Hari {ke-250|kedua ratus lima puluh}, pintu kosan diketuk. Yang datang {23 orang|dua puluh tiga orang}. Kosannya muat tiga.",
+       "t": "Hari {ke-250|kedua ratus lima puluh}, kosan Raka kedatangan tamu. Jumlahnya {23 orang|dua puluh tiga orang}. Kosannya muat tiga.",
        "fx": "knock",
        "p": 0.4
       },

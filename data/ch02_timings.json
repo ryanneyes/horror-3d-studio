@@ -1,9 +1,9 @@
 {
 "id": 2,
 "name": "PERANG AKRONIM",
-"frames": 3995,
+"frames": 3988,
 "fps": 30,
-"missing": 3,
+"missing": 0,
 "scenes": [
 {
 "type": "rapat",
@@ -22,39 +22,39 @@
 },
 "pop": null,
 "start": 0,
-"end": 514,
+"end": 502,
 "lines": [
 {
 "sp": "N",
 "text": "Hari kesebelas. Muncul masalah besar: aplikasinya belum punya nama. Aplikasinya juga belum ada, tapi itu urusan nanti.",
 "b": null,
 "t": 1.5,
-"d": 7.969,
+"d": 7.758,
 "subs": [
 [
 "Hari kesebelas.",
 0.027,
-1.009
+0.982
 ],
 [
 "Muncul masalah besar:",
-1.009,
-2.618
+0.982,
+2.549
 ],
 [
 "aplikasinya belum punya nama.",
-2.618,
-4.818
+2.549,
+4.69
 ],
 [
 "Aplikasinya juga belum ada,",
-4.818,
-6.745
+4.69,
+6.566
 ],
 [
 "tapi itu urusan nanti.",
-6.745,
-8.219
+6.566,
+8.008
 ]
 ],
 "fx": "boom"
@@ -66,23 +66,23 @@
 "hendro",
 "Yang penting keren."
 ],
-"t": 9.919,
-"d": 6.402,
+"t": 9.708,
+"d": 6.239,
 "subs": [
 [
 "Maka dibentuklah Dewan Akronim Nasional.",
 0.027,
-2.682
+2.611
 ],
 [
 "Tugasnya: cari singkatan dulu,",
-2.682,
-5.009
+2.611,
+4.876
 ],
 [
 "kepanjangannya menyusul.",
-5.009,
-6.652
+4.876,
+6.489
 ]
 ],
 "fx": null
@@ -104,35 +104,35 @@
 "pr": 0
 },
 "pop": null,
-"start": 514,
-"end": 1162,
+"start": 502,
+"end": 1136,
 "lines": [
 {
 "sp": "N",
 "text": "Kandidat pertama: SI LEMOT. Sistem Informasi Layanan Elektronik Masyarakat Online Terpadu. Ditolak. Terlalu jujur.",
 "b": null,
 "t": 0.4,
-"d": 7.904,
+"d": 7.699,
 "subs": [
 [
 "Kandidat pertama: SI LEMOT.",
 0.027,
-1.718
+1.673
 ],
 [
 "Sistem Informasi Layanan Elektronik",
-1.718,
-4.205
+1.673,
+4.094
 ],
 [
 "Masyarakat Online Terpadu.",
-4.205,
-5.627
+4.094,
+5.478
 ],
 [
 "Ditolak. Terlalu jujur.",
-5.627,
-8.154
+5.478,
+7.949
 ]
 ],
 "fx": "stamp"
@@ -141,23 +141,23 @@
 "sp": "N",
 "text": "Kedua: SI MANTAN. Sistem Manajemen Antrean Nasional. Ditolak juga, warga takut diajak balikan.",
 "b": null,
-"t": 8.754,
-"d": 6.768,
+"t": 8.549,
+"d": 6.599,
 "subs": [
 [
 "Kedua: SI MANTAN.",
 0.027,
-1.464
+1.425
 ],
 [
 "Sistem Manajemen Antrean Nasional.",
-1.464,
-3.782
+1.425,
+3.681
 ],
 [
 "Ditolak juga, warga takut diajak balikan.",
-3.782,
-7.018
+3.681,
+6.849
 ]
 ],
 "fx": "stamp"
@@ -166,23 +166,23 @@
 "sp": "N",
 "text": "Ketiga: PUSING. Pusat Urusan Sinergi Gabungan. Yang ini hampir menang.",
 "b": null,
-"t": 15.971,
-"d": 5.045,
+"t": 15.598,
+"d": 4.906,
 "subs": [
 [
 "Ketiga: PUSING.",
 0.027,
-1.255
+1.221
 ],
 [
 "Pusat Urusan Sinergi Gabungan.",
-1.255,
-3.473
+1.221,
+3.381
 ],
 [
 "Yang ini hampir menang.",
-3.473,
-5.295
+3.381,
+5.156
 ]
 ],
 "fx": "stamp"
@@ -209,8 +209,8 @@
 "sub": "KITAB AKRONIM Lv.99",
 "icon": "book"
 },
-"start": 1162,
-"end": 1538,
+"start": 1136,
+"end": 1520,
 "lines": [
 {
 "sp": "O",
@@ -220,17 +220,17 @@
 "SI PALING SINERGI!"
 ],
 "t": 0.4,
-"d": 4.185,
+"d": 4.649,
 "subs": [
 [
 "Dengan bangga, kami umumkan nama resminya:",
-0.0,
-2.903
+0.027,
+2.699
 ],
 [
 "SI PALING SINERGI!",
-2.903,
-4.435
+2.699,
+4.899
 ]
 ],
 "fx": "fanfare"
@@ -239,23 +239,23 @@
 "sp": "N",
 "text": "Kepanjangannya? Empat halaman. Dilampirkan terpisah.",
 "b": null,
-"t": 4.985,
-"d": 3.426,
+"t": 5.449,
+"d": 3.328,
 "subs": [
 [
 "Kepanjangannya?",
 0.027,
-0.627
+0.611
 ],
 [
 "Empat halaman.",
-0.627,
-2.018
+0.611,
+1.965
 ],
 [
 "Dilampirkan terpisah.",
-2.018,
-3.676
+1.965,
+3.578
 ]
 ],
 "fx": "scratch"
@@ -264,18 +264,18 @@
 "sp": "S",
 "text": "Namanya sih bagus, Pak. Aplikasinya mana?",
 "b": null,
-"t": 8.912,
-"d": 2.957,
+"t": 9.277,
+"d": 2.873,
 "subs": [
 [
 "Namanya sih bagus, Pak.",
 0.027,
-1.956
+1.904
 ],
 [
 "Aplikasinya mana?",
-1.956,
-3.207
+1.904,
+3.123
 ]
 ],
 "fx": null
@@ -298,40 +298,40 @@
 "pr": 0
 },
 "pop": null,
-"start": 1538,
-"end": 1997,
+"start": 1520,
+"end": 2016,
 "lines": [
 {
 "sp": "N",
 "text": "Berikutnya, logo. Biru dianggap terlalu dingin, merah terlalu berani. Setelah enam rapat, diputuskan warnanya: abu-abu optimis.",
 "b": null,
 "t": 0.4,
-"d": 9.148,
+"d": 8.914,
 "subs": [
 [
 "Berikutnya, logo.",
 0.027,
-1.236
+1.204
 ],
 [
 "Biru dianggap terlalu dingin,",
-1.236,
-3.282
+1.204,
+3.195
 ],
 [
 "merah terlalu berani.",
-3.282,
-4.6
+3.195,
+4.478
 ],
 [
 "Setelah enam rapat, diputuskan warnanya:",
-4.6,
-7.4
+4.478,
+7.204
 ],
 [
 "abu-abu optimis.",
-7.4,
-9.398
+7.204,
+9.164
 ]
 ],
 "fx": "stamp"
@@ -343,18 +343,18 @@
 "hendro",
 "Abu-abu OPTIMIS."
 ],
-"t": 9.948,
-"d": 4.702,
+"t": 9.714,
+"d": 6.186,
 "subs": [
 [
 "Abu-abu ini punya filosofi.",
-0.0,
-1.881
+0.027,
+2.124
 ],
 [
 "Sebelas halaman, belum termasuk lampiran.",
-1.881,
-4.952
+2.124,
+6.436
 ]
 ],
 "fx": "mic"
@@ -376,8 +376,8 @@
 "pr": 0
 },
 "pop": null,
-"start": 1997,
-"end": 2507,
+"start": 2016,
+"end": 2514,
 "lines": [
 {
 "sp": "N",
@@ -387,27 +387,27 @@
 "app_final_BANGET.zip"
 ],
 "t": 0.4,
-"d": 7.528,
+"d": 7.305,
 "subs": [
 [
 "Di kosan, Raka juga menamai filenya:",
 0.027,
-2.036
+1.982
 ],
 [
 "aplikasi, final, final dua,",
-2.036,
-4.882
+1.982,
+4.752
 ],
 [
 "final banget.",
-4.882,
-5.745
+4.752,
+5.593
 ],
 [
 "Selesai dalam empat detik.",
-5.745,
-7.778
+5.593,
+7.555
 ]
 ],
 "fx": "type"
@@ -416,18 +416,18 @@
 "sp": "N",
 "text": "Logonya? Huruf L. Pakai font bawaan laptop.",
 "b": null,
-"t": 8.228,
-"d": 2.936,
+"t": 8.005,
+"d": 2.873,
 "subs": [
 [
 "Logonya? Huruf L.",
 0.027,
-1.434
+1.396
 ],
 [
 "Pakai font bawaan laptop.",
-1.434,
-3.186
+1.396,
+3.123
 ]
 ],
 "fx": "blip"
@@ -436,18 +436,18 @@
 "sp": "S",
 "text": "Mas Raka! Kipasnya masih hidup? Warung saya dikira landasan helikopter!",
 "b": null,
-"t": 11.564,
-"d": 4.806,
+"t": 11.278,
+"d": 4.688,
 "subs": [
 [
 "Mas Raka! Kipasnya masih hidup?",
 0.027,
-2.491
+2.425
 ],
 [
 "Warung saya dikira landasan helikopter!",
-2.491,
-5.056
+2.425,
+4.938
 ]
 ],
 "fx": null
@@ -469,30 +469,30 @@
 "pr": 0
 },
 "pop": null,
-"start": 2507,
-"end": 2879,
+"start": 2514,
+"end": 2876,
 "lines": [
 {
 "sp": "N",
 "text": "Hari ke-28, turun surat edaran: efisiensi anggaran! Rapat di hotel bintang lima, dilarang.",
 "b": null,
 "t": 0.4,
-"d": 6.452,
+"d": 6.257,
 "subs": [
 [
 "Hari ke-28, turun surat edaran:",
 0.027,
-2.345
+2.283
 ],
 [
 "efisiensi anggaran!",
-2.345,
-4.036
+2.283,
+3.929
 ],
 [
 "Rapat di hotel bintang lima, dilarang.",
-4.036,
-6.702
+3.929,
+6.507
 ]
 ],
 "fx": "boom"
@@ -501,28 +501,28 @@
 "sp": "N",
 "text": "Semua setuju. Rapat pindah ke halaman kantor. Hemat, kan? Sebentar.",
 "b": null,
-"t": 7.252,
-"d": 4.423,
+"t": 7.057,
+"d": 4.298,
 "subs": [
 [
 "Semua setuju.",
 0.027,
-0.709
+0.69
 ],
 [
 "Rapat pindah ke halaman kantor.",
-0.709,
-2.364
+0.69,
+2.301
 ],
 [
 "Hemat, kan?",
-2.364,
-4.103
+2.301,
+3.994
 ],
 [
 "Sebentar.",
-4.103,
-4.673
+3.994,
+4.548
 ]
 ],
 "fx": null
@@ -542,35 +542,35 @@
 "pr": 0
 },
 "pop": null,
-"start": 2879,
-"end": 3491,
+"start": 2876,
+"end": 3495,
 "lines": [
 {
 "sp": "N",
 "text": "Halamannya panas, jadi sewa tenda. Tendanya panas, jadi sewa pendingin. Pendinginnya berisik, jadi sewa sound system.",
 "b": null,
 "t": 0.4,
-"d": 7.308,
+"d": 7.121,
 "subs": [
 [
 "Halamannya panas, jadi sewa tenda.",
 0.027,
-1.964
+1.912
 ],
 [
 "Tendanya panas, jadi sewa pendingin.",
-1.964,
-4.536
+1.912,
+4.416
 ],
 [
 "Pendinginnya berisik,",
-4.536,
-5.909
+4.416,
+5.752
 ],
 [
 "jadi sewa sound system.",
-5.909,
-7.558
+5.752,
+7.371
 ]
 ],
 "fx": "tick"
@@ -582,18 +582,18 @@
 "konsultan",
 "Yang ke-15 menyusul."
 ],
-"t": 8.058,
-"d": 4.338,
+"t": 7.871,
+"d": 4.209,
 "subs": [
 [
 "Karena ini rapat efisiensi,",
 0.027,
-1.273
+1.239
 ],
 [
 "kateringnya prasmanan efisien: 14 jenis.",
-1.273,
-4.588
+1.239,
+4.459
 ]
 ],
 "fx": "tick"
@@ -602,18 +602,18 @@
 "sp": "N",
 "text": "Total biaya rapat hemat: hampir dua kali lipat harga hotel.",
 "b": null,
-"t": 12.796,
-"d": 3.023,
+"t": 12.48,
+"d": 2.942,
 "subs": [
 [
 "Total biaya rapat hemat:",
 0.027,
-1.064
+1.035
 ],
 [
 "hampir dua kali lipat harga hotel.",
-1.064,
-3.273
+1.035,
+3.192
 ]
 ],
 "fx": "scratch"
@@ -625,18 +625,18 @@
 "hendro",
 "Investasi penghematan!"
 ],
-"t": 16.318,
-"d": 3.347,
+"t": 15.922,
+"d": 3.966,
 "subs": [
 [
 "Ini bukan pemborosan.",
-0.0,
-1.503
+0.027,
+1.469
 ],
 [
 "Ini investasi penghematan.",
-1.503,
-3.597
+1.469,
+4.216
 ]
 ],
 "fx": "mic"
@@ -672,35 +672,35 @@
 "pr": 4
 },
 "pop": null,
-"start": 3491,
-"end": 3995,
+"start": 3495,
+"end": 3988,
 "lines": [
 {
 "sp": "N",
 "text": "Hari ke-45. Sisa anggaran Tim Birokrasi: Rp 78 miliar. Baris kode: nol.",
 "b": null,
 "t": 0.4,
-"d": 6.035,
+"d": 5.866,
 "subs": [
 [
 "Hari ke-45.",
 0.027,
-1.073
+1.044
 ],
 [
 "Sisa anggaran Tim Birokrasi:",
-1.073,
-2.818
+1.044,
+2.743
 ],
 [
 "Rp 78 miliar.",
-2.818,
-4.218
+2.743,
+4.106
 ],
 [
 "Baris kode: nol.",
-4.218,
-6.285
+4.106,
+6.116
 ]
 ],
 "fx": "tick"
@@ -709,23 +709,23 @@
 "sp": "N",
 "text": "Baris kode Raka: 4.200. Uang terpakai: Rp 88 ribu. Enam puluh persennya kopi.",
 "b": null,
-"t": 6.835,
-"d": 6.208,
+"t": 6.666,
+"d": 6.068,
 "subs": [
 [
 "Baris kode Raka: 4.200.",
 0.027,
-2.091
+2.035
 ],
 [
 "Uang terpakai: Rp 88 ribu.",
-2.091,
-4.555
+2.035,
+4.434
 ],
 [
 "Enam puluh persennya kopi.",
-4.555,
-6.458
+4.434,
+6.318
 ]
 ],
 "fx": "tick"
@@ -734,13 +734,13 @@
 "sp": "S",
 "text": "Kopinya masih utang dua ya, Mas.",
 "b": null,
-"t": 13.842,
-"d": 2.018,
+"t": 13.534,
+"d": 1.957,
 "subs": [
 [
 "Kopinya masih utang dua ya, Mas.",
 0.027,
-2.268
+2.207
 ]
 ],
 "fx": null

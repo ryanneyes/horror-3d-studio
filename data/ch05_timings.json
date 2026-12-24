@@ -1,9 +1,9 @@
 {
 "id": 5,
 "name": "KRISIS GAS HIJAU",
-"frames": 3984,
+"frames": 3889,
 "fps": 30,
-"missing": 18,
+"missing": 9,
 "scenes": [
 {
 "type": "city",
@@ -22,7 +22,7 @@
 },
 "pop": null,
 "start": 0,
-"end": 471,
+"end": 469,
 "lines": [
 {
 "sp": "N",
@@ -59,17 +59,17 @@
 "text": "Saya antre dari subuh. Ini antre gas apa antre konser?",
 "b": null,
 "t": 11.261,
-"d": 3.555,
+"d": 3.457,
 "subs": [
 [
 "Saya antre dari subuh.",
 0.027,
-1.373
+1.336
 ],
 [
 "Ini antre gas apa antre konser?",
-1.373,
-3.805
+1.336,
+3.707
 ]
 ],
 "fx": null
@@ -91,8 +91,8 @@
 "pr": 81
 },
 "pop": null,
-"start": 471,
-"end": 979,
+"start": 469,
+"end": 976,
 "lines": [
 {
 "sp": "N",
@@ -189,30 +189,30 @@
 "pr": 82
 },
 "pop": null,
-"start": 979,
-"end": 1353,
+"start": 976,
+"end": 1357,
 "lines": [
 {
 "sp": "N",
 "text": "Lalu captcha: pilih semua gambar lampu merah. Ada sembilan gambar. Delapan di antaranya foto potong pita.",
 "b": null,
 "t": 0.4,
-"d": 7.024,
+"d": 7.486,
 "subs": [
 [
 "Lalu captcha: pilih semua gambar lampu",
-0.0,
-2.584
+0.027,
+2.982
 ],
 [
 "merah. Ada sembilan gambar.",
-2.584,
-4.44
+2.982,
+4.938
 ],
 [
 "Delapan di antaranya foto potong pita.",
-4.44,
-7.274
+4.938,
+7.736
 ]
 ],
 "fx": "tick"
@@ -221,18 +221,18 @@
 "sp": "N",
 "text": "Bu Sari gagal tujuh kali. Kompornya sudah menyerah duluan.",
 "b": null,
-"t": 7.824,
-"d": 3.992,
+"t": 8.286,
+"d": 3.766,
 "subs": [
 [
 "Bu Sari gagal tujuh kali.",
-0.0,
-1.759
+0.027,
+1.637
 ],
 [
 "Kompornya sudah menyerah duluan.",
-1.759,
-4.242
+1.637,
+4.016
 ]
 ],
 "fx": "error"
@@ -254,30 +254,30 @@
 "pr": 82
 },
 "pop": null,
-"start": 1353,
-"end": 1846,
+"start": 1357,
+"end": 1820,
 "lines": [
 {
 "sp": "N",
 "text": "Jam delapan lewat satu menit, dua juta orang login bersamaan. Jam delapan lewat dua...",
 "b": null,
 "t": 0.4,
-"d": 5.798,
+"d": 5.022,
 "subs": [
 [
 "Jam delapan lewat satu menit,",
-0.0,
-1.999
+0.027,
+1.283
 ],
 [
 "dua juta orang login bersamaan.",
-1.999,
-4.132
+1.283,
+3.31
 ],
 [
 "Jam delapan lewat dua...",
-4.132,
-6.048
+3.31,
+5.272
 ]
 ],
 "fx": "alarm"
@@ -286,18 +286,18 @@
 "sp": "O",
 "text": "Error 503. Layanan sedang rapat.",
 "b": null,
-"t": 6.698,
-"d": 3.153,
+"t": 5.922,
+"d": 2.95,
 "subs": [
 [
 "Error 503.",
-0.0,
-1.645
+0.027,
+1.15
 ],
 [
 "Layanan sedang rapat.",
-1.645,
-3.403
+1.15,
+3.2
 ]
 ],
 "fx": "glitch"
@@ -306,7 +306,7 @@
 "sp": "N",
 "text": "Servernya gosong. Harfiah. Ternyata ruangannya dipakai buat menghangatkan lemper.",
 "b": null,
-"t": 10.302,
+"t": 9.322,
 "d": 5.476,
 "subs": [
 [
@@ -342,8 +342,8 @@
 "pr": 83
 },
 "pop": null,
-"start": 1846,
-"end": 2177,
+"start": 1820,
+"end": 2150,
 "lines": [
 {
 "sp": "N",
@@ -383,12 +383,12 @@
 "Kompor saya kangen api!"
 ],
 "t": 7.631,
-"d": 2.772,
+"d": 2.701,
 "subs": [
 [
 "Pak! Kompor saya sudah kangen api!",
 0.027,
-3.022
+2.951
 ]
 ],
 "fx": null
@@ -410,8 +410,8 @@
 "pr": 83
 },
 "pop": null,
-"start": 2177,
-"end": 2860,
+"start": 2150,
+"end": 2820,
 "lines": [
 {
 "sp": "N",
@@ -481,12 +481,12 @@
 "Sedang dirapatkan."
 ],
 "t": 15.263,
-"d": 2.96,
+"d": 2.647,
 "subs": [
 [
 "Klarifikasi keempat, sedang kami rapatkan.",
-0.0,
-3.21
+0.027,
+2.897
 ]
 ],
 "fx": "mic"
@@ -498,18 +498,18 @@
 "sari",
 "Mau masak air, Pak!"
 ],
-"t": 18.623,
-"d": 3.489,
+"t": 18.31,
+"d": 3.396,
 "subs": [
 [
 "Saya cuma mau masak air,",
 0.027,
-1.818
+1.77
 ],
 [
 "Pak. Bukan masak alasan!",
-1.818,
-3.739
+1.77,
+3.646
 ]
 ],
 "fx": null
@@ -529,35 +529,35 @@
 "pr": 84
 },
 "pop": null,
-"start": 2860,
-"end": 3366,
+"start": 2820,
+"end": 3296,
 "lines": [
 {
 "sp": "N",
 "text": "Sementara itu, klasemen anggaran makin panas. Divisi Rapat memimpin, disusul Perjalanan Dinas, lalu Divisi Trailer.",
 "b": null,
 "t": 0.4,
-"d": 7.669,
+"d": 7.003,
 "subs": [
 [
 "Sementara itu, klasemen anggaran makin",
-0.0,
-2.578
+0.027,
+2.228
 ],
 [
 "panas. Divisi Rapat memimpin,",
-2.578,
-4.562
+2.228,
+4.133
 ],
 [
 "disusul Perjalanan Dinas,",
-4.562,
-6.281
+4.133,
+5.717
 ],
 [
 "lalu Divisi Trailer.",
-6.281,
-7.919
+5.717,
+7.253
 ]
 ],
 "fx": "tick"
@@ -566,23 +566,23 @@
 "sp": "N",
 "text": "Divisi Programmer? Juru kunci. Anggarannya nol, karena lupa dibentuk.",
 "b": null,
-"t": 8.469,
-"d": 4.702,
+"t": 7.803,
+"d": 4.428,
 "subs": [
 [
 "Divisi Programmer?",
-0.0,
-1.276
+0.027,
+0.779
 ],
 [
 "Juru kunci.",
-1.276,
-2.082
+0.779,
+1.938
 ],
 [
 "Anggarannya nol, karena lupa dibentuk.",
-2.082,
-4.952
+1.938,
+4.678
 ]
 ],
 "fx": "scratch"
@@ -591,13 +591,13 @@
 "sp": "S",
 "text": "Lho, yang buat gasnya di urutan berapa?",
 "b": null,
-"t": 13.671,
-"d": 2.55,
+"t": 12.731,
+"d": 2.477,
 "subs": [
 [
 "Lho, yang buat gasnya di urutan berapa?",
 0.027,
-2.8
+2.727
 ]
 ],
 "fx": null
@@ -639,35 +639,35 @@
 "pr": 88
 },
 "pop": null,
-"start": 3366,
-"end": 3984,
+"start": 3296,
+"end": 3889,
 "lines": [
 {
 "sp": "N",
 "text": "Raka menambah satu fitur: cek stok gas terdekat. Tanpa wajah, tanpa captcha, tanpa pelukan tabung.",
 "b": null,
 "t": 0.4,
-"d": 6.573,
+"d": 6.103,
 "subs": [
 [
 "Raka menambah satu fitur:",
-0.0,
-1.726
+0.027,
+1.248
 ],
 [
 "cek stok gas terdekat.",
-1.726,
-3.253
+1.248,
+2.646
 ],
 [
 "Tanpa wajah, tanpa captcha,",
-3.253,
-5.112
+2.646,
+4.823
 ],
 [
 "tanpa pelukan tabung.",
-5.112,
-6.823
+4.823,
+6.353
 ]
 ],
 "fx": "chime"
@@ -676,23 +676,23 @@
 "sp": "N",
 "text": "Warung lapor stok, warga lihat peta, kompor menyala lagi. Selesai dalam satu malam.",
 "b": null,
-"t": 7.323,
-"d": 5.605,
+"t": 6.853,
+"d": 5.237,
 "subs": [
 [
 "Warung lapor stok, warga lihat peta,",
-0.0,
-2.469
+0.027,
+2.062
 ],
 [
 "kompor menyala lagi.",
-2.469,
-3.87
+2.062,
+3.54
 ],
 [
 "Selesai dalam satu malam.",
-3.87,
-5.855
+3.54,
+5.487
 ]
 ],
 "fx": "blip"
@@ -704,7 +704,7 @@
 "hendro",
 "Sesuai rencana."
 ],
-"t": 13.327,
+"t": 12.49,
 "d": 6.314,
 "subs": [
 [
