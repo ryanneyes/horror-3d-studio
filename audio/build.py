@@ -144,9 +144,15 @@ def chapter(c):
     json.dump(dict(id=c['id'],name=c['name'],frames=F,fps=FPS,missing=miss,scenes=scenes),open(os.path.join(ROOT,f"data/ch{c['id']:02d}_timings.json"),'w'),ensure_ascii=False,indent=0)
     print(f"ch{c['id']:02d} {F} frame {F/FPS:.1f}s  baris tanpa rekaman: {miss}");return out
 def loud(inp,out):
-    base='loudnorm=I=-14:TP=-1.5:LRA=11';r=subprocess.run(['ffmpeg','-hide_banner','-i',inp,'-af',base+':print_format=json','-f','null','-'],capture_output=True,text=True).stderr
-    j=json.loads(r[r.rindex('{'):r.rindex('}')+1])
-    subprocess.run(['ffmpeg','-v','error','-y','-i',inp,'-af',f"{base}:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true",'-ar',str(SR),'-ac','2','-c:a','pcm_s16le',out],check=True)
+    """Pass 1 ukur EBU R128; pass 2 gain linear + limiter true-peak (192 kHz) -1,5 dB, dikoreksi sampai -14 LUFS (stereo)."""
+    g=0;st='pan=stereo|c0=c0|c1=c0'
+    for i in range(4):
+        af=f'{st},volume={g:.2f}dB,aresample=192000,alimiter=limit=0.8:level=false:attack=4:release=60,aresample=48000'
+        r=subprocess.run(['ffmpeg','-hide_banner','-i',inp,'-af',af+',ebur128=framelog=quiet','-f','null','-'],capture_output=True,text=True,check=True).stderr
+        d=-14-float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1])
+        if abs(d)<.1: break
+        g+=d
+    subprocess.run(['ffmpeg','-v','error','-y','-i',inp,'-af',af,'-ar',str(SR),'-c:a','pcm_s16le',out],check=True)
 if __name__=='__main__':
     mx=os.path.join(ROOT,'audio/mix');os.makedirs(mx,exist_ok=True);os.makedirs(os.path.join(ROOT,'data'),exist_ok=True);allx=[]
     for c in load()['chapters']:

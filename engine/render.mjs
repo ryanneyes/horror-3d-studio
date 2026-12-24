@@ -38,7 +38,7 @@ function popup(X) {
 }
 function title(X, ch) {
   const D = 2.6, first = ch.id === 1; if (X.si !== (first ? 1 : 0)) return; const a = X.t - .25; if (a < 0 || a > D + (first ? 1.2 : 0)) return; const E = D + (first ? 1.2 : 0), u = back(seg(a, 0, .4)) - smooth(seg(a, E - .3, E)), y = first ? 86 : 74;
-  G.hi(h => { h.globalAlpha = clamp(u) * .45; R(h, C.ink, 0, y - 8, W, first ? 98 : 74); h.globalAlpha = 1; }); const dx = (1 - u) * 500;
+  G.hi(h => { h.globalAlpha = clamp(u) * .85; R(h, C.ink, 0, y - 8, W, first ? 98 : 74); h.globalAlpha = 1; }); const dx = (1 - u) * 500;
   if (first) { G.text('SIMULASI 365 HARI', 320 - dx, y + 4, { a: 'c', s: 24, c: C.gold, o: C.ink, ow: 3 }); G.text('100 PEJABAT vs 1 ANAK MAGANG', 320 + dx, y + 38, { a: 'c', s: 14, o: C.ink, ow: 3 }); G.text('CHAPTER 1: ' + ch.name, 320 - dx, y + 66, { a: 'c', s: 10, c: C.cyan, o: C.ink, ow: 3 }); }
   else { G.text(`CHAPTER ${ch.id}  -  HARI ${{ 2: '11-45', 3: '46-95', 4: '96-155', 5: '156-215', 6: '216-280', 7: '281-340', 8: '341-365' }[ch.id]}`, 320 - dx, y + 4, { a: 'c', s: 10, c: C.cyan, o: C.ink, ow: 3 }); G.text(ch.name, 320 + dx, y + 24, { a: 'c', s: 24, c: C.gold, o: C.ink, ow: 3 }); }
 }

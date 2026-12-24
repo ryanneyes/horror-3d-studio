@@ -1,6 +1,6 @@
 // Lembar kontak semua adegan (QA) + 8 frame audit kunci. node engine/audit.mjs [--all]
 import fs from 'node:fs'; import path from 'node:path'; import { frame, chapters } from './render.mjs'; import { ROOT, cv } from './core.mjs';
-const KEY = [[1, 1, .3], [2, 7, .75], [2, 3, .7], [4, 3, .55], [5, 3, .72], [6, 0, .7], [7, 4, .8], [8, 7, .45]];   // [chapter, adegan, posisi 0..1]
+const KEY = [[1, 1, .3], [2, 7, .75], [3, 4, .62], [4, 3, .55], [5, 3, .72], [6, 0, .7], [7, 4, .8], [8, 7, .45]];   // [chapter, adegan, posisi 0..1]
 fs.mkdirSync(path.join(ROOT, 'renders'), { recursive: true });
 const at = (c, s, u) => { const ch = chapters[c - 1], q = ch.scenes[s]; return frame(ch, Math.floor(q.start + (q.end - q.start) * u)); };
 KEY.forEach(([c, s, u], i) => fs.writeFileSync(path.join(ROOT, `renders/audit_ch0${i + 1}.png`), at(c, s, u).toBuffer('image/png')));
