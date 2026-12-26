@@ -23,7 +23,7 @@ function rapat(X) {
   if (!X.sub) { panel(g, 204, 36, 232, 24, 'gold'); G.text(p.title, 320, 44, { a: 'c', s: 8, c: C.gold }); }
   const crowd = (y, n, off, k) => { for (let i = 0; i < n; i++) { const id = 'p' + (i * 5 + k * 3) % 14, x = off + i * 44, h = hash(i, k), s = st + fl(h * 9), jump = panic && s % 4 < 2 ? 3 : 0; if (x > 214 && x < 426 && k === 0) continue; g.drawImage(chibi(id, panic ? 'panic' : (h > .75 && s % 24 < 12 ? 'talk' : 'idle'), panic ? s : fl(s / 2) % 4, h > .55 && s % 5 < 2 ? 1 : 0, s % 31 === 0 ? 1 : 0, h < .28 ? 'map' : ''), x - FX, y - FY - jump); } };
   crowd(232, 15, 12, 0); crowd(262, 15, -8, 1);
-  X.actor('hendro', 258, 270, { pose: panic ? 'panic' : 'idle' }); X.actor('konsultan', 392, 270, { pose: panic ? 'panic' : 'idle' });
+  X.actor(p.who?.[0] || 'hendro', 258, 270, { pose: panic ? 'panic' : 'idle', item: p.items?.[0] || '' }); X.actor(p.who?.[1] || 'konsultan', 392, 270, { pose: panic ? 'panic' : 'idle', item: p.items?.[1] || '' });
   R(g, C.ink, 0, 247, W, 5); R(g, '#d99a5b', 0, 248, W, 14); R(g, '#efba7c', 0, 248, W, 3); R(g, '#8a5230', 0, 262, W, 50); R(g, '#6f3f24', 0, 262, W, 4); for (let i = 0; i < 16; i++) { R(g, '#9c6039', i * 42 + 6, 270, 30, 34); R(g, '#7a4829', i * 42 + 8, 272, 26, 30); }
   for (let i = 0; i < 16; i++) { const x = 14 + i * 41, k = i % 4; if (k === 0) { ell(g, '#fff', x + 5, 252, 12, 4); lemper(g, x, 246); } else if (k === 1) { R(g, '#fff', x, 246, 12, 8); R(g, C.lgrey, x + 1, 248, 9, 1); R(g, C.lgrey, x + 1, 250, 7, 1); } else if (k === 2) { R(g, '#bfe9ff', x + 3, 240, 5, 12); R(g, C.cyan, x + 3, 238, 5, 2); } else { R(g, C.dred, x, 244, 15, 9); R(g, C.red, x, 246, 14, 7); } }
   for (let i = 0; i < 9; i++) { const x = 30 + i * 72; g.drawImage(chibi('p' + (i * 3 + 2) % 14, 'idle', fl(st / 3) % 4), x - FX, 372 - FY + 34); }
@@ -42,10 +42,11 @@ function kosan(X) {
   if (!day) { R(g, C.ink, 319, 0, 2, 40); ell(g, '#ffe9a0', 320, 44, 6, 6); g.globalAlpha = .09; for (let i = 0; i < 10; i++) ell(g, '#ffe9a0', 320, 110, 60 + i * 16, 60 + i * 12); g.globalAlpha = 1; }
   if (m !== 'code' || X.day > 45) for (let i = 0; i < 3; i++) { rr(g, '#3c4468', 44 + i * 42, 266, 36, 12, 1); for (let k = 0; k < 4; k++) R(g, (st + i * 3 + k * 5) % 11 < 6 ? C.green : '#1d5a34', 48 + i * 42 + k * 5, 270, 3, 3); R(g, (st + i) % 9 < 3 ? C.gold : '#6a5420', 72 + i * 42, 270, 3, 3); }
   fan(g, 224, 184, t, !stop);
-  const work = m === 'code' || m === 'deploy'; X.actor('raka', 336, 296, { pose: work ? 'type' : m === 'knock' ? 'panic' : 'idle', stp: work ? fl(t * 12) : null, item: m === 'end' ? '' : '' });
+  const work = m === 'code' || m === 'deploy'; X.actor(p.who || 'raka', 336, 296, { pose: work ? 'type' : m === 'knock' ? 'panic' : 'idle', stp: work ? fl(t * 12) : null, item: m === 'end' ? '' : (p.item || '') });
   // meja
   R(g, C.ink, 262, 258, 190, 5); R(g, '#c98d4a', 263, 259, 188, 11); R(g, '#e8b272', 263, 259, 188, 2); R(g, '#8a5a30', 270, 270, 8, 40); R(g, '#8a5a30', 436, 270, 8, 40);
   if (m === 'end') { panel(g, 366, 224, 50, 36, 'paper'); G.text('KONTRAK', 391, 230, { f: 'skb', s: 7, c: C.dbrown, a: 'c' }); R(g, C.dred, 374, 243, 32, 2); R(g, C.dred, 374, 249, 22, 2); panel(g, 418, 238, 70, 20, 'cyan'); G.text('TIKET PERAHU', 453, 244, { f: 'skb', s: 7, a: 'c' }); }
+  else if (m === 'hitung') { R(g, C.ink, 366, 252, 34, 6); R(g, '#c78a1b', 382, 222, 3, 32); line(g, '#ffc93c', 362, 224, 404, 220, 2); ell(g, '#ffc93c', 362, 232, 10, 4); ell(g, '#ffc93c', 404, 228, 10, 4); for (let i = 0; i < 5; i++) ell(g, C.gold, 354 + i * 10, 260, 4, 3); for (let i = 0; i < 3; i++) R(g, '#4fc95a', 398 + i * 6, 248 - i * 3, 14, 7); rr(g, '#c9b48a', 412, 240, 26, 22, 3); R(g, '#a8905e', 418, 234, 14, 5); }
   else { R(g, C.ink, 352, 228, 60, 32); R(g, '#8d93ad', 353, 229, 58, 30); R(g, '#b9bfdc', 353, 229, 58, 2); ell(g, '#dfe6f8', 382, 244, 5, 4); R(g, C.ink, 344, 256, 76, 4); }
   R(g, C.ink, 284, 243, 14, 17); R(g, '#fff', 285, 244, 12, 15); R(g, C.red, 285, 248, 12, 4); if (m !== 'end') for (let i = 0; i < 3; i++) R(g, 'rgba(255,255,255,.7)', 288 + i * 3 + Math.sin(t * 3 + i) * 1.5, 240 - ((t * 9 + i * 5) % 14), 1, 4);
   if (work) { panel(g, 430, 124, 194, 40 + 9 * 6, 'black'); const code = m === 'deploy' ? ['$ git push kasur main', '> build........ OK', '> tes 1/1...... OK', '> server: /bawah/kasur', '> LAPOR.IN v0.1 LIVE!'] : ['function lapor(foto) {', '  simpan(foto);', '  kirim(PakRT);', '  return "beres";', '} // tanpa rapat']; let n = fl(t * 15); code.forEach((s, i) => { const k = clamp(n, 0, s.length); n -= s.length; if (k > 0) G.text(s.slice(0, k) + (k < s.length && st % 6 < 3 ? '_' : ''), 438, 132 + i * 15, { f: 'vt', s: 16, c: i === 4 && m === 'deploy' ? C.gold : i % 2 ? C.cyan : '#a8f0a0' }); });
@@ -67,6 +68,10 @@ const SCR = {
   raka(X, x, y, w, h) { const { G, t } = X; G.text('TIM MAGANG', x + w / 2, y + 12, { a: 'c', s: 16, c: C.cyan }); G.text(X.since(1) > 3 ? '1,5' : X.since(1) > 1.6 ? '1' : '?', x + w / 2, y + 44, { a: 'c', s: 48 }); G.text('ORANG (TERMASUK KIPAS)', x + w / 2, y + 112, { a: 'c', s: 8, c: C.gold, al: X.since(1) > 3 ? 1 : 0 }); },
   menang(X, x, y, w, h) { const { G, t } = X, g = G.w; for (let i = 0; i < 16; i++) { const a = i * .3927 + t * .3; line(g, i % 2 ? '#33407e' : '#28336c', x + w / 2, y + 70, x + w / 2 + Math.cos(a) * 170, y + 70 + Math.sin(a) * 90, 12); } G.text('PEMENANG', x + w / 2, y + 18, { a: 'c', s: 16, c: C.gold, o: C.ink }); G.text('TIM', x + w / 2, y + 48, { a: 'c', s: 24, o: C.ink }); G.text('MAGANG', x + w / 2, y + 80, { a: 'c', s: 32, c: C.cyan, o: C.ink }); },
   jilid2(X, x, y, w, h) { const { G, t } = X; if (X.since(1) < 0) { G.text('...', x + w / 2, y + 60, { a: 'c', s: 24 }); return; } const u = back(seg(X.since(1), .2, .8)); G.text('APLIKASI', x + w / 2, y + 12, { a: 'c', s: 16 }); G.text('JILID 2', x + w / 2, y + 40, { a: 'c', s: 36 * u | 0 || 1, c: C.gold }); G.text('Rp 250 MILIAR', x + w / 2, y + 92, { a: 'c', s: 16, c: C.red }); G.text('UNTUK INTEGRASI', x + w / 2, y + 118, { a: 'c', s: 8 }); },
+  harga(X, x, y, w, h) { const { G, t } = X, g = G.w; G.text('PAPAN HARGA PERACIAN', x + w / 2, y + 10, { a: 'c', s: 13, c: C.gold }); [['TAPIOKA 1 KG', 'Rp23.000', '+187%', C.red], ['KARUNG 25 KG', 'Rp575.000', '+219%', C.gold], ['CABAI MERAH', 'Rp110.000', '+57%', C.orange]].forEach(([n, v, p, c], i) => { const yy = y + 42 + i * 34; G.text(n, x + 14, yy, { s: 12 }); G.text(v, x + w - 12, yy, { s: 12, a: 'r', c: fl(t * 2 + i) % 2 ? c : '#ffffff' }); G.text(p, x + w - 12, yy + 15, { f: 'skb', s: 8, a: 'r', c: C.red }); R(g, '#26305e', x + 12, yy + 26, w - 24, 2); ell(g, C.red, x + 20 + (fl(t * 3) % 10), yy + 22, 3, 3); }); G.text('*per 1 kg. sabar ya.', x + 12, y + h - 16, { f: 'pj', s: 8, c: C.lgrey }); },
+  sabar(X, x, y, w, h) { const { G, t } = X, u = back(seg(t, .3, 1)); G.text('SENYUM IKHLAS', x + w / 2, y + 26, { a: 'c', s: 20 * u | 0 || 1, c: C.gold }); G.text('DEMI PETANI SINGKONG', x + w / 2, y + 58, { a: 'c', s: 13 }); G.text('*modal naik? anggap rezeki petani', x + w / 2, y + 86, { a: 'c', f: 'pj', s: 9, c: C.red }); G.text('— PEJABAT MOTIVATOR —', x + w / 2, y + 104, { a: 'c', f: 'skb', s: 8, c: C.lgrey }); },
+  timbang(X, x, y, w, h) { const { G, t } = X, g = G.w, cx = x + w / 2, tilt = Math.round(Math.sin(t * .9) * 7); G.text('TIMBANGAN EMAS RESMI', cx, y + 8, { a: 'c', s: 12, c: C.gold }); R(g, '#c78a1b', cx - 2, y + 34, 4, 84); R(g, '#8a6a10', cx - 22, y + 116, 44, 6); const lx = cx - 92, rx = cx + 92, ly = y + 40 - tilt, ry = y + 40 + tilt; line(g, '#ffc93c', lx, ly, rx, ry, 3); for (const [px, py, lab, val] of [[lx, ly, 'CILOK', 'Rp5 RB'], [rx, ry, 'KARUNG', 'Rp575 RB']]) { line(g, '#c78a1b', px, py, px - 16, py + 26, 1); line(g, '#c78a1b', px, py, px + 16, py + 26, 1); ell(g, '#ffc93c', px, py + 28, 20, 6); G.text(lab, px, py - 16, { a: 'c', f: 'skb', s: 8, c: px < cx ? C.cyan : C.red }); G.text(val, px, py + 36, { a: 'c', s: 8, c: C.white }); } for (let i = 0; i < 3; i++) ell(g, '#f6e3b4', lx - 10 + i * 10, ly + 22, 4, 4); R(g, '#c9b48a', rx - 16, ry + 12, 32, 18); R(g, '#a8905e', rx - 8, ry + 5, 16, 8); },
+  opspasar(X, x, y, w, h) { const { G } = X, u = back(seg(X.t, .3, 1)); G.text('OPERASI PASAR', x + w / 2, y + 10, { a: 'c', s: 16, c: C.gold }); G.text('PAKET SEMBAKO BERSUBSIDI', x + w / 2, y + 36, { a: 'c', f: 'skb', s: 8, c: C.lgrey }); G.text('HARGA NORMAL', x + w / 2, y + 54, { a: 'c', f: 'skb', s: 8 }); G.text('Rp134.500', x + w / 2, y + 66, { a: 'c', s: 12, c: C.lgrey }); G.text('Rp50.000', x + w / 2, y + 84, { a: 'c', s: 32 * u | 0 || 1, c: C.green }); G.text('DISUBSIDI Rp84.500', x + w / 2, y + 118, { a: 'c', s: 8, c: C.gold }); G.text('*tapioka & cabai tidak termasuk', x + w / 2, y + 132, { a: 'c', f: 'pj', s: 8, c: C.red }); },
 };
 function stage(X) {
   const { G, t, p } = X, g = G.w, sc = p.screen, st = fl(t * 6); g.drawImage(stBg(), 0, 0); const x = 196, y = 38, w = 300, h = 140;
@@ -75,9 +80,9 @@ function stage(X) {
   R(g, C.ink, x + 40, y + h + 6, 6, 54); R(g, C.ink, x + w - 46, y + h + 6, 6, 54);
   const aud = ['audit', 'ppt', 'saksi', 'raka'].includes(sc);
   if (aud) { X.actor('host', 560, 262, { item: '' }); R(g, C.ink, 518, 236, 84, 42); R(g, '#8a5230', 519, 237, 82, 40); R(g, '#c98d4a', 519, 237, 82, 6); G.text('AUDIT', 560, 252, { a: 'c', s: 8, c: C.gold }); }
-  const who = sc === 'raka' ? 'raka' : sc === 'saksi' ? 'konsultan' : 'hendro';
+  const who = sc === 'raka' ? 'raka' : sc === 'saksi' ? 'konsultan' : sc === 'sabar' || sc === 'opspasar' ? 'motivator' : sc === 'harga' || sc === 'timbang' ? 'cilok' : 'hendro';
   if (sc === 'menang') { X.actor('host', 560, 268, { item: 'mic' }); X.actor('raka', 130, 268, { pose: 'cheer' }); X.actor('sari', 68, 268, { pose: 'cheer' }); confetti(g, t, 90); }
-  else { X.actor(who, 118, 268, { item: 'mic', pose: sc === 'raka' ? 'idle' : 'hold' }); if (sc !== 'raka') { R(g, C.ink, 84, 228, 68, 50); R(g, '#a8713a', 85, 229, 66, 48); R(g, '#d99a5b', 85, 229, 66, 5); ell(g, C.gold, 118, 252, 9, 9); ell(g, C.dgold, 118, 252, 6, 6); } }
+  else { X.actor(who, 118, 268, { item: sc === 'timbang' ? 'timbangan' : 'mic', pose: sc === 'raka' ? 'idle' : 'hold' }); if (sc !== 'raka') { R(g, C.ink, 84, 228, 68, 50); R(g, '#a8713a', 85, 229, 66, 48); R(g, '#d99a5b', 85, 229, 66, 5); ell(g, C.gold, 118, 252, 9, 9); ell(g, C.dgold, 118, 252, 6, 6); } }
   if (sc === 'pers' || sc === 'klarif') { X.actor('wartawan', 566, 270, { item: 'mic', flip: 1 }); if (fl(t * 7) % 9 === 0) { g.globalAlpha = .35; R(g, '#fff', 0, 0, W, H); g.globalAlpha = 1; } }
   if (sc === 'klarif') X.actor('sari', 520, 274, { pose: 'angry', flip: 1 });
   if (sc === 'satgas') for (let i = 0; i < 3; i++) X.crowd('p' + (i * 3 + 1), 530 + i * 38, 268 + (i % 2) * 6, i, 'idle', 'koper');
@@ -90,14 +95,14 @@ function warung(X) {
   const { G, t, p } = X, g = G.w, nt = p.night; const bg = cache('war' + nt, () => { const g = cv(W, H); for (let i = 0; i < 24; i++) R(g, nt ? ['#141a44', '#1b2354', '#262f6a', '#35407f'][fl(i / 6)] : ['#7fd4f5', '#9be0f8', '#b8ebfa', '#d6f5fb'][fl(i / 6)], 0, i * 10, W, 10); for (let i = 0; i < 9; i++) { const h = 40 + hash(i, 5) * 60; R(g, nt ? '#222a5c' : '#8fc7dc', i * 76 - 10, 236 - h, 70, h); if (nt) for (let k = 0; k < 8; k++) if (hash(i, k) > .5) R(g, '#ffd86a', i * 76 + (k % 4) * 14, 246 - h + fl(k / 4) * 14, 5, 6); } R(g, nt ? '#3d4a50' : '#8a90a0', 0, 236, W, 124); R(g, nt ? '#52616a' : '#b0b6c4', 0, 236, W, 5); for (let i = 0; i < 9; i++) R(g, '#f4e9b0', i * 80, 318, 40, 4);
     R(g, C.ink, 196, 84, 312, 194); R(g, '#e0a860', 198, 86, 308, 190); for (let i = 0; i < 16; i++) R(g, '#c98d4a', 198 + i * 20, 86, 1, 190); R(g, '#5a3a2a', 212, 122, 280, 96); for (let s = 0; s < 2; s++) { R(g, '#c98d4a', 212, 160 + s * 38, 280, 4); for (let i = 0; i < 17; i++) { const c = pick([C.red, C.gold, C.green, C.cyan, C.orange, C.pink], i, s, 3); R(g, c, 218 + i * 16, 144 + s * 38, 11, 16); R(g, shade(c, .4), 219 + i * 16, 146 + s * 38, 9, 3); } } for (let i = 0; i < 9; i++) { const x = 220 + i * 32; R(g, C.ink, x + 3, 118, 1, 8); R(g, pick(['#fff', C.gold, C.red], i, 8), x, 124, 8, 12); }
     for (let i = 0; i < 28; i++) { const c = i % 2 ? '#fff6e8' : C.red; R(g, c, 184 + i * 12, 78, 12, 26); ell(g, c, 190 + i * 12, 104, 6, 6); } R(g, C.ink, 184, 76, 336, 3); return g.canvas; }); g.drawImage(bg, 0, 0);
-  panel(g, 240, 50, 224, 24, 'gold'); G.text('WARUNG BU SARI', 352, 58, { a: 'c', s: 12, c: C.gold });
+  panel(g, 240, 50, 224, 24, 'gold'); G.text(p.title || 'WARUNG BU SARI', 352, 58, { a: 'c', s: 12, c: C.gold });
   if (nt) { g.globalAlpha = .14; ell(g, '#ffe9a0', 352, 190, 190, 110); g.globalAlpha = 1; for (let i = 0; i < 26; i++) R(g, '#fff', hash(i, 3) * W, hash(i, 4) * 46, 1, 1); }
-  X.actor('sari', 306, 262, { item: p.hp ? 'hp' : '' }); R(g, C.ink, 196, 228, 312, 50); R(g, '#d99a5b', 197, 229, 310, 8); R(g, '#a8713a', 197, 237, 310, 40); for (let i = 0; i < 6; i++) { const x = 400 + i * 17; R(g, C.ink, x - 1, 209, 14, 20); R(g, '#d6f3ff', x, 211, 12, 17); R(g, pick([C.gold, C.orange, '#e9b27a'], i), x + 1, 216, 10, 11); R(g, C.red, x, 209, 12, 3); }
+  X.actor(p.owner || 'sari', 306, 262, { item: p.hp ? 'hp' : (p.ownerItem || '') }); R(g, C.ink, 196, 228, 312, 50); R(g, '#d99a5b', 197, 229, 310, 8); R(g, '#a8713a', 197, 237, 310, 40); for (let i = 0; i < 6; i++) { const x = 400 + i * 17; R(g, C.ink, x - 1, 209, 14, 20); R(g, '#d6f3ff', x, 211, 12, 17); R(g, pick([C.gold, C.orange, '#e9b27a'], i), x + 1, 216, 10, 11); R(g, C.red, x, 209, 12, 3); }
   for (let i = 0; i < 4; i++) { ell(g, C.ink, 360 + i * 8, 226, 5, 4); ell(g, '#e0a030', 360 + i * 8, 226, 4, 3); }
   if (p.gas) for (let i = 0; i < 6; i++) g.drawImage(tabung(), 208 + i * 26, 250); if (p.semen) for (let i = 0; i < 4; i++) { const x = 210 + (i % 3) * 34, y = 262 - fl(i / 3) * 14; R(g, C.ink, x - 1, y - 1, 34, 16); R(g, '#c9ccd6', x, y, 32, 14); G.text('SEMEN', x + 16, y + 3, { a: 'c', f: 'skb', s: 7, c: C.ink }); }
   const other = p.who[1]; if (other === 'raka') { X.actor('raka', 470, 300, { flip: 1, item: p.hp ? 'hp' : '' }); if (nt) { R(g, C.ink, 418, 288, 26, 11); R(g, '#fff', 419, 289, 24, 9); R(g, C.gold, 421, 287, 20, 3); if (X.since(X.L.length - 2) < 1) for (let i = 0; i < 3; i++) R(g, 'rgba(255,255,255,.7)', 424 + i * 6, 280 - ((t * 9 + i * 5) % 12), 1, 5); } }
   else { X.actor(other, 474, 300, { flip: 1, item: p.semen ? '' : p.hp ? 'hp' : '' }); X.crowd('w3', 548, 304, 3, p.hp ? 'cheer' : 'idle'); X.crowd('w7', 596, 296, 5, 'idle'); }
-  ell(g, '#3a3f50', 118, 304, 46, 9); ell(g, '#22252f', 118, 305, 40, 6); if (!p.semen) X.plate(X.day > 340 ? 'LUBANG (7 THN)' : 'LUBANG (6 THN)', 118, 280, 'red');
+  if (p.pothole) { ell(g, '#3a3f50', 118, 304, 46, 9); ell(g, '#22252f', 118, 305, 40, 6); X.plate(X.day > 340 ? 'LUBANG (7 THN)' : 'LUBANG (6 THN)', 118, 280, 'red'); }
   if (p.semen) { X.plate('IZIN SEMEN?', 118, 280, X.since(3) > 0 ? 'red' : 'dark'); X.crowd('p1', 60, 300, 1, 'talk', 'map'); }
 }
 // ---------- TENDA ----------
@@ -134,6 +139,64 @@ function server(X) {
   if (X.since(1) > 2) { panel(g, 200, 196, 210, 56, 'cyan'); G.text('LAPOR.IN', 305, 204, { a: 'c', s: 16 }); G.text('TETAP HIDUP', 305, 228, { a: 'c', s: 8, c: C.gold }); for (let k = 0; k < 5; k++) R(g, (st + k * 3) % 8 < 5 ? C.green : '#0d5a40', 262 + k * 20, 241, 8, 4); } if (X.since(0) > 0 && X.since(0) < 3) glitch(X, a01(X.since(0) - 1));
 }
 const a01 = a => a < 0 ? .15 : clamp(1 - a / 2.4, .06, 1);
+// ---------- GANG GELAP ----------
+function gang(X) {
+  const { G, t, p } = X, g = G.w;
+  R(g, '#10182e', 0, 0, W, H);
+  for (let i = 0; i < 12; i++) R(g, '#1a2440', i * 56, 0, 2, H);
+  R(g, '#232c42', 96, 84, 96, 220); R(g, '#232c42', 452, 84, 96, 220);
+  R(g, '#2c3852', 0, 300, W, 60);
+  panel(g, 236, 84, 168, 46, 'dark');
+  G.text('GANG GELAP', 320, 94, { a: 'c', s: 12, c: '#8fd8ff' });
+  G.text('khusus cilok Rp5.000', 320, 110, { a: 'c', f: 'pj', s: 9, c: C.lgrey });
+  if (p.focus) { R(g, 'rgba(255,214,74,.14)', 70, 60, 500, 240); R(g, C.gold, 70, 60, 500, 4); }
+  X.actor('cilok', 300, 288, { pose: 'idle', item: 'koper' });
+  X.actor(p.buyer || 'sari', 348, 288, { pose: 'idle', item: 'timbangan' });
+  if (p.koin) { const u = seg(t, .1, .9); [[290, 330, 322, 240], [300, 330, 330, 228], [312, 330, 314, 248]].forEach(([sx, sy, ex, ey], i) => { const k = Math.max(0, Math.min(1, u * 1.4 - i * .15)); ell(g, C.gold, sx + (ex - sx) * k, sy + (ey - sy) * k - Math.sin(k * Math.PI) * 34, 4, 3); }); }
+  const lamp = Math.round(Math.sin(t * 17) * 2);
+  R(g, '#ffd64a', 318 + lamp, 128, 4, 4);
+  line(g, 'rgba(255,214,74,.35)', 320 + lamp, 132, 300, 300, 1);
+  line(g, 'rgba(255,214,74,.35)', 320 + lamp, 132, 348, 300, 1);
+  R(g, 'rgba(4,6,20,.15)', 0, 0, W, H);
+}
+// ---------- PANCI ----------
+function panci(X) {
+  const { G, t, p } = X, g = G.w, up = clamp(X.since(1) / 1.2);
+  R(g, '#5a3a28', 0, 0, W, 300); R(g, '#6f4a34', 0, 240, W, 60);
+  for (let i = 0; i < 16; i++) R(g, '#4c2f20', i * 42, 0, 2, 240);
+  R(g, '#3a3f50', 0, 262, W, 98);
+  panel(g, 60, 60, 170, 36, 'dark'); G.text('PANCI PENGUKUS', 145, 70, { a: 'c', s: 12, c: C.gold }); G.text('edisi 100 hari', 145, 84, { a: 'c', f: 'pj', s: 9, c: C.lgrey });
+  const px = 250, py = 214, rise = Math.round((1 - up) * 46);
+  X.actor('motivator', 320, py + 8 + rise, { pose: up >= 1 ? 'up' : 'idle', item: 'mic' });
+  rr(g, '#8b8fa8', px, py, 140, 62, 8); R(g, '#c7ccd8', px, py, 140, 10);
+  R(g, C.red, px + 10, py + 42, 120, 8);
+  const lid = Math.round(Math.sin(up * 3.14) * 26 * (1 - up));
+  rr(g, '#a8aebd', px + 104, py - 16 - lid, 54, 12, 5); ell(g, '#c7ccd8', px + 131, py - 20 - lid, 6, 5);
+  for (let i = 0; i < 6; i++) { const u = (t * .7 + i * .17) % 1; g.globalAlpha = (1 - u) * .8; ell(g, '#e8fbff', 270 + i * 20, py - 18 - u * 46, 8 + u * 8, 6 + u * 6); g.globalAlpha = 1; }
+  for (let i = 0; i < 5; i++) ell(g, i % 2 ? '#ff9540' : '#ffd64a', 272 + i * 24, py + 70 + Math.round(Math.sin(t * 9 + i) * 3), 5, 7);
+  X.actor('cilok', 464, 288, { pose: up > .3 ? 'panic' : 'idle', item: 'cilok' });
+}
+// ---------- HELI ----------
+function heli(X) {
+  const { G, t, p } = X, g = G.w;
+  for (let i = 0; i < 24; i++) R(g, ['#7fd4f5', '#9be0f8', '#b8ebfa', '#d6f5fb'][fl(i / 6)], 0, i * 10, W, 10);
+  for (let i = 0; i < 8; i++) { const cx = (hash(i, 1) * W + t * 6) % (W + 120) - 60, cy = 30 + hash(i, 2) * 60; ell(g, '#fff', cx, cy, 22, 8); ell(g, '#fff', cx + 18, cy - 4, 16, 7); }
+  R(g, '#9be0f8', 0, 240, W, 48);
+  R(g, '#5da648', 0, 288, W, 72); for (let i = 0; i < 60; i++) R(g, '#4c8a3a', hash(i, 3) * W, 292 + hash(i, 4) * 60, 5, 2);
+  const hx = 110 + (t * 24) % 500, hy = 66 + Math.round(Math.sin(t * 1.3) * 3);
+  R(g, C.ink, hx - 84, hy - 18, 8, 24);
+  R(g, '#e5484d', hx - 84, hy - 18, 38, 7);
+  R(g, C.ink, hx - 84, hy - 8, 44, 7);
+  rr(g, '#e5484d', hx - 44, hy - 14, 88, 30, 8); R(g, '#c22f37', hx - 44, hy + 8, 88, 8);
+  rr(g, '#8fd8ff', hx + 8, hy - 10, 32, 16, 4); R(g, 'rgba(255,255,255,.5)', hx + 12, hy - 8, 12, 5);
+  const rot = fl(t * 40) % 2; R(g, C.ink, hx - 60, hy - 22 - rot * 2, 120, 4); R(g, C.ink, hx - 2, hy - 18, 4, 6);
+  line(g, '#8b8fa8', hx - 26, hy + 16, hx - 32, hy + 24, 2); line(g, '#8b8fa8', hx + 26, hy + 16, hx + 32, hy + 24, 2); R(g, '#8b8fa8', hx - 38, hy + 24, 76, 3);
+  X.actor('motivator', hx + 24, hy + 8, { item: 'cilok' });
+  if (p.banner) { panel(g, 180, 150, 280, 26, 'red'); G.text('SENYUM IKHLAS!', 320, 158, { a: 'c', s: 12, c: '#ffffff' }); }
+  X.actor('cilok', 150, 296, { pose: 'panic', item: '' });
+  X.actor('bucireng', 212, 300, { pose: 'cheer', item: 'cilok' });
+  for (let i = 0; i < 5; i++) X.crowd('w' + i, 285 + i * 52, 302, i + 2, 'up');
+}
 // ---------- DERMAGA ----------
 function dermaga(X) {
   const { G, t } = X, g = G.w; for (let i = 0; i < 20; i++) R(g, ['#2b2360', '#5a3478', '#a0487c', '#e8745a', '#ffb060'][fl(i / 4)], 0, i * 10, W, 10); ell(g, '#ffe28a', 420, 196, 30, 30); R(g, '#24508c', 0, 200, W, 160); for (let i = 0; i < 40; i++) R(g, i % 3 ? '#3f78b8' : '#ffb87a', ((hash(i, 1) * W + t * 9) % W), 206 + hash(i, 2) * 140, 16, 1); for (let i = 0; i < 10; i++) { const h = 14 + hash(i, 6) * 40; R(g, '#3a2a68', 340 + i * 14, 200 - h, 12, h); for (let k = 0; k < 4; k++) R(g, '#ffe28a', 343 + i * 14 + (k % 2) * 4, 204 - h + fl(k / 2) * 7, 2, 3); }
@@ -145,6 +208,19 @@ const swBg = () => cache('sw', () => { const g = cv(W, H); for (let y = 0; y < 1
 function desk(g, x, y, c = '#c98d4a') { R(g, 'rgba(40,20,70,.25)', x + 2, y + 16, 40, 5); R(g, C.ink, x - 1, y - 1, 42, 20); R(g, c, x, y, 40, 12); R(g, shade(c, -.3), x, y + 12, 40, 6); R(g, '#fff', x + 5, y + 3, 8, 6); R(g, '#30364d', x + 20, y - 4, 13, 9); R(g, C.cyan, x + 21, y - 3, 11, 6); }
 function swarm(X) {
   const { G, t, p } = X, g = G.w, m = p.mode; g.drawImage(swBg(), 0, 0); const Q = [];
+  if (m === 'antreCilok') {
+    R(g, '#8a90a0', 0, 236, W, 124); R(g, '#a8aebd', 0, 236, W, 5);
+    for (let i = 0; i < 9; i++) R(g, '#f4e9b0', i * 80, 318, 40, 4);
+    R(g, C.ink, 60, 190, 120, 84); R(g, '#c98d4a', 62, 192, 116, 80);
+    R(g, '#e5484d', 56, 176, 128, 16); R(g, '#fff', 56, 176, 128, 4);
+    G.text('CILOK 5RB', 120, 182, { a: 'c', s: 8, c: C.white });
+    ell(g, '#f6e3b4', 84, 206, 6, 6); ell(g, '#eec27f', 102, 206, 6, 6); ell(g, '#e8b06a', 120, 206, 6, 6); ell(g, '#eec27f', 138, 206, 6, 6); ell(g, '#f6e3b4', 156, 206, 6, 6);
+    X.actor('cilok', 120, 292, { pose: 'idle', item: 'cilok' });
+    const ids = ['sari', 'nelayan', 'warga1', 'pakrt', 'raka', 'wartawan'];
+    for (let i = 0; i < (p.n || 6); i++) { const x = 252 + i * 52, y = 292 + (i % 2) * 14; X.actor(ids[i % ids.length], x, y, { pose: 'idle', item: 'uang', dir: -1 }); }
+    if (p.pot) { rr(g, '#8b8fa8', 196, 244, 44, 24, 4); R(g, '#c7ccd8', 196, 244, 44, 6); for (let i = 0; i < 4; i++) { const u = (t * .8 + i * .25) % 1; g.globalAlpha = 1 - u; R(g, '#e8fbff', 204 + i * 8, 236 - u * 18, 3, 8); g.globalAlpha = 1; } }
+    return;
+  }
   if (m === 'antre') { R(g, '#8fcf7a', 0, 0, W, H); for (let i = 0; i < 90; i++) R(g, '#7cc068', hash(i, 1) * W, hash(i, 2) * H, 6, 2); R(g, '#e9dcc0', 330, 0, 300, H); R(g, '#d9c8a4', 60, 60, 190, H);
     panel(g, 70, 74, 170, 46, 'red'); G.text('SI PALING SINERGI', 155, 82, { a: 'c', s: 8 }); G.text('LOKET VIP', 155, 100, { a: 'c', s: 8, c: C.gold }); panel(g, 370, 22, 230, 46, 'cyan'); G.text('LAPOR.IN', 485, 30, { a: 'c', s: 16 }); G.text('ANTREAN BERGERAK', 485, 54, { a: 'c', s: 8, c: C.gold }); for (let i = 0; i < 100; i++) { const u = (i * 15 + t * 26) % 1500, r = fl(u / 250), k = u % 250, x = 350 + (r % 2 ? k : 250 - k), y = 304 - r * 38; line(g, '#fff', 350, y + 3, 600, y + 3); Q.push([y, () => g.drawImage(mini('w' + i % 12, 1 + fl(t * 7 + i) % 2, 1, i % 3 ? '' : 'tabung'), x - 9, y - 17)]); } Q.push([200, () => g.drawImage(mini('p1', 0), 146, 186)]); Q.push([160, () => g.drawImage(mini('hendro', 0, 0), 146, 126)]); if (fl(t) % 2) G.text('...', 155, 176, { a: 'c', s: 8, c: C.ink }); Q.sort((a, b) => a[0] - b[0]).forEach(q => q[1]()); return; }
   const D = []; for (let r = 0; r < 4; r++) for (let c = 0; c < 6; c++) D.push([40 + c * 78 + (r % 2) * 14, 84 + r * 56]); D.forEach(([x, y]) => Q.push([y + 14, () => desk(g, x, y)]));
@@ -177,4 +253,4 @@ function split(X) {
 import { thumb } from './thumb.mjs';
 import { phone, term, chart, klas, parch } from './screens.mjs';
 CAST.petugas = { ...CAST.p5, hs: 'short' };
-export const SC = { rapat, kosan, stage, warung, tenda, loket, server, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb };
+export const SC = { rapat, kosan, stage, warung, tenda, loket, server, gang, panci, heli, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb };

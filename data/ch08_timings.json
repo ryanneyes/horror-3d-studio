@@ -1,243 +1,97 @@
 {
 "id": 8,
-"name": "HARI KE-365",
-"frames": 4136,
+"name": "HARI KE-100",
+"frames": 4295,
 "fps": 30,
 "missing": 0,
 "scenes": [
 {
-"type": "city",
+"type": "heli",
 "props": {
-"focus": "dinas",
-"pesta": true
+"banner": true
 },
 "hud": {
-"day": 365,
-"a": 100,
-"r": 310,
-"bb": 999,
-"br": 220,
-"pb": 1,
-"pr": 94
+"day": 96,
+"a": 575,
+"r": 110,
+"bb": 12,
+"br": 219,
+"pb": 20,
+"pr": 100
 },
-"pop": null,
+"pop": {
+"line": 0,
+"title": "HARI KE-100!",
+"sub": "CILOK TETAP Rp5.000",
+"icon": "coin"
+},
 "start": 0,
-"end": 430,
+"end": 634,
 "lines": [
 {
 "sp": "N",
-"text": "Hari ke-365. Seluruh Birokratia menonton. Di warung, di ponsel, dan di layar raksasa yang masih coming soon.",
+"text": "Hari ke sembilan puluh enam. Helikopter mendarat di atas Pasar Peracian. Keluar dari kokpit: Pejabat Motivator, membawa satu tusuk cilok... tanpa saus.",
 "b": null,
 "t": 1.5,
-"d": 9.047,
+"d": 10.631,
 "subs": [
 [
-"Hari ke-365.",
-0.026,
-2.105
+"Hari ke sembilan puluh enam.",
+0.027,
+1.473
 ],
 [
-"Seluruh Birokratia menonton.",
-2.105,
-4.351
+"Helikopter mendarat di atas Pasar Peracian.",
+1.473,
+4.609
 ],
 [
-"Di warung, di ponsel,",
-4.351,
-5.535
+"Keluar dari kokpit: Pejabat Motivator,",
+4.609,
+7.518
 ],
 [
-"dan di layar raksasa yang masih coming soon.",
-5.535,
-9.297
+"membawa satu tusuk cilok...",
+7.518,
+9.373
+],
+[
+"tanpa saus.",
+9.373,
+10.881
 ]
 ],
 "fx": "boom"
 },
 {
-"sp": "S",
-"text": "Geser dikit, Bu! Saya mau lihat yang kalah!",
-"b": null,
-"t": 10.997,
-"d": 2.422,
-"subs": [
-[
-"Geser dikit, Bu!",
-0.026,
-1.114
-],
-[
-"Saya mau lihat yang kalah!",
-1.114,
-2.672
-]
-],
-"fx": null
-}
-]
-},
-{
-"type": "parch",
-"props": {
-"kind": "hasil"
-},
-"hud": {
-"day": 365,
-"a": 0,
-"r": 3.5,
-"bb": 999,
-"br": 221,
-"pb": 1,
-"pr": 95
-},
-"pop": null,
-"start": 430,
-"end": 975,
-"lines": [
-{
-"sp": "N",
-"text": "Hasil akhir. Tim Birokrasi: Rp 100 miliar habis, 412 rapat, aplikasi berfungsi: nol.",
-"b": null,
-"t": 0.4,
-"d": 7.989,
-"subs": [
-[
-"Hasil akhir.",
-0.026,
-0.675
-],
-[
-"Tim Birokrasi: Rp 100 miliar habis,",
-0.675,
-3.912
-],
-[
-"412 rapat, aplikasi berfungsi: nol.",
-3.912,
-8.239
-]
-],
-"fx": "tick"
-},
-{
-"sp": "N",
-"text": "Tim Magang: nol rapat, 8.900 laporan beres. Sisa uangnya Rp 3.500. Cukup buat satu kopi sachet.",
-"b": null,
-"t": 8.839,
-"d": 8.729,
-"subs": [
-[
-"Tim Magang: nol rapat,",
-0.026,
-1.649
-],
-[
-"8.900 laporan beres.",
-1.649,
-4.456
-],
-[
-"Sisa uangnya Rp 3.500.",
-4.456,
-5.675
-],
-[
-"Cukup buat satu kopi sachet.",
-5.675,
-8.979
-]
-],
-"fx": "tick"
-}
-]
-},
-{
-"type": "stage",
-"props": {
-"screen": "menang"
-},
-"hud": {
-"day": 365,
-"a": 0,
-"r": 3.5,
-"bb": 999,
-"br": 221,
-"pb": 1,
-"pr": 96
-},
-"pop": null,
-"start": 975,
-"end": 1436,
-"lines": [
-{
-"sp": "S",
-"text": "Dan pemenangnya... Tim Magang!",
-"b": [
-"host",
-"TIM MAGANG!"
-],
-"t": 0.4,
-"d": 2.625,
-"subs": [
-[
-"Dan pemenangnya...",
-0.026,
-1.534
-],
-[
-"Tim Magang!",
-1.534,
-2.875
-]
-],
-"fx": "fanfare"
-},
-{
-"sp": "N",
-"text": "Warga bersorak. Lubang depan warung Bu Sari akhirnya ditambal. Umurnya tujuh tahun. Ada yang terharu.",
-"b": null,
-"t": 3.425,
-"d": 7.276,
-"subs": [
-[
-"Warga bersorak.",
-0.026,
-1.026
-],
-[
-"Lubang depan warung Bu Sari akhirnya",
-1.026,
-3.495
-],
-[
-"ditambal. Umurnya tujuh tahun.",
-3.495,
-5.737
-],
-[
-"Ada yang terharu.",
-5.737,
-7.526
-]
-],
-"fx": null
-},
-{
 "sp": "O",
-"text": "Juara dua juga kami apresiasi. Yaitu, kami sendiri.",
-"b": null,
-"t": 11.2,
-"d": 3.535,
+"text": "Sausnya mana, Pak? Cabainya seratus sepuluh ribu sekilo, Pak! Saya juga tahu diri, makanya ciloknya polos saja.",
+"b": [
+"motivator",
+"Cilok tanpa saus."
+],
+"t": 12.631,
+"d": 7.548,
 "subs": [
 [
-"Juara dua juga kami apresiasi.",
-0.026,
-1.658
+"Sausnya mana, Pak?",
+0.027,
+1.355
 ],
 [
-"Yaitu, kami sendiri.",
-1.658,
-3.785
+"Cabainya seratus sepuluh ribu sekilo,",
+1.355,
+3.783
+],
+[
+"Pak! Saya juga tahu diri,",
+3.783,
+5.605
+],
+[
+"makanya ciloknya polos saja.",
+5.605,
+7.798
 ]
 ],
 "fx": "mic"
@@ -245,206 +99,121 @@
 ]
 },
 {
-"type": "stage",
+"type": "warung",
 "props": {
-"screen": "jilid2"
+"title": "GEROBAK CILOK",
+"owner": "cilok",
+"ownerItem": "cilok",
+"who": [
+"cilok",
+"bucireng"
+]
 },
 "hud": {
-"day": 365,
-"a": 250000,
-"r": 3.5,
-"bb": 999,
-"br": 221,
-"pb": 1,
-"pr": 96
+"day": 97,
+"a": 575,
+"r": 110,
+"bb": 12,
+"br": 219,
+"pb": 20,
+"pr": 100
 },
-"pop": {
-"line": 1,
-"title": "PROYEK BARU TERBUKA!",
-"sub": "APLIKASI JILID 2 - Rp 250 MILIAR",
-"icon": "coin"
-},
-"start": 1436,
-"end": 1931,
+"pop": null,
+"start": 634,
+"end": 1371,
 "lines": [
 {
 "sp": "N",
-"text": "Lalu seorang pejabat naik ke panggung, mengambil mikrofon. Semua diam.",
+"text": "Pagi terakhir simulasi. Gerobak masih mengepul, harga masih lima ribu, porsi masih dua belas biji kenyal yang berusaha terlihat optimis.",
 "b": null,
 "t": 0.4,
-"d": 4.228,
+"d": 8.397,
 "subs": [
 [
-"Lalu seorang pejabat naik ke panggung,",
-0.026,
-1.596
+"Pagi terakhir simulasi.",
+0.027,
+1.136
 ],
 [
-"mengambil mikrofon.",
-1.596,
-2.807
+"Gerobak masih mengepul,",
+1.136,
+2.836
 ],
 [
-"Semua diam.",
-2.807,
-4.478
+"harga masih lima ribu,",
+2.836,
+4.4
+],
+[
+"porsi masih dua belas biji kenyal yang",
+4.4,
+7.013
+],
+[
+"berusaha terlihat optimis.",
+7.013,
+8.647
+]
+],
+"fx": "chime"
+},
+{
+"sp": "S",
+"text": "Bang, seratus hari kamu bertahan. Cireng saya juga masih hidup, walau ukurannya sudah seperti baut.",
+"b": [
+"bucireng",
+"Masih hidup!"
+],
+"t": 9.247,
+"d": 5.853,
+"subs": [
+[
+"Bang, seratus hari kamu bertahan.",
+0.027,
+2.1
+],
+[
+"Cireng saya juga masih hidup,",
+2.1,
+3.873
+],
+[
+"walau ukurannya sudah seperti baut.",
+3.873,
+6.103
 ]
 ],
 "fx": null
 },
 {
 "sp": "O",
-"text": "Kami resmikan Aplikasi Jilid Dua! Anggarannya Rp 250 miliar. Untuk integrasi.",
+"text": "Kita bertahan, Bu. Tepung mahal, cabai mahal, tapi tetangga tetap lapar dan tetap baik. Itu modal terbesar.",
 "b": [
-"hendro",
-"JILID DUA!"
+"cilok",
+"Modal: tetangga."
 ],
-"t": 5.128,
-"d": 5.999,
+"t": 15.6,
+"d": 8.313,
 "subs": [
 [
-"Kami resmikan Aplikasi Jilid Dua!",
-0.026,
-1.982
+"Kita bertahan, Bu.",
+0.027,
+1.445
 ],
 [
-"Anggarannya Rp 250 miliar.",
-1.982,
-4.5
+"Tepung mahal, cabai mahal,",
+1.445,
+3.664
 ],
 [
-"Untuk integrasi.",
-4.5,
-6.249
-]
-],
-"fx": "fanfare"
-},
-{
-"sp": "N",
-"text": "Integrasi dengan apa? Dengan aplikasi jilid satu. Yang belum ada.",
-"b": null,
-"t": 11.577,
-"d": 4.16,
-"subs": [
-[
-"Integrasi dengan apa?",
-0.026,
-0.974
+"tapi tetangga tetap lapar dan tetap baik.",
+3.664,
+6.373
 ],
 [
-"Dengan aplikasi jilid satu.",
-0.974,
-2.974
-],
-[
-"Yang belum ada.",
-2.974,
-4.41
-]
-],
-"fx": "scratch"
-}
-]
-},
-{
-"type": "rapat",
-"props": {
-"title": "TIM JILID 2",
-"screen": "jilid2"
-},
-"hud": {
-"day": 365,
-"a": 249000,
-"r": 3.5,
-"bb": 999,
-"br": 221,
-"pb": 1,
-"pr": 96
-},
-"pop": null,
-"start": 1931,
-"end": 2544,
-"lines": [
-{
-"sp": "N",
-"text": "Timnya juga baru: dua ratus pejabat. Seratus yang lama, ditambah seratus lagi, buat mengawasi yang lama.",
-"b": null,
-"t": 0.4,
-"d": 7.259,
-"subs": [
-[
-"Timnya juga baru: dua ratus pejabat.",
-0.026,
-2.439
-],
-[
-"Seratus yang lama, ditambah seratus lagi,",
-2.439,
-5.386
-],
-[
-"buat mengawasi yang lama.",
-5.386,
-7.509
-]
-],
-"fx": "tick"
-},
-{
-"sp": "N",
-"text": "Agenda pertama: mencari nama. Kandidat terkuat sejauh ini: SI PALING SINERGI BANGET.",
-"b": null,
-"t": 8.009,
-"d": 6.186,
-"subs": [
-[
-"Agenda pertama: mencari nama.",
-0.026,
-1.956
-],
-[
-"Kandidat terkuat sejauh ini:",
-1.956,
-3.237
-],
-[
-"SI PALING SINERGI BANGET.",
-3.237,
-6.436
-]
-],
-"fx": "stamp"
-},
-{
-"sp": "O",
-"text": "Kali ini, fontnya sudah siap dari sekarang.",
-"b": [
-"hendro",
-"Font sudah siap!"
-],
-"t": 14.595,
-"d": 2.352,
-"subs": [
-[
-"Kali ini, fontnya sudah siap dari sekarang.",
-0.026,
-2.602
-]
-],
-"fx": "mic"
-},
-{
-"sp": "S",
-"text": "Lah, yang jilid satu aja belum bisa dibuka!",
-"b": null,
-"t": 17.347,
-"d": 2.437,
-"subs": [
-[
-"Lah, yang jilid satu aja belum bisa dibuka!",
-0.026,
-2.687
+"Itu modal terbesar.",
+6.373,
+8.563
 ]
 ],
 "fx": null
@@ -454,115 +223,92 @@
 {
 "type": "kosan",
 "props": {
-"mode": "end"
+"mode": "hitung",
+"who": "cilok",
+"item": "uang"
 },
 "hud": {
-"day": 365,
-"a": 250000,
-"r": 3.5,
-"bb": 999,
-"br": 222,
-"pb": 1,
-"pr": 96
+"day": 98,
+"a": 575,
+"r": 110,
+"bb": 12,
+"br": 219,
+"pb": 20,
+"pr": 100
 },
 "pop": null,
-"start": 2544,
-"end": 3238,
+"start": 1371,
+"end": 1956,
 "lines": [
 {
 "sp": "N",
-"text": "Malam itu, di meja Raka ada dua benda: kontrak Jilid Dua, dan tiket perahu ke Pulau Tetangga.",
+"text": "Hitungan hari ke sembilan puluh delapan. Karung lima ratus tujuh puluh lima ribu. Cabai seratus sepuluh ribu. Untung dua puluh ribu. Senyum tetap seratus persen.",
 "b": null,
 "t": 0.4,
-"d": 6.049,
+"d": 9.94,
 "subs": [
 [
-"Malam itu, di meja Raka ada dua benda:",
-0.026,
-2.281
+"Hitungan hari ke sembilan puluh delapan.",
+0.027,
+1.745
 ],
 [
-"kontrak Jilid Dua, dan tiket perahu ke Pulau",
-2.281,
-5.612
+"Karung lima ratus tujuh puluh lima ribu.",
+1.745,
+4.164
 ],
 [
-"Tetangga.",
-5.612,
-6.299
+"Cabai seratus sepuluh ribu.",
+4.164,
+6.027
+],
+[
+"Untung dua puluh ribu.",
+6.027,
+7.882
+],
+[
+"Senyum tetap seratus persen.",
+7.882,
+10.19
 ]
 ],
-"fx": null
+"fx": "tick"
 },
 {
-"sp": "N",
-"text": "Kontraknya tebal, honornya besar, rapatnya dua ratus kali. Tiketnya cuma selembar.",
+"sp": "O",
+"text": "Kalau ditanya untungnya di mana: di senyumnya. Kalau ditanya senyumnya berapa rupiah: aduh, pertanyaan bagus, saya juga lagi menghitung.",
 "b": [
-"raka",
-"Hmm..."
+"cilok",
+"Untungnya di senyum."
 ],
-"t": 6.849,
-"d": 6.01,
+"t": 10.79,
+"d": 8.073,
 "subs": [
 [
-"Kontraknya tebal, honornya besar,",
-0.026,
-2.219
+"Kalau ditanya untungnya di mana:",
+0.027,
+1.345
 ],
 [
-"rapatnya dua ratus kali.",
-2.219,
-3.956
+"di senyumnya.",
+1.345,
+2.582
 ],
 [
-"Tiketnya cuma selembar.",
-3.956,
-6.26
-]
-],
-"fx": null
-},
-{
-"sp": "N",
-"text": "Di bawah kasur, lampu servernya masih kedip-kedip. Masih ada 12 laporan baru malam itu.",
-"b": null,
-"t": 13.259,
-"d": 5.75,
-"subs": [
-[
-"Di bawah kasur, lampu servernya masih",
-0.026,
-2.287
+"Kalau ditanya senyumnya berapa rupiah:",
+2.582,
+4.491
 ],
 [
-"kedip-kedip.",
-2.287,
-2.868
+"aduh, pertanyaan bagus,",
+4.491,
+6.397
 ],
 [
-"Masih ada 12 laporan baru malam itu.",
-2.868,
-6.0
-]
-],
-"fx": "blip"
-},
-{
-"sp": "N",
-"text": "Dan untuk pertama kalinya, kipasnya diam.",
-"b": null,
-"t": 19.409,
-"d": 2.782,
-"subs": [
-[
-"Dan untuk pertama kalinya,",
-0.026,
-1.404
-],
-[
-"kipasnya diam.",
-1.404,
-3.032
+"saya juga lagi menghitung.",
+6.397,
+8.323
 ]
 ],
 "fx": null
@@ -570,61 +316,115 @@
 ]
 },
 {
-"type": "map",
+"type": "gang",
 "props": {
-"from": [
-250,
-140
-],
-"to": [
-330,
-110
-]
+"buyer": "bucireng"
 },
 "hud": {
-"day": 365,
-"a": 250000,
-"r": 3.5,
-"bb": 999,
-"br": 222,
-"pb": 1,
-"pr": 96
+"day": 99,
+"a": 575,
+"r": 110,
+"bb": 12,
+"br": 219,
+"pb": 20,
+"pr": 100
 },
 "pop": null,
-"start": 3238,
-"end": 3540,
+"start": 1956,
+"end": 2648,
 "lines": [
 {
 "sp": "N",
-"text": "Di Birokratia, yang langka ternyata bukan uang, dan bukan orang pintar. Tapi orang yang ditanya, sudah jalan belum? Lalu menjawab tanpa slide.",
+"text": "Malam hari ke sembilan puluh sembilan. Gang gelap tidak lagi gelap. Lampunya menyala, kopernya dibuka, dan semua orang tahu isinya aci.",
 "b": null,
 "t": 0.4,
-"d": 8.925,
+"d": 8.964,
 "subs": [
 [
-"Di Birokratia, yang langka ternyata bukan",
-0.026,
-2.349
+"Malam hari ke sembilan puluh sembilan.",
+0.027,
+1.6
 ],
 [
-"uang, dan bukan orang pintar.",
-2.349,
-3.842
+"Gang gelap tidak lagi gelap.",
+1.6,
+3.755
 ],
 [
-"Tapi orang yang ditanya,",
-3.842,
-5.64
+"Lampunya menyala, kopernya dibuka,",
+3.755,
+6.636
 ],
 [
-"sudah jalan belum?",
-5.64,
-6.798
+"dan semua orang tahu isinya aci.",
+6.636,
+9.214
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Transaksi terakhir, Bang. Satu porsi, lima ribu. Untuk gerobak kecil yang bertahan seratus hari.",
+"b": [
+"bucireng",
+"Transaksi terakhir."
+],
+"t": 9.814,
+"d": 5.731,
+"subs": [
+[
+"Transaksi terakhir, Bang.",
+0.027,
+1.635
 ],
 [
-"Lalu menjawab tanpa slide.",
-6.798,
-9.175
+"Satu porsi, lima ribu.",
+1.635,
+2.855
+],
+[
+"Untuk gerobak kecil yang bertahan seratus",
+2.855,
+5.442
+],
+[
+"hari.",
+5.442,
+5.981
+]
+],
+"fx": "blip"
+},
+{
+"sp": "O",
+"text": "Terima kasih, Bu. Besok saya tetap buka. Karung boleh mahal, senyum saya tetap promo buy one get one.",
+"b": [
+"cilok",
+"Tetap buka besok!"
+],
+"t": 16.045,
+"d": 6.358,
+"subs": [
+[
+"Terima kasih, Bu.",
+0.027,
+1.152
+],
+[
+"Besok saya tetap buka.",
+1.152,
+2.264
+],
+[
+"Karung boleh mahal, senyum saya tetap promo",
+2.264,
+5.264
+],
+[
+"buy one get one.",
+5.264,
+6.608
 ]
 ],
 "fx": null
@@ -635,122 +435,252 @@
 "type": "split",
 "props": {
 "l": [
-"rapat",
+"warung",
 {
-"title": "JILID 2",
-"screen": "jilid2"
+"title": "GEROBAK CILOK",
+"owner": "cilok",
+"ownerItem": "cilok",
+"who": [
+"cilok",
+"bucireng"
+]
 }
 ],
 "r": [
-"dermaga",
-{}
+"heli",
+{
+"banner": false
+}
 ],
-"lt": "A. TERIMA KONTRAK",
-"rt": "B. #KABURAJADULU",
+"lt": "ABANG CILOK",
+"rt": "PEJABAT MOTIVATOR",
 "ending": true
 },
 "hud": {
-"day": 365,
-"a": 250000,
-"r": 3.5,
-"bb": 999,
-"br": 222,
-"pb": 1,
-"pr": 96
+"day": 100,
+"a": 575,
+"r": 110,
+"bb": 12,
+"br": 219,
+"pb": 20,
+"pr": 100
 },
 "pop": null,
-"start": 3540,
-"end": 4136,
+"start": 2648,
+"end": 3312,
 "lines": [
 {
 "sp": "N",
-"text": "Jadi, kalau lo jadi Raka: terima kontraknya, atau langsung #KaburAjaDulu? Tulis di kolom komentar.",
+"text": "Seratus hari selesai. Di kiri, Abang Cilok dengan gerobak dan senyumnya. Di kanan, helikopter motivator yang mulai menjauh sambil mengunyah cilok polos.",
 "b": null,
 "t": 0.4,
-"d": 6.312,
+"d": 9.971,
 "subs": [
 [
-"Jadi, kalau lo jadi Raka:",
-0.026,
-1.719
+"Seratus hari selesai.",
+0.027,
+1.036
 ],
 [
-"terima kontraknya, atau langsung",
-1.719,
-3.958
+"Di kiri, Abang Cilok dengan gerobak dan",
+1.036,
+4.14
 ],
 [
-"#KaburAjaDulu?",
-3.958,
-4.702
+"senyumnya.",
+4.14,
+4.564
 ],
 [
-"Tulis di kolom komentar.",
-4.702,
-6.562
+"Di kanan, helikopter motivator yang mulai",
+4.564,
+7.988
+],
+[
+"menjauh sambil mengunyah cilok polos.",
+7.988,
+10.221
 ]
 ],
-"fx": "chime"
+"fx": "stamp"
 },
 {
-"sp": "N",
-"text": "Saya tunggu.",
-"b": null,
-"t": 7.212,
-"d": 0.549,
+"sp": "O",
+"text": "Pak Motivator! Ciloknya enak tidak tanpa saus? Balik lagi kapan-kapan, pancinya saya panaskan terus!",
+"b": [
+"cilok",
+"Enak tidak, Pak?"
+],
+"t": 10.871,
+"d": 6.218,
 "subs": [
 [
-"Saya tunggu.",
-0.026,
-0.799
+"Pak Motivator!",
+0.027,
+0.845
+],
+[
+"Ciloknya enak tidak tanpa saus?",
+0.845,
+2.691
+],
+[
+"Balik lagi kapan-kapan,",
+2.691,
+4.309
+],
+[
+"pancinya saya panaskan terus!",
+4.309,
+6.468
 ]
 ],
 "fx": null
 },
 {
-"sp": "S",
-"text": "Mas Raka! Sebelum pergi, lubangnya muncul lagi!",
+"sp": "O",
+"text": "Senyum ikhlas, Bang! Sampai jumpa di panen raya satu sampai dua bulan lagi!",
 "b": [
-"sari",
-"LUBANGNYA MUNCUL LAGI!"
+"motivator",
+"Sampai jumpa!"
 ],
-"t": 8.461,
-"d": 3.014,
+"t": 17.589,
+"d": 3.906,
 "subs": [
 [
-"Mas Raka! Sebelum pergi,",
-0.026,
-1.614
+"Senyum ikhlas, Bang!",
+0.027,
+1.127
 ],
 [
-"lubangnya muncul lagi!",
-1.614,
-3.264
+"Sampai jumpa di panen raya satu sampai dua",
+1.127,
+3.274
+],
+[
+"bulan lagi!",
+3.274,
+4.156
 ]
 ],
-"fx": "scratch"
+"fx": "mic"
+}
+]
+},
+{
+"type": "heli",
+"props": {
+"banner": true
+},
+"hud": {
+"day": 100,
+"a": 575,
+"r": 110,
+"bb": 12,
+"br": 219,
+"pb": 20,
+"pr": 100
+},
+"pop": null,
+"start": 3312,
+"end": 4295,
+"lines": [
+{
+"sp": "N",
+"text": "Vonis simulasi: karung naik dua ratus sembilan belas persen, cabai naik lima puluh tujuh persen, harga cilok tetap lima ribu, porsi menyusut dari dua puluh jadi dua belas biji.",
+"b": null,
+"t": 0.4,
+"d": 12.693,
+"subs": [
+[
+"Vonis simulasi: karung naik dua ratus",
+0.027,
+2.818
+],
+[
+"sembilan belas persen,",
+2.818,
+4.073
+],
+[
+"cabai naik lima puluh tujuh persen,",
+4.073,
+5.064
+],
+[
+"harga cilok tetap lima ribu,",
+5.064,
+6.727
+],
+[
+"porsi menyusut dari dua puluh jadi dua belas",
+6.727,
+12.094
+],
+[
+"biji.",
+12.094,
+12.943
+]
+],
+"fx": "fanfare"
 },
 {
 "sp": "N",
-"text": "Subscribe, biar simulasi berikutnya dapat anggaran. Kami janji: tanpa lemper.",
+"text": "Petani singkong akhirnya bisa bernapas, pedagang aci akhirnya bisa bertahan, dan Pejabat Motivator pulang sambil mengunyah cilok polos tanpa saus.",
 "b": null,
-"t": 11.975,
-"d": 4.542,
+"t": 13.643,
+"d": 9.812,
 "subs": [
 [
-"Subscribe, biar simulasi berikutnya dapat",
-0.026,
-2.068
+"Petani singkong akhirnya bisa bernapas,",
+0.027,
+2.136
 ],
 [
-"anggaran. Kami janji:",
-2.068,
-3.482
+"pedagang aci akhirnya bisa bertahan,",
+2.136,
+3.382
 ],
 [
-"tanpa lemper.",
-3.482,
-4.792
+"dan Pejabat Motivator pulang sambil",
+3.382,
+6.767
+],
+[
+"mengunyah cilok polos tanpa saus.",
+6.767,
+10.062
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Pertanyaannya buat penonton di rumah: kalau kamu jadi Abang Cilok, kamu terima senyum ikhlasnya... atau kamu ikut antre karung jam empat pagi?",
+"b": null,
+"t": 23.954,
+"d": 8.068,
+"subs": [
+[
+"Pertanyaannya buat penonton di rumah:",
+0.027,
+1.691
+],
+[
+"kalau kamu jadi Abang Cilok,",
+1.691,
+3.518
+],
+[
+"kamu terima senyum ikhlasnya...",
+3.518,
+5.445
+],
+[
+"atau kamu ikut antre karung jam empat pagi?",
+5.445,
+8.318
 ]
 ],
 "fx": "chime"

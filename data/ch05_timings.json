@@ -1,394 +1,324 @@
 {
 "id": 5,
-"name": "KRISIS GAS HIJAU",
-"frames": 3870,
+"name": "PANCI BERBICARA",
+"frames": 4431,
 "fps": 30,
 "missing": 0,
 "scenes": [
 {
-"type": "city",
-"props": {
-"focus": "gas",
-"gas": true
-},
+"type": "panci",
+"props": {},
 "hud": {
-"day": 156,
-"a": 40500,
-"r": 348,
-"bb": 1,
-"br": 127,
-"pb": 3,
-"pr": 81
+"day": 56,
+"a": 540,
+"r": 110,
+"bb": 15,
+"br": 200,
+"pb": 23,
+"pr": 89
 },
-"pop": null,
+"pop": {
+"line": 0,
+"title": "PEJABAT MUNCUL!",
+"sub": "DARI PANCI PENGUKUS",
+"icon": "film"
+},
 "start": 0,
-"end": 501,
+"end": 833,
 "lines": [
 {
 "sp": "N",
-"text": "Hari ke-156. Kebijakan baru turun tengah malam: warung dilarang jual gas hijau tiga kilo. Paginya, antrean sepanjang jalan.",
+"text": "Pagi hari ke lima puluh enam. Panci kukusan Abang Cilok bergetar sendiri. Uapnya naik, tutupnya terbuka... dan muncullah kepala manusia pakai jas ungu.",
 "b": null,
 "t": 1.5,
-"d": 10.53,
+"d": 10.616,
 "subs": [
 [
-"Hari ke-156.",
-0.026,
-2.009
+"Pagi hari ke lima puluh enam.",
+0.027,
+1.809
 ],
 [
-"Kebijakan baru turun tengah malam:",
-2.009,
-4.307
+"Panci kukusan Abang Cilok bergetar sendiri.",
+1.809,
+4.573
 ],
 [
-"warung dilarang jual gas hijau tiga kilo.",
-4.307,
-7.342
+"Uapnya naik, tutupnya terbuka...",
+4.573,
+7.336
 ],
 [
-"Paginya, antrean sepanjang jalan.",
-7.342,
-10.78
+"dan muncullah kepala manusia pakai jas ungu.",
+7.336,
+10.866
 ]
 ],
 "fx": "boom"
 },
 {
-"sp": "S",
-"text": "Saya antre dari subuh. Ini antre gas apa antre konser?",
-"b": null,
-"t": 12.38,
-"d": 3.419,
-"subs": [
-[
-"Saya antre dari subuh.",
-0.026,
-1.325
-],
-[
-"Ini antre gas apa antre konser?",
-1.325,
-3.669
-]
-],
-"fx": null
-}
-]
-},
-{
-"type": "phone",
-"props": {
-"screen": "face"
-},
-"hud": {
-"day": 160,
-"a": 36000,
-"r": 346,
-"bb": 9,
-"br": 129,
-"pb": 3,
-"pr": 81
-},
-"pop": null,
-"start": 501,
-"end": 1007,
-"lines": [
-{
-"sp": "N",
-"text": "Solusinya? Digital! Beli gas wajib lewat SI PALING SINERGI. Verifikasi wajah dulu, lalu foto sambil memeluk tabung.",
-"b": null,
-"t": 0.4,
-"d": 8.213,
-"subs": [
-[
-"Solusinya?",
-0.026,
-0.579
-],
-[
-"Digital! Beli gas wajib lewat SI PALING",
-0.579,
-4.043
-],
-[
-"SINERGI. Verifikasi wajah dulu,",
-4.043,
-6.184
-],
-[
-"lalu foto sambil memeluk tabung.",
-6.184,
-8.463
-]
-],
-"fx": "blip"
-},
-{
-"sp": "N",
-"text": "Senyum boleh. Tapi jangan terlalu bahagia, nanti dianggap mampu.",
-"b": null,
-"t": 8.963,
-"d": 3.512,
-"subs": [
-[
-"Senyum boleh.",
-0.026,
-0.754
-],
-[
-"Tapi jangan terlalu bahagia,",
-0.754,
-2.298
-],
-[
-"nanti dianggap mampu.",
-2.298,
-3.762
-]
-],
-"fx": null
-},
-{
 "sp": "O",
-"text": "Wajah tidak dikenali. Silakan ganti wajah.",
+"text": "Tenang, Bang. Saya Pejabat Motivator. Saya datang dari dalam panci karena di luar tidak ada yang mau mendengar.",
 "b": [
-"sari",
-"Ganti sama siapa?!"
+"motivator",
+"Dari dalam panci!"
 ],
-"t": 12.875,
-"d": 3.235,
+"t": 12.616,
+"d": 7.181,
 "subs": [
 [
-"Wajah tidak dikenali.",
-0.026,
-1.158
+"Tenang, Bang.",
+0.027,
+1.036
 ],
 [
-"Silakan ganti wajah.",
-1.158,
-3.485
+"Saya Pejabat Motivator.",
+1.036,
+2.573
+],
+[
+"Saya datang dari dalam panci karena di luar",
+2.573,
+5.285
+],
+[
+"tidak ada yang mau mendengar.",
+5.285,
+7.431
 ]
 ],
-"fx": "error"
-}
-]
-},
-{
-"type": "phone",
-"props": {
-"screen": "captcha"
-},
-"hud": {
-"day": 163,
-"a": 34500,
-"r": 345,
-"bb": 23,
-"br": 131,
-"pb": 2,
-"pr": 82
-},
-"pop": null,
-"start": 1007,
-"end": 1385,
-"lines": [
-{
-"sp": "N",
-"text": "Lalu captcha: pilih semua gambar lampu merah. Ada sembilan gambar. Delapan di antaranya foto potong pita.",
-"b": null,
-"t": 0.4,
-"d": 7.422,
-"subs": [
-[
-"Lalu captcha: pilih semua gambar lampu",
-0.026,
-2.956
-],
-[
-"merah. Ada sembilan gambar.",
-2.956,
-4.895
-],
-[
-"Delapan di antaranya foto potong pita.",
-4.895,
-7.672
-]
-],
-"fx": "tick"
-},
-{
-"sp": "N",
-"text": "Bu Sari gagal tujuh kali. Kompornya sudah menyerah duluan.",
-"b": null,
-"t": 8.222,
-"d": 3.741,
-"subs": [
-[
-"Bu Sari gagal tujuh kali.",
-0.026,
-1.623
-],
-[
-"Kompornya sudah menyerah duluan.",
-1.623,
-3.991
-]
-],
-"fx": "error"
-}
-]
-},
-{
-"type": "server",
-"props": {
-"mode": "boom"
-},
-"hud": {
-"day": 165,
-"a": 31000,
-"r": 344,
-"bb": 503,
-"br": 132,
-"pb": 1,
-"pr": 82
-},
-"pop": null,
-"start": 1385,
-"end": 1830,
-"lines": [
-{
-"sp": "N",
-"text": "Jam delapan lewat satu menit, dua juta orang login bersamaan. Jam delapan lewat dua...",
-"b": null,
-"t": 0.4,
-"d": 4.952,
-"subs": [
-[
-"Jam delapan lewat satu menit,",
-0.026,
-1.272
-],
-[
-"dua juta orang login bersamaan.",
-1.272,
-3.281
-],
-[
-"Jam delapan lewat dua...",
-3.281,
-5.202
-]
-],
-"fx": "alarm"
+"fx": "mic"
 },
 {
 "sp": "O",
-"text": "Error 503. Layanan sedang rapat.",
-"b": null,
-"t": 5.852,
-"d": 2.924,
+"text": "Modal naik? Anggap saja rezeki petani. Senyum ikhlas sekarang, Bos. Tepungnya menyusul belakangan.",
+"b": [
+"motivator",
+"Senyum ikhlas!"
+],
+"t": 20.347,
+"d": 6.517,
 "subs": [
 [
-"Error 503.",
-0.026,
-1.14
+"Modal naik?",
+0.027,
+0.564
 ],
 [
-"Layanan sedang rapat.",
-1.14,
-3.174
+"Anggap saja rezeki petani.",
+0.564,
+2.564
+],
+[
+"Senyum ikhlas sekarang,",
+2.564,
+4.211
+],
+[
+"Bos. Tepungnya menyusul belakangan.",
+4.211,
+6.767
 ]
 ],
-"fx": "glitch"
-},
-{
-"sp": "N",
-"text": "Servernya gosong. Harfiah. Ternyata ruangannya dipakai buat menghangatkan lemper.",
-"b": null,
-"t": 9.225,
-"d": 4.962,
-"subs": [
-[
-"Servernya gosong.",
-0.026,
-0.272
-],
-[
-"Harfiah. Ternyata ruangannya dipakai buat",
-0.272,
-3.663
-],
-[
-"menghangatkan lemper.",
-3.663,
-5.212
-]
-],
-"fx": "scratch"
+"fx": null
 }
 ]
 },
 {
-"type": "loket",
+"type": "warung",
+"props": {
+"title": "KEBUN SINGKONG",
+"owner": "petani",
+"ownerItem": "karung",
+"who": [
+"petani",
+"cilok"
+]
+},
+"hud": {
+"day": 58,
+"a": 545,
+"r": 110,
+"bb": 14,
+"br": 203,
+"pb": 22,
+"pr": 90
+},
+"pop": null,
+"start": 833,
+"end": 1554,
+"lines": [
+{
+"sp": "O",
+"text": "Dulu singkong kami dibeli tujuh ratus per kilo. Petani merugi, ladang kosong, saya tanam cabai pun gagal.",
+"b": [
+"petani",
+"Dulu Rp700/kg."
+],
+"t": 0.4,
+"d": 7.048,
+"subs": [
+[
+"Dulu singkong kami dibeli tujuh ratus per",
+0.027,
+2.343
+],
+[
+"kilo. Petani merugi, ladang kosong,",
+2.343,
+5.245
+],
+[
+"saya tanam cabai pun gagal.",
+5.245,
+7.298
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Pak Tani Singkong. Manusia di balik semua tepung ini. Dulu menderita pelan-pelan. Sekarang, katanya, baru bisa bernapas lega.",
+"b": null,
+"t": 7.948,
+"d": 8.76,
+"subs": [
+[
+"Pak Tani Singkong.",
+0.027,
+0.1
+],
+[
+"Manusia di balik semua tepung ini.",
+0.1,
+3.545
+],
+[
+"Dulu menderita pelan-pelan.",
+3.545,
+5.682
+],
+[
+"Sekarang, katanya, baru bisa bernapas lega.",
+5.682,
+9.01
+]
+],
+"fx": "chime"
+},
+{
+"sp": "O",
+"text": "Sekarang tiga ribu per kilo. Saya bisa tanam dua hektar. Dulu setengah hektar saja sudah nelangsa.",
+"b": [
+"petani",
+"Kini Rp3.000/kg."
+],
+"t": 17.158,
+"d": 6.24,
+"subs": [
+[
+"Sekarang tiga ribu per kilo.",
+0.027,
+1.709
+],
+[
+"Saya bisa tanam dua hektar.",
+1.709,
+3.236
+],
+[
+"Dulu setengah hektar saja sudah nelangsa.",
+3.236,
+6.49
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "panci",
 "props": {},
 "hud": {
-"day": 172,
-"a": 29000,
-"r": 343,
-"bb": 640,
-"br": 135,
-"pb": 1,
-"pr": 83
+"day": 60,
+"a": 550,
+"r": 110,
+"bb": 14,
+"br": 206,
+"pb": 22,
+"pr": 91
 },
 "pop": null,
-"start": 1830,
-"end": 2162,
+"start": 1554,
+"end": 2048,
 "lines": [
 {
-"sp": "N",
-"text": "Warga protes. Loket menempel pengumuman: untuk melaporkan gangguan aplikasi, silakan gunakan aplikasi.",
-"b": null,
+"sp": "O",
+"text": "Impor kami tutup, Bang. Yang untung petani kita sendiri, petani singkong Indonesia raya. Kalau impor masuk, yang senyum petani Thailand.",
+"b": [
+"motivator",
+"Impor ditutup!"
+],
 "t": 0.4,
-"d": 6.938,
+"d": 8.877,
 "subs": [
 [
-"Warga protes.",
-0.026,
-1.202
+"Impor kami tutup, Bang.",
+0.027,
+1.327
 ],
 [
-"Loket menempel pengumuman:",
-1.202,
-2.754
+"Yang untung petani kita sendiri,",
+1.327,
+3.264
 ],
 [
-"untuk melaporkan gangguan aplikasi,",
-2.754,
-5.07
+"petani singkong Indonesia raya.",
+3.264,
+5.327
 ],
 [
-"silakan gunakan aplikasi.",
-5.07,
-7.188
+"Kalau impor masuk, yang senyum petani",
+5.327,
+8.293
+],
+[
+"Thailand.",
+8.293,
+9.127
 ]
 ],
-"fx": "stamp"
+"fx": "mic"
 },
 {
-"sp": "S",
-"text": "Pak! Kompor saya sudah kangen api!",
+"sp": "O",
+"text": "Sabar dikit ya, Bang. Insyaallah produksi akan naik. Singkong itu perlu delapan sampai dua belas bulan.",
 "b": [
-"sari",
-"Kompor saya kangen api!"
+"motivator",
+"Produksi akan naik!"
 ],
-"t": 7.738,
-"d": 2.674,
+"t": 9.827,
+"d": 5.977,
 "subs": [
 [
-"Pak! Kompor saya sudah kangen api!",
-0.026,
-2.924
+"Sabar dikit ya, Bang.",
+0.027,
+1.064
+],
+[
+"Insyaallah produksi akan naik.",
+1.064,
+2.8
+],
+[
+"Singkong itu perlu delapan sampai dua belas",
+2.8,
+5.522
+],
+[
+"bulan.",
+5.522,
+6.227
 ]
 ],
 "fx": null
@@ -398,118 +328,170 @@
 {
 "type": "stage",
 "props": {
-"screen": "klarif"
+"screen": "sabar"
 },
 "hud": {
-"day": 180,
-"a": 26000,
-"r": 342,
-"bb": 690,
-"br": 138,
-"pb": 1,
-"pr": 83
+"day": 62,
+"a": 552,
+"r": 110,
+"bb": 14,
+"br": 207,
+"pb": 21,
+"pr": 92
 },
 "pop": null,
-"start": 2162,
-"end": 2807,
+"start": 2048,
+"end": 2604,
+"lines": [
+{
+"sp": "O",
+"text": "Hadirin sekalian! Harga naik itu siklus. Natal, tahun baru, semua naik. Yang tidak naik cuma sabar kita. Jadi sabarnya ditambah.",
+"b": [
+"motivator",
+"Sabar ditambah!"
+],
+"t": 0.4,
+"d": 9.586,
+"subs": [
+[
+"Hadirin sekalian!",
+0.027,
+0.891
+],
+[
+"Harga naik itu siklus.",
+0.891,
+2.745
+],
+[
+"Natal, tahun baru, semua naik.",
+2.745,
+5.4
+],
+[
+"Yang tidak naik cuma sabar kita.",
+5.4,
+7.555
+],
+[
+"Jadi sabarnya ditambah.",
+7.555,
+9.836
+]
+],
+"fx": "fanfare"
+},
+{
+"sp": "N",
+"text": "Pidatonya panjang, tepuk tangannya sopan, tepungnya tetap tidak ada di paket. Tapi motivasinya level dewa.",
+"b": null,
+"t": 10.536,
+"d": 7.387,
+"subs": [
+[
+"Pidatonya panjang, tepuk tangannya sopan,",
+0.027,
+2.364
+],
+[
+"tepungnya tetap tidak ada di paket.",
+2.364,
+4.591
+],
+[
+"Tapi motivasinya level dewa.",
+4.591,
+7.637
+]
+],
+"fx": "blip"
+}
+]
+},
+{
+"type": "kosan",
+"props": {
+"mode": "hitung",
+"who": "cilok",
+"item": "timbangan"
+},
+"hud": {
+"day": 64,
+"a": 555,
+"r": 110,
+"bb": 14,
+"br": 208,
+"pb": 21,
+"pr": 93
+},
+"pop": null,
+"start": 2604,
+"end": 3165,
 "lines": [
 {
 "sp": "N",
-"text": "Tim Birokrasi langsung menggelar klarifikasi. Pertama: server tidak gosong, hanya terlalu bersemangat.",
+"text": "Di kamar hitung, Abang Cilok menimbang dua hal: karung petani yang lega, dan gerobaknya yang megap. Dua-duanya berat, dua-duanya benar.",
 "b": null,
 "t": 0.4,
-"d": 6.143,
+"d": 8.223,
 "subs": [
 [
-"Tim Birokrasi langsung menggelar",
-0.026,
-1.564
+"Di kamar hitung, Abang Cilok menimbang dua",
+0.027,
+2.301
 ],
 [
-"klarifikasi.",
-1.564,
-2.123
+"hal: karung petani yang lega,",
+2.301,
+4.164
 ],
 [
-"Pertama: server tidak gosong,",
-2.123,
-4.544
+"dan gerobaknya yang megap.",
+4.164,
+5.564
 ],
 [
-"hanya terlalu bersemangat.",
-4.544,
-6.393
+"Dua-duanya berat, dua-duanya benar.",
+5.564,
+8.473
 ]
 ],
-"fx": "stamp"
-},
-{
-"sp": "N",
-"text": "Klarifikasi kedua: yang gosong itu bukan server kami. Klarifikasi ketiga: klarifikasi kedua, mohon diabaikan.",
-"b": null,
-"t": 6.893,
-"d": 7.165,
-"subs": [
-[
-"Klarifikasi kedua: yang gosong itu bukan",
-0.026,
-2.34
-],
-[
-"server kami.",
-2.34,
-2.904
-],
-[
-"Klarifikasi ketiga: klarifikasi kedua,",
-2.904,
-5.974
-],
-[
-"mohon diabaikan.",
-5.974,
-7.415
-]
-],
-"fx": "stamp"
+"fx": "tick"
 },
 {
 "sp": "O",
-"text": "Klarifikasi keempat, sedang kami rapatkan.",
+"text": "Petani dulu tujuh ratus, sekarang tiga ribu. Saya senang buat Pak Tani. Tapi gerobak saya juga minta diselamatkan, Pak Motivator.",
 "b": [
-"hendro",
-"Sedang dirapatkan."
+"cilok",
+"Gerobakku juga!"
 ],
-"t": 14.458,
-"d": 2.626,
+"t": 9.073,
+"d": 8.996,
 "subs": [
 [
-"Klarifikasi keempat, sedang kami rapatkan.",
-0.026,
-2.876
-]
-],
-"fx": "mic"
-},
-{
-"sp": "S",
-"text": "Saya cuma mau masak air, Pak. Bukan masak alasan!",
-"b": [
-"sari",
-"Mau masak air, Pak!"
-],
-"t": 17.483,
-"d": 3.361,
-"subs": [
-[
-"Saya cuma mau masak air,",
-0.026,
-1.754
+"Petani dulu tujuh ratus,",
+0.027,
+1.709
 ],
 [
-"Pak. Bukan masak alasan!",
-1.754,
-3.611
+"sekarang tiga ribu.",
+1.709,
+3.073
+],
+[
+"Saya senang buat Pak Tani.",
+3.073,
+5.136
+],
+[
+"Tapi gerobak saya juga minta diselamatkan,",
+5.136,
+8.014
+],
+[
+"Pak Motivator.",
+8.014,
+9.246
 ]
 ],
 "fx": null
@@ -517,90 +499,160 @@
 ]
 },
 {
-"type": "klas",
-"props": {},
+"type": "warung",
+"props": {
+"title": "KEBUN SINGKONG",
+"owner": "petani",
+"ownerItem": "karung",
+"who": [
+"petani",
+"cilok"
+]
+},
 "hud": {
-"day": 190,
-"a": 23000,
-"r": 341,
-"bb": 702,
-"br": 141,
-"pb": 1,
-"pr": 84
+"day": 66,
+"a": 558,
+"r": 110,
+"bb": 14,
+"br": 210,
+"pb": 20,
+"pr": 94
 },
 "pop": null,
-"start": 2807,
-"end": 3279,
+"start": 3165,
+"end": 3672,
 "lines": [
 {
-"sp": "N",
-"text": "Sementara itu, klasemen anggaran makin panas. Divisi Rapat memimpin, disusul Perjalanan Dinas, lalu Divisi Trailer.",
-"b": null,
+"sp": "O",
+"text": "Panen rayanya katanya satu sampai dua bulan lagi, Nak. Sabar sedikit. Ladang saya sudah saya perluas dua kali lipat.",
+"b": [
+"petani",
+"Panen 1-2 bulan!"
+],
 "t": 0.4,
-"d": 6.939,
+"d": 8.199,
 "subs": [
 [
-"Sementara itu, klasemen anggaran makin",
-0.026,
-2.209
+"Panen rayanya katanya satu sampai dua bulan",
+0.027,
+2.942
 ],
 [
-"panas. Divisi Rapat memimpin,",
-2.209,
-4.096
+"lagi, Nak.",
+2.942,
+3.855
 ],
 [
-"disusul Perjalanan Dinas,",
-4.096,
-5.667
+"Sabar sedikit.",
+3.855,
+4.527
 ],
 [
-"lalu Divisi Trailer.",
-5.667,
-7.189
-]
-],
-"fx": "tick"
-},
-{
-"sp": "N",
-"text": "Divisi Programmer? Juru kunci. Anggarannya nol, karena lupa dibentuk.",
-"b": null,
-"t": 7.739,
-"d": 4.389,
-"subs": [
-[
-"Divisi Programmer?",
-0.026,
-0.772
+"Ladang saya sudah saya perluas dua kali",
+4.527,
+7.677
 ],
 [
-"Juru kunci.",
-0.772,
-1.921
-],
-[
-"Anggarannya nol, karena lupa dibentuk.",
-1.921,
-4.639
-]
-],
-"fx": "scratch"
-},
-{
-"sp": "S",
-"text": "Lho, yang buat gasnya di urutan berapa?",
-"b": null,
-"t": 12.629,
-"d": 2.453,
-"subs": [
-[
-"Lho, yang buat gasnya di urutan berapa?",
-0.026,
-2.703
+"lipat.",
+7.677,
+8.449
 ]
 ],
 "fx": null
+},
+{
+"sp": "N",
+"text": "Janji panen satu sampai dua bulan. Kedengarannya dekat. Tapi buat perut yang lapar tiap hari, dua bulan itu dua abad.",
+"b": null,
+"t": 9.099,
+"d": 7.2,
+"subs": [
+[
+"Janji panen satu sampai dua bulan.",
+0.027,
+1.782
+],
+[
+"Kedengarannya dekat.",
+1.782,
+3.082
+],
+[
+"Tapi buat perut yang lapar tiap hari,",
+3.082,
+5.482
+],
+[
+"dua bulan itu dua abad.",
+5.482,
+7.45
+]
+],
+"fx": "scratch"
+}
+]
+},
+{
+"type": "panci",
+"props": {},
+"hud": {
+"day": 68,
+"a": 560,
+"r": 110,
+"bb": 13,
+"br": 211,
+"pb": 20,
+"pr": 95
+},
+"pop": null,
+"start": 3672,
+"end": 4020,
+"lines": [
+{
+"sp": "O",
+"text": "Bang... senyum ikhlas itu gratis tidak, Pak?",
+"b": [
+"cilok",
+"Gratis tidak, Pak?"
+],
+"t": 0.4,
+"d": 3.041,
+"subs": [
+[
+"Bang... senyum ikhlas itu gratis tidak, Pak?",
+0.027,
+3.291
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Ikhlas itu gratis, Bang. Makanya dibagi-bagikan ke semua pedagang. Stoknya melimpah, tidak akan habis.",
+"b": [
+"motivator",
+"Ikhlas itu gratis."
+],
+"t": 3.941,
+"d": 6.965,
+"subs": [
+[
+"Ikhlas itu gratis, Bang.",
+0.027,
+1.491
+],
+[
+"Makanya dibagi-bagikan ke semua pedagang.",
+1.491,
+4.245
+],
+[
+"Stoknya melimpah, tidak akan habis.",
+4.245,
+7.215
+]
+],
+"fx": "mic"
 }
 ]
 },
@@ -608,122 +660,86 @@
 "type": "split",
 "props": {
 "l": [
-"rapat",
-{
-"title": "EVALUASI ERROR",
-"screen": "error",
-"mood": "panic"
-}
+"panci",
+{}
 ],
 "r": [
 "warung",
 {
+"title": "KEBUN SINGKONG",
+"owner": "petani",
+"ownerItem": "karung",
 "who": [
-"sari",
-"raka"
-],
-"hp": true,
-"gas": true
+"petani",
+"cilok"
+]
 }
 ],
-"lt": "KLARIFIKASI: 6x",
-"rt": "STOK GAS: ADA"
+"lt": "PEJABAT",
+"rt": "PETANI"
 },
 "hud": {
-"day": 215,
-"a": 19000,
-"r": 338,
-"bb": 711,
-"br": 150,
-"pb": 2,
-"pr": 88
+"day": 70,
+"a": 562,
+"r": 110,
+"bb": 13,
+"br": 212,
+"pb": 20,
+"pr": 96
 },
 "pop": null,
-"start": 3279,
-"end": 3870,
+"start": 4020,
+"end": 4431,
 "lines": [
 {
 "sp": "N",
-"text": "Raka menambah satu fitur: cek stok gas terdekat. Tanpa wajah, tanpa captcha, tanpa pelukan tabung.",
+"text": "Di kiri, motivator dari panci. Di kanan, petani dari ladang. Di tengah, gerobak cilok yang makin kurus bersama tepungnya.",
 "b": null,
 "t": 0.4,
-"d": 6.057,
+"d": 7.314,
 "subs": [
 [
-"Raka menambah satu fitur:",
-0.026,
-1.237
+"Di kiri, motivator dari panci.",
+0.027,
+1.691
 ],
 [
-"cek stok gas terdekat.",
-1.237,
-2.623
+"Di kanan, petani dari ladang.",
+1.691,
+3.882
 ],
 [
-"Tanpa wajah, tanpa captcha,",
-2.623,
-4.781
+"Di tengah, gerobak cilok yang makin kurus",
+3.882,
+6.483
 ],
 [
-"tanpa pelukan tabung.",
-4.781,
-6.307
+"bersama tepungnya.",
+6.483,
+7.564
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Dua orang baik, dua nasib terjepit, satu karung yang harganya tidak kenal ampun.",
+"b": null,
+"t": 8.164,
+"d": 4.882,
+"subs": [
+[
+"Dua orang baik, dua nasib terjepit,",
+0.027,
+2.182
+],
+[
+"satu karung yang harganya tidak kenal ampun.",
+2.182,
+5.132
 ]
 ],
 "fx": "chime"
-},
-{
-"sp": "N",
-"text": "Warung lapor stok, warga lihat peta, kompor menyala lagi. Selesai dalam satu malam.",
-"b": null,
-"t": 6.807,
-"d": 5.191,
-"subs": [
-[
-"Warung lapor stok, warga lihat peta,",
-0.026,
-2.044
-],
-[
-"kompor menyala lagi.",
-2.044,
-3.509
-],
-[
-"Selesai dalam satu malam.",
-3.509,
-5.441
-]
-],
-"fx": "blip"
-},
-{
-"sp": "N",
-"text": "Hari ke-215. Larangan warung dicabut. Katanya, itu memang bagian dari rencana.",
-"b": [
-"hendro",
-"Sesuai rencana."
-],
-"t": 12.398,
-"d": 6.358,
-"subs": [
-[
-"Hari ke-215.",
-0.026,
-1.763
-],
-[
-"Larangan warung dicabut.",
-1.763,
-3.307
-],
-[
-"Katanya, itu memang bagian dari rencana.",
-3.307,
-6.608
-]
-],
-"fx": "scratch"
 }
 ]
 }

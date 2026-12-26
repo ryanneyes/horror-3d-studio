@@ -1,107 +1,166 @@
 {
 "id": 4,
-"name": "MISTERI PAGAR BAMBU",
-"frames": 3718,
+"name": "OPERASI PASAR",
+"frames": 4375,
 "fps": 30,
 "missing": 0,
 "scenes": [
 {
-"type": "map",
+"type": "stage",
 "props": {
-"from": [
-430,
-150
-],
-"to": [
-500,
-170
-],
-"fence": 0.35
+"screen": "opspasar"
 },
 "hud": {
-"day": 96,
-"a": 51800,
-"r": 370,
-"bb": 1,
-"br": 89,
-"pb": 2,
-"pr": 71
+"day": 41,
+"a": 490,
+"r": 110,
+"bb": 17,
+"br": 172,
+"pb": 30,
+"pr": 74
 },
 "pop": null,
 "start": 0,
-"end": 571,
+"end": 641,
 "lines": [
 {
-"sp": "N",
-"text": "Hari ke-96. Laporan aneh masuk ke LAPOR.IN. Judulnya: Mas, lautnya kok dipagar?",
-"b": null,
+"sp": "O",
+"text": "Hadirin! Operasi pasar resmi dibuka. Paket sembako bersubsidi, harga normal seratus tiga puluh empat ribu, sekarang lima puluh ribu!",
+"b": [
+"motivator",
+"Paket Rp50.000!"
+],
 "t": 1.5,
-"d": 6.834,
+"d": 9.802,
 "subs": [
 [
-"Hari ke-96.",
-0.026,
-1.325
+"Hadirin! Operasi pasar resmi dibuka.",
+0.027,
+3.1
 ],
 [
-"Laporan aneh masuk ke LAPOR.IN.",
-1.325,
-3.544
+"Paket sembako bersubsidi,",
+3.1,
+5.036
 ],
 [
-"Judulnya: Mas, lautnya kok dipagar?",
-3.544,
-7.084
+"harga normal seratus tiga puluh empat ribu,",
+5.036,
+7.336
+],
+[
+"sekarang lima puluh ribu!",
+7.336,
+10.052
+]
+],
+"fx": "fanfare"
+},
+{
+"sp": "N",
+"text": "Penampilan pertamanya di panggung resmi. Nama panggungnya: Pejabat Motivator. Julukannya: manusia pengeras suara berjalan.",
+"b": null,
+"t": 11.852,
+"d": 8.668,
+"subs": [
+[
+"Penampilan pertamanya di panggung resmi.",
+0.027,
+2.073
+],
+[
+"Nama panggungnya: Pejabat Motivator.",
+2.073,
+5.073
+],
+[
+"Julukannya: manusia pengeras suara berjalan.",
+5.073,
+8.918
 ]
 ],
 "fx": "blip"
+}
+]
 },
+{
+"type": "swarm",
+"props": {
+"mode": "antreCilok",
+"n": 10
+},
+"hud": {
+"day": 44,
+"a": 495,
+"r": 110,
+"bb": 16,
+"br": 175,
+"pb": 30,
+"pr": 76
+},
+"pop": null,
+"start": 641,
+"end": 1142,
+"lines": [
 {
 "sp": "N",
-"text": "Raka cek dua kali. Kategorinya nggak ada, jadi dia bikin baru: Absurd.",
+"text": "Antreannya sepuluh orang, memanjang sampai ke gang sebelah. Ada yang bawa tas belanja, ada yang bawa bekal, ada yang bawa niat.",
 "b": null,
-"t": 8.734,
-"d": 4.691,
+"t": 0.4,
+"d": 8.141,
 "subs": [
 [
-"Raka cek dua kali.",
-0.026,
-0.833
+"Antreannya sepuluh orang,",
+0.027,
+1.464
 ],
 [
-"Kategorinya nggak ada,",
-0.833,
-2.193
+"memanjang sampai ke gang sebelah.",
+1.464,
+3.309
 ],
 [
-"jadi dia bikin baru: Absurd.",
-2.193,
-4.941
+"Ada yang bawa tas belanja,",
+3.309,
+5.355
+],
+[
+"ada yang bawa bekal, ada yang bawa niat.",
+5.355,
+8.391
 ]
 ],
-"fx": "type"
+"fx": null
 },
 {
-"sp": "S",
-"text": "Saya mau nyari kepiting, malah ketemu pagar! Panjangnya nggak habis-habis!",
-"b": null,
-"t": 13.775,
-"d": 4.4,
+"sp": "O",
+"text": "Paketnya murah, Bos. Tapi tepungnya tidak ikut, cabainya tidak ikut. Ini paket sembako, bukan paket harapan.",
+"b": [
+"cilok",
+"Tepungnya mana?"
+],
+"t": 8.991,
+"d": 7.063,
 "subs": [
 [
-"Saya mau nyari kepiting,",
-0.026,
-0.921
+"Paketnya murah, Bos.",
+0.027,
+1.291
 ],
 [
-"malah ketemu pagar!",
-0.921,
-2.456
+"Tapi tepungnya tidak ikut,",
+1.291,
+2.7
 ],
 [
-"Panjangnya nggak habis-habis!",
-2.456,
-4.65
+"cabainya tidak ikut.",
+2.7,
+3.927
+],
+[
+"Ini paket sembako, bukan paket harapan.",
+3.927,
+7.313
 ]
 ],
 "fx": null
@@ -109,75 +168,407 @@
 ]
 },
 {
-"type": "city",
+"type": "split",
 "props": {
-"focus": "coast",
-"fence": true
+"l": [
+"stage",
+{
+"screen": "opspasar"
+}
+],
+"r": [
+"warung",
+{
+"title": "GEROBAK CILOK",
+"owner": "cilok",
+"ownerItem": "cilok",
+"who": [
+"cilok",
+"bucireng"
+]
+}
+],
+"lt": "PAKET Rp50RB",
+"rt": "TANPA TAPIOKA"
 },
 "hud": {
-"day": 103,
-"a": 50500,
-"r": 367,
-"bb": 1,
-"br": 94,
-"pb": 2,
-"pr": 72
+"day": 47,
+"a": 500,
+"r": 110,
+"bb": 16,
+"br": 178,
+"pb": 28,
+"pr": 78
 },
 "pop": null,
-"start": 571,
-"end": 938,
+"start": 1142,
+"end": 1696,
 "lines": [
 {
 "sp": "N",
-"text": "Pagar bambu. Di laut. Berkilo-kilometer. Nggak ada papan nama, nggak ada yang merasa bangun.",
+"text": "Di kiri, paket lima puluh ribu disambut tepuk tangan. Di kanan, gerobak cilok menatap papan harga sambil pura-pura kuat.",
 "b": null,
 "t": 0.4,
-"d": 5.897,
+"d": 7.231,
 "subs": [
 [
-"Pagar bambu.",
-0.026,
-0.57
+"Di kiri, paket lima puluh ribu disambut",
+0.027,
+2.174
 ],
 [
-"Di laut. Berkilo-kilometer.",
-0.57,
-3.061
+"tepuk tangan.",
+2.174,
+2.727
 ],
 [
-"Nggak ada papan nama,",
-3.061,
-4.465
+"Di kanan, gerobak cilok menatap papan harga",
+2.727,
+6.07
 ],
 [
-"nggak ada yang merasa bangun.",
-4.465,
-6.147
+"sambil pura-pura kuat.",
+6.07,
+7.481
+]
+],
+"fx": "stamp"
+},
+{
+"sp": "O",
+"text": "Subsidi delapan puluh empat ribu lima ratus. Tapioka tidak termasuk. Cabai apalagi tidak. Baiklah, saya termasuk golongan menengah ke bawah... ke bawah banget.",
+"b": [
+"cilok",
+"Tidak termasuk."
+],
+"t": 8.081,
+"d": 9.728,
+"subs": [
+[
+"Subsidi delapan puluh empat ribu lima ratus.",
+0.027,
+2.218
+],
+[
+"Tapioka tidak termasuk.",
+2.218,
+3.091
+],
+[
+"Cabai apalagi tidak.",
+3.091,
+3.818
+],
+[
+"Baiklah, saya termasuk golongan menengah ke",
+3.818,
+8.014
+],
+[
+"bawah... ke bawah banget.",
+8.014,
+9.978
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "kosan",
+"props": {
+"mode": "hitung",
+"who": "cilok",
+"item": "uang"
+},
+"hud": {
+"day": 49,
+"a": 505,
+"r": 110,
+"bb": 16,
+"br": 181,
+"pb": 27,
+"pr": 80
+},
+"pop": null,
+"start": 1696,
+"end": 2284,
+"lines": [
+{
+"sp": "N",
+"text": "Hari keempat puluh sembilan. Karung menyentuh lima ratus lima ribu. Untungnya dua puluh tujuh ribu sehari, kalau dihitung serius, angkanya bisa minus.",
+"b": null,
+"t": 0.4,
+"d": 9.621,
+"subs": [
+[
+"Hari keempat puluh sembilan.",
+0.027,
+1.391
+],
+[
+"Karung menyentuh lima ratus lima ribu.",
+1.391,
+4.418
+],
+[
+"Untungnya dua puluh tujuh ribu sehari,",
+4.418,
+6.755
+],
+[
+"kalau dihitung serius,",
+6.755,
+8.227
+],
+[
+"angkanya bisa minus.",
+8.227,
+9.871
+]
+],
+"fx": "tick"
+},
+{
+"sp": "O",
+"text": "Saya tidak naikkan harga. Pembeli saya tetangga, bukan turis. Kalau cilok jadi tujuh ribu, tetangga saya pindah ke cireng... yang juga lagi tutup.",
+"b": [
+"cilok",
+"Harga tetap 5.000."
+],
+"t": 10.471,
+"d": 8.489,
+"subs": [
+[
+"Saya tidak naikkan harga.",
+0.027,
+1.3
+],
+[
+"Pembeli saya tetangga,",
+1.3,
+2.986
+],
+[
+"bukan turis.",
+2.986,
+3.727
+],
+[
+"Kalau cilok jadi tujuh ribu,",
+3.727,
+5.355
+],
+[
+"tetangga saya pindah ke cireng...",
+5.355,
+6.918
+],
+[
+"yang juga lagi tutup.",
+6.918,
+8.739
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "warung",
+"props": {
+"title": "GEROBAK CILOK",
+"owner": "cilok",
+"ownerItem": "cilok",
+"who": [
+"cilok",
+"bucireng"
+]
+},
+"hud": {
+"day": 51,
+"a": 510,
+"r": 110,
+"bb": 15,
+"br": 183,
+"pb": 26,
+"pr": 82
+},
+"pop": null,
+"start": 2284,
+"end": 2969,
+"lines": [
+{
+"sp": "N",
+"text": "Strategi terakhir: porsi dikecilkan. Dari dua puluh biji jadi lima belas. Pembeli melirik curiga, tapi dompetnya juga curiga.",
+"b": null,
+"t": 0.4,
+"d": 8.614,
+"subs": [
+[
+"Strategi terakhir: porsi dikecilkan.",
+0.027,
+2.2
+],
+[
+"Dari dua puluh biji jadi lima belas.",
+2.2,
+3.827
+],
+[
+"Pembeli melirik curiga,",
+3.827,
+6.727
+],
+[
+"tapi dompetnya juga curiga.",
+6.727,
+8.864
+]
+],
+"fx": "blip"
+},
+{
+"sp": "S",
+"text": "Ciloknya kok kecil, Bang? Ini edisi mini atau saya yang matanya membesar?",
+"b": [
+"bucireng",
+"Kok kecil, Bang?"
+],
+"t": 9.464,
+"d": 5.397,
+"subs": [
+[
+"Ciloknya kok kecil, Bang?",
+0.027,
+1.455
+],
+[
+"Ini edisi mini atau saya yang matanya",
+1.455,
+4.703
+],
+[
+"membesar?",
+4.703,
+5.647
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Itu bukan kecil, Bu. Itu cilok diet. Tepungnya lagi mahal, kenyalnya tetap maksimal.",
+"b": [
+"cilok",
+"Cilok diet."
+],
+"t": 15.361,
+"d": 6.804,
+"subs": [
+[
+"Itu bukan kecil, Bu.",
+0.027,
+1.345
+],
+[
+"Itu cilok diet.",
+1.345,
+3.009
+],
+[
+"Tepungnya lagi mahal,",
+3.009,
+4.782
+],
+[
+"kenyalnya tetap maksimal.",
+4.782,
+7.054
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "gang",
+"props": {
+"buyer": "nelayan",
+"koin": true
+},
+"hud": {
+"day": 53,
+"a": 520,
+"r": 110,
+"bb": 15,
+"br": 189,
+"pb": 25,
+"pr": 84
+},
+"pop": null,
+"start": 2969,
+"end": 3421,
+"lines": [
+{
+"sp": "N",
+"text": "Gang gelap makin ramai. Ada yang datang bawa koper, pulang bawa kantong cilok. Sistemnya sudah seperti bursa, tapi tidak ada layar.",
+"b": null,
+"t": 0.4,
+"d": 8.888,
+"subs": [
+[
+"Gang gelap makin ramai.",
+0.027,
+1.555
+],
+[
+"Ada yang datang bawa koper,",
+1.555,
+3.427
+],
+[
+"pulang bawa kantong cilok.",
+3.427,
+5.155
+],
+[
+"Sistemnya sudah seperti bursa,",
+5.155,
+7.255
+],
+[
+"tapi tidak ada layar.",
+7.255,
+9.138
 ]
 ],
 "fx": "boom"
 },
 {
-"sp": "N",
-"text": "Seminggu kemudian, pagarnya tambah panjang. Ternyata bambu lebih cepat tumbuh daripada aplikasi.",
-"b": null,
-"t": 6.697,
-"d": 4.899,
+"sp": "O",
+"text": "Selamat datang di bursa gang. Indeks hari ini: kenyal naik, dompet turun.",
+"b": [
+"cilok",
+"Indeks: kenyal naik."
+],
+"t": 9.738,
+"d": 4.68,
 "subs": [
 [
-"Seminggu kemudian, pagarnya tambah panjang.",
-0.026,
-2.096
+"Selamat datang di bursa gang.",
+0.027,
+1.427
 ],
 [
-"Ternyata bambu lebih cepat tumbuh daripada",
-2.096,
-4.486
+"Indeks hari ini: kenyal naik,",
+1.427,
+3.409
 ],
 [
-"aplikasi.",
-4.486,
-5.149
+"dompet turun.",
+3.409,
+4.93
 ]
 ],
 "fx": null
@@ -187,544 +578,167 @@
 {
 "type": "stage",
 "props": {
-"screen": "pers"
+"screen": "opspasar"
 },
 "hud": {
-"day": 106,
-"a": 49500,
-"r": 366,
-"bb": 1,
-"br": 96,
-"pb": 2,
-"pr": 72
+"day": 54,
+"a": 530,
+"r": 110,
+"bb": 15,
+"br": 194,
+"pb": 24,
+"pr": 86
 },
 "pop": null,
-"start": 938,
-"end": 1203,
+"start": 3421,
+"end": 3937,
 "lines": [
-{
-"sp": "N",
-"text": "Wartawan bertanya: ini pagar siapa?",
-"b": [
-"wartawan",
-"Ini pagar siapa, Pak?"
-],
-"t": 0.4,
-"d": 2.377,
-"subs": [
-[
-"Wartawan bertanya: ini pagar siapa?",
-0.026,
-2.627
-]
-],
-"fx": null
-},
 {
 "sp": "O",
-"text": "Kami belum bisa memastikan itu pagar. Bisa jadi, itu laut yang sedang berdiri.",
+"text": "Operasi pasar menjangkau lima ratus lima puluh pasar di seluruh republik fiktif ini. Tapiokanya belum, sabar dulu ya, saudara-saodara.",
 "b": [
-"hendro",
-"Laut yang berdiri."
+"motivator",
+"Sabar dulu ya."
 ],
-"t": 3.127,
-"d": 4.942,
-"subs": [
-[
-"Kami belum bisa memastikan itu pagar.",
-0.026,
-1.798
-],
-[
-"Bisa jadi, itu laut yang sedang berdiri.",
-1.798,
-5.192
-]
-],
-"fx": "scratch"
-}
-]
-},
-{
-"type": "quad",
-"props": {},
-"hud": {
-"day": 120,
-"a": 47000,
-"r": 362,
-"bb": 1,
-"br": 104,
-"pb": 2,
-"pr": 73
-},
-"pop": null,
-"start": 1203,
-"end": 1906,
-"lines": [
-{
-"sp": "N",
-"text": "Dimulailah prosedur resmi. Kementerian Pesisir Seremonial menulis ke Badan Perbambuan: ini bambu, berarti urusan kalian.",
-"b": null,
 "t": 0.4,
-"d": 7.074,
+"d": 8.269,
 "subs": [
 [
-"Dimulailah prosedur resmi.",
-0.026,
-1.123
+"Operasi pasar menjangkau lima ratus lima",
+0.027,
+1.895
 ],
 [
-"Kementerian Pesisir Seremonial menulis ke",
-1.123,
-3.741
+"puluh pasar di seluruh republik fiktif ini.",
+1.895,
+3.855
 ],
 [
-"Badan Perbambuan: ini bambu,",
-3.741,
-5.763
+"Tapiokanya belum, sabar dulu ya,",
+3.855,
+7.231
 ],
 [
-"berarti urusan kalian.",
-5.763,
-7.324
-]
-],
-"fx": "stamp"
-},
-{
-"sp": "N",
-"text": "Badan Perbambuan membalas: bambunya di laut, silakan ke Direktorat Ombak.",
-"b": null,
-"t": 7.774,
-"d": 4.093,
-"subs": [
-[
-"Badan Perbambuan membalas:",
-0.026,
-1.14
-],
-[
-"bambunya di laut, silakan ke Direktorat",
-1.14,
-3.767
-],
-[
-"Ombak.",
-3.767,
-4.343
-]
-],
-"fx": "stamp"
-},
-{
-"sp": "N",
-"text": "Direktorat Ombak: ombaknya sehat, yang sakit pagarnya. Teruskan ke Kantor Pagar.",
-"b": null,
-"t": 12.167,
-"d": 5.03,
-"subs": [
-[
-"Direktorat Ombak: ombaknya sehat,",
-0.026,
-2.026
-],
-[
-"yang sakit pagarnya.",
-2.026,
-3.307
-],
-[
-"Teruskan ke Kantor Pagar.",
-3.307,
-5.28
-]
-],
-"fx": "stamp"
-},
-{
-"sp": "N",
-"text": "Kantor Pagar menjawab: kami cuma pegang pagar darat. Lalu suratnya dikirim balik ke kementerian pertama.",
-"b": null,
-"t": 17.497,
-"d": 5.31,
-"subs": [
-[
-"Kantor Pagar menjawab:",
-0.026,
-0.833
-],
-[
-"kami cuma pegang pagar darat.",
-0.833,
-2.649
-],
-[
-"Lalu suratnya dikirim balik ke kementerian",
-2.649,
-4.943
-],
-[
-"pertama.",
-4.943,
-5.56
-]
-],
-"fx": "stamp"
-}
-]
-},
-{
-"type": "loket",
-"props": {
-"mode": "pesisir"
-},
-"hud": {
-"day": 128,
-"a": 46000,
-"r": 360,
-"bb": 1,
-"br": 107,
-"pb": 2,
-"pr": 73
-},
-"pop": null,
-"start": 1906,
-"end": 2533,
-"lines": [
-{
-"sp": "N",
-"text": "Nelayan yang mau protes, disuruh antre di loket. Syaratnya: surat pengantar, materai, dan pas foto laut ukuran tiga kali empat.",
-"b": null,
-"t": 0.4,
-"d": 7.595,
-"subs": [
-[
-"Nelayan yang mau protes,",
-0.026,
-1.061
-],
-[
-"disuruh antre di loket.",
-1.061,
-2.263
-],
-[
-"Syaratnya: surat pengantar,",
-2.263,
-4.518
-],
-[
-"materai, dan pas foto laut ukuran tiga kali",
-4.518,
-7.291
-],
-[
-"empat.",
-7.291,
-7.845
-]
-],
-"fx": "stamp"
-},
-{
-"sp": "S",
-"text": "Lautnya disuruh pakai kemeja, Pak?",
-"b": [
-"sari",
-"Laut pakai kemeja?"
-],
-"t": 8.395,
-"d": 1.669,
-"subs": [
-[
-"Lautnya disuruh pakai kemeja, Pak?",
-0.026,
-1.919
-]
-],
-"fx": null
-},
-{
-"sp": "N",
-"text": "Formulir pengaduan pagarnya ada. Tapi harus diambil sendiri. Lokasinya, di balik pagar.",
-"b": null,
-"t": 10.514,
-"d": 5.418,
-"subs": [
-[
-"Formulir pengaduan pagarnya ada.",
-0.026,
-1.404
-],
-[
-"Tapi harus diambil sendiri.",
-1.404,
-3.018
-],
-[
-"Lokasinya, di balik pagar.",
-3.018,
-5.668
-]
-],
-"fx": "scratch"
-},
-{
-"sp": "O",
-"text": "Formulirnya gratis. Perahu ke sananya, bayar.",
-"b": null,
-"t": 16.332,
-"d": 3.912,
-"subs": [
-[
-"Formulirnya gratis.",
-0.026,
-1.386
-],
-[
-"Perahu ke sananya, bayar.",
-1.386,
-4.162
-]
-],
-"fx": "mic"
-}
-]
-},
-{
-"type": "swarm",
-"props": {
-"mode": "surat"
-},
-"hud": {
-"day": 137,
-"a": 44500,
-"r": 357,
-"bb": 1,
-"br": 111,
-"pb": 2,
-"pr": 74
-},
-"pop": null,
-"start": 2533,
-"end": 2784,
-"lines": [
-{
-"sp": "N",
-"text": "Surat itu berkeliling 41 hari, dapat 19 stempel, dan sekarang lebih berpengalaman dari sebagian pegawainya.",
-"b": null,
-"t": 0.4,
-"d": 7.324,
-"subs": [
-[
-"Surat itu berkeliling 41 hari,",
-0.026,
-1.781
-],
-[
-"dapat 19 stempel, dan sekarang lebih",
-1.781,
-4.966
-],
-[
-"berpengalaman dari sebagian pegawainya.",
-4.966,
-7.574
-]
-],
-"fx": "tick"
-}
-]
-},
-{
-"type": "term",
-"props": {
-"mode": "peta"
-},
-"hud": {
-"day": 141,
-"a": 44000,
-"r": 355,
-"bb": 1,
-"br": 118,
-"pb": 2,
-"pr": 77
-},
-"pop": null,
-"start": 2784,
-"end": 3264,
-"lines": [
-{
-"sp": "N",
-"text": "Raka? Dia bikin peta pagar. Warga foto, titiknya muncul. Dua hari selesai.",
-"b": null,
-"t": 0.4,
-"d": 4.777,
-"subs": [
-[
-"Raka? Dia bikin peta pagar.",
-0.026,
-1.97
-],
-[
-"Warga foto, titiknya muncul.",
-1.97,
-3.281
-],
-[
-"Dua hari selesai.",
-3.281,
-5.027
-]
-],
-"fx": "type"
-},
-{
-"sp": "N",
-"text": "Hasilnya: pagar itu membentuk kotak-kotak rapi. Dan di atas kertas, kotak lautnya ternyata sudah bersertifikat.",
-"b": null,
-"t": 5.527,
-"d": 6.25,
-"subs": [
-[
-"Hasilnya: pagar itu membentuk kotak-kotak",
-0.026,
-2.435
-],
-[
-"rapi. Dan di atas kertas,",
-2.435,
-4.14
-],
-[
-"kotak lautnya ternyata sudah bersertifikat.",
-4.14,
-6.5
-]
-],
-"fx": "scratch"
-},
-{
-"sp": "S",
-"text": "Lha, sertifikat laut? Ikannya bayar kontrakan?",
-"b": null,
-"t": 12.228,
-"d": 3.094,
-"subs": [
-[
-"Lha, sertifikat laut?",
-0.026,
-1.447
-],
-[
-"Ikannya bayar kontrakan?",
-1.447,
-3.344
-]
-],
-"fx": null
-}
-]
-},
-{
-"type": "city",
-"props": {
-"focus": "coast",
-"fence": true,
-"bongkar": true
-},
-"hud": {
-"day": 155,
-"a": 41000,
-"r": 349,
-"bb": 1,
-"br": 126,
-"pb": 3,
-"pr": 81
-},
-"pop": null,
-"start": 3264,
-"end": 3718,
-"lines": [
-{
-"sp": "N",
-"text": "Begitu petanya viral, pagarnya dibongkar. Pakai seremoni, ada potong pita. Pitanya diikat di bambu.",
-"b": null,
-"t": 0.4,
-"d": 6.088,
-"subs": [
-[
-"Begitu petanya viral,",
-0.026,
-0.939
-],
-[
-"pagarnya dibongkar.",
-0.939,
-2.088
-],
-[
-"Pakai seremoni, ada potong pita.",
-2.088,
-4.36
-],
-[
-"Pitanya diikat di bambu.",
-4.36,
-6.338
-]
-],
-"fx": "fanfare"
-},
-{
-"sp": "O",
-"text": "Berkat gerak cepat kami, misteri ini selesai.",
-"b": null,
-"t": 6.838,
-"d": 2.95,
-"subs": [
-[
-"Berkat gerak cepat kami,",
-0.026,
-1.211
-],
-[
-"misteri ini selesai.",
-1.211,
-3.2
+"saudara-saodara.",
+7.231,
+8.519
 ]
 ],
 "fx": "mic"
 },
 {
 "sp": "N",
-"text": "Pembuat pagarnya? Masih misteri. Stempelnya? Lengkap.",
+"text": "Sabar dulu. Dua kata yang selalu muncul kalau tepung tidak ikut paket. Heroik, tapi tidak mengenyangkan.",
 "b": null,
-"t": 10.188,
-"d": 3.997,
+"t": 9.219,
+"d": 7.381,
 "subs": [
 [
-"Pembuat pagarnya?",
-0.026,
-0.702
+"Sabar dulu.",
+0.027,
+1.3
 ],
 [
-"Masih misteri.",
-0.702,
-1.825
+"Dua kata yang selalu muncul kalau tepung",
+1.3,
+3.698
 ],
 [
-"Stempelnya?",
-1.825,
-3.053
+"tidak ikut paket.",
+3.698,
+4.527
 ],
 [
-"Lengkap.",
-3.053,
-4.247
+"Heroik, tapi tidak mengenyangkan.",
+4.527,
+7.631
 ]
 ],
-"fx": "stamp"
+"fx": "scratch"
+}
+]
+},
+{
+"type": "warung",
+"props": {
+"title": "LAPAK CIRENG",
+"owner": "bucireng",
+"ownerItem": "cilok",
+"who": [
+"bucireng",
+"cilok"
+]
+},
+"hud": {
+"day": 55,
+"a": 535,
+"r": 110,
+"bb": 15,
+"br": 197,
+"pb": 23,
+"pr": 88
+},
+"pop": null,
+"start": 3937,
+"end": 4375,
+"lines": [
+{
+"sp": "S",
+"text": "Saya buka lagi tiga hari seminggu, Bang. Hari lainnya saya buka puasa... puasa jualan maksudnya.",
+"b": [
+"bucireng",
+"Tiga hari seminggu."
+],
+"t": 0.4,
+"d": 6.131,
+"subs": [
+[
+"Saya buka lagi tiga hari seminggu,",
+0.027,
+2.118
+],
+[
+"Bang. Hari lainnya saya buka puasa...",
+2.118,
+4.427
+],
+[
+"puasa jualan maksudnya.",
+4.427,
+6.381
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Para pejuang aci bertahan dengan cara masing-masing. Yang penting bukan menyerah. Kalau menyerah, siapa yang goreng cirengnya?",
+"b": null,
+"t": 7.031,
+"d": 6.965,
+"subs": [
+[
+"Para pejuang aci bertahan dengan cara",
+0.027,
+1.802
+],
+[
+"masing-masing.",
+1.802,
+2.409
+],
+[
+"Yang penting bukan menyerah.",
+2.409,
+3.982
+],
+[
+"Kalau menyerah, siapa yang goreng cirengnya?",
+3.982,
+7.215
+]
+],
+"fx": null
 }
 ]
 }

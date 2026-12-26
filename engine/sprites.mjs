@@ -19,6 +19,10 @@ export const CAST = {
   pakrt: { n: 'PAK RT', skin: SK[2], hs: 'short', hair: '#6a6a7a', top: 'vest', c1: '#e98a2d', c2: '#ffe08a', pants: '#4a5068', st: 1 },
   wartawan: { n: 'WARTAWAN', skin: SK[1], hs: 'cap', hair: '#3a7bd5', top: 'vest', c1: '#7a7f55', c2: '#e9e3d0', pants: '#3b4468' },
   nelayan: { n: 'NELAYAN', skin: SK[3], hs: 'cone', hair: '#dcb35a', top: 'shirt', c1: '#5aa0d8', c2: '#ffffff', pants: '#38425e' },
+  cilok: { n: 'ABANG CILOK', skin: SK[2], hs: 'cap', hair: '#e5484d', top: 'apron', c1: '#c94f2e', c2: '#f6e3b4', pants: '#3a3f50' },
+  motivator: { n: 'PEJABAT MOTIVATOR', skin: SK[0], hs: 'slick', hair: '#2a2233', top: 'suit', c1: '#7b2d8b', c2: '#ffc93c', gl: 1, fat: 1 },
+  petani: { n: 'PAK TANI SINGKONG', skin: SK[3], hs: 'cone', hair: '#dcb35a', top: 'shirt', c1: '#4f9a4a', c2: '#ffffff', pants: '#6b4b2f' },
+  bucireng: { n: 'BU CIRENG', skin: SK[1], hs: 'hijab', hair: '#ff9540', top: 'apron', c1: '#d96a1e', c2: '#fff1d6', pants: '#7a3a12' },
 };
 for (let i = 0; i < 14; i++) CAST['p' + i] = { skin: SK[i % 4], hs: ['short', 'slick', 'bald', 'bob', 'hijab', 'bun', 'short'][i % 7], hair: i % 7 === 4 ? pick(['#5aa0d8', '#8fd18a', '#e8c15a'], i) : pick(['#2a2233', '#4a2f28', '#77778a'], i, 3), top: i % 5 === 3 ? 'batik' : 'suit', c1: pick(['#3b4a86', '#4a4f68', '#5b3a5e', '#2f6070', '#7a4032'], i, 5), c2: pick(['#e5484d', '#ffc93c', '#4fc95a', '#3ad6d0'], i, 7), gl: i % 4 === 1, fat: i % 3 === 0, st: i % 6 === 2 };
 for (let i = 0; i < 12; i++) CAST['w' + i] = { skin: SK[(i + 1) % 4], hs: ['short', 'hijab', 'cap', 'bun', 'messy', 'bob'][i % 6], hair: i % 6 === 1 ? pick(['#ffb14a', '#7fd4f5', '#c79bff'], i) : i % 6 === 2 ? pick(['#e5484d', '#3a7bd5'], i) : pick(['#2a2233', '#4a2f28', '#77778a'], i, 9), top: pick(['shirt', 'shirt', 'batik', 'hoodie'], i, 2), c1: pick(['#ff9540', '#4fc95a', '#5aa0d8', '#ffd45a', '#e06a8c', '#e9e3d0'], i, 4), c2: '#ffffff', pants: pick(['#3b4468', '#6b4b8a', '#5a4632'], i, 6) };
@@ -69,6 +73,11 @@ function draw(p, pose, st, mouth, blink, item) {
   if (item === 'hp') { rr(g, '#20253d', hx - 16, 58, 8, 13, 1); R(g, C.cyan, hx - 15, 60, 6, 9); }
   if (item === 'pack') { rr(g, '#c7633a', bx - 9, 55, 9, 20, 3); R(g, '#8f3f22', bx - 8, 62, 7, 2); }
   if (item === 'surat') { R(g, '#fff', hx - 2, hY - 8, 15, 11); line(g, C.lgrey, hx - 2, hY - 8, hx + 5, hY - 2); line(g, C.lgrey, hx + 12, hY - 8, hx + 5, hY - 2); R(g, C.red, hx + 4, hY - 4, 3, 3); }
+  if (item === 'cilok') { line(g, '#c98d4a', hx - 7, hY + 3, hx + 11, hY - 13, 2); ell(g, '#f6e3b4', hx + 1, hY - 5, 4, 4); ell(g, '#eec27f', hx + 6, hY - 9, 4, 4); ell(g, '#e8b06a', hx + 11, hY - 13, 4, 4); }
+  if (item === 'timbangan') { R(g, '#c78a1b', hx + 3, hY - 14, 3, 20); line(g, '#c78a1b', hx - 8, hY - 14, hx + 14, hY - 14, 2); line(g, '#8a6a10', hx - 8, hY - 14, hx - 9, hY - 6, 1); line(g, '#8a6a10', hx + 14, hY - 14, hx + 15, hY - 6, 1); ell(g, '#ffc93c', hx - 9, hY - 4, 6, 3); ell(g, '#ffc93c', hx + 15, hY - 4, 6, 3); ell(g, '#f6e3b4', hx - 9, hY - 7, 3, 3); }
+  if (item === 'karung') { rr(g, '#c9b48a', hx - 5, hY - 2, 17, 16, 4); R(g, '#a8905e', hx - 2, hY - 6, 11, 5); R(g, '#8d6a28', hx + 1, hY - 3, 11, 2); R(g, '#fff6e0', hx + 1, hY + 3, 11, 6); }
+  if (item === 'cabai') { for (let i = 0; i < 4; i++) { ell(g, '#e5484d', hx + 2, hY - 4 + i * 6, 3, 4); R(g, '#2b8a47', hx + 1, hY - 8 + i * 6, 3, 2); } }
+  if (item === 'uang') { for (let i = 0; i < 3; i++) { R(g, i === 1 ? '#7ddc86' : '#4fc95a', hx - 4 + i * 5, hY - 2 - i * 2, 12, 6); R(g, '#d8ffe0', hx - 2 + i * 5, hY - i * 2, 5, 3); } }
   return outline(g);
 }
 export const chibi = (id, pose = 'idle', st = 0, mouth = 0, blink = 0, item = '') => cache(`c|${id}|${pose}|${st % 12}|${mouth}|${blink}|${item}`, () => draw(CAST[id], pose, st % 12, mouth, blink, item));
