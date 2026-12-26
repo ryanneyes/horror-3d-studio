@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/glm-5.3-flash-free",
+  "permission": "allow",
+  "autoupdate": false,
+  "share": "disabled",
+  "instructions": [
+    ".agents/skills/remotion/SKILL.md",
+    ".agents/skills/remotion/3d.md",
+    ".agents/skills/remotion/flickering.md",
+    ".agents/skills/motion-craft/SKILL.md"
+  ]
+}

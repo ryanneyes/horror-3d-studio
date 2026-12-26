@@ -1,0 +1,118 @@
+{
+  "summary": {
+    "count": 10,
+    "meanDurationSec": 71.62,
+    "medianDurationSec": 71.15,
+    "min": 58.066,
+    "max": 88.933,
+    "resolutions": [
+      "720x1280"
+    ],
+    "kbps": [
+      275,
+      503
+    ]
+  },
+  "rows": [
+    {
+      "file": "ref_01.mp4",
+      "driveId": "1zb2z8fgCPfVnn-i9HIO4GgOA93-_nnMv",
+      "sizeBytes": 4437561,
+      "durationSec": 76.766,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 462
+    },
+    {
+      "file": "ref_02.mp4",
+      "driveId": "11vk5nG8KCKMqXRJbZcvRhgJkEcJOk1-3",
+      "sizeBytes": 2427616,
+      "durationSec": 58.066,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 334
+    },
+    {
+      "file": "ref_03.mp4",
+      "driveId": "1gRKspkRE1SqP13bbMGN2ue0xM58CJFjK",
+      "sizeBytes": 4560853,
+      "durationSec": 88.933,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 410
+    },
+    {
+      "file": "ref_04.mp4",
+      "driveId": "1tqVCq867gmHqwRFFTqov5tqg619WWriQ",
+      "sizeBytes": 2873834,
+      "durationSec": 64.199,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 358
+    },
+    {
+      "file": "ref_05.mp4",
+      "driveId": "13gpv8iNrNiHLLk2uAbiUu3k05mv3kkxa",
+      "sizeBytes": 2604156,
+      "durationSec": 65.533,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 318
+    },
+    {
+      "file": "ref_06.mp4",
+      "driveId": "13RzALc04WGvnxPB0t-o3JX-xi8Occl8_",
+      "sizeBytes": 5129004,
+      "durationSec": 82.199,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 499
+    },
+    {
+      "file": "ref_07.mp4",
+      "driveId": "1OqOoed5iQa4f18WPKMSUTsFdv-Yc5Z3J",
+      "sizeBytes": 2004759,
+      "durationSec": 58.366,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 275
+    },
+    {
+      "file": "ref_08.mp4",
+      "driveId": "1QnR9tQKsoKc8s1GTwu135iG1ofg0sZgC",
+      "sizeBytes": 4459473,
+      "durationSec": 77.599,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 460
+    },
+    {
+      "file": "ref_09.mp4",
+      "driveId": "1zzlZgFECTIop-8g1Zbg53nuTh2wOEd-g",
+      "sizeBytes": 3897455,
+      "durationSec": 61.966,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 503
+    },
+    {
+      "file": "ref_10.mp4",
+      "driveId": "1d-nneBfMVLIjhB0NiVGvCSWRp_9GD55Q",
+      "sizeBytes": 4285831,
+      "durationSec": 82.599,
+      "width": 1280,
+      "height": 720,
+      "aspect": 1.778,
+      "kbps": 415
+    }
+  ]
+}

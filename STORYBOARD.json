@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "title": "PINTU YANG TIDAK PERNAH ADA",
+    "subtitle": "Cerita pendek horor psikologis — arsipmalam",
+    "durationInFrames": 2520,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "genre": "urban legend psikologis / rumah kontrakan",
+    "language": "id-ID",
+    "voVoice": "id-ID-ArdiNeural",
+    "voRate": "-5%",
+    "voPitch": "-3Hz",
+    "createdFrom": "HORROR_ANALYSIS_REPORT.md",
+    "premise": "Seorang mahasiswa merantau menyewa kontrakan murah. Setiap tengah malam terdengar ketukan dari dinding kamar. Ia menandai dinding itu dengan kapur. Esok pagi, tanda kapurnya sudah berpindah ke sisi lain — seolah ada satu pintu lagi di dalam rumah yang tidak ada di denah. Pintu itu hanya terbuka kalau ia menutup matanya.",
+    "twist": "Ia menyadari yang mengetuk bukan dari dalam dinding, tapi dari dalam kepalanya sendiri — dan pintu itu kini di belakangnya.",
+    "rulesSignedOff": [
+      "single persistent ThreeCanvas",
+      "no useFrame / no Math.random",
+      "camera distance >= 4.2 units",
+      "entrance = opacity + translateY + scale",
+      "stagger 3-6 frames",
+      "idle breathing sin(frame*0.06)",
+      "5-layer stack",
+      "thumbnail frame 0-1 only",
+      "subtitle bottom 260px, word-by-word fade",
+      "branding badge + 4-icon watermark"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "name": "Kontrakan",
+      "startFrame": 0,
+      "durationInFrames": 270,
+      "cameraMove": "slow-creep-dolly",
+      "paletteMood": "ash + ember",
+      "bgNote": "Koridor sempit, satu bohlam berkedip deterministik, pintu kiri-kanan yang semuanya tertutup.",
+      "assets": ["front-door", "corridor-lamps", "wall-cracks"],
+      "vo": {
+        "lineId": "vo1",
+        "text": "Kontrakan itu murah. Terlalu murah untuk kota ini.",
+        "startFrame": 12,
+        "words": ["Kontrakan", "itu", "murah.", "Terlalu", "murah", "untuk", "kota", "ini."]
+      },
+      "holdFrames": 18,
+      "deadAirAfter": true,
+      "notes": "Judul + badge sudah ada dari frame 0. Kamera mulai z=14.4 -> 13.1."
+    },
+    {
+      "id": "dead_air_1",
+      "name": "Sunyi 1",
+      "startFrame": 270,
+      "durationInFrames": 48,
+      "cameraMove": "breath-only",
+      "paletteMood": "void + moon",
+      "bgNote": "Bohlam mati. Hanya fog dan rim bulan. Tidak ada VO sama sekali.",
+      "assets": ["fog-banks"],
+      "vo": null,
+      "holdFrames": 48,
+      "deadAirAfter": false,
+      "notes": "1.6 s jeda sunyi — menahan napas sebelum ketukan pertama."
+    },
+    {
+      "id": "knock",
+      "name": "Ketukan",
+      "startFrame": 318,
+      "durationInFrames": 342,
+      "cameraMove": "approach-wall",
+      "paletteMood": "ash + sick",
+      "bgNote": "Dinding kamar dengan tanda kapur berbentuk pintu. Bunyi ketukan tiga kali, sinkron dengan flash bulb.",
+      "assets": ["chalk-door", "wall-cracks", "lamp"],
+      "vo": {
+        "lineId": "vo2",
+        "text": "Tengah malam, ada yang mengetuk dari dalam dinding.",
+        "startFrame": 342,
+        "words": ["Tengah", "malam,", "ada", "yang", "mengetuk", "dari", "dalam", "dinding."]
+      },
+      "holdFrames": 20,
+      "deadAirAfter": false,
+      "notes": "Tiga ketukan: frame 360, 402, 444. SpotLight menyapu dinding."
+    },
+    {
+      "id": "dead_air_2",
+      "name": "Sunyi 2",
+      "startFrame": 660,
+      "durationInFrames": 60,
+      "cameraMove": "dead-still",
+      "paletteMood": "void",
+      "bgNote": "Layar hampir hitam total. Hanya grain. Ini jeda paling menegangkan.",
+      "assets": [],
+      "vo": null,
+      "holdFrames": 60,
+      "deadAirAfter": false,
+      "notes": "2.0 s tanpa cahaya hidup — spec §6 dead air."
+    },
+    {
+      "id": "chalk",
+      "name": "Tanda Kapur",
+      "startFrame": 720,
+      "durationInFrames": 360,
+      "cameraMove": "slow-creep-dolly",
+      "paletteMood": "bone + blood",
+      "bgNote": "Pagi pucat. Tanda kapur yang tadi di dinding kiri kini ada di dinding kanan. Tidak ada yang masuk.",
+      "assets": ["chalk-mark-moved", "window-cold-light", "dust"],
+      "vo": {
+        "lineId": "vo3",
+        "text": "Pagi harinya, tanda kapurku sudah pindah sisi.",
+        "startFrame": 748,
+        "words": ["Pagi", "harinya,", "tanda", "kapurku", "sudah", "pindah", "sisi."]
+      },
+      "holdFrames": 16,
+      "deadAirAfter": true,
+      "notes": "Reveal pindah sisi pada frame 940 dengan snap-fear kecil."
+    },
+    {
+      "id": "door",
+      "name": "Pintu Keenam",
+      "startFrame": 1080,
+      "durationInFrames": 420,
+      "cameraMove": "orbit-suspicious",
+      "paletteMood": "soot + blood",
+      "bgNote": "Di ujung koridor muncul satu pintu yang tidak ada di denah. Celahnya menyala merah redup. Ada mata mengintip.",
+      "assets": ["sixth-door", "eye-slit", "floor-boards"],
+      "vo": {
+        "lineId": "vo4",
+        "text": "Rumah ini cuma punya lima pintu. Malam itu, aku menghitung enam.",
+        "startFrame": 1120,
+        "words": ["Rumah", "ini", "cuma", "punya", "lima", "pintu.", "Malam", "itu,", "aku", "menghitung", "enam."]
+      },
+      "holdFrames": 22,
+      "deadAirAfter": false,
+      "notes": "Kamera orbit 0.18 rad bolak-balik. Mata muncul frame 1360."
+    },
+    {
+      "id": "dead_air_3",
+      "name": "Sunyi 3",
+      "startFrame": 1500,
+      "durationInFrames": 72,
+      "cameraMove": "dead-still",
+      "paletteMood": "void + blood-pin",
+      "bgNote": "Hanya satu titik merah di tengah frame — celah pintu. Kamera benar-benar diam.",
+      "assets": ["eye-slit-glow"],
+      "vo": null,
+      "holdFrames": 72,
+      "deadAirAfter": false,
+      "notes": "2.4 s sebelum klimaks. Paling panjang."
+    },
+    {
+      "id": "climax",
+      "name": "Klimaks",
+      "startFrame": 1572,
+      "durationInFrames": 408,
+      "cameraMove": "snap-push-in",
+      "paletteMood": "blood dominant",
+      "bgNote": "Pintu terbuka. Yang mengetuk bukan dari dalam dinding. Kamera terdorong masuk 3 frame, lalu diam.",
+      "assets": ["open-door", "silhouette", "eye-close-up", "sting-flash"],
+      "vo": {
+        "lineId": "vo5",
+        "text": "Yang mengetuk bukan dari dinding. Dia dari dalam kepalaku.",
+        "startFrame": 1620,
+        "words": ["Yang", "mengetuk", "bukan", "dari", "dinding.", "Dia", "dari", "dalam", "kepalaku."]
+      },
+      "holdFrames": 8,
+      "deadAirAfter": false,
+      "notes": "Sting pada frame 1968. Flash 3 frame (1968-1970). Setelah itu kamera diam total."
+    },
+    {
+      "id": "aftermath",
+      "name": "Sisa",
+      "startFrame": 1980,
+      "durationInFrames": 360,
+      "cameraMove": "slow-retreat",
+      "paletteMood": "void + bone",
+      "bgNote": "Kembali ke koridor kosong. Semua pintu tertutup. Satu pintu tambahan masih di ujung, sekarang sedikit terbuka.",
+      "assets": ["corridor-return", "door-ajar"],
+      "vo": {
+        "lineId": "vo6",
+        "text": "Sekarang, kalau kamu menutup mata, pintu itu ada di belakangmu.",
+        "startFrame": 2040,
+        "words": ["Sekarang,", "kalau", "kamu", "menutup", "mata,", "pintu", "itu", "ada", "di", "belakangmu."]
+      },
+      "holdFrames": 30,
+      "deadAirAfter": false,
+      "notes": "Kamera mundur pelan. VO pelan. Ambience turun 40%."
+    },
+    {
+      "id": "end",
+      "name": "Akhir",
+      "startFrame": 2340,
+      "durationInFrames": 180,
+      "cameraMove": "fade-void",
+      "paletteMood": "void",
+      "bgNote": "Fade ke void. Badge channel & watermark tetap. Tidak ada subtitle.",
+      "assets": [],
+      "vo": null,
+      "holdFrames": 180,
+      "deadAirAfter": false,
+      "notes": "Frame terakhir bukan hitam total — vignette + grain tetap hidup supaya thumbnail alternatif tidak kosong."
+    }
+  ],
+  "audio": {
+    "masterMix": "public/audio/horror_master_mix.mp3",
+    "narration": "public/audio/vo_id.mp3",
+    "voiceoverLines": [
+      { "id": "vo1", "startFrame": 12, "text": "Kontrakan itu murah. Terlalu murah untuk kota ini." },
+      { "id": "vo2", "startFrame": 342, "text": "Tengah malam, ada yang mengetuk dari dalam dinding." },
+      { "id": "vo3", "startFrame": 748, "text": "Pagi harinya, tanda kapurku sudah pindah sisi." },
+      { "id": "vo4", "startFrame": 1120, "text": "Rumah ini cuma punya lima pintu. Malam itu, aku menghitung enam." },
+      { "id": "vo5", "startFrame": 1620, "text": "Yang mengetuk bukan dari dinding. Dia dari dalam kepalaku." },
+      { "id": "vo6", "startFrame": 2040, "text": "Sekarang, kalau kamu menutup mata, pintu itu ada di belakangmu." }
+    ],
+    "sfx": [
+      { "id": "drone", "type": "sub-bass-ambient", "band": "55-85Hz", "startFrame": 0, "endFrame": 2520, "gainDb": -22 },
+      { "id": "riser_1", "type": "tension-riser", "startFrame": 240, "endFrame": 318, "gainDb": -14 },
+      { "id": "knock_1", "type": "knock", "startFrame": 360, "gainDb": -8 },
+      { "id": "knock_2", "type": "knock", "startFrame": 402, "gainDb": -6 },
+      { "id": "knock_3", "type": "knock", "startFrame": 444, "gainDb": -5 },
+      { "id": "riser_2", "type": "tension-riser", "startFrame": 1420, "endFrame": 1572, "gainDb": -13 },
+      { "id": "sting", "type": "creepy-sting", "startFrame": 1968, "gainDb": -3 },
+      { "id": "tail", "type": "reverse-reverb-tail", "startFrame": 1980, "gainDb": -18 }
+    ],
+    "loudnessTarget": { "integratedLufs": -14, "truePeakDbtp": -1 }
+  },
+  "thumbnail": {
+    "frames": [0, 1],
+    "title": "PINTU YANG",
+    "title2": "TIDAK PERNAH",
+    "title3": "ADA",
+    "rule": "visible only on frame 0 and 1; hidden from frame 2",
+    "note": "no subtitle in the cover, high-contrast bone title"
+  },
+  "branding": {
+    "channelLeft": "arsip",
+    "channelRight": "malam",
+    "badgePosition": { "top": 64, "right": 44 },
+    "watermark": { "top": "44%", "right": 32, "opacity": 0.22, "platforms": ["tiktok", "youtube", "instagram", "facebook"] }
+  }
+}

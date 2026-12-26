@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "PINTU YANG TIDAK PERNAH ADA",
+    "channel": "arsip malam",
+    "episode": "07",
+    "durationInFrames": 2520,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "language": "id",
+    "logline": "Seorang penghuni kontrakan menghitung lima pintu di denah rumahnya. Malam itu, di lorong, ia menghitung enam.",
+    "twist": "Pintu keenam bukan di rumah. Ia di dalam kepala narator — dan sekarang ada di belakang penonton.",
+    "designRule": "Satu baris narasi = satu aksi visual literal. Tidak ada baris yang hanya diucapkan.",
+    "structure": [
+      { "act": "I", "name": "KONTRAKAN", "from": 0, "to": 690, "purpose": "Membangun kesepian dan kecurigaan. Rumah terasa terlalu murah karena sesuatu." },
+      { "act": "II", "name": "HITUNG", "from": 690, "to": 1500, "purpose": "Pagi mengonfirmasi ada yang salah. Malam ini ia menghitung dan menemukan pintu ekstra." },
+      { "act": "III", "name": "BUKA", "from": 1500, "to": 2520, "purpose": "Reveal: yang mengetuk ada di dalam kepalanya. Ancaman berpindah ke penonton." }
+    ]
+  },
+
+  "scenes": [
+    {
+      "id": "S01",
+      "name": "THUMBNAIL / HOOK",
+      "startFrame": 0,
+      "durationInFrames": 150,
+      "act": "I",
+      "purpose": "Menjual tontonan dalam 0,5 detik pertama, lalu langsung masuk cerita tanpa jeda.",
+      "narration": null,
+      "visual": "Koridor kontrakan gelap dilihat dari ujung. Satu bohlam berayun pelan. Di ujung lorong, satu pintu punya celah merah tipis yang berdenyut seperti napas. Kamera sangat pelan mendorong masuk.",
+      "character": "Tidak ada. Kehadiran disarankan lewat celah pintu.",
+      "movement": "Bulb: pendulum 3,8 s (ayunan nyata, bukan sinus sempurna). Kabel: follow-through 6 frame. Celah pintu: denyut 1,1 Hz amplitudo 0,15. Debu: 220 partikel melayang naik 0,004 unit/frame.",
+      "camera": { "signature": "creep", "from": [0, 1.72, 9.2], "to": [0, 1.70, 7.4], "look": [0.1, 1.62, -14], "fov": [52, 49], "roll": 0, "tremor": 0.8 },
+      "transitionOut": { "type": "dip", "frames": 7 },
+      "audio": { "drone": "sub 48 Hz masuk di frame 0", "ambience": "ruang kosong, LPF 900 Hz", "sfx": [{ "frame": 0, "name": "room-tone-in" }, { "frame": 96, "name": "bulb-creak" }] },
+      "subtitle": "—",
+      "thumbnail": "Frame 0–1: judul besar 3 baris + CTA. Frame 2+: judul hilang total, langsung hook."
+    },
+
+    {
+      "id": "S02",
+      "name": "KAMAR — KONTRakan MURAH",
+      "startFrame": 150,
+      "durationInFrames": 300,
+      "act": "I",
+      "purpose": "Menunjukkan ruangan yang terlalu kecil untuk ditinggali dua orang — tapi ada dua gelas.",
+      "narration": {
+        "id": "vo1",
+        "text": "Kontrakan ini murah. Terlalu murah untuk kota ini.",
+        "direction": "Penasaran lalu waspada. Tekan kata 'murah' kedua. Berhenti 400 ms sebelum 'Terlalu'. Pitch turun 4 Hz di akhir."
+      },
+      "visual": "Kamar 3/4 dari sudut. Kasur tipis, koper belum dibuka, meja kecil dengan DUA gelas — satu berisi air, satu kering. Jendela kecil dengan teralis. Di dinding belakang: tanda kapur berbentuk pintu, samar.",
+      "character": "Tidak ada orang. Tapi ada jejak: koper, sandal menghadap pintu, gelas kedua.",
+      "movement": "Gelas kering: bergetar 0,4 px saat kata 'murah' (getaran bangunan). Koper: tutup bergerak 1,5° saat kamera lewat. Debu di kolom cahaya jendela: bergerak naik. Teralis: bayangan bergeser 2 px sepanjang shot (waktu berjalan).",
+      "camera": { "signature": "crane-turun", "from": [2.4, 2.15, 4.6], "to": [1.9, 1.62, 3.5], "look": [0.2, 1.25, -3.4], "fov": [50, 46], "roll": 0.6, "tremor": 0.5 },
+      "transitionOut": { "type": "dip", "frames": 6 },
+      "audio": { "ambience": "ruang dalam, jam dinding", "sfx": [{ "frame": 150, "name": "room-tone-in" }, { "frame": 232, "name": "glass-ting" }, { "frame": 300, "name": "clock-tick" }] },
+      "subtitle": "Kontrakan ini murah. | Terlalu murah untuk kota ini."
+    },
+
+    {
+      "id": "S03",
+      "name": "DENAH — LIMA PINTU",
+      "startFrame": 450,
+      "durationInFrames": 240,
+      "act": "I",
+      "purpose": "Menanam informasi plot yang nanti dibayar: rumah ini punya LIMA pintu. Penonton harus melihat dan menghitungnya.",
+      "narration": null,
+      "visual": "KERTAS DENAH dilihat dari atas (top-down ortografis), diletakkan di meja kayu. Garis-garis denah menyala biru tipis seperti tinta basah. Lima ikon pintu menyala BERURUTAN 1→2→3→4→5, masing-masing dengan angka kecil dan bunyi klik. Setelah pintu ke-5, kamera tetap diam 20 frame — memberi ruang bagi penonton menghitung sendiri. Lalu satu tetes darah jatuh ke kertas dan menutupi angka 5.",
+      "character": "Tidak ada. Tapi ada tangan yang menahan kertas di tepi frame (silhouette, tidak bergerak).",
+      "movement": "Tinta denah: 'tumbuh' dari tengah (mask radial 0→1). Ikon pintu: masing-masing muncul dengan scale 0.6→1 + overshoot 4%. Angka: fade+rise. Tetes darah: jatuh 9 frame, memantul 2×, menyebar 18 frame. Kertas: bergetar halus 0,3 px saat tetes jatuh.",
+      "camera": { "signature": "static-macro", "from": [0, 3.4, 0.02], "to": [0.02, 3.36, 0.02], "look": [0, 0.62, 0], "fov": [42, 40], "roll": -1.2, "tremor": 0.25 },
+      "transitionOut": { "type": "whip", "frames": 5 },
+      "audio": { "sfx": [{ "frame": 480, "name": "paper-slide" }, { "frame": 552, "name": "ink-write" }, { "frame": 642, "name": "tick-5" }, { "frame": 660, "name": "blood-drop" }, { "frame": 666, "name": "blood-splat" }] },
+      "subtitle": "—",
+      "note": "INI SCENE KUNCI. Tanpa scene ini, twist 'menghitung enam' tidak akan terasa. Lima klik pintu harus terdengar jelas."
+    },
+
+    {
+      "id": "S04",
+      "name": "MALAM PERTAMA — KETUKAN",
+      "startFrame": 690,
+      "durationInFrames": 330,
+      "act": "I",
+      "purpose": "Insiden pertama. Penonton harus merasakan lokasi suara: dari DALAM dinding, bukan dari pintu.",
+      "narration": {
+        "id": "vo2",
+        "text": "Malam pertama, ada yang mengetuk. Bukan dari pintu. Dari dalam dinding.",
+        "direction": "Suspense. Pelan. Pitch turun 6 Hz di 'dinding'. Jeda 600 ms sebelum 'Dari dalam' — jeda ini yang membuatnya menakutkan."
+      },
+      "visual": "Kamar gelap. Tanda kapur pintu di dinding belakang kini TERLIHAT JELAS karena bulan. Tiga ketukan: setiap ketukan membuat kapur bergetar dan serbuk kapur jatuh. Di ketukan ketiga, sebuah retakan menjalar dari tanda kapur ke arah kamera.",
+      "character": "Tidak ada. Ketukan adalah karakternya.",
+      "movement": "Tanda kapur: tiap ketukan scale [1.06, 0.94, 1] (squash) 6 frame. Serbuk: 40 partikel jatuh per ketukan. Retakan: menjalar progresif (scale Y 0→1) 22 frame setelah ketukan ke-3. Bulb: mati di ketukan ke-2, menyala kembali 14 frame kemudian (dramatis).",
+      "camera": { "signature": "push-in-slow", "from": [0.9, 1.68, 3.2], "to": [0.45, 1.56, 2.1], "look": [0.45, 1.48, -3.6], "fov": [48, 41], "roll": 0, "tremor": 1.1 },
+      "transitionOut": { "type": "dip", "frames": 8 },
+      "audio": { "sfx": [{ "frame": 738, "name": "knock-1" }, { "frame": 786, "name": "knock-2" }, { "frame": 834, "name": "knock-3" }, { "frame": 846, "name": "crack-split" }, { "frame": 900, "name": "chalk-dust" }] },
+      "subtitle": "Malam pertama, ada yang mengetuk. | Bukan dari pintu. Dari dalam dinding."
+    },
+
+    {
+      "id": "S05",
+      "name": "PAGI — TANDA BERPINDAH",
+      "startFrame": 1020,
+      "durationInFrames": 300,
+      "act": "II",
+      "purpose": "Konfirmasi bahwa ada sesuatu yang bergerak saat ia tidur. Kamar tidak berubah — hanya tandanya.",
+      "narration": {
+        "id": "vo3",
+        "text": "Pagi harinya, tanda kapurku pindah. Sendiri.",
+        "direction": "Dingin, datar, nyaris tanpa emosi — justru itu yang menakutkan. Range rendah. Kata 'Sendiri' 8 Hz lebih rendah, dan diucapkan setelah jeda 700 ms."
+      },
+      "visual": "Kamar yang SAMA, cahaya pagi dingin dari jendela. Tanda kapur sekarang di dinding KIRI, bukan kanan. Kamera pan pelan dari kanan ke kiri, memperlihatkan dinding kanan KOSONG, lalu menemukan tanda itu di kiri. Di lantai di bawah tanda: bercak kapur halus, tapi tidak ada jejak kaki menuju sana.",
+      "character": "Tidak ada.",
+      "movement": "Kamera pan 1,6 m. Teralis jendela: cahaya bergeser 4 px sepanjang shot. Debu: 160 partikel, densitas naik karena cahaya pagi. Bercak kapur: berdenyut sangat halus 0,5 Hz.",
+      "camera": { "signature": "pan-reveal", "from": [2.6, 1.74, 3.0], "to": [-1.3, 1.70, 2.4], "look": [1.5, 1.42, -3.5], "lookTo": [-1.35, 1.40, -3.5], "fov": [50, 50], "roll": 0, "tremor": 0.4 },
+      "transitionOut": { "type": "match-cut", "frames": 3, "note": "tanda kapur di frame terakhir = tanda kapur frame pertama lorong" },
+      "audio": { "ambience": "pagi, burung jauh LPF 2.5k, sangat pelan", "sfx": [{ "frame": 1020, "name": "morning-in" }, { "frame": 1180, "name": "chalk-scuff" }] },
+      "subtitle": "Pagi harinya, tanda kapurku pindah. | Sendiri."
+    },
+
+    {
+      "id": "S06",
+      "name": "LIMA PINTU — HITUNG",
+      "startFrame": 1320,
+      "durationInFrames": 330,
+      "act": "II",
+      "purpose": "Membayar scene denah. Penonton MENGHITUNG bersama narator. Ini momen paling penting di babak II.",
+      "narration": {
+        "id": "vo4",
+        "text": "Denahnya cuma lima pintu. Malam itu, aku hitung enam.",
+        "direction": "Menghitung. Percepatan saat menghitung (rate 152→160), lalu MELAMBAT drastis di 'enam' (rate 118). Pitch turun 12 Hz di 'enam'. Jeda 800 ms sebelum 'enam'."
+      },
+      "visual": "Lorong dari posisi berdiri. Kamera berjalan menyusuri pintu. Setiap pintu yang dilewati menyala angka di atasnya: 1, 2, 3, 4, 5 — angka muncul sinkron dengan kata hitungan di voice-over. Setelah pintu ke-5, kamera MELANJUT 2 meter lebih jauh dari denah, dan di sana ada pintu ke-6 TANPA angka. Kamera berhenti. Jeda panjang. Lalu pintu ke-6 itu bergeser 2 cm — seolah baru saja ditutup.",
+      "character": "Tidak ada. Tapi gerak kamera = tubuh narator berjalan (bob 2 cm per langkah, 26 frame/langkah).",
+      "movement": "Angka 1–5: muncul dengan scale 1.3→1 + fade, hilang setelah 28 frame. Pohon pintu: masing-masing berderit 3° saat kamera lewat (follow-through). Pintu ke-6: bergeser 2 cm pada frame 1580 dengan easing 'back' (anticipation 3 frame sebelumnya).",
+      "camera": { "signature": "walk-tracking", "from": [0, 1.66, 6.0], "to": [0, 1.62, -6.5], "look": [0, 1.55, -16], "fov": [54, 46], "roll": 0, "tremor": 1.4, "bob": { "amp": 0.022, "period": 26 } },
+      "transitionOut": { "type": "push-through", "frames": 10 },
+      "audio": { "sfx": [{ "frame": 1350, "name": "footstep-1" }, { "frame": 1400, "name": "count-1" }, { "frame": 1440, "name": "count-2" }, { "frame": 1478, "name": "count-3" }, { "frame": 1516, "name": "count-4" }, { "frame": 1554, "name": "count-5" }, { "frame": 1600, "name": "door-shift" }] },
+      "subtitle": "Denahnya cuma lima pintu. | Malam itu, aku hitung enam."
+    },
+
+    {
+      "id": "S07",
+      "name": "PINTU KEENAM — MATA",
+      "startFrame": 1650,
+      "durationInFrames": 270,
+      "act": "III",
+      "purpose": "Kepastian bahwa ada sesuatu di balik pintu yang tidak ada di denah.",
+      "narration": null,
+      "visual": "Close-up pintu ke-6. Celahnya menyala merah. Di dalam celah: satu mata terbuka, melihat ke arah penonton. Mata itu tidak berkedip selama 4 detik — lalu berkedip sekali, sangat pelan, dan setelah berkedip pupilnya LEBIH BESAR.",
+      "character": "Mata (CanvasTexture).",
+      "movement": "Mata: pupil 0,34→0,42 setelah kedip. Kelopak: kedipan 9 frame (bukan 2 frame — kedipan lambat lebih menakutkan). Cahaya celah: denyut 0,9 Hz. Debu di depan pintu: bergerak MENJAUH dari celah (angin keluar).",
+      "camera": { "signature": "dolly-zoom", "from": [0.2, 1.62, -1.2], "to": [0.22, 1.60, -4.6], "look": [0.24, 1.58, -8.2], "fov": [44, 34], "roll": 1.8, "tremor": 0.6 },
+      "transitionOut": { "type": "eye-blink", "frames": 8 },
+      "audio": { "sfx": [{ "frame": 1650, "name": "breath-in" }, { "frame": 1760, "name": "eye-open-soft" }, { "frame": 1880, "name": "blink" }] },
+      "subtitle": "—",
+      "note": "Dolly-zoom di sini: kamera maju sambil fov menyempit → latar terasa 'menekan' ke dalam. Ini yang membuat mata terasa dekat."
+    },
+
+    {
+      "id": "S08",
+      "name": "REVEAL — BUKAN DI DINDING",
+      "startFrame": 1920,
+      "durationInFrames": 300,
+      "act": "III",
+      "purpose": "Twist. Kata 'kepalaku' harus terlihat, bukan hanya terdengar: pintu berpindah dari lorong ke dalam ruang gelap yang berbentuk tengkorak.",
+      "narration": {
+        "id": "vo5",
+        "text": "Yang mengetuk bukan dari dinding. Dia dari dalam kepalaku.",
+        "direction": "Reveal dramatis. Bisikan. Jeda 900 ms sebelum 'Dia dari dalam kepalaku'. Volume turun 2 dB, pitch 32, range 40 (bisikan = range sempit)."
+      },
+      "visual": "Pintu ke-6 yang sama, tapi latarnya BERGESER: dinding lorong larut menjadi void hitam dengan bentuk rongga tengkorak yang samar (dibentuk dari partikel debu, bukan mesh). Pintu kini mengapung di dalam rongga itu. Saat kata 'kepalaku', pintu MEMBUKA dan yang keluar bukan cahaya — tapi kegelapan yang membanjiri frame, disertai satu kedipan mata raksasa.",
+      "character": "Rongga tengkorak dari partikel (bukan wajah).",
+      "movement": "Partikel membentuk rongga: 380 titik, morph dari posisi acak → posisi tengkorak selama 90 frame (easing 'creep'). Pintu: membuka 0→1 dengan anticipation. Kegelapan: plane hitam scale 0→1.4 dari dalam pintu, 18 frame.",
+      "camera": { "signature": "static-terror", "from": [0.1, 1.60, -5.4], "to": [0.1, 1.58, -5.9], "look": [0.1, 1.58, -9.5], "fov": [38, 33], "roll": 0, "tremor": 0.35 },
+      "transitionOut": { "type": "dip", "frames": 6 },
+      "audio": { "ambience": "kepala: derau dalam 40–200 Hz, tidak ada ruang", "sfx": [{ "frame": 1920, "name": "whisper-in" }, { "frame": 2140, "name": "door-open-deep" }, { "frame": 2178, "name": "void-rush" }] },
+      "subtitle": "Yang mengetuk bukan dari dinding. | Dia dari dalam kepalaku."
+    },
+
+    {
+      "id": "S09",
+      "name": "STING / AFTERMATH",
+      "startFrame": 2220,
+      "durationInFrames": 240,
+      "act": "III",
+      "purpose": "Melepas ketegangan, lalu menanam ancaman terakhir pada penonton.",
+      "narration": {
+        "id": "vo6",
+        "text": "Sekarang, tiap aku pejamkan mata, pintu itu ada di belakangku.",
+        "direction": "Dingin, menghilang. Paling lambat dari semua baris. Volume turun 3 dB di 5 kata terakhir, seolah menjauh."
+      },
+      "visual": "Kembali ke lorong, tapi SEKARANG kamera berputar 180° — penonton melihat ke belakang. Di sana ada pintu ke-6 yang tadi. Hanya saja sekarang pintunya ADA DI DEPAN kamera, dan celahnya menyala. Kamera memutar pelan selama 5 detik penuh agar penonton sempat berpikir 'jangan berputar'.",
+      "character": "Tidak ada.",
+      "movement": "Rotasi kamera 180° (yaw) dengan easing 'creep', 150 frame. Bulb lorong: menyala semua saat kamera mencapai 180° (reveal). Pintu: celah berdenyut makin cepat (0,9 → 1,6 Hz).",
+      "camera": { "signature": "yaw-reveal", "from": [0, 1.62, -9.0], "to": [0, 1.62, -9.0], "lookFrom": [0, 1.60, -19], "lookTo": [0, 1.60, 2], "fov": [48, 48], "roll": 0, "tremor": 0.5, "yawFrames": 150 },
+      "transitionOut": { "type": "dip", "frames": 24 },
+      "audio": { "ambience": "lorong kembali", "sfx": [{ "frame": 2220, "name": "air-return" }, { "frame": 2300, "name": "footstep-turn" }, { "frame": 2360, "name": "bulbs-on" }, { "frame": 2400, "name": "pulse-fast" }] },
+      "subtitle": "Sekarang, tiap aku pejamkan mata, | pintu itu ada di belakangku."
+    },
+
+    {
+      "id": "S10",
+      "name": "END CARD",
+      "startFrame": 2460,
+      "durationInFrames": 60,
+      "act": "III",
+      "purpose": "Penutup bersih, mengundang tontonan berikutnya.",
+      "narration": null,
+      "visual": "Void. Hanya badge channel + watermark + satu baris kecil: 'arsip malam · episode berikutnya'. Grain dan vignette tetap hidup (tidak hitam total).",
+      "character": "Tidak ada.",
+      "movement": "Teks: fade in 12 frame, lalu fade out 10 frame. Grain tetap bergerak.",
+      "camera": { "signature": "static-breath", "from": [0, 1.62, -9.0], "to": [0, 1.62, -9.0], "look": [0, 1.60, -19], "fov": [48, 48], "roll": 0, "tremor": 0.2 },
+      "transitionOut": null,
+      "audio": { "sfx": [{ "frame": 2460, "name": "final-tone" }] },
+      "subtitle": "—"
+    }
+  ],
+
+  "audioMap": {
+    "layers": {
+      "L1_drone": "sub 48 Hz + detuned 49.5 Hz, masuk frame 0, keluar frame 2460",
+      "L2_ambience": "3 lapis berganti: ruang (frame 0-690), lorong (690-1920), kepala (1920-2220), lorong-return (2220-2460)",
+      "L3_foley": "ketukan, kapur, langkah, derit pintu, tetes darah",
+      "L4_risers": "swell 40 frame sebelum tiap impact",
+      "L5_vo": "6 baris, gain -6 dB relatif"
+    },
+    "loudnessTarget": { "integrated": -14, "truePeak": -1 }
+  },
+
+  "branding": {
+    "channelLeft": "arsip",
+    "channelRight": "malam",
+    "badgePosition": { "top": 64, "right": 44 },
+    "watermark": { "top": "44%", "right": 32, "opacity": 0.22, "platforms": ["tiktok", "youtube", "instagram", "facebook"] }
+  },
+
+  "qualityGates": {
+    "maxSubtitleCharsPerLine": 32,
+    "minCameraDistance": 4.2,
+    "maxRollDegrees": 7,
+    "maxTransitionFrames": 24,
+    "minWordGapVariationRatio": 3.0
+  }
+}
