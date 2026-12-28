@@ -130,7 +130,7 @@
           "lines": [
             { "sp": "N", "t": "Hari ke-114. Keajaiban kecil terjadi: DUA BAR. Warga bersorak seperti mendengar pengumuman penting.", "p": 0.45 },
             { "sp": "O", "t": "Dua bar! Tambah satu lagi kita pingsan bahagia!", "b": ["bima", "DUA BAR!"], "fx": "fanfare", "p": 0.5 },
-            { "sp": "O", "t": "Jangan pingsan di bukit. Turunnya jauh, ambulansnya sinyalnya juga satu bar.", "b": ["teknisi", "Turunnya jauh"], "p": 0.5 },
+            { "sp": "O", "t": "Jangan pingsan di bukit. Turunnya jauh, nanti bar-nya ikut turun juga.", "b": ["teknisi", "Turunnya jauh"], "p": 0.5 },
             { "sp": "N", "t": "Tiga menit kemudian: satu bar lagi. Kegembiraan desa memang tidak boleh terlalu lama. Nanti dikira curang.", "p": 0.5 }
           ] },
         { "type": "desa", "props": { "tod": "malam" }, "hud": { "day": 120, "a": 1, "r": 31, "bb": 64, "br": 28, "pb": 245, "pr": 47 },
