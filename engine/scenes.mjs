@@ -68,7 +68,7 @@ const SCR = {
   raka(X, x, y, w, h) { const { G, t } = X; G.text('TIM MAGANG', x + w / 2, y + 12, { a: 'c', s: 16, c: C.cyan }); G.text(X.since(1) > 3 ? '1,5' : X.since(1) > 1.6 ? '1' : '?', x + w / 2, y + 44, { a: 'c', s: 48 }); G.text('ORANG (TERMASUK KIPAS)', x + w / 2, y + 112, { a: 'c', s: 8, c: C.gold, al: X.since(1) > 3 ? 1 : 0 }); },
   menang(X, x, y, w, h) { const { G, t } = X, g = G.w; for (let i = 0; i < 16; i++) { const a = i * .3927 + t * .3; line(g, i % 2 ? '#33407e' : '#28336c', x + w / 2, y + 70, x + w / 2 + Math.cos(a) * 170, y + 70 + Math.sin(a) * 90, 12); } G.text('PEMENANG', x + w / 2, y + 18, { a: 'c', s: 16, c: C.gold, o: C.ink }); G.text('TIM', x + w / 2, y + 48, { a: 'c', s: 24, o: C.ink }); G.text('MAGANG', x + w / 2, y + 80, { a: 'c', s: 32, c: C.cyan, o: C.ink }); },
   jilid2(X, x, y, w, h) { const { G, t } = X; if (X.since(1) < 0) { G.text('...', x + w / 2, y + 60, { a: 'c', s: 24 }); return; } const u = back(seg(X.since(1), .2, .8)); G.text('APLIKASI', x + w / 2, y + 12, { a: 'c', s: 16 }); G.text('JILID 2', x + w / 2, y + 40, { a: 'c', s: 36 * u | 0 || 1, c: C.gold }); G.text('Rp 250 MILIAR', x + w / 2, y + 92, { a: 'c', s: 16, c: C.red }); G.text('UNTUK INTEGRASI', x + w / 2, y + 118, { a: 'c', s: 8 }); },
-  harga(X, x, y, w, h) { const { G, t } = X, g = G.w; G.text('PAPAN HARGA PERACIAN', x + w / 2, y + 10, { a: 'c', s: 13, c: C.gold }); [['TAPIOKA 1 KG', 'Rp23.000', '+187%', C.red], ['KARUNG 25 KG', 'Rp575.000', '+219%', C.gold], ['CABAI MERAH', 'Rp110.000', '+57%', C.orange]].forEach(([n, v, p, c], i) => { const yy = y + 42 + i * 34; G.text(n, x + 14, yy, { s: 12 }); G.text(v, x + w - 12, yy, { s: 12, a: 'r', c: fl(t * 2 + i) % 2 ? c : '#ffffff' }); G.text(p, x + w - 12, yy + 15, { f: 'skb', s: 8, a: 'r', c: C.red }); R(g, '#26305e', x + 12, yy + 26, w - 24, 2); ell(g, C.red, x + 20 + (fl(t * 3) % 10), yy + 22, 3, 3); }); G.text('*per 1 kg. sabar ya.', x + 12, y + h - 16, { f: 'pj', s: 8, c: C.lgrey }); },
+  harga(X, x, y, w, h) { const { G, t } = X, g = G.w; G.text('PAPAN HARGA PERACIAN', x + w / 2, y + 10, { a: 'c', s: 16, c: C.gold }); [['TAPIOKA 1 KG', 'Rp23.000', '+187%', C.red], ['KARUNG 25 KG', 'Rp575.000', '+219%', C.gold], ['CABAI KERITING', 'Rp110.000', '+57%', C.orange]].forEach(([n, v, p, c], i) => { const yy = y + 42 + i * 34; G.text(n, x + 14, yy, { s: 12 }); G.text(v, x + w - 12, yy, { s: 12, a: 'r', c: fl(t * 2 + i) % 2 ? c : '#ffffff' }); G.text(p, x + w - 12, yy + 15, { f: 'skb', s: 8, a: 'r', c: C.red }); R(g, '#26305e', x + 12, yy + 26, w - 24, 2); ell(g, C.red, x + 20 + (fl(t * 3) % 10), yy + 22, 3, 3); }); G.text('*per 1 kg. sabar ya.', x + w - 12, y + h - 16, { f: 'pj', s: 8, a: 'r', c: C.lgrey }); },
   sabar(X, x, y, w, h) { const { G, t } = X, u = back(seg(t, .3, 1)); G.text('SENYUM IKHLAS', x + w / 2, y + 26, { a: 'c', s: 20 * u | 0 || 1, c: C.gold }); G.text('DEMI PETANI SINGKONG', x + w / 2, y + 58, { a: 'c', s: 13 }); G.text('*modal naik? anggap rezeki petani', x + w / 2, y + 86, { a: 'c', f: 'pj', s: 9, c: C.red }); G.text('— PEJABAT MOTIVATOR —', x + w / 2, y + 104, { a: 'c', f: 'skb', s: 8, c: C.lgrey }); },
   timbang(X, x, y, w, h) { const { G, t } = X, g = G.w, cx = x + w / 2, tilt = Math.round(Math.sin(t * .9) * 7); G.text('TIMBANGAN EMAS RESMI', cx, y + 8, { a: 'c', s: 12, c: C.gold }); R(g, '#c78a1b', cx - 2, y + 34, 4, 84); R(g, '#8a6a10', cx - 22, y + 116, 44, 6); const lx = cx - 92, rx = cx + 92, ly = y + 40 - tilt, ry = y + 40 + tilt; line(g, '#ffc93c', lx, ly, rx, ry, 3); for (const [px, py, lab, val] of [[lx, ly, 'CILOK', 'Rp5 RB'], [rx, ry, 'KARUNG', 'Rp575 RB']]) { line(g, '#c78a1b', px, py, px - 16, py + 26, 1); line(g, '#c78a1b', px, py, px + 16, py + 26, 1); ell(g, '#ffc93c', px, py + 28, 20, 6); G.text(lab, px, py - 16, { a: 'c', f: 'skb', s: 8, c: px < cx ? C.cyan : C.red }); G.text(val, px, py + 36, { a: 'c', s: 8, c: C.white }); } for (let i = 0; i < 3; i++) ell(g, '#f6e3b4', lx - 10 + i * 10, ly + 22, 4, 4); R(g, '#c9b48a', rx - 16, ry + 12, 32, 18); R(g, '#a8905e', rx - 8, ry + 5, 16, 8); },
   opspasar(X, x, y, w, h) { const { G } = X, u = back(seg(X.t, .3, 1)); G.text('OPERASI PASAR', x + w / 2, y + 10, { a: 'c', s: 16, c: C.gold }); G.text('PAKET SEMBAKO BERSUBSIDI', x + w / 2, y + 36, { a: 'c', f: 'skb', s: 8, c: C.lgrey }); G.text('HARGA NORMAL', x + w / 2, y + 54, { a: 'c', f: 'skb', s: 8 }); G.text('Rp134.500', x + w / 2, y + 66, { a: 'c', s: 12, c: C.lgrey }); G.text('Rp50.000', x + w / 2, y + 84, { a: 'c', s: 32 * u | 0 || 1, c: C.green }); G.text('DISUBSIDI Rp84.500', x + w / 2, y + 118, { a: 'c', s: 8, c: C.gold }); G.text('*tapioka & cabai tidak termasuk', x + w / 2, y + 132, { a: 'c', f: 'pj', s: 8, c: C.red }); },
@@ -102,7 +102,7 @@ function warung(X) {
   if (p.gas) for (let i = 0; i < 6; i++) g.drawImage(tabung(), 208 + i * 26, 250); if (p.semen) for (let i = 0; i < 4; i++) { const x = 210 + (i % 3) * 34, y = 262 - fl(i / 3) * 14; R(g, C.ink, x - 1, y - 1, 34, 16); R(g, '#c9ccd6', x, y, 32, 14); G.text('SEMEN', x + 16, y + 3, { a: 'c', f: 'skb', s: 7, c: C.ink }); }
   const other = p.who[1]; if (other === 'raka') { X.actor('raka', 470, 300, { flip: 1, item: p.hp ? 'hp' : '' }); if (nt) { R(g, C.ink, 418, 288, 26, 11); R(g, '#fff', 419, 289, 24, 9); R(g, C.gold, 421, 287, 20, 3); if (X.since(X.L.length - 2) < 1) for (let i = 0; i < 3; i++) R(g, 'rgba(255,255,255,.7)', 424 + i * 6, 280 - ((t * 9 + i * 5) % 12), 1, 5); } }
   else { X.actor(other, 474, 300, { flip: 1, item: p.semen ? '' : p.hp ? 'hp' : '' }); X.crowd('w3', 548, 304, 3, p.hp ? 'cheer' : 'idle'); X.crowd('w7', 596, 296, 5, 'idle'); }
-  if (p.pothole) { ell(g, '#3a3f50', 118, 304, 46, 9); ell(g, '#22252f', 118, 305, 40, 6); X.plate(X.day > 340 ? 'LUBANG (7 THN)' : 'LUBANG (6 THN)', 118, 280, 'red'); }
+  ell(g, '#3a3f50', 118, 304, 46, 9); ell(g, '#22252f', 118, 305, 40, 6); if (!p.semen) X.plate(X.day > 340 ? 'LUBANG (7 THN)' : 'LUBANG (6 THN)', 118, 280, 'red');
   if (p.semen) { X.plate('IZIN SEMEN?', 118, 280, X.since(3) > 0 ? 'red' : 'dark'); X.crowd('p1', 60, 300, 1, 'talk', 'map'); }
 }
 // ---------- TENDA ----------
@@ -146,7 +146,7 @@ function gang(X) {
   for (let i = 0; i < 12; i++) R(g, '#1a2440', i * 56, 0, 2, H);
   R(g, '#232c42', 96, 84, 96, 220); R(g, '#232c42', 452, 84, 96, 220);
   R(g, '#2c3852', 0, 300, W, 60);
-  panel(g, 236, 84, 168, 46, 'dark');
+  panel(g, 236, 84, 168, 46, 'iron');
   G.text('GANG GELAP', 320, 94, { a: 'c', s: 12, c: '#8fd8ff' });
   G.text('khusus cilok Rp5.000', 320, 110, { a: 'c', f: 'pj', s: 9, c: C.lgrey });
   if (p.focus) { R(g, 'rgba(255,214,74,.14)', 70, 60, 500, 240); R(g, C.gold, 70, 60, 500, 4); }
@@ -165,7 +165,7 @@ function panci(X) {
   R(g, '#5a3a28', 0, 0, W, 300); R(g, '#6f4a34', 0, 240, W, 60);
   for (let i = 0; i < 16; i++) R(g, '#4c2f20', i * 42, 0, 2, 240);
   R(g, '#3a3f50', 0, 262, W, 98);
-  panel(g, 60, 60, 170, 36, 'dark'); G.text('PANCI PENGUKUS', 145, 70, { a: 'c', s: 12, c: C.gold }); G.text('edisi 100 hari', 145, 84, { a: 'c', f: 'pj', s: 9, c: C.lgrey });
+  panel(g, 60, 60, 170, 36, 'iron'); G.text('PANCI PENGUKUS', 145, 70, { a: 'c', s: 12, c: C.gold }); G.text('edisi 100 hari', 145, 84, { a: 'c', f: 'pj', s: 9, c: C.lgrey });
   const px = 250, py = 214, rise = Math.round((1 - up) * 46);
   X.actor('motivator', 320, py + 8 + rise, { pose: up >= 1 ? 'up' : 'idle', item: 'mic' });
   rr(g, '#8b8fa8', px, py, 140, 62, 8); R(g, '#c7ccd8', px, py, 140, 10);
@@ -181,7 +181,6 @@ function heli(X) {
   const { G, t, p } = X, g = G.w;
   for (let i = 0; i < 24; i++) R(g, ['#7fd4f5', '#9be0f8', '#b8ebfa', '#d6f5fb'][fl(i / 6)], 0, i * 10, W, 10);
   for (let i = 0; i < 8; i++) { const cx = (hash(i, 1) * W + t * 6) % (W + 120) - 60, cy = 30 + hash(i, 2) * 60; ell(g, '#fff', cx, cy, 22, 8); ell(g, '#fff', cx + 18, cy - 4, 16, 7); }
-  R(g, '#9be0f8', 0, 240, W, 48);
   R(g, '#5da648', 0, 288, W, 72); for (let i = 0; i < 60; i++) R(g, '#4c8a3a', hash(i, 3) * W, 292 + hash(i, 4) * 60, 5, 2);
   const hx = 110 + (t * 24) % 500, hy = 66 + Math.round(Math.sin(t * 1.3) * 3);
   R(g, C.ink, hx - 84, hy - 18, 8, 24);
@@ -189,10 +188,10 @@ function heli(X) {
   R(g, C.ink, hx - 84, hy - 8, 44, 7);
   rr(g, '#e5484d', hx - 44, hy - 14, 88, 30, 8); R(g, '#c22f37', hx - 44, hy + 8, 88, 8);
   rr(g, '#8fd8ff', hx + 8, hy - 10, 32, 16, 4); R(g, 'rgba(255,255,255,.5)', hx + 12, hy - 8, 12, 5);
+  X.actor('motivator', hx + 22, hy + 14, { item: 'cilok' });
   const rot = fl(t * 40) % 2; R(g, C.ink, hx - 60, hy - 22 - rot * 2, 120, 4); R(g, C.ink, hx - 2, hy - 18, 4, 6);
   line(g, '#8b8fa8', hx - 26, hy + 16, hx - 32, hy + 24, 2); line(g, '#8b8fa8', hx + 26, hy + 16, hx + 32, hy + 24, 2); R(g, '#8b8fa8', hx - 38, hy + 24, 76, 3);
-  X.actor('motivator', hx + 24, hy + 8, { item: 'cilok' });
-  if (p.banner) { panel(g, 180, 150, 280, 26, 'red'); G.text('SENYUM IKHLAS!', 320, 158, { a: 'c', s: 12, c: '#ffffff' }); }
+  if (p.banner) { panel(g, 180, 150, 280, 26, 'gold'); G.text('SENYUM IKHLAS!', 320, 158, { a: 'c', s: 12, c: C.ink }); }
   X.actor('cilok', 150, 296, { pose: 'panic', item: '' });
   X.actor('bucireng', 212, 300, { pose: 'cheer', item: 'cilok' });
   for (let i = 0; i < 5; i++) X.crowd('w' + i, 285 + i * 52, 302, i + 2, 'up');
@@ -216,7 +215,7 @@ function swarm(X) {
     G.text('CILOK 5RB', 120, 182, { a: 'c', s: 8, c: C.white });
     ell(g, '#f6e3b4', 84, 206, 6, 6); ell(g, '#eec27f', 102, 206, 6, 6); ell(g, '#e8b06a', 120, 206, 6, 6); ell(g, '#eec27f', 138, 206, 6, 6); ell(g, '#f6e3b4', 156, 206, 6, 6);
     X.actor('cilok', 120, 292, { pose: 'idle', item: 'cilok' });
-    const ids = ['sari', 'nelayan', 'warga1', 'pakrt', 'raka', 'wartawan'];
+    const ids = ['sari', 'nelayan', 'budi', 'farmer', 'raka', 'provider'];
     for (let i = 0; i < (p.n || 6); i++) { const x = 252 + i * 52, y = 292 + (i % 2) * 14; X.actor(ids[i % ids.length], x, y, { pose: 'idle', item: 'uang', dir: -1 }); }
     if (p.pot) { rr(g, '#8b8fa8', 196, 244, 44, 24, 4); R(g, '#c7ccd8', 196, 244, 44, 6); for (let i = 0; i < 4; i++) { const u = (t * .8 + i * .25) % 1; g.globalAlpha = 1 - u; R(g, '#e8fbff', 204 + i * 8, 236 - u * 18, 3, 8); g.globalAlpha = 1; } }
     return;
@@ -253,4 +252,292 @@ function split(X) {
 import { thumb } from './thumb.mjs';
 import { phone, term, chart, klas, parch } from './screens.mjs';
 CAST.petugas = { ...CAST.p5, hs: 'short' };
-export const SC = { rapat, kosan, stage, warung, tenda, loket, server, gang, panci, heli, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb };
+// ---------- EP3: helper & lokasi daerah ----------
+function skyB(g, tod = 'siang', t = 0) {
+  const pals = {
+    pagi: ['#6fb7e8', '#9fd4f2', '#cfeafb', '#ffd9a8', '#ffe3b3', '#dff2c8'],
+    siang: ['#5db9f2', '#7fd4f5', '#9be0f8', '#b8ebfa', '#d6f5fb', '#eafbf5'],
+    sore: ['#5a6ad0', '#8a6ad0', '#d06a8a', '#ff9a6a', '#ffb27a', '#ffd9a8'],
+    malam: ['#141a44', '#1b2354', '#262f6a', '#35407f', '#2c3568', '#232a55']
+  }, pal = pals[tod] || pals.siang;
+  for (let i = 0; i < 30; i++) R(g, pal[fl(i / 5)], 0, i * 10, W, 10);
+  if (tod === 'malam') {
+    for (let i = 0; i < 46; i++) if (hash(i, 7) > .35) R(g, hash(i, 8) > .7 ? '#ffe9a0' : '#ffffff', hash(i, 3) * W, hash(i, 4) * 150, 2, 2);
+    ell(g, '#f8f3d8', 560, 52, 17, 17); ell(g, pal[1], 552, 46, 14, 14);
+  } else {
+    const sx = tod === 'siang' ? 520 : tod === 'pagi' ? 120 : 540, sy = tod === 'siang' ? 46 : tod === 'pagi' ? 120 : 130;
+    ell(g, '#fff2a0', sx, sy, tod === 'sore' ? 26 : 20, tod === 'sore' ? 26 : 20);
+    ell(g, tod === 'sore' ? '#ff9a4a' : '#ffd84a', sx, sy, tod === 'sore' ? 20 : 15, tod === 'sore' ? 20 : 15);
+    g.globalAlpha = .9;
+    for (let i = 0; i < 6; i++) { const cx = ((hash(i, 11) * 760 + t * (2 + i)) % 780) - 70, cy = 30 + hash(i, 12) * 90; ell(g, '#ffffff', cx, cy, 22 + hash(i, 13) * 16, 8); ell(g, '#ffffff', cx + 16, cy + 3, 18, 7); ell(g, '#ffffff', cx - 18, cy + 4, 15, 6); }
+    g.globalAlpha = 1;
+  }
+}
+function hillsL(g, seed, base, amp, col) {
+  const stp = 16;
+  for (let x = 0; x < W; x += stp) { const h = amp * (.35 + .65 * hash(fl(x / stp) + seed * 31, seed)); R(g, col, x, base - h, stp + 1, h + (302 - base)); }
+}
+function groundB(g, y, c1, c2) {
+  R(g, c1, 0, y, W, H - y); R(g, c2, 0, y, W, 5);
+  for (let i = 0; i < 70; i++) R(g, c2, hash(i, 21) * W, y + 6 + hash(i, 22) * Math.max(4, H - y - 10), 5, 2);
+}
+function treeS(g, x, y, s, ty = 0) {
+  R(g, '#6b4a2b', x - 3 * s, y - 26 * s, 6 * s, 26 * s);
+  if (ty === 1) { for (let i = 0; i < 4; i++) { const w = 30 * s - i * 6 * s; R(g, i % 2 ? '#2f7d3a' : '#3f9a4a', x - w / 2, y - (26 + i * 9) * s, w, 9 * s); } R(g, '#6b4a2b', x - 1.5 * s, y - 64 * s, 3 * s, 6 * s); }
+  else if (ty === 2) { for (let i = 0; i < 6; i++) { const a = i * 1.05; line(g, '#3f9a4a', x, y - 30 * s, x + Math.cos(a) * 20 * s, y - 38 * s + Math.sin(a) * 5 * s, 2); } ell(g, '#a87848', x - 5 * s, y - 26 * s, 3, 3); ell(g, '#a87848', x + 5 * s, y - 24 * s, 3, 3); }
+  else { ell(g, '#2f7d3a', x, y - 36 * s, 20 * s, 15 * s); ell(g, '#4f9a4a', x - 12 * s, y - 28 * s, 13 * s, 10 * s); ell(g, '#6ab84a', x + 12 * s, y - 30 * s, 13 * s, 10 * s); ell(g, '#8fd18a', x - 4 * s, y - 42 * s, 8 * s, 6 * s); }
+}
+function housePapan(g, x, y, w, malam) {
+  const h = 46;
+  for (let i = 0; i < 5; i++) R(g, i % 2 ? '#7a4a2b' : '#8a5a35', x - 12 + i * 6, y - h - 4 - i * 4, w + 24 - i * 12, 5);
+  R(g, '#b07a45', x, y - h, w, h);
+  for (let i = 1; i < fl(w / 9); i++) R(g, '#96633a', x + i * 9, y - h, 1, h);
+  R(g, '#5a3a22', x + w / 2 - 9, y - 24, 18, 24); R(g, C.gold, x + w / 2 + 5, y - 13, 3, 3);
+  for (const wx of [x + 8, x + w - 24]) { R(g, '#5a3a22', wx - 1, y - h + 7, 17, 15); R(g, malam ? '#ffd86a' : '#bfe8ff', wx, y - h + 8, 15, 13); R(g, malam ? '#e0a832' : '#7ab8d8', wx, y - h + 8, 15, 3); R(g, '#e5484d', wx + 2, y - h + 12, 5, 9); }
+  for (const sx of [x + 4, x + w - 8, x + w / 2 - 3]) R(g, '#6b4a2b', sx, y, 5, 10);
+  ell(g, '#c9a06a', x + 14, y + 6, 8, 3); ell(g, '#c9a06a', x + w - 16, y + 6, 8, 3);
+  ell(g, '#4f9a4a', x + 14, y + 3, 6, 4); ell(g, '#4f9a4a', x + w - 16, y + 3, 6, 4);
+}
+function housePanggung(g, x, y, w, malam) {
+  const fy = y - 34;
+  R(g, '#a8733f', x, fy - 44, w, 44);
+  for (let i = 0; i < 5; i++) R(g, i % 2 ? '#6b4a2b' : '#7a5230', x - 16 + i * 7, fy - 47 - i * 4, w + 32 - i * 14, 5);
+  for (let i = 1; i < fl(w / 10); i++) R(g, '#8f5f30', x + i * 10, fy - 44, 1, 44);
+  R(g, '#5a3a22', x + w / 2 - 8, fy - 22, 16, 22);
+  for (const wx of [x + 8, x + w - 24]) { R(g, '#5a3a22', wx - 1, fy - 36, 16, 14); R(g, malam ? '#ffd86a' : '#bfe8ff', wx, fy - 35, 14, 12); }
+  for (let sx = x + 4; sx < x + w - 4; sx += 18) R(g, '#6b4a2b', sx, fy, 5, 34);
+  line(g, '#6b4a2b', x + 4, fy + 26, x + 24, fy + 6, 2); line(g, '#6b4a2b', x + w - 24, fy + 26, x + w - 4, fy + 6, 2);
+  line(g, '#8a6a45', x - 12, y, x + 2, fy, 2);
+  for (let i = 1; i < 5; i++) line(g, '#8a6a45', x - 12 + i * 3, y - i * 7, x - 6 + i * 3, y - i * 7, 1);
+}
+function honai(g, x, y, w, malam, t) {
+  for (let i = 0; i < 9; i++) { const ww = w * (1 - i * .07); R(g, i % 2 ? '#a8874f' : '#97753f', x + (w - ww) / 2, y - 8 - i * 4, ww, 5); }
+  ell(g, '#7a5c2e', x + w / 2, y - 42, 7, 5);
+  R(g, '#3a2a18', x + w / 2 - 7, y - 18, 14, 18); R(g, '#6b4a2b', x + w / 2 - 9, y - 20, 18, 3);
+  if (malam) R(g, '#ffd86a', x + w / 2 + 16, y - 26, 5, 5);
+  g.globalAlpha = .5; for (let i = 0; i < 3; i++) ell(g, '#cfd3e3', x + w / 2 + ((t * 6 + i * 9) % 14) - 7, y - 50 - i * 5, 4, 3); g.globalAlpha = 1;
+}
+function joglo(g, x, y, w) {
+  R(g, '#4a3421', x + 10, y - 40, w - 20, 40);
+  R(g, '#8a6a45', x + 16, y - 12, w - 32, 6);
+  for (const px of [x + 8, x + w - 13]) R(g, '#6b4a2b', px, y - 44, 5, 44);
+  for (let i = 0; i < 3; i++) R(g, i % 2 ? '#5a4230' : '#6b4a2b', x - 14 + i * 10, y - 48 - i * 9, w + 28 - i * 20, 6);
+  ell(g, C.gold, x + w / 2, y - 66, 4, 4);
+  R(g, '#8a6a45', x - 4, y - 4, w + 8, 4);
+}
+function fenceR(g, x, y, w) {
+  R(g, '#8a6a45', x, y - 8, w, 2); R(g, '#8a6a45', x, y - 4, w, 2);
+  for (let i = 0; i < fl(w / 14); i++) R(g, '#6b4a2b', x + i * 14, y - 11, 3, 11);
+}
+function sigArc(g, x, y, t, lvl) {
+  if (!lvl) { line(g, C.red, x - 4, y - 4, x + 4, y + 4, 1); line(g, C.red, x + 4, y - 4, x - 4, y + 4, 1); return; }
+  const on = fl(t * 2) % (lvl + 2);
+  for (let i = 0; i < lvl; i++) { const r = 7 + i * 8, col = i === on - 1 ? C.gold : '#7ff0e4'; for (let a = -70; a <= 70; a += 10) { const q = a * Math.PI / 180; R(g, col, x + Math.sin(q) * r, y - Math.cos(q) * r * .8, 2, 1); } }
+}
+function rainFx(g, t, n) {
+  for (let i = 0; i < n; i++) { const x = (hash(i, 41) * 680 + t * 30) % 680 - 20, y = (hash(i, 42) * 320 + t * 190) % 330; line(g, '#bfe8ff', x, y, x - 2, y + 8, 1); }
+}
+function crowdRow(X, y, n, seed, walk = 0, pose = 'idle') {
+  const pool = ['p0','p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12','p13','w0','w1','w2','w3','w4','w5','w6','w7','w8','w9','w10','w11'];
+  for (let i = 0; i < n; i++) {
+    const id = pool[fl(hash(i, seed) * pool.length)], sc = .8 + hash(i, seed + 5) * .35;
+    let x = n > 1 ? 36 + i * ((W - 72) / (n - 1)) + (hash(i, seed + 9) - .5) * 14 : 320;
+    if (walk) x = ((hash(i, seed + 3) * 700 + X.t * 16 * (i % 2 ? 1 : -1)) % 700 + 700) % 700 - 30;
+    X.crowd(id, x, y + hash(i, seed + 7) * 6, i + seed, walk ? 'walk' : pose, '', false, sc);
+  }
+}
+function boatS(g, x, y, s, col) {
+  for (let i = 0; i < 3; i++) R(g, col, x + i * 4 * s, y + i * 5 * s, (38 - i * 9) * s, 5 * s);
+  R(g, '#6b4a2b', x + 17 * s, y - 26 * s, 2, 26 * s);
+  for (let i = 0; i < 6; i++) R(g, '#ffffff', x + 19 * s, y - 24 * s + i * 4 * s, (13 - i * 2) * s, 3);
+  R(g, '#f2e3c2', x + 4 * s, y - 8 * s, 10 * s, 7 * s);
+}
+// ---------- EP3: DESA ----------
+function desa(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'pagi', malam = tod === 'malam';
+  skyB(g, tod, t);
+  hillsL(g, 3, 238, 66, malam ? '#26335e' : '#9fc8dc'); hillsL(g, 7, 262, 44, malam ? '#2f4632' : '#7ab86a');
+  groundB(g, 268, malam ? '#33502e' : '#5da648', malam ? '#2a4426' : '#4c8a3a');
+  if (p.honai) { honai(g, 64, 272, 86, malam, t); honai(g, 282, 268, 74, malam, t); honai(g, 478, 272, 90, malam, t); }
+  else { housePapan(g, 54, 272, 104, malam); housePapan(g, 252, 268, 120, malam); housePapan(g, 470, 272, 104, malam); }
+  treeS(g, 205, 272, 1.1, 0); treeS(g, 612, 276, 1.3, 2);
+  if (p.spot === 'pohon') treeS(g, 478, 282, 1.7, 0);
+  fenceR(g, 24, 286, 150); fenceR(g, 430, 290, 180);
+  for (let i = 0; i < 9; i++) ell(g, '#cbb98a', 40 + i * 66, 292 + (i % 2) * 8, 10, 3);
+  if (p.spot === 'atap') sigArc(g, 312, 196, t, 1);
+  if (p.spot === 'bukit') { ell(g, '#7ab86a', 520, 288, 60, 12); sigArc(g, 520, 258, t, 1); }
+  if (p.spot === 'pohon') { R(g, '#6b4a2b', 428, 258, 96, 5); line(g, '#6b4a2b', 470, 258, 500, 240, 3); sigArc(g, 478, 196, t, 1); }
+  if (p.crowd) crowdRow(X, 314, 8, 4, 0);
+  const L = p.left || 'bima', Rr = p.right || 'ibu';
+  if (p.spot === 'pohon') X.actor(L, 478, 254, { item: p.item || 'hp', pose: 'up', s: .95 });
+  else if (p.spot === 'atap') X.actor(L, 312, 206, { item: p.item || 'antena', pose: 'up', s: .95 });
+  else if (p.spot === 'bukit') X.actor(L, 520, 284, { item: p.item || 'hp', pose: 'phone' });
+  else X.actor(L, 185, 308, { item: p.item || 'hp', pose: 'phone' });
+  X.actor(Rr, 565, 310, { flip: 1, item: p.item2 || '', pose: p.pose2 || 'idle', s: .96 });
+}
+// ---------- EP3: KOTA ----------
+function kota(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t);
+  for (let i = 0; i < 9; i++) { const bw = 54 + hash(i, 81) * 30, bh = 90 + hash(i, 82) * 120, bx = i * 72 - 10; R(g, malam ? '#2c3568' : '#66779e', bx, 292 - bh, bw, bh); for (let k = 0; k < 10; k++) if (hash(i * 10 + k, 83) > .4) R(g, malam ? '#ffd86a' : '#cfe8f5', bx + 6 + (k % 3) * 16, 292 - bh + 10 + fl(k / 3) * 24, 8, 10); }
+  groundB(g, 292, malam ? '#3a4055' : '#8a90a0', malam ? '#2c3145' : '#6e7484');
+  R(g, '#c98d5a', 18, 128, 216, 164); R(g, '#7a4a2b', 12, 118, 228, 12);
+  panel(g, 52, 138, 148, 20, 'gold'); G.text('KOS BU RITA', 126, 145, { a: 'c', s: 8, c: C.gold });
+  for (let r2 = 0; r2 < 3; r2++) for (let c2 = 0; c2 < 3; c2++) { const wx = 36 + c2 * 70, wy = 170 + r2 * 34; R(g, '#5a3a22', wx - 1, wy - 1, 30, 24); R(g, malam && hash(r2 * 3 + c2, 84) > .45 ? '#ffd86a' : '#bfe8ff', wx, wy, 28, 22); if (c2 === 2) R(g, '#8b8fa8', wx + 32, wy + 4, 12, 14); }
+  R(g, '#5a3a22', 104, 252, 30, 40); R(g, '#8a8f9e', 98, 290, 42, 4);
+  line(g, '#2b2f45', 120, 118, 320, 150, 1); line(g, '#2b2f45', 320, 150, 540, 128, 1); line(g, '#2b2f45', 120, 126, 320, 158, 1);
+  R(g, '#a8713a', 470, 250, 130, 42); R(g, '#8a5a30', 470, 250, 130, 6);
+  for (let k = 0; k < 5; k++) R(g, k % 2 ? '#fff' : '#e5484d', 464 + k * 28, 228, 28, 10);
+  for (let i = 0; i < 12; i++) ell(g, pick([C.red, C.gold, C.orange, C.green], i, 85), 482 + (i % 6) * 20, 246 - fl(i / 6) * 8, 5, 4);
+  if (p.terminal) { panel(g, 392, 118, 168, 26, 'dark'); G.text('TERMINAL', 476, 127, { a: 'c', s: 12, c: C.gold }); R(g, '#6b4a2b', 402, 252, 6, 32); R(g, '#6b4a2b', 546, 252, 6, 32); }
+  crowdRow(X, 320, 10, 21, 1);
+  X.actor('ojol', 398, 318, {});
+  X.actor(p.left || 'sepupu', 150, 314, { item: 'hp', pose: 'phone' });
+  X.actor(p.right || 'bima', 512, 316, { flip: 1, item: 'hp', pose: 'phone' });
+}
+// ---------- EP3: MENARA ----------
+function menara(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 11, 244, 56, malam ? '#26335e' : '#9fc8dc');
+  groundB(g, 278, malam ? '#2f4632' : '#8fae4a', malam ? '#273d2a' : '#75923c');
+  treeS(g, 292, 282, 1.2, 1); treeS(g, 604, 286, 1, 1);
+  housePapan(g, 56, 288, 88, malam);
+  ell(g, '#8b8fa8', 250, 292, 16, 6); ell(g, '#6e7484', 560, 296, 20, 7); ell(g, '#8b8fa8', 90, 302, 12, 4);
+  const cx = 432, tilt = p.tilt || 10, topY = 112, botY = 290;
+  const lx = f => lerp(cx - 48, cx - 15 - tilt, f), rx2 = f => lerp(cx + 48, cx + 15 - tilt, f), yy = f => lerp(botY, topY, f);
+  for (let i = 0; i <= 8; i++) { const f = i / 8; line(g, '#7a8299', lx(f), yy(f), rx2(f), yy(f), 2); if (i < 8) line(g, '#7a8299', lx(f), yy(f), rx2((i + 1) / 8), yy((i + 1) / 8), 1); }
+  line(g, '#5a6076', cx - 48, botY, cx - 15 - tilt, topY, 3); line(g, '#5a6076', cx + 48, botY, cx + 15 - tilt, topY, 3);
+  line(g, '#5a6076', cx - tilt, topY, cx - tilt, 64, 3);
+  ell(g, '#c7ccd8', cx - tilt - 16, 84, 12, 6);
+  if (fl(t * 1.5) % 2) ell(g, C.red, cx - tilt, 60, 4, 4);
+  if (p.sig) for (let i = 0; i < 12; i++) { const u = i / 12; if (fl(t * 6 + i) % 3) R(g, '#ffe28a', lerp(cx - tilt - 20, 185, u), lerp(84, 236, u) + Math.sin(u * 9 - t * 6) * 3, 3, 2); }
+  if (p.rain) { rainFx(g, t, 60); g.globalAlpha = .7; ell(g, '#9fd4f5', 200, 306, 44, 5); ell(g, '#9fd4f5', 470, 318, 56, 6); g.globalAlpha = 1; }
+  X.actor(p.left || 'bima', 175, 312, { item: p.item || 'hp', pose: 'up' });
+  if (p.tech !== false) X.actor(p.right || 'teknisi', 302, 314, { flip: 1, item: 'koper' });
+}
+// ---------- EP3: SAWAH ----------
+function sawah(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'pagi', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 9, 224, 60, malam ? '#26335e' : '#8fc7dc');
+  const tcols = p.panen ? ['#d8b45a', '#e8c96a', '#c9a83f', '#e0bc58'] : ['#5da648', '#7cc65f', '#4f9a4a', '#6ab84a'];
+  for (let i = 0; i < 6; i++) { const y = 232 + i * 22; R(g, malam ? '#33502e' : tcols[i % 4], 0, y, W, 22); R(g, '#7a8a4a', 0, y, W, 2); for (let k = 0; k < 8; k++) R(g, '#ffffff', hash(k, i * 7) * W, y + 6 + hash(k, i * 3) * 12, 8, 1); }
+  joglo(g, 30, 282, 140);
+  if (!p.panen) { R(g, '#6b4a2b', 566, 256, 4, 36); R(g, '#e5484d', 548, 264, 36, 16); ell(g, '#e0c060', 568, 252, 9, 6); R(g, '#c9a24a', 556, 248, 24, 4); }
+  for (let i = 0; i < 40; i++) line(g, p.panen ? '#e8c96a' : '#3f9a4a', hash(i, 91) * W, 268 + hash(i, 92) * 80, hash(i, 91) * W, 262 + hash(i, 92) * 80, 1);
+  const farmers = ['petani2', 'petani', 'w2', 'w5', 'p4', 'petani2', 'w8'];
+  for (let i = 0; i < 7; i++) X.crowd(farmers[i], 90 + i * 74, 318 + (i % 2) * 10, i + 40, p.panen ? 'cheer' : 'idle', '', false, .9);
+  treeS(g, 612, 290, 1.25, 2);
+  X.actor(p.left || 'bima', 320, 308, { item: p.item || 'hp', pose: 'up' });
+  sigArc(g, 320, 224, t, p.sig || 1);
+}
+// ---------- EP3: PASAR ----------
+function pasar(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 15, 232, 44, malam ? '#26335e' : '#9fc8dc');
+  housePanggung(g, 30, 258, 120, malam); housePanggung(g, 230, 254, 140, malam); housePanggung(g, 470, 258, 120, malam);
+  R(g, '#4f9ec9', 0, 296, W, 64);
+  for (let i = 0; i < 8; i++) R(g, i % 2 ? '#6ab8dd' : '#8fd0f0', 0, 300 + i * 8, W, 3);
+  for (let i = 0; i < 12; i++) R(g, '#ffffff', ((hash(i, 55) * 640 + t * 24) % 660) - 10, 302 + hash(i, 56) * 50, 12, 2);
+  boatS(g, -60 + ((t * 14) % 760), 314, 1, '#b8323f');
+  R(g, '#8a6a45', 0, 288, W, 10);
+  for (let sx = 20; sx < W; sx += 60) R(g, '#6b4a2b', sx, 298, 6, 16);
+  for (const sx of [70, 270, 470]) {
+    R(g, '#6b4a2b', sx, 230, 5, 58); R(g, '#6b4a2b', sx + 115, 230, 5, 58);
+    for (let k = 0; k < 5; k++) R(g, k % 2 ? '#ffffff' : '#e5484d', sx - 6 + k * 26, 216, 26, 8);
+    R(g, '#a8733f', sx, 262, 120, 26);
+    for (let i = 0; i < 10; i++) ell(g, pick([C.red, C.gold, C.orange, C.green], i, sx), sx + 12 + (i % 5) * 22, 258 - fl(i / 5) * 7, 6, 5);
+    if (malam) ell(g, '#ffd86a', sx + 60, 240, 5, 5);
+  }
+  crowdRow(X, 294, 9, 31, 0);
+  X.actor(p.left || 'pedagang', 180, 302, {});
+  X.actor(p.right || 'bima', 440, 304, { flip: 1, item: p.item || 'hp', pose: 'up' });
+  sigArc(g, 440, 214, t, p.sig || 1);
+}
+// ---------- EP3: PELABUHAN ----------
+function pelabuhan(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'sore', malam = tod === 'malam' || tod === 'sore';
+  skyB(g, tod, t);
+  R(g, '#3a7ab8', 0, 214, W, 146);
+  for (let i = 0; i < 9; i++) R(g, i % 2 ? '#4f9ed8' : '#2f6aa8', 0, 220 + i * 15, W, 5);
+  for (let i = 0; i < 14; i++) R(g, '#ffffff', ((hash(i, 65) * 640 + t * 18) % 660) - 10, 222 + hash(i, 66) * 120, 12, 2);
+  ell(g, '#5a8a6a', 150, 214, 90, 10); ell(g, '#4f7d5f', 470, 214, 70, 8);
+  boatS(g, 110, 248 + Math.sin(t * 2) * 2, 1.1, '#b8323f');
+  boatS(g, 496, 262 + Math.sin(t * 2 + 2) * 2, .9, '#2f7ab8');
+  for (let i = 0; i < 8; i++) { const ww = 26 - i * 2; R(g, i % 2 ? '#f2f2f2' : '#e5484d', 596 - ww / 2, 236 - i * 12, ww, 12); }
+  R(g, C.gold, 587, 138, 18, 12); R(g, '#20253d', 584, 130, 24, 9);
+  if (tod !== 'siang') { g.globalAlpha = .16; for (let k = 0; k < 4; k++) line(g, '#ffe28a', 596, 144, 430, 152 + k * 15 + Math.sin(t * 1.3) * 9, 3); g.globalAlpha = 1; }
+  R(g, '#a8733f', 0, 288, W, 52);
+  for (let i = 0; i < 7; i++) R(g, '#8a5a30', 0, 292 + i * 7, W, 2);
+  for (let i = 0; i < 24; i++) R(g, '#8a5a30', i * 27, 288, 2, 52);
+  R(g, '#3a7ab8', 0, 340, W, 20);
+  for (let i = 0; i < 3; i++) { R(g, '#8a5a30', 36 + (i % 2) * 34, 300 - fl(i / 2) * 24, 32, 22); line(g, '#6b4a2b', 36 + (i % 2) * 34, 300 - fl(i / 2) * 24, 68 + (i % 2) * 34, 322 - fl(i / 2) * 24, 1); }
+  ell(g, '#7a8299', 330, 322, 26, 9); line(g, '#5a6076', 308, 314, 352, 330, 1); line(g, '#5a6076', 352, 314, 308, 330, 1);
+  for (let i = 0; i < 5; i++) { const gx = ((hash(i, 61) * 640 + t * 18) % 680) - 20, gy = 58 + hash(i, 62) * 70 + Math.sin(t * 3 + i) * 4; line(g, '#2b3a55', gx - 5, gy, gx, gy + 3, 1); line(g, '#2b3a55', gx, gy + 3, gx + 5, gy, 1); }
+  crowdRow(X, 332, 6, 41, 0);
+  X.actor(p.left || 'nelayan2', 150, 324, {});
+  X.actor(p.right || 'bima', 468, 326, { flip: 1, item: p.item || 'gayung', pose: 'up' });
+  sigArc(g, 468, 234, t, p.sig || 1);
+}
+// ---------- EP3: GUNUNG ----------
+function gunung(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'pagi', malam = tod === 'malam';
+  skyB(g, tod, t);
+  hillsL(g, 13, 210, 110, malam ? '#3a4a6b' : '#7f9fc0'); hillsL(g, 17, 244, 80, malam ? '#2f4632' : '#5f9a6a');
+  g.globalAlpha = tod === 'siang' ? .3 : .55;
+  for (let i = 0; i < 6; i++) { const cx = ((hash(i, 71) * 760 + t * (3 + i * 2)) % 800) - 80; ell(g, '#ffffff', cx, 150 + i * 24, 120, 13); }
+  g.globalAlpha = 1;
+  groundB(g, 272, malam ? '#2f4632' : '#5da648', malam ? '#273d2a' : '#4c8a3a');
+  honai(g, 60, 276, 92, malam, t); honai(g, 210, 272, 78, malam, t);
+  treeS(g, 340, 278, 1.4, 1); treeS(g, 604, 280, 1.2, 1); treeS(g, 28, 282, .9, 0);
+  for (let x = 384; x < 566; x += 18) ell(g, '#8b8fa8', x, 286, 8, 6);
+  ell(g, '#8b8fa8', 486, 284, 54, 14); ell(g, '#6e7484', 486, 276, 36, 10);
+  crowdRow(X, 326, 7, 51, 0);
+  X.actor(p.left || 'guru', 150, 312, { item: 'buku' });
+  X.actor('anak1', 214, 320, { s: .78 });
+  X.actor('anak2', 262, 320, { s: .78, flip: 1 });
+  X.actor(p.right || 'bima', 486, 270, { item: p.item || 'hp', pose: 'up', s: .95 });
+  sigArc(g, 486, 178, t, p.sig || 2);
+}
+// ---------- EP3: BALAI ----------
+function balai(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 19, 246, 40, malam ? '#26335e' : '#9fc8dc');
+  groundB(g, 296, malam ? '#33502e' : '#5da648', malam ? '#2a4426' : '#4c8a3a');
+  R(g, '#6b4a35', 96, 150, 448, 150); R(g, '#3a2a20', 110, 168, 420, 132);
+  for (let i = 0; i < 4; i++) R(g, i % 2 ? '#7a4a2b' : '#8a5a35', 82 + i * 10, 118 + i * 8, 476 - i * 20, 9);
+  panel(g, 170, 158, 300, 26, 'dark'); G.text(p.banner || 'BALAI DESA LERENG AWAN', 320, 167, { a: 'c', s: 12, c: C.gold });
+  for (const px of [104, 314, 524]) R(g, '#5a3a22', px, 184, 8, 116);
+  const skins = ['#f2c29a', '#e0a577', '#c98a5b', '#a86c43'], shirts2 = ['#e5484d', '#ffc93c', '#4fc95a', '#3ad6d0', '#ff9540', '#e06a8c'];
+  for (let r2 = 0; r2 < 3; r2++) for (let c2 = 0; c2 < 9; c2++) { const cx2 = 140 + c2 * 46 + (hash(c2, r2 + 90) - .5) * 10, cy = 238 + r2 * 22; R(g, pick(shirts2, c2, r2, 95), cx2 - 9, cy + 8, 18, 14); ell(g, pick(skins, c2, r2, 96), cx2, cy, 7, 7); R(g, '#2a2233', cx2 - 7, cy - 6, 14, 3); }
+  R(g, '#8a6a45', 96, 292, 448, 10);
+  R(g, '#20253d', 120, 250, 10, 16); if (fl(t * 2) % 2) R(g, C.red, 123, 254, 4, 4);
+  for (let i = 0; i < 3; i++) { line(g, '#2b2f45', 125, 266, 150 + i * 26, 306, 1); R(g, '#20253d', 146 + i * 26, 302, 8, 12); }
+  panel(g, 472, 232, 122, 44, 'paper'); G.text('ANTRE', 533, 242, { a: 'c', s: 12, c: C.dbrown }); G.text('UPLOAD', 533, 258, { a: 'c', s: 12, c: C.dbrown });
+  if (malam) { for (let k = 0; k < 14; k++) { const bx = 110 + k * 34, by = 196 + Math.sin(k * 1.2) * 6; if (k) line(g, '#5a4632', bx - 34, 196 + Math.sin((k - 1) * 1.2) * 6, bx, by, 1); ell(g, '#ffe9a0', bx, by + 4, 3, 4); } }
+  const pool = ['p0','p2','p5','p7','p9','p11','p13','w1','w4','w6'];
+  for (let i = 0; i < 9; i++) X.crowd(pool[i], 128 + i * 46, 326, i + 90, 'idle', i % 3 === 0 ? 'hp' : '', false, .94);
+  X.actor(p.left || 'guru', 330, 320, { item: 'buku' });
+  X.actor(p.right || 'bima', 420, 322, { flip: 1, item: p.item || 'hp', pose: 'phone' });
+  sigArc(g, 420, 234, t, p.sig || 1);
+}
+// ---------- EP3: PANGGUNG PERESMIAN ----------
+function panggung(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang';
+  skyB(g, tod, t);
+  groundB(g, 292, '#b8ab90', '#9a8f76');
+  panel(g, 150, 64, 340, 92, 'dark');
+  panel(g, 158, 74, 324, 44, 'red'); G.text(p.banner || 'DESA TERHUBUNG DIGITAL', 320, 86, { a: 'c', s: 12, c: '#ffffff' });
+  G.text('PERESMIAN TITIK SINYAL', 320, 128, { a: 'c', s: 8, c: C.gold });
+  for (const fx of [140, 492]) { R(g, '#5a6076', fx, 70, 4, 126); for (let i = 0; i < 3; i++) R(g, i ? '#ffffff' : '#e5484d', fx + 4, 74 + i * 7, 34 + Math.round(Math.sin(t * 6 + i) * 2), 7); }
+  for (let k = 0; k < 16; k++) { const bx = 150 + k * 22, by = 58 + Math.sin(k * .9) * 5; ell(g, pick([C.red, C.gold, C.green, C.cyan], k, 97), bx, by, 5, 6); }
+  R(g, '#8a6a45', 176, 196, 288, 16); R(g, '#6b4a2b', 176, 212, 288, 10);
+  R(g, '#5a3a22', 306, 166, 28, 30); R(g, '#6b4a2b', 302, 162, 36, 6); line(g, '#20253d', 320, 164, 326, 150, 2); ell(g, '#8b8fa8', 327, 148, 4, 4);
+  X.actor(p.left || 'pejabat', 320, 198, { item: 'mic', pose: 'hold', s: 1.06 });
+  X.actor('kameramen', 452, 202, { item: 'kamera', flip: 1 });
+  crowdRow(X, 336, 12, 61, 0, 'cheer');
+  X.actor(p.right || 'bima', 120, 330, { item: 'hp', pose: 'up', s: .88 });
+  if (fl(t * 7) % 11 === 0) { g.globalAlpha = .22; R(g, '#ffffff', 0, 0, W, H); g.globalAlpha = 1; }
+  if (p.party) confetti(g, t, 120);
+}
+
+export const SC = { rapat, kosan, stage, warung, tenda, loket, server, gang, panci, heli, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb, desa, kota, menara, sawah, pasar, pelabuhan, gunung, balai, panggung };

@@ -23,6 +23,21 @@ export const CAST = {
   motivator: { n: 'PEJABAT MOTIVATOR', skin: SK[0], hs: 'slick', hair: '#2a2233', top: 'suit', c1: '#7b2d8b', c2: '#ffc93c', gl: 1, fat: 1 },
   petani: { n: 'PAK TANI SINGKONG', skin: SK[3], hs: 'cone', hair: '#dcb35a', top: 'shirt', c1: '#4f9a4a', c2: '#ffffff', pants: '#6b4b2f' },
   bucireng: { n: 'BU CIRENG', skin: SK[1], hs: 'hijab', hair: '#ff9540', top: 'apron', c1: '#d96a1e', c2: '#fff1d6', pants: '#7a3a12' },
+  bima: { n: 'BIMA', skin: SK[1], hs: 'messy', hair: '#241a20', top: 'jaket', c1: '#2f7fd0', c2: '#ffffff', pants: '#3b3f58', bag: 1 },
+  ibu: { n: 'IBU', skin: SK[1], hs: 'hijab', hair: '#8a5aa8', top: 'apron', c1: '#8a4bb8', c2: '#ffe3f0', pants: '#5b3a7a' },
+  ayah: { n: 'AYAH', skin: SK[3], hs: 'cone', hair: '#dcb35a', top: 'shirt', c1: '#7a5a35', c2: '#ffffff', pants: '#4a3a28', st: 1 },
+  guru: { n: 'BU GURU', skin: SK[0], hs: 'bun', hair: '#3a2430', top: 'batik', c1: '#b8325a', c2: '#ffc93c', pants: '#6b2a3a' },
+  teknisi: { n: 'TEKNISI', skin: SK[2], hs: 'cap', hair: '#ff7a1a', top: 'vest', c1: '#ff7a1a', c2: '#ffe08a', pants: '#3a3f50' },
+  pejabat: { n: 'PAK KADIS', skin: SK[0], hs: 'slick', hair: '#8d8d9d', top: 'suit', c1: '#3a3f66', c2: '#e5484d', gl: 1, fat: 1 },
+  nelayan2: { n: 'NELAYAN', skin: SK[3], hs: 'topi', hair: '#c9a24a', top: 'shirt', c1: '#3aa0a0', c2: '#ffffff', pants: '#2f4a5e', st: 1 },
+  petani2: { n: 'PETANI', skin: SK[3], hs: 'topi', hair: '#e0c060', top: 'shirt', c1: '#5f9a3a', c2: '#ffffff', pants: '#5a4632' },
+  pedagang: { n: 'PEDAGANG', skin: SK[2], hs: 'hijab', hair: '#2f8a9a', top: 'apron', c1: '#2f9a8a', c2: '#fff1d6', pants: '#7a3a2f' },
+  sepupu: { n: 'SEPU', skin: SK[0], hs: 'panjang', hair: '#2a1c28', top: 'hoodie', c1: '#e5484d', c2: '#ffffff', pants: '#2f3a5e', bag: 1 },
+  anak1: { n: 'SISWA', skin: SK[1], hs: 'short', hair: '#241a20', top: 'seragam', c1: '#f2f2f2', c2: '#e5484d', pants: '#b8323f' },
+  anak2: { n: 'SISWI', skin: SK[2], hs: 'panjang', hair: '#3a2430', top: 'seragam2', c1: '#f2f2f2', c2: '#e5484d', pants: '#b8323f' },
+  nenek: { n: 'NENEK', skin: SK[2], hs: 'bun', hair: '#b9bfdc', top: 'batik', c1: '#7a5aa8', c2: '#ffc93c', pants: '#5b4a6b', st: 1 },
+  ojol: { n: 'OJOL', skin: SK[2], hs: 'cap', hair: '#2fa84f', top: 'jaket', c1: '#2fa84f', c2: '#ffffff', pants: '#3b3f50' },
+  kameramen: { n: 'KAMERAMEN', skin: SK[1], hs: 'cap', hair: '#3a3f50', top: 'vest', c1: '#3a3f50', c2: '#cfd3e3', pants: '#2f3448' },
 };
 for (let i = 0; i < 14; i++) CAST['p' + i] = { skin: SK[i % 4], hs: ['short', 'slick', 'bald', 'bob', 'hijab', 'bun', 'short'][i % 7], hair: i % 7 === 4 ? pick(['#5aa0d8', '#8fd18a', '#e8c15a'], i) : pick(['#2a2233', '#4a2f28', '#77778a'], i, 3), top: i % 5 === 3 ? 'batik' : 'suit', c1: pick(['#3b4a86', '#4a4f68', '#5b3a5e', '#2f6070', '#7a4032'], i, 5), c2: pick(['#e5484d', '#ffc93c', '#4fc95a', '#3ad6d0'], i, 7), gl: i % 4 === 1, fat: i % 3 === 0, st: i % 6 === 2 };
 for (let i = 0; i < 12; i++) CAST['w' + i] = { skin: SK[(i + 1) % 4], hs: ['short', 'hijab', 'cap', 'bun', 'messy', 'bob'][i % 6], hair: i % 6 === 1 ? pick(['#ffb14a', '#7fd4f5', '#c79bff'], i) : i % 6 === 2 ? pick(['#e5484d', '#3a7bd5'], i) : pick(['#2a2233', '#4a2f28', '#77778a'], i, 9), top: pick(['shirt', 'shirt', 'batik', 'hoodie'], i, 2), c1: pick(['#ff9540', '#4fc95a', '#5aa0d8', '#ffd45a', '#e06a8c', '#e9e3d0'], i, 4), c2: '#ffffff', pants: pick(['#3b4468', '#6b4b8a', '#5a4632'], i, 6) };
@@ -40,6 +55,9 @@ function draw(p, pose, st, mouth, blink, item) {
   if (p.top === 'apron') { rr(g, p.c2, 27, 58 + by, 18, 21 - by, 2); R(g, '#e0b98a', 31, 67 + by, 10, 6); R(g, p.c2, 28, 53 + by, 2, 6); R(g, p.c2, 42, 53 + by, 2, 6); }
   if (p.top === 'vest') { R(g, p.c2, bx + 5, 54 + by, 3, 24); R(g, p.c2, bx + bw - 9, 54 + by, 3, 24); R(g, '#fff', 33, 53 + by, 6, 25); }
   if (p.top === 'shirt') { R(g, shade(c1, -.15), 33, 54 + by, 6, 3); R(g, p.c2, bx + 3, 64 + by, bw - 6, 3); }
+  if (p.top === 'jaket') { R(g, '#ffffff', cx, 54 + by, 2, 24 - by); R(g, p.c2, bx + 3, 66 + by, bw - 6, 2); R(g, shade(c1, .35), bx + 3, 58 + by, 4, 3); R(g, shade(c1, .35), bx + bw - 7, 58 + by, 4, 3); }
+  if (p.top === 'tenun') { for (let i = 0; i < 5; i++) R(g, i % 2 ? p.c2 : shade(c1, .3), bx + 1, 57 + by + i * 4, bw - 2, 2); for (let i = 0; i < 6; i++) R(g, p.c2, bx + 3 + i * 4, 76 + by, 1, 3); }
+  if (p.top === 'seragam' || p.top === 'seragam2') { R(g, p.c2, cx - 3, 56 + by, 6, 5); R(g, p.c2, bx + 1, 74 + by, bw - 2, 5); if (p.top === 'seragam2') R(g, p.c2, bx - 1, 79 + by, bw + 2, 6); }
   // kepala
   const hy = by; rr(g, sk, 18, 20 + hy, 36, 33, 11); R(g, ds, 26, 51 + hy, 20, 2); rr(g, sk, 15, 34 + hy, 5, 8, 2); rr(g, sk, 52, 34 + hy, 5, 8, 2); R(g, ds, 17, 37 + hy, 1, 3); R(g, ds, 54, 37 + hy, 1, 3);
   const h = p.hair, dh = shade(h, -.3), lh = shade(h, .28);
@@ -51,6 +69,8 @@ function draw(p, pose, st, mouth, blink, item) {
   }
   if (p.hs === 'cap') { rr(g, h, 16, 13 + hy, 40, 16, 8); R(g, dh, 16, 27 + hy, 44, 4); R(g, lh, 23, 17 + hy, 10, 2); R(g, '#3a2d2a', 17, 31 + hy, 3, 6); R(g, '#3a2d2a', 52, 31 + hy, 3, 6); }
   if (p.hs === 'cone') { for (let i = 0; i < 18; i++) R(g, i % 4 === 3 ? dh : h, 36 - i * 1.6 - 1, 11 + i + hy, i * 3.2 + 2, 1); }
+  if (p.hs === 'topi') { for (let i = 0; i < 7; i++) R(g, i % 3 === 2 ? dh : h, 36 - i * 3 - 1, 10 + i + hy, i * 6 + 2, 1); R(g, dh, 12, 18 + hy, 48, 3); }
+  if (p.hs === 'panjang') { rr(g, h, 13, 12 + hy, 46, 52, 14); rr(g, sk, 19, 20 + hy, 34, 33, 11); R(g, h, 13, 12 + hy, 8, 40); R(g, h, 51, 12 + hy, 8, 40); rr(g, h, 16, 14 + hy, 40, 10, 6); }
   if (p.hs === 'hijab') { rr(g, h, 14, 13 + hy, 44, 44, 16); rr(g, dh, 17, 49 + hy, 38, 12, 5); rr(g, h, 19, 48 + hy, 34, 10, 5); rr(g, sk, 21, 23 + hy, 30, 28, 11); R(g, lh, 24, 16 + hy, 12, 2); R(g, dh, 50, 22 + hy, 2, 24); }
   // wajah
   const ey = 35 + hy; if (blink) { R(g, C.ink, 26, ey + 4, 6, 1); R(g, C.ink, 41, ey + 4, 6, 1); } else for (const x of [27, 42]) { rr(g, C.ink, x, ey, 5, 8, 1); R(g, '#fff', x + 1, ey + 1, 2, 2); R(g, '#fff', x + 3, ey + 5, 1, 1); }
@@ -77,10 +97,16 @@ function draw(p, pose, st, mouth, blink, item) {
   if (item === 'timbangan') { R(g, '#c78a1b', hx + 3, hY - 14, 3, 20); line(g, '#c78a1b', hx - 8, hY - 14, hx + 14, hY - 14, 2); line(g, '#8a6a10', hx - 8, hY - 14, hx - 9, hY - 6, 1); line(g, '#8a6a10', hx + 14, hY - 14, hx + 15, hY - 6, 1); ell(g, '#ffc93c', hx - 9, hY - 4, 6, 3); ell(g, '#ffc93c', hx + 15, hY - 4, 6, 3); ell(g, '#f6e3b4', hx - 9, hY - 7, 3, 3); }
   if (item === 'karung') { rr(g, '#c9b48a', hx - 5, hY - 2, 17, 16, 4); R(g, '#a8905e', hx - 2, hY - 6, 11, 5); R(g, '#8d6a28', hx + 1, hY - 3, 11, 2); R(g, '#fff6e0', hx + 1, hY + 3, 11, 6); }
   if (item === 'cabai') { for (let i = 0; i < 4; i++) { ell(g, '#e5484d', hx + 2, hY - 4 + i * 6, 3, 4); R(g, '#2b8a47', hx + 1, hY - 8 + i * 6, 3, 2); } }
+  if (item === 'antena') { line(g, '#8b8fa8', hx, hY + 2, hx + 2, hY - 20, 2); line(g, '#5a6076', hx - 8, hY - 16, hx + 12, hY - 16, 1); line(g, '#5a6076', hx - 5, hY - 9, hx + 9, hY - 9, 1); ell(g, '#c7ccd8', hx + 2, hY - 22, 3, 4); }
+  if (item === 'gayung') { line(g, '#8b8fa8', hx, hY, hx + 3, hY - 14, 2); R(g, '#3ad6d0', hx - 4, hY - 20, 14, 7); R(g, '#8fe8e4', hx - 3, hY - 19, 12, 2); line(g, '#5a6076', hx + 3, hY - 20, hx + 3, hY - 27, 1); }
+  if (item === 'kamera') { rr(g, '#20253d', hx - 6, hY - 9, 24, 14, 2); ell(g, '#8fe8e4', hx + 6, hY - 2, 5, 5); ell(g, C.ink, hx + 6, hY - 2, 3, 3); R(g, C.red, hx - 3, hY - 11, 4, 3); }
+  if (item === 'payung') { line(g, C.ink, hx, hY + 4, hx, hY - 14, 2); ell(g, '#e5484d', hx, hY - 15, 15, 7); R(g, '#a62c3c', hx - 15, hY - 15, 30, 2); }
+  if (item === 'tongkat') { line(g, '#8a6a4a', hx + 2, hY + 14, hx + 8, hY - 16, 2); ell(g, '#8a6a4a', hx + 8, hY - 17, 3, 3); }
+  if (item === 'buku') { R(g, '#b8323f', hx - 4, hY - 10, 16, 13); R(g, '#fff', hx - 2, hY - 8, 12, 9); R(g, C.grey, hx, hY - 5, 8, 1); R(g, C.grey, hx, hY - 2, 8, 1); }
   if (item === 'uang') { for (let i = 0; i < 3; i++) { R(g, i === 1 ? '#7ddc86' : '#4fc95a', hx - 4 + i * 5, hY - 2 - i * 2, 12, 6); R(g, '#d8ffe0', hx - 2 + i * 5, hY - i * 2, 5, 3); } }
   return outline(g);
 }
-export const chibi = (id, pose = 'idle', st = 0, mouth = 0, blink = 0, item = '') => cache(`c|${id}|${pose}|${st % 12}|${mouth}|${blink}|${item}`, () => draw(CAST[id], pose, st % 12, mouth, blink, item));
+export const chibi = (id, pose = 'idle', st = 0, mouth = 0, blink = 0, item = '', v = null) => cache(`c|${id}|${pose}|${st % 12}|${mouth}|${blink}|${item}|${v ? JSON.stringify(v) : ''}`, () => draw(v ? { ...CAST[id], ...v } : CAST[id], pose, st % 12, mouth, blink, item));
 /** Agen mini 14x20 (kaki di y=18). dir: 0 depan, 1 belakang */
 export const mini = (id, st = 0, dir = 0, item = '') => cache(`m|${id}|${st}|${dir}|${item}`, () => {
   const p = CAST[id], g = cv(18, 22), sk = p.skin; const u = st === 1 ? 1 : 0, v = st === 2 ? 1 : 0, pt = p.pants || shade(p.c1, -.4);
