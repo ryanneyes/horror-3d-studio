@@ -1,347 +1,470 @@
 {
 "id": 2,
-"name": "KARUNG MENGHILANG",
-"frames": 3555,
+"name": "MENARA MIRING",
+"frames": 3782,
 "fps": 30,
 "missing": 0,
 "scenes": [
 {
-"type": "swarm",
+"type": "menara",
 "props": {
-"mode": "antreCilok",
-"n": 7,
-"pot": true
+"tod": "siang",
+"sig": 1
 },
 "hud": {
-"day": 11,
-"a": 210,
-"r": 82,
-"bb": 20,
-"br": 17,
-"pb": 85,
-"pr": 14
+"day": 31,
+"a": 1,
+"r": 45,
+"bb": 87,
+"br": 3,
+"pb": 334,
+"pr": 20
 },
 "pop": null,
 "start": 0,
-"end": 406,
+"end": 784,
 "lines": [
 {
 "sp": "N",
-"text": "Hari kesebelas. Kabar buruk menyebar lebih cepat dari promo kopi susu: karung tapioka mulai langka.",
+"text": "Teknisi provider akhirnya datang. Membawa koper peralatan dan satu jawaban yang sudah hafal di luar kepala.",
 "b": null,
 "t": 1.5,
-"d": 6.61,
+"d": 5.755,
 "subs": [
 [
-"Hari kesebelas.",
-0.027,
-1.027
+"Teknisi provider akhirnya datang.",
+0.024,
+1.794
 ],
 [
-"Kabar buruk menyebar lebih cepat dari promo",
-1.027,
-3.632
+"Membawa koper peralatan dan satu jawaban",
+1.794,
+4.137
 ],
 [
-"kopi susu: karung tapioka mulai langka.",
-3.632,
-6.86
-]
-],
-"fx": "alarm"
-},
-{
-"sp": "O",
-"text": "Dulu karung ini teman sarapan. Sekarang ketemunya harus antre jam empat pagi.",
-"b": [
-"cilok",
-"Antre jam 4 pagi."
-],
-"t": 8.56,
-"d": 4.074,
-"subs": [
-[
-"Dulu karung ini teman sarapan.",
-0.027,
-1.545
-],
-[
-"Sekarang ketemunya harus antre jam empat",
-1.545,
-3.671
-],
-[
-"pagi.",
-3.671,
-4.324
+"yang sudah hafal di luar kepala.",
+4.137,
+6.005
 ]
 ],
 "fx": null
+},
+{
+"sp": "O",
+"text": "Sparepart-nya habis, Mas. Menara ini sedang dalam perbaikan. Sejak... ingat-ingat lupa.",
+"b": [
+"teknisi",
+"Sedang diperbaiki"
+],
+"t": 7.705,
+"d": 6.231,
+"subs": [
+[
+"Sparepart-nya habis, Mas.",
+0.024,
+1.87
+],
+[
+"Menara ini sedang dalam perbaikan.",
+1.87,
+4.232
+],
+[
+"Sejak... ingat-ingat lupa.",
+4.232,
+6.481
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Sejak kapan? Sejak sebelum Bima lahir. Dan Bima sekarang sudah kelas dua belas.",
+"b": null,
+"t": 14.436,
+"d": 4.516,
+"subs": [
+[
+"Sejak kapan?",
+0.024,
+0.636
+],
+[
+"Sejak sebelum Bima lahir.",
+0.636,
+2.349
+],
+[
+"Dan Bima sekarang sudah kelas dua belas.",
+2.349,
+4.766
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Kalau diperbaiki pakai apa, Pak?",
+"b": [
+"bima",
+"Pakai apa, Pak?"
+],
+"t": 19.452,
+"d": 1.446,
+"subs": [
+[
+"Kalau diperbaiki pakai apa, Pak?",
+0.024,
+1.696
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Pakai doa dan kabel cadangan. Yang satu lagi menyusul tahun depan.",
+"b": [
+"teknisi",
+"Doa + kabel cadangan"
+],
+"t": 21.398,
+"d": 3.832,
+"subs": [
+[
+"Pakai doa dan kabel cadangan.",
+0.024,
+1.915
+],
+[
+"Yang satu lagi menyusul tahun depan.",
+1.915,
+4.082
+]
+],
+"fx": "blip"
 }
 ]
 },
 {
-"type": "kosan",
+"type": "desa",
 "props": {
-"mode": "hitung",
-"who": "cilok",
-"item": "uang"
+"tod": "pagi",
+"spot": "pohon",
+"crowd": true
 },
 "hud": {
-"day": 13,
-"a": 240,
-"r": 86,
-"bb": 20,
-"br": 33,
-"pb": 80,
-"pr": 18
+"day": 45,
+"a": 1,
+"r": 44,
+"bb": 84,
+"br": 4,
+"pb": 320,
+"pr": 24
 },
 "pop": null,
-"start": 406,
-"end": 910,
+"start": 784,
+"end": 1305,
 "lines": [
 {
 "sp": "N",
-"text": "Dua minggu kemudian, karung seratus delapan puluh ribu sudah jadi kenangan. Sekarang dua ratus empat puluh. Naiknya lebih cepat dari berat badan habis lebaran.",
+"text": "Titik sinyal kedua ditemukan: pohon beringin di ujung desa. Warga menamainya Pohon Sinyal. Burung-burungnya protes pelan.",
 "b": null,
 "t": 0.4,
-"d": 8.862,
+"d": 7.167,
 "subs": [
 [
-"Dua minggu kemudian, karung seratus delapan",
-0.027,
-2.247
+"Titik sinyal kedua ditemukan:",
+0.024,
+1.231
 ],
 [
-"puluh ribu sudah jadi kenangan.",
-2.247,
-3.573
+"pohon beringin di ujung desa.",
+1.231,
+3.089
 ],
 [
-"Sekarang dua ratus empat puluh.",
-3.573,
-5.982
+"Warga menamainya Pohon Sinyal.",
+3.089,
+4.336
 ],
 [
-"Naiknya lebih cepat dari berat badan habis",
-5.982,
-8.406
-],
-[
-"lebaran.",
-8.406,
-9.112
-]
-],
-"fx": "tick"
-},
-{
-"sp": "O",
-"text": "Hitung-hitungan saya: tepung naik dua puluh, untung saya turun dua puluh. Ini matematika apa hukuman?",
-"b": [
-"cilok",
-"Matematika hukuman."
-],
-"t": 9.712,
-"d": 6.421,
-"subs": [
-[
-"Hitung-hitungan saya:",
-0.027,
-1.109
-],
-[
-"tepung naik dua puluh,",
-1.109,
-2.455
-],
-[
-"untung saya turun dua puluh.",
-2.455,
-4.045
-],
-[
-"Ini matematika apa hukuman?",
-4.045,
-6.671
+"Burung-burungnya protes pelan.",
+4.336,
+7.417
 ]
 ],
 "fx": null
-}
-]
-},
-{
-"type": "warung",
-"props": {
-"title": "GEROBAK CILOK",
-"owner": "cilok",
-"ownerItem": "cabai",
-"who": [
-"cilok",
-"bucireng"
-]
-},
-"hud": {
-"day": 16,
-"a": 260,
-"r": 90,
-"bb": 20,
-"br": 44,
-"pb": 74,
-"pr": 22
-},
-"pop": null,
-"start": 910,
-"end": 1419,
-"lines": [
-{
-"sp": "N",
-"text": "Cabai juga ikut naik panggung. Dari tujuh puluh ribu ke sembilan puluh ribu sekilo. Saus cilok resmi jadi barang mewah.",
-"b": null,
-"t": 0.4,
-"d": 7.387,
-"subs": [
-[
-"Cabai juga ikut naik panggung.",
-0.027,
-1.418
-],
-[
-"Dari tujuh puluh ribu ke sembilan puluh ribu",
-1.418,
-4.264
-],
-[
-"sekilo. Saus cilok resmi jadi barang mewah.",
-4.264,
-7.637
-]
-],
-"fx": "chime"
 },
 {
 "sp": "S",
-"text": "Sausnya dikit aja ya, Bang. Cabai lagi mahal. Pedasnya disimpan buat akhir bulan.",
+"text": "Dulu pohon ini tempat burung. Sekarang tempat antre HP.",
 "b": [
-"bucireng",
-"Pedas: hemat dulu."
+"ibu",
+"Tempat antre HP"
 ],
-"t": 8.237,
-"d": 4.431,
+"t": 8.017,
+"d": 3.541,
 "subs": [
 [
-"Sausnya dikit aja ya,",
-0.027,
-1.209
+"Dulu pohon ini tempat burung.",
+0.024,
+1.931
 ],
 [
-"Bang. Cabai lagi mahal.",
-1.209,
-2.345
-],
-[
-"Pedasnya disimpan buat akhir bulan.",
-2.345,
-4.681
+"Sekarang tempat antre HP.",
+1.931,
+3.791
 ]
 ],
 "fx": null
 },
 {
 "sp": "O",
-"text": "Siap, Bu. Sausnya saya kasih rasa, bukan jumlah.",
+"text": "Satu bar, antre dua puluh orang. Rata-rata nol koma nol lima bar per orang.",
 "b": [
-"cilok",
-"Rasa, bukan jumlah."
+"bima",
+"0,05 bar per orang"
 ],
-"t": 13.168,
-"d": 3.161,
+"t": 12.058,
+"d": 4.647,
 "subs": [
 [
-"Siap, Bu. Sausnya saya kasih rasa,",
-0.027,
-2.155
+"Satu bar, antre dua puluh orang.",
+0.024,
+1.923
 ],
 [
-"bukan jumlah.",
-2.155,
-3.411
+"Rata-rata nol koma nol lima bar per orang.",
+1.923,
+4.897
 ]
 ],
-"fx": null
+"fx": "blip"
 }
 ]
 },
 {
-"type": "swarm",
+"type": "kota",
 "props": {
-"mode": "antreCilok",
-"n": 9
+"tod": "malam"
 },
 "hud": {
-"day": 18,
-"a": 300,
-"r": 95,
-"bb": 20,
-"br": 67,
-"pb": 68,
-"pr": 26
+"day": 55,
+"a": 1,
+"r": 43,
+"bb": 82,
+"br": 5,
+"pb": 310,
+"pr": 27
 },
 "pop": null,
-"start": 1419,
-"end": 1897,
+"start": 1305,
+"end": 1845,
 "lines": [
 {
 "sp": "N",
-"text": "Antrean di toko tapioka sekarang sembilan orang. Bawa termos, bawa kursi lipat, bawa harapan yang makin tipis.",
+"text": "Video call malam hari. Di kota, wajah sepupu datang lancar. Di desa, suaranya datang duluan, wajahnya menyusul beberapa detik kemudian.",
 "b": null,
 "t": 0.4,
-"d": 6.945,
+"d": 8.13,
 "subs": [
 [
-"Antrean di toko tapioka sekarang sembilan",
-0.027,
-2.159
+"Video call malam hari.",
+0.024,
+0.941
 ],
 [
-"orang. Bawa termos, bawa kursi lipat,",
-2.159,
-4.955
+"Di kota, wajah sepupu datang lancar.",
+0.941,
+3.572
 ],
 [
-"bawa harapan yang makin tipis.",
-4.955,
-7.195
+"Di desa, suaranya datang duluan,",
+3.572,
+5.969
+],
+[
+"wajahnya menyusul beberapa detik kemudian.",
+5.969,
+8.38
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Kamu dengar aku tidak? Di sini suaraku sudah sampai duluan atau ketinggalan?",
+"b": [
+"sepupu",
+"Suara-ku duluan?"
+],
+"t": 8.98,
+"d": 4.318,
+"subs": [
+[
+"Kamu dengar aku tidak?",
+0.024,
+1.15
+],
+[
+"Di sini suaraku sudah sampai duluan atau",
+1.15,
+3.651
+],
+[
+"ketinggalan?",
+3.651,
+4.568
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Suaramu barusan sampai. Mukanya masih di jalan. Mungkin macet.",
+"b": [
+"bima",
+"Mukanya masih macet"
+],
+"t": 13.798,
+"d": 3.581,
+"subs": [
+[
+"Suaramu barusan sampai.",
+0.024,
+1.126
+],
+[
+"Mukanya masih di jalan.",
+1.126,
+2.422
+],
+[
+"Mungkin macet.",
+2.422,
+3.831
+]
+],
+"fx": "blip"
+}
+]
+},
+{
+"type": "balai",
+"props": {
+"tod": "siang",
+"banner": "SOSIALISASI DIGITAL"
+},
+"hud": {
+"day": 62,
+"a": 1,
+"r": 42,
+"bb": 80,
+"br": 5,
+"pb": 303,
+"pr": 29
+},
+"pop": null,
+"start": 1845,
+"end": 2518,
+"lines": [
+{
+"sp": "N",
+"text": "Dinas mengadakan sosialisasi digital di balai desa. Materinya lengkap. Tautannya tidak bisa dibuka di balai desa.",
+"b": null,
+"t": 0.4,
+"d": 5.797,
+"subs": [
+[
+"Dinas mengadakan sosialisasi digital di",
+0.024,
+1.665
+],
+[
+"balai desa.",
+1.665,
+2.116
+],
+[
+"Materinya lengkap.",
+2.116,
+3.234
+],
+[
+"Tautannya tidak bisa dibuka di balai desa.",
+3.234,
+6.047
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Materi sosialisasinya ada di tautan. Tautannya tidak bisa dibuka di sini.",
+"b": [
+"guru",
+"Tautannya macet"
+],
+"t": 6.647,
+"d": 4.051,
+"subs": [
+[
+"Materi sosialisasinya ada di tautan.",
+0.024,
+1.979
+],
+[
+"Tautannya tidak bisa dibuka di sini.",
+1.979,
+4.301
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Jadi kita sosialisasi tentang tidak bisa sosialisasi.",
+"b": [
+"bima",
+"Sosialisasi... sosialisasi"
+],
+"t": 11.197,
+"d": 3.289,
+"subs": [
+[
+"Jadi kita sosialisasi tentang tidak bisa",
+0.024,
+2.408
+],
+[
+"sosialisasi.",
+2.408,
+3.539
 ]
 ],
 "fx": "blip"
 },
 {
 "sp": "N",
-"text": "Ada yang berbisik: katanya pengiriman berikutnya belum jelas. Tepungnya kayak mantan: tidak jelas kapan datang.",
+"text": "Efisien sekali. Satu rapat menyelesaikan nol masalah dengan sangat metodis, lengkap pakai daftar hadir.",
 "b": null,
-"t": 7.795,
-"d": 7.536,
+"t": 14.986,
+"d": 6.797,
 "subs": [
 [
-"Ada yang berbisik: katanya pengiriman",
-0.027,
-2.171
+"Efisien sekali.",
+0.024,
+1.191
 ],
 [
-"berikutnya belum jelas.",
-2.171,
-4.227
+"Satu rapat menyelesaikan nol masalah dengan",
+1.191,
+4.316
 ],
 [
-"Tepungnya kayak mantan:",
-4.227,
-4.655
-],
-[
-"tidak jelas kapan datang.",
-4.655,
-7.786
+"sangat metodis, lengkap pakai daftar hadir.",
+4.316,
+7.047
 ]
 ],
 "fx": null
@@ -349,88 +472,131 @@
 ]
 },
 {
-"type": "gang",
+"type": "menara",
 "props": {
-"buyer": "sari",
-"koin": true
+"tod": "sore",
+"sig": 1
 },
 "hud": {
-"day": 20,
-"a": 320,
-"r": 98,
-"bb": 19,
-"br": 78,
-"pb": 62,
-"pr": 30
+"day": 70,
+"a": 1,
+"r": 41,
+"bb": 78,
+"br": 6,
+"pb": 295,
+"pr": 31
 },
 "pop": null,
-"start": 1897,
-"end": 2398,
+"start": 2518,
+"end": 3119,
 "lines": [
 {
 "sp": "N",
-"text": "Malam hari, gang gelap jadi kantor tidak resmi Abang Cilok. Koper besi dibuka pelan. Isinya bukan dolar. Isinya aci.",
+"text": "Bima bertanya kenapa bar-nya tidak pernah hilang total. Teknisi menjawab dengan filosofi tingkat tinggi.",
 "b": null,
 "t": 0.4,
-"d": 8.351,
+"d": 5.451,
 "subs": [
 [
-"Malam hari, gang gelap jadi kantor tidak",
-0.027,
-2.375
+"Bima bertanya kenapa bar-nya tidak pernah",
+0.024,
+2.058
 ],
 [
-"resmi Abang Cilok.",
-2.375,
-3.227
+"hilang total.",
+2.058,
+2.703
 ],
 [
-"Koper besi dibuka pelan.",
-3.227,
-5.191
+"Teknisi menjawab dengan filosofi tingkat",
+2.703,
+5.086
 ],
 [
-"Isinya bukan dolar.",
-5.191,
-6.909
-],
-[
-"Isinya aci.",
-6.909,
-8.601
+"tinggi.",
+5.086,
+5.701
 ]
 ],
-"fx": "boom"
+"fx": null
 },
 {
 "sp": "O",
-"text": "Dengar, Bos. Harga sekarang lain. Karung naik, gengsi saya ikut naik. Lima ribu tetap, jangan tawar.",
+"text": "Kalau sinyalnya hilang, jangan panik. Panik tidak menambah bar.",
 "b": [
-"cilok",
-"Rp5.000. Tender!"
+"teknisi",
+"Panik tak menambah bar"
 ],
-"t": 9.201,
-"d": 6.849,
+"t": 6.301,
+"d": 3.686,
 "subs": [
 [
-"Dengar, Bos.",
-0.027,
-0.782
+"Kalau sinyalnya hilang,",
+0.024,
+1.13
 ],
 [
-"Harga sekarang lain.",
-0.782,
-2.073
+"jangan panik.",
+1.13,
+1.754
 ],
 [
-"Karung naik, gengsi saya ikut naik.",
-2.073,
-4.318
+"Panik tidak menambah bar.",
+1.754,
+3.936
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Bar-nya cuma satu dari tadi. Dia setia sekali.",
+"b": [
+"bima",
+"Setia sekali"
+],
+"t": 10.487,
+"d": 2.668,
+"subs": [
+[
+"Bar-nya cuma satu dari tadi.",
+0.024,
+1.335
 ],
 [
-"Lima ribu tetap, jangan tawar.",
-4.318,
-7.099
+"Dia setia sekali.",
+1.335,
+2.918
+]
+],
+"fx": null
+},
+{
+"sp": "N",
+"text": "Setia satu bar. Lebih setia dari janji yang cuma muncul lima tahun sekali, lalu menghilang setelah foto bersama.",
+"b": null,
+"t": 13.655,
+"d": 5.726,
+"subs": [
+[
+"Setia satu bar.",
+0.024,
+0.177
+],
+[
+"Lebih setia dari janji yang cuma muncul lima",
+0.177,
+3.126
+],
+[
+"tahun sekali, lalu menghilang setelah foto",
+3.126,
+5.362
+],
+[
+"bersama.",
+5.362,
+5.976
 ]
 ],
 "fx": null
@@ -438,255 +604,123 @@
 ]
 },
 {
-"type": "kosan",
+"type": "desa",
 "props": {
-"mode": "hitung",
-"who": "cilok",
-"item": "karung"
+"tod": "malam"
 },
 "hud": {
-"day": 22,
-"a": 340,
-"r": 102,
-"bb": 19,
-"br": 89,
-"pb": 58,
-"pr": 34
+"day": 75,
+"a": 1,
+"r": 40,
+"bb": 76,
+"br": 6,
+"pb": 290,
+"pr": 32
 },
 "pop": null,
-"start": 2398,
-"end": 2806,
+"start": 3119,
+"end": 3782,
 "lines": [
 {
 "sp": "N",
-"text": "Hari dua puluh dua, karung menyentuh tiga ratus empat puluh ribu. Abang Cilok mulai menimbang pilihan hidup. Dan menimbang cilok pakai timbangan emas.",
+"text": "Malam hari ke-75. Bima begadang menjaga satu bar. Ayahnya sudah tidur, HP-nya belum boleh.",
 "b": null,
 "t": 0.4,
-"d": 8.812,
+"d": 6.41,
 "subs": [
 [
-"Hari dua puluh dua, karung menyentuh tiga",
-0.027,
-2.876
+"Malam hari ke-75.",
+0.024,
+1.48
 ],
 [
-"ratus empat puluh ribu.",
-2.876,
-3.945
+"Bima begadang menjaga satu bar.",
+1.48,
+3.548
 ],
 [
-"Abang Cilok mulai menimbang pilihan hidup.",
-3.945,
-6.427
-],
-[
-"Dan menimbang cilok pakai timbangan emas.",
-6.427,
-9.062
-]
-],
-"fx": "tick"
-},
-{
-"sp": "O",
-"text": "Ini timbangan normal kok. Yang tidak normal harga tepungnya.",
-"b": [
-"cilok",
-"Timbangan normal."
-],
-"t": 9.662,
-"d": 3.29,
-"subs": [
-[
-"Ini timbangan normal kok.",
-0.027,
-1.373
-],
-[
-"Yang tidak normal harga tepungnya.",
-1.373,
-3.54
+"Ayahnya sudah tidur, HP-nya belum boleh.",
+3.548,
+6.66
 ]
 ],
 "fx": null
-}
-]
 },
-{
-"type": "warung",
-"props": {
-"title": "LAPAK CIRENG",
-"owner": "bucireng",
-"ownerItem": "",
-"who": [
-"bucireng",
-"cilok"
-]
-},
-"hud": {
-"day": 24,
-"a": 360,
-"r": 105,
-"bb": 19,
-"br": 100,
-"pb": 54,
-"pr": 38
-},
-"pop": null,
-"start": 2806,
-"end": 3192,
-"lines": [
 {
 "sp": "S",
-"text": "Bang, minggu ini cireng saya libur dulu. Tepungnya lagi naik haji, saya tidak sanggup mengantar.",
+"text": "Kalau HP-nya ketiduran, sinyalnya ikut kabur ya, Nak?",
 "b": [
-"bucireng",
-"Cireng libur dulu."
+"ibu",
+"Sinyalnya kabur?"
 ],
-"t": 0.4,
-"d": 5.472,
+"t": 7.26,
+"d": 2.736,
 "subs": [
 [
-"Bang, minggu ini cireng saya libur dulu.",
-0.027,
-2.291
+"Kalau HP-nya ketiduran,",
+0.024,
+1.195
 ],
 [
-"Tepungnya lagi naik haji,",
-2.291,
-3.891
-],
-[
-"saya tidak sanggup mengantar.",
-3.891,
-5.722
-]
-],
-"fx": null
-},
-{
-"sp": "N",
-"text": "Pedagang pertama tumbang. Bukan karena malas. Karena karungnya sudah lebih mahal dari motor kredit-an.",
-"b": null,
-"t": 6.372,
-"d": 5.886,
-"subs": [
-[
-"Pedagang pertama tumbang.",
-0.027,
-0.909
-],
-[
-"Bukan karena malas.",
-0.909,
-2.964
-],
-[
-"Karena karungnya sudah lebih mahal dari",
-2.964,
-5.17
-],
-[
-"motor kredit-an.",
-5.17,
-6.136
-]
-],
-"fx": "scratch"
-}
-]
-},
-{
-"type": "split",
-"props": {
-"l": [
-"warung",
-{
-"title": "GEROBAK CILOK",
-"owner": "cilok",
-"ownerItem": "cilok",
-"who": [
-"cilok",
-"bucireng"
-]
-}
-],
-"r": [
-"kosan",
-{
-"mode": "hitung",
-"who": "cilok",
-"item": "uang"
-}
-],
-"lt": "GEROBAK CILOK",
-"rt": "MIMPI BURUK"
-},
-"hud": {
-"day": 25,
-"a": 380,
-"r": 108,
-"bb": 19,
-"br": 111,
-"pb": 50,
-"pr": 42
-},
-"pop": null,
-"start": 3192,
-"end": 3555,
-"lines": [
-{
-"sp": "N",
-"text": "Di satu sisi, gerobak masih mengepul. Di sisi lain, kalkulator Abang Cilok mengeluarkan asap ketakutan.",
-"b": null,
-"t": 0.4,
-"d": 6.33,
-"subs": [
-[
-"Di satu sisi, gerobak masih mengepul.",
-0.027,
-2.082
-],
-[
-"Di sisi lain, kalkulator Abang Cilok",
-2.082,
-4.845
-],
-[
-"mengeluarkan asap ketakutan.",
-4.845,
-6.58
+"sinyalnya ikut kabur ya, Nak?",
+1.195,
+2.986
 ]
 ],
 "fx": null
 },
 {
 "sp": "O",
-"text": "Saya tetap buka. Selama masih ada yang beli lima ribu, saya masih ada harapan.",
+"text": "Tolong jangan matikan semangatnya. Bar-nya baru mau naik.",
 "b": [
-"cilok",
-"Tetap buka!"
+"bima",
+"Baru mau naik!"
 ],
-"t": 7.18,
-"d": 4.271,
+"t": 10.497,
+"d": 3.176,
 "subs": [
 [
-"Saya tetap buka.",
-0.027,
-0.882
+"Tolong jangan matikan semangatnya.",
+0.024,
+1.762
 ],
 [
-"Selama masih ada yang beli lima ribu,",
-0.882,
-2.745
-],
-[
-"saya masih ada harapan.",
-2.745,
-4.521
+"Bar-nya baru mau naik.",
+1.762,
+3.426
 ]
 ],
-"fx": "blip"
+"fx": null
+},
+{
+"sp": "N",
+"text": "Unggahan hari ke-75: enam persen. Sisanya masih di perjalanan. Kemungkinan naik ojek daring, dan ikut terjebak macet.",
+"b": null,
+"t": 14.173,
+"d": 7.253,
+"subs": [
+[
+"Unggahan hari ke-75: enam persen.",
+0.024,
+2.454
+],
+[
+"Sisanya masih di perjalanan.",
+2.454,
+4.377
+],
+[
+"Kemungkinan naik ojek daring,",
+4.377,
+6.138
+],
+[
+"dan ikut terjebak macet.",
+6.138,
+7.503
+]
+],
+"fx": null
 }
 ]
 }

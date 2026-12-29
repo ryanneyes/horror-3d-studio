@@ -16,8 +16,7 @@ def lines(d=None):
 def key(sp,t): return hashlib.sha1((sp+'|'+say(t)).encode()).hexdigest()[:16]
 def takes():
     """10 naskah rekaman: narator per chapter, S & O masing-masing satu take."""
-    L=lines();out={f'n{c}':[l for l in L if l[0]==c and l[3]['sp']=='N'] for c in range(1,9)}
-    out['s']=[l for l in L if l[3]['sp']=='S'];out['o']=[l for l in L if l[3]['sp']=='O'];return out
+    L=lines();out={'n':[l for l in L if l[3]['sp']=='N'],'o':[l for l in L if l[3]['sp']=='O'],'s':[l for l in L if l[3]['sp']=='S']};return out
 if __name__=='__main__':
     for k,v in takes().items():
         t='\n'.join(say(l[3]['t']) for l in v);print(f'##### {k} {len(v)} baris {len(t)} char\n{t}')

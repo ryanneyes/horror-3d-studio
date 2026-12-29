@@ -403,7 +403,7 @@ function menara(X) {
   treeS(g, 292, 282, 1.2, 1); treeS(g, 604, 286, 1, 1);
   housePapan(g, 56, 288, 88, malam);
   ell(g, '#8b8fa8', 250, 292, 16, 6); ell(g, '#6e7484', 560, 296, 20, 7); ell(g, '#8b8fa8', 90, 302, 12, 4);
-  const cx = 432, tilt = p.tilt || 10, topY = 112, botY = 290;
+  const cx = 432, tilt = p.tilt || 14, topY = 112, botY = 290;
   const lx = f => lerp(cx - 48, cx - 15 - tilt, f), rx2 = f => lerp(cx + 48, cx + 15 - tilt, f), yy = f => lerp(botY, topY, f);
   for (let i = 0; i <= 8; i++) { const f = i / 8; line(g, '#7a8299', lx(f), yy(f), rx2(f), yy(f), 2); if (i < 8) line(g, '#7a8299', lx(f), yy(f), rx2((i + 1) / 8), yy((i + 1) / 8), 1); }
   line(g, '#5a6076', cx - 48, botY, cx - 15 - tilt, topY, 3); line(g, '#5a6076', cx + 48, botY, cx + 15 - tilt, topY, 3);
@@ -530,6 +530,7 @@ function panggung(X) {
   G.text('PERESMIAN TITIK SINYAL', 320, 128, { a: 'c', s: 8, c: C.gold });
   for (const fx of [140, 492]) { R(g, '#5a6076', fx, 70, 4, 126); for (let i = 0; i < 3; i++) R(g, i ? '#ffffff' : '#e5484d', fx + 4, 74 + i * 7, 34 + Math.round(Math.sin(t * 6 + i) * 2), 7); }
   for (let k = 0; k < 16; k++) { const bx = 150 + k * 22, by = 58 + Math.sin(k * .9) * 5; ell(g, pick([C.red, C.gold, C.green, C.cyan], k, 97), bx, by, 5, 6); }
+  for (const lx3 of [186, 252, 380, 446]) R(g, '#6b4a2b', lx3, 222, 9, 70);
   R(g, '#8a6a45', 176, 196, 288, 16); R(g, '#6b4a2b', 176, 212, 288, 10);
   R(g, '#5a3a22', 306, 166, 28, 30); R(g, '#6b4a2b', 302, 162, 36, 6); line(g, '#20253d', 320, 164, 326, 150, 2); ell(g, '#8b8fa8', 327, 148, 4, 4);
   X.actor(p.left || 'pejabat', 320, 198, { item: 'mic', pose: 'hold', s: 1.06 });

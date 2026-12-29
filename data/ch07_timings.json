@@ -1,1 +1,701 @@
-{"id": 7, "name": "UJIAN TIMBANGAN EMAS", "frames": 3430, "fps": 30, "missing": 0, "scenes": [{"type": "stage", "props": {"screen": "harga"}, "hud": {"day": 86, "a": 575, "r": 110, "bb": 12, "br": 219, "pb": 20, "pr": 99}, "pop": null, "start": 0, "end": 608, "lines": [{"sp": "N", "text": "Selamat datang di papan harga resmi Pasar Peracian. Tapioka satu kilo dua puluh tiga ribu. Karung dua puluh lima kilo lima ratus tujuh puluh lima ribu.", "b": null, "t": 1.5, "d": 9.716, "subs": [["Selamat datang di papan harga resmi Pasar", 0.027, 1.607], ["Peracian. Tapioka satu kilo dua puluh tiga", 1.607, 4.395], ["ribu. Karung dua puluh lima kilo lima ratus", 4.395, 7.905], ["tujuh puluh lima ribu.", 7.905, 9.966]], "fx": "stamp"}, {"sp": "N", "text": "Cabai keriting seratus sepuluh ribu sekilo. Naik lima puluh tujuh persen. Saus cilok sekarang diukur pakai timbangan, bukan pakai sendok.", "b": null, "t": 11.716, "d": 7.684, "subs": [["Cabai keriting seratus sepuluh ribu sekilo.", 0.027, 2.255], ["Naik lima puluh tujuh persen.", 2.255, 4.073], ["Saus cilok sekarang diukur pakai timbangan,", 4.073, 6.664], ["bukan pakai sendok.", 6.664, 7.934]], "fx": "error"}]}, {"type": "gang", "props": {"buyer": "nelayan", "focus": true, "koin": true}, "hud": {"day": 88, "a": 575, "r": 110, "bb": 12, "br": 219, "pb": 20, "pr": 99}, "pop": null, "start": 608, "end": 1198, "lines": [{"sp": "N", "text": "Ujian timbangan emas dimulai. Di kiri, satu porsi cilok lima ribu. Di kanan, karung lima ratus tujuh puluh lima ribu. Jarumnya miring ke kanan terus.", "b": null, "t": 0.4, "d": 9.303, "subs": [["Ujian timbangan emas dimulai.", 0.027, 1.591], ["Di kiri, satu porsi cilok lima ribu.", 1.591, 3.555], ["Di kanan, karung lima ratus tujuh puluh lima", 3.555, 6.92], ["ribu. Jarumnya miring ke kanan terus.", 6.92, 9.553]], "fx": "tick"}, {"sp": "O", "text": "Timbangan ini jujur, Bos. Yang miring itu harga pasar, bukan timbangannya. Beda tipis, tapi penting buat laporan.", "b": ["cilok", "Timbangan jujur."], "t": 10.203, "d": 8.817, "subs": [["Timbangan ini jujur, Bos.", 0.027, 1.918], ["Yang miring itu harga pasar,", 1.918, 4.184], ["bukan timbangannya.", 4.184, 5.536], ["Beda tipis, tapi penting buat laporan.", 5.536, 9.067]], "fx": null}]}, {"type": "stage", "props": {"screen": "timbang"}, "hud": {"day": 90, "a": 575, "r": 110, "bb": 12, "br": 219, "pb": 20, "pr": 100}, "pop": null, "start": 1198, "end": 1770, "lines": [{"sp": "O", "text": "Saksikan! Satu sisi timbangan: cilok lima ribu. Sisi lain: karung lima ratus tujuh puluh lima ribu. Yang berat tetap yang tepung, Bu!", "b": ["cilok", "Yang berat: tepung!"], "t": 0.4, "d": 9.182, "subs": [["Saksikan! Satu sisi timbangan:", 0.027, 2.073], ["cilok lima ribu.", 2.073, 3.282], ["Sisi lain: karung lima ratus tujuh puluh", 3.282, 6.059], ["lima ribu.", 6.059, 6.573], ["Yang berat tetap yang tepung, Bu!", 6.573, 9.432]], "fx": "mic"}, {"sp": "N", "text": "Penonton terdiam. Bukan karena kagum. Karena sadar lima ribu mereka sekarang cuma bisa beli sepertiga karung... kalau dikumpulkan seratus lima belas porsi.", "b": null, "t": 10.132, "d": 8.349, "subs": [["Penonton terdiam.", 0.027, 0.982], ["Bukan karena kagum.", 0.982, 2.209], ["Karena sadar lima ribu mereka sekarang cuma", 2.209, 4.732], ["bisa beli sepertiga karung...", 4.732, 6.018], ["kalau dikumpulkan seratus lima belas porsi.", 6.018, 8.599]], "fx": "scratch"}]}, {"type": "kosan", "props": {"mode": "hitung", "who": "cilok", "item": "uang"}, "hud": {"day": 92, "a": 575, "r": 110, "bb": 12, "br": 219, "pb": 20, "pr": 100}, "pop": null, "start": 1770, "end": 2312, "lines": [{"sp": "N", "text": "Hari ke sembilan puluh dua. Untung dua puluh ribu sehari, senyum ikhlas seratus persen. Kombinasi yang tidak diajarkan di sekolah bisnis mana pun.", "b": null, "t": 0.4, "d": 8.605, "subs": [["Hari ke sembilan puluh dua.", 0.027, 1.355], ["Untung dua puluh ribu sehari,", 1.355, 3.227], ["senyum ikhlas seratus persen.", 3.227, 5.118], ["Kombinasi yang tidak diajarkan di sekolah", 5.118, 7.765], ["bisnis mana pun.", 7.765, 8.855]], "fx": "tick"}, {"sp": "O", "text": "Seratus persen ikhlas, dua puluh ribu untung. Rasio ikhlas per rupiah saya sudah seperti rasio tepung per cilok: makin tipis.", "b": ["cilok", "Ikhlas 100%."], "t": 9.455, "d": 7.959, "subs": [["Seratus persen ikhlas,", 0.027, 1.391], ["dua puluh ribu untung.", 1.391, 2.627], ["Rasio ikhlas per rupiah saya sudah seperti", 2.627, 5.273], ["rasio tepung per cilok:", 5.273, 6.455], ["makin tipis.", 6.455, 8.209]], "fx": null}]}, {"type": "warung", "props": {"title": "GEROBAK CILOK", "owner": "cilok", "ownerItem": "cilok", "who": ["cilok", "bucireng"]}, "hud": {"day": 93, "a": 575, "r": 110, "bb": 12, "br": 219, "pb": 20, "pr": 100}, "pop": null, "start": 2312, "end": 2805, "lines": [{"sp": "S", "text": "Bang, harga kamu tetap lima ribu, porsinya dua belas. Saya jujur salut. Saya empat puluh persen lebih kecil itu sudah gemetar.", "b": ["bucireng", "Salut, Bang."], "t": 0.4, "d": 7.605, "subs": [["Bang, harga kamu tetap lima ribu,", 0.027, 1.891], ["porsinya dua belas.", 1.891, 3.236], ["Saya jujur salut.", 3.236, 4.545], ["Saya empat puluh persen lebih kecil itu", 4.545, 6.916], ["sudah gemetar.", 6.916, 7.855]], "fx": null}, {"sp": "O", "text": "Tetap lima ribu, Bu. Tetangga saya bukan angka. Mereka orang. Walaupun belakangan jadi antrean yang makin panjang.", "b": ["cilok", "Tetap Rp5.000."], "t": 8.505, "d": 7.279, "subs": [["Tetap lima ribu, Bu.", 0.027, 1.245], ["Tetangga saya bukan angka.", 1.245, 3.045], ["Mereka orang.", 3.045, 4.118], ["Walaupun belakangan jadi antrean yang makin", 4.118, 6.695], ["panjang.", 6.695, 7.529]], "fx": null}]}, {"type": "split", "props": {"l": ["gang", {"buyer": "warga1", "focus": true}], "r": ["stage", {"screen": "timbang"}], "lt": "KOPER BESI", "rt": "TIMBANGAN EMAS"}, "hud": {"day": 95, "a": 575, "r": 110, "bb": 12, "br": 219, "pb": 20, "pr": 100}, "pop": null, "start": 2805, "end": 3430, "lines": [{"sp": "N", "text": "Di kiri gang sebelah, kotak besinya terbuka. Di kanan panggung, timbangan emasnya berkilau. Di tengah, satu gerobak cilok masih bertahan di hari ke sembilan puluh lima.", "b": null, "t": 0.4, "d": 11.166, "subs": [["Di kiri gang sebelah,", 0.027, 1.282], ["kotak besinya terbuka.", 1.282, 2.773], ["Di kanan panggung, timbangan emasnya", 2.773, 5.534], ["berkilau. Di tengah, satu gerobak cilok", 5.534, 8.587], ["masih bertahan di hari ke sembilan puluh", 8.587, 10.835], ["lima.", 10.835, 11.416]], "fx": null}, {"sp": "N", "text": "Besok hari ke seratus. Dan helikopter sudah terdengar dari kejauhan... membawa satu motivator yang sangat percaya diri.", "b": null, "t": 12.016, "d": 8.182, "subs": [["Besok hari ke seratus.", 0.027, 0.418], ["Dan helikopter sudah terdengar dari", 0.418, 3.609], ["kejauhan...", 3.609, 4.327], ["membawa satu motivator yang sangat percaya", 4.327, 7.785], ["diri.", 7.785, 8.432]], "fx": "alarm"}]}]}
+{
+"id": 7,
+"name": "DETIK TERAKHIR",
+"frames": 3843,
+"fps": 30,
+"missing": 0,
+"scenes": [
+{
+"type": "balai",
+"props": {
+"tod": "pagi"
+},
+"hud": {
+"day": 311,
+"a": 2,
+"r": 8,
+"bb": 36,
+"br": 78,
+"pb": 54,
+"pr": 90
+},
+"pop": null,
+"start": 0,
+"end": 628,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-311. Unggah massal dibuka di balai. Satu desa, satu router, dan satu harapan yang dibagi-bagi.",
+"b": null,
+"t": 1.5,
+"d": 7.33,
+"subs": [
+[
+"Hari ke-311.",
+0.024,
+1.311
+],
+[
+"Unggah massal dibuka di balai.",
+1.311,
+3.202
+],
+[
+"Satu desa, satu router,",
+3.202,
+4.489
+],
+[
+"dan satu harapan yang dibagi-bagi.",
+4.489,
+7.58
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Hari ini kita unggah bersama. Yang baterainya lowbat jangan deg-degan keras-keras, nanti kuotanya ikut bergetar.",
+"b": [
+"guru",
+"Jangan deg-degan"
+],
+"t": 9.28,
+"d": 6.108,
+"subs": [
+[
+"Hari ini kita unggah bersama.",
+0.024,
+1.529
+],
+[
+"Yang baterainya lowbat jangan deg-degan",
+1.529,
+3.796
+],
+[
+"keras-keras, nanti kuotanya ikut bergetar.",
+3.796,
+6.358
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Unggah bareng itu beratnya dibagi dua. Loading-nya tetap satu rombongan.",
+"b": [
+"bima",
+"Satu rombongan"
+],
+"t": 15.888,
+"d": 4.136,
+"subs": [
+[
+"Unggah bareng itu beratnya dibagi dua.",
+0.024,
+1.987
+],
+[
+"Loading-nya tetap satu rombongan.",
+1.987,
+4.386
+]
+],
+"fx": "blip"
+}
+]
+},
+{
+"type": "desa",
+"props": {
+"tod": "siang",
+"right": "ayah"
+},
+"hud": {
+"day": 325,
+"a": 1,
+"r": 6,
+"bb": 18,
+"br": 84,
+"pb": 40,
+"pr": 92
+},
+"pop": null,
+"start": 628,
+"end": 1123,
+"lines": [
+{
+"sp": "N",
+"text": "Baterai Bima tinggal delapan belas persen. Mode hemat diaktifkan. HP-nya disuruh puasa aplikasi.",
+"b": null,
+"t": 0.4,
+"d": 5.588,
+"subs": [
+[
+"Baterai Bima tinggal delapan belas persen.",
+0.024,
+1.842
+],
+[
+"Mode hemat diaktifkan.",
+1.842,
+3.419
+],
+[
+"HP-nya disuruh puasa aplikasi.",
+3.419,
+5.838
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Mode hematnya diaktifkan, Pak. HP ini sekarang lebih hemat dari dompet saya.",
+"b": [
+"ayah",
+"Lebih hemat"
+],
+"t": 6.438,
+"d": 4.237,
+"subs": [
+[
+"Mode hematnya diaktifkan,",
+0.024,
+1.456
+],
+[
+"Pak. HP ini sekarang lebih hemat dari dompet",
+1.456,
+3.823
+],
+[
+"saya.",
+3.823,
+4.487
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Baterai delapan belas persen itu bukan baterai. Itu napas terakhir yang masih sopan.",
+"b": [
+"bima",
+"Napas terakhir"
+],
+"t": 11.174,
+"d": 4.677,
+"subs": [
+[
+"Baterai delapan belas persen itu bukan",
+0.024,
+1.953
+],
+[
+"baterai. Itu napas terakhir yang masih",
+1.953,
+4.182
+],
+[
+"sopan.",
+4.182,
+4.927
+]
+],
+"fx": "blip"
+}
+]
+},
+{
+"type": "menara",
+"props": {
+"tod": "sore",
+"sig": 1
+},
+"hud": {
+"day": 338,
+"a": 1,
+"r": 4,
+"bb": 10,
+"br": 99,
+"pb": 27,
+"pr": 94
+},
+"pop": null,
+"start": 1123,
+"end": 1924,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-338. Sembilan puluh sembilan persen. Satu persen tersisa terasa seperti jarak dari bukit ke bulan.",
+"b": null,
+"t": 0.4,
+"d": 8.102,
+"subs": [
+[
+"Hari ke-338.",
+0.024,
+1.971
+],
+[
+"Sembilan puluh sembilan persen.",
+1.971,
+4.288
+],
+[
+"Satu persen tersisa terasa seperti jarak",
+4.288,
+6.945
+],
+[
+"dari bukit ke bulan.",
+6.945,
+8.352
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Jangan berhenti di sembilan puluh sembilan. Di situ rasanya sudah sampai, padahal belum. Menyebalkan sekali.",
+"b": [
+"bima",
+"Jangan berhenti!"
+],
+"t": 8.952,
+"d": 5.61,
+"subs": [
+[
+"Jangan berhenti di sembilan puluh sembilan.",
+0.024,
+1.295
+],
+[
+"Di situ rasanya sudah sampai,",
+1.295,
+2.985
+],
+[
+"padahal belum.",
+2.985,
+4.191
+],
+[
+"Menyebalkan sekali.",
+4.191,
+5.86
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Tahan, Mas. Satu persennya lagi sedang naik bukit. Pelan, tapi naik.",
+"b": [
+"teknisi",
+"Sedang naik bukit"
+],
+"t": 15.062,
+"d": 4.746,
+"subs": [
+[
+"Tahan, Mas.",
+0.024,
+0.941
+],
+[
+"Satu persennya lagi sedang naik bukit.",
+0.941,
+2.872
+],
+[
+"Pelan, tapi naik.",
+2.872,
+4.996
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Sembilan puluh sembilan persen adalah angka paling tidak jujur di dunia. Hampir sampai, tapi belum sampai.",
+"b": null,
+"t": 20.308,
+"d": 5.744,
+"subs": [
+[
+"Sembilan puluh sembilan persen adalah angka",
+0.024,
+2.06
+],
+[
+"paling tidak jujur di dunia.",
+2.06,
+3.355
+],
+[
+"Hampir sampai, tapi belum sampai.",
+3.355,
+5.994
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "kota",
+"props": {
+"tod": "malam"
+},
+"hud": {
+"day": 343,
+"a": 1,
+"r": 3,
+"bb": 8,
+"br": 99,
+"pb": 22,
+"pr": 95
+},
+"pop": null,
+"start": 1924,
+"end": 2441,
+"lines": [
+{
+"sp": "N",
+"text": "Sepupu begadang memantau dari kota. Servernya muter-muter dengan semangat yang sama seperti di desa.",
+"b": null,
+"t": 0.4,
+"d": 5.296,
+"subs": [
+[
+"Sepupu begadang memantau dari kota.",
+0.024,
+1.947
+],
+[
+"Servernya muter-muter dengan semangat yang",
+1.947,
+4.266
+],
+[
+"sama seperti di desa.",
+4.266,
+5.546
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Dari kota aku mantau. Servernya di sini juga muter-muter. Ternyata loading itu merata.",
+"b": [
+"sepupu",
+"Loading merata"
+],
+"t": 6.146,
+"d": 5.086,
+"subs": [
+[
+"Dari kota aku mantau.",
+0.024,
+1.327
+],
+[
+"Servernya di sini juga muter-muter.",
+1.327,
+3.162
+],
+[
+"Ternyata loading itu merata.",
+3.162,
+5.336
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Muternya server sama seperti muternya sinyal di bukit. Kita satu perjuangan, beda colokan.",
+"b": [
+"bima",
+"Beda colokan"
+],
+"t": 11.733,
+"d": 4.869,
+"subs": [
+[
+"Muternya server sama seperti muternya sinyal",
+0.024,
+1.868
+],
+[
+"di bukit. Kita satu perjuangan,",
+1.868,
+3.717
+],
+[
+"beda colokan.",
+3.717,
+5.119
+]
+],
+"fx": "blip"
+}
+]
+},
+{
+"type": "gunung",
+"props": {
+"tod": "pagi",
+"sig": 2
+},
+"hud": {
+"day": 348,
+"a": 2,
+"r": 2,
+"bb": 5,
+"br": 99,
+"pb": 17,
+"pr": 96
+},
+"pop": null,
+"start": 2441,
+"end": 3198,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-348. Seluruh warga naik ke titik pandang tertinggi. Satu desa mengantar satu persen terakhir pulang.",
+"b": null,
+"t": 0.4,
+"d": 7.624,
+"subs": [
+[
+"Hari ke-348.",
+0.024,
+2.011
+],
+[
+"Seluruh warga naik ke titik pandang",
+2.011,
+4.323
+],
+[
+"tertinggi.",
+4.323,
+4.803
+],
+[
+"Satu desa mengantar satu persen terakhir",
+4.803,
+7.224
+],
+[
+"pulang.",
+7.224,
+7.874
+]
+],
+"fx": null
+},
+{
+"sp": "S",
+"text": "Semua naik pagi ini. Demi satu bar, satu desa mendaki. Ini gotong royong versi sinyal.",
+"b": [
+"guru",
+"Gotong royong sinyal"
+],
+"t": 8.474,
+"d": 5.658,
+"subs": [
+[
+"Semua naik pagi ini.",
+0.024,
+1.191
+],
+[
+"Demi satu bar, satu desa mendaki.",
+1.191,
+3.685
+],
+[
+"Ini gotong royong versi sinyal.",
+3.685,
+5.908
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Unggahnya jalan. Pelan. Seperti siput naik gunung pakai target waktu.",
+"b": [
+"bima",
+"Siput naik gunung"
+],
+"t": 14.632,
+"d": 3.997,
+"subs": [
+[
+"Unggahnya jalan.",
+0.024,
+0.853
+],
+[
+"Pelan. Seperti siput naik gunung pakai",
+0.853,
+3.28
+],
+[
+"target waktu.",
+3.28,
+4.247
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Sepuluh persen terakhir ditempuh satu desa bersama-sama. Kalau gagal, gagalnya juga rame-rame.",
+"b": null,
+"t": 19.129,
+"d": 5.432,
+"subs": [
+[
+"Sepuluh persen terakhir ditempuh satu desa",
+0.024,
+2.232
+],
+[
+"bersama-sama.",
+2.232,
+2.848
+],
+[
+"Kalau gagal, gagalnya juga rame-rame.",
+2.848,
+5.682
+]
+],
+"fx": null
+}
+]
+},
+{
+"type": "menara",
+"props": {
+"tod": "malam",
+"sig": 1
+},
+"hud": {
+"day": 350,
+"a": 1,
+"r": 1,
+"bb": 3,
+"pr": 97,
+"br": 99,
+"pb": 15
+},
+"pop": null,
+"start": 3198,
+"end": 3843,
+"lines": [
+{
+"sp": "N",
+"text": "Hari ke-350. Unggah sembilan puluh sembilan persen. Baterai tiga persen. Jantung seratus persen.",
+"b": null,
+"t": 0.4,
+"d": 7.648,
+"subs": [
+[
+"Hari ke-350.",
+0.024,
+1.424
+],
+[
+"Unggah sembilan puluh sembilan persen.",
+1.424,
+3.516
+],
+[
+"Baterai tiga persen.",
+3.516,
+4.505
+],
+[
+"Jantung seratus persen.",
+4.505,
+7.898
+]
+],
+"fx": null
+},
+{
+"sp": "O",
+"text": "Kalau ini berhasil, pohon sinyal yang pertama saya peluk. Setelah itu Ibu. Urutan damai saja.",
+"b": [
+"bima",
+"Peluk pohon dulu"
+],
+"t": 8.498,
+"d": 5.968,
+"subs": [
+[
+"Kalau ini berhasil, pohon sinyal yang",
+0.024,
+2.139
+],
+[
+"pertama saya peluk.",
+2.139,
+2.944
+],
+[
+"Setelah itu Ibu.",
+2.944,
+4.377
+],
+[
+"Urutan damai saja.",
+4.377,
+6.218
+]
+],
+"fx": "blip"
+},
+{
+"sp": "N",
+"text": "Loading berputar. Seluruh desa menahan napas. Dan sinyalnya... masih berpikir.",
+"b": null,
+"t": 14.966,
+"d": 5.879,
+"subs": [
+[
+"Loading berputar.",
+0.024,
+0.829
+],
+[
+"Seluruh desa menahan napas.",
+0.829,
+2.936
+],
+[
+"Dan sinyalnya...",
+2.936,
+4.208
+],
+[
+"masih berpikir.",
+4.208,
+6.129
+]
+],
+"fx": null
+}
+]
+}
+]
+}
