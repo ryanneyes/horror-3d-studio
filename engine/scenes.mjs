@@ -662,7 +662,7 @@ function peternakan(X) {
   R(g, '#8a6a45', 182, 248, 118, 42); R(g, '#6b4a2b', 174, 234, 134, 15);
   for (let i = 0; i < 6; i++) R(g, '#6b4a2b', 186 + i * 20, 252, 3, 38);
   R(g, '#5a3a22', 220, 260, 26, 30);
-  panel(g, 198, 254, 86, 15, 'paper'); G.text('KANDANG AYAM', 241, 258, { a: 'c', s: 8, c: C.dbrown });
+  panel(g, 208, 254, 86, 15, 'paper'); G.text('KANDANG AYAM', 251, 258, { a: 'c', s: 8, c: C.dbrown });
   fenceR(g, 380, 294, 246);
   R(g, '#a8733f', 392, 268, 150, 10); R(g, '#8a6a45', 392, 278, 150, 5);
   if (p.crowd) crowdRow(X, 334, 5, 111, 0);
