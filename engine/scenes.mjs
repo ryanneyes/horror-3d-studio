@@ -352,6 +352,67 @@ function boatS(g, x, y, s, col) {
   for (let i = 0; i < 6; i++) R(g, '#ffffff', x + 19 * s, y - 24 * s + i * 4 * s, (13 - i * 2) * s, 3);
   R(g, '#f2e3c2', x + 4 * s, y - 8 * s, 10 * s, 7 * s);
 }
+
+export function hewan(g, kind, x, y, t, flip = 0, s = 1) {
+  g.save(); g.translate(x, y); if (flip) g.scale(-1, 1); g.scale(s, s);
+  const bob = Math.sin(t * 6 + x * .1) * 1.4, sway = Math.sin(t * 2.4 + x * .07) * 2;
+  ell(g, 'rgba(0,0,0,.18)', 0, 8, 16, 3);
+  if (kind === 'ayam') {
+    const pk = Math.max(0, Math.sin(t * 3.2 + x)) * 3;
+    R(g, '#e8b13c', -4, 5, 2, 5); R(g, '#e8b13c', 3, 5, 2, 5);
+    R(g, '#d8d3c3', -14, -9 + pk * .3, 5, 10); R(g, '#cfc9b8', -11, -11 + pk * .3, 4, 9);
+    ell(g, '#ffffff', 0, -2, 13, 9);
+    ell(g, '#efe6d2', -2, -1, 7, 5);
+    ell(g, '#ffffff', 10, -10 + pk, 6, 6);
+    R(g, '#e5484d', 11, -17 + pk, 6, 3); R(g, '#e5484d', 7, -16 + pk, 4, 3);
+    R(g, '#ff9a1a', 15, -9 + pk, 6, 3);
+    R(g, '#e5484d', 13, -5 + pk, 3, 4);
+    R(g, C.ink, 11, -11 + pk, 2, 2);
+  } else if (kind === 'sapi') {
+    R(g, '#6b4a2f', -13, 0, 4, 9); R(g, '#6b4a2f', 10, 0, 4, 9); R(g, '#6b4a2f', -4, 1, 4, 8); R(g, '#6b4a2f', 16, 1, 4, 8);
+    line(g, '#8a5a35', -17, -8, -19 + sway, 4, 2); ell(g, '#5a3a22', -19 + sway, 5, 3, 4);
+    rr(g, '#f2ead8', -17, -15, 36, 17, 6);
+    ell(g, '#8a5a35', -8, -9, 7, 5); ell(g, '#8a5a35', 8, -5, 6, 4);
+    ell(g, '#e8a8b8', -12, 3, 6, 4);
+    rr(g, '#f2ead8', 15, -19, 13, 12, 3);
+    ell(g, '#e8c9c9', 8, -16, 6, 3); ell(g, '#e8c9c9', 30, -16, 6, 3);
+    line(g, '#d8c9a8', 17, -19, 20, -23, 2); line(g, '#d8c9a8', 25, -19, 28, -23, 2);
+    R(g, '#e8a8b8', 21, -10, 8, 6); R(g, C.ink, 23, -8, 2, 2); R(g, C.ink, 26, -8, 2, 2);
+    R(g, C.ink, 19, -15, 3, 3);
+  } else if (kind === 'kucing') {
+    const blk = fl(t * 1.4 + x) % 5 === 0;
+    ell(g, '#8b8fa8', 0, 1, 10, 8);
+    R(g, '#7a8299', -3, 4, 3, 6); R(g, '#7a8299', 3, 4, 3, 6);
+    line(g, '#7a8299', -9, 4, -13, -2 + sway, 3); line(g, '#8b8fa8', -13, -2 + sway, -11, -6 + sway, 3);
+    ell(g, '#9aa0b5', 3, -8, 8, 7);
+    R(g, '#9aa0b5', -3, -16, 5, 6); R(g, '#9aa0b5', 7, -16, 5, 6);
+    R(g, '#e8b8c9', -1, -14, 2, 3); R(g, '#e8b8c9', 9, -14, 2, 3);
+    if (blk) { R(g, C.ink, 0, -9, 3, 1); R(g, C.ink, 7, -9, 3, 1); } else { R(g, C.ink, 0, -10, 2, 3); R(g, C.ink, 8, -10, 2, 3); }
+    R(g, '#e8a8b8', 4, -5, 3, 2);
+    line(g, '#5a6076', -2, -5, -8, -6, 1); line(g, '#5a6076', -2, -4, -8, -3, 1); line(g, '#5a6076', 10, -6, 16, -7, 1); line(g, '#5a6076', 10, -5, 16, -4, 1);
+  } else if (kind === 'bebek') {
+    const pad = Math.sin(t * 7 + x * .2) * 2;
+    ell(g, '#ffd45a', 0, 0, 12, 8);
+    ell(g, '#e8b13c', -2, 0, 7, 4);
+    R(g, '#ffd45a', -13, -6, 6, 4);
+    ell(g, '#ffd45a', 10, -8 + bob * .4, 6, 6);
+    ell(g, '#ff9a1a', 16, -7 + bob * .4, 6, 3);
+    R(g, C.ink, 11, -9 + bob * .4, 2, 2);
+    R(g, '#ff9a1a', -3 + pad, 7, 6, 2); R(g, '#ff9a1a', 3 - pad, 7, 6, 2);
+  } else if (kind === 'kambing') {
+    R(g, '#8a7a5f', -11, 0, 3, 9); R(g, '#8a7a5f', 9, 0, 3, 9); R(g, '#8a7a5f', -3, 1, 3, 8); R(g, '#8a7a5f', 15, 1, 3, 8);
+    rr(g, '#cfc9b8', -15, -13, 32, 14, 5);
+    line(g, '#8a7a5f', -15, -10, -18, -14 + sway, 3);
+    rr(g, '#ddd5c2', 14, -17, 11, 10, 3);
+    line(g, '#a8935f', 16, -17, 21, -21, 2); line(g, '#a8935f', 22, -17, 26, -21, 2);
+    ell(g, '#cfc9b8', 12, -13, 5, 3);
+    R(g, '#efe8d8', 20, -8, 4, 5);
+    R(g, C.ink, 19, -14, 2, 2);
+    R(g, '#8a5a35', 15, -9, 7, 2);
+  }
+  g.restore();
+}
+
 // ---------- EP3: DESA ----------
 function desa(X) {
   const { G, t, p } = X, g = G.w, tod = p.tod || 'pagi', malam = tod === 'malam';
@@ -428,7 +489,8 @@ function sawah(X) {
   for (let i = 0; i < 7; i++) X.crowd(farmers[i], 90 + i * 74, 318 + (i % 2) * 10, i + 40, p.panen ? 'cheer' : 'idle', '', false, .9);
   treeS(g, 612, 290, 1.25, 2);
   X.actor(p.left || 'bima', 320, 308, { item: p.item || 'hp', pose: 'up' });
-  sigArc(g, 320, 224, t, p.sig || 1);
+  if (p.sig) sigArc(g, 320, 224, t, p.sig);
+  if (p.hewan) { hewan(g, 'bebek', 140, 308, t, 0, 1); hewan(g, 'ayam', 540, 314, t, 1, 1); hewan(g, 'kucing', 420, 334, t, 0, .9); }
 }
 // ---------- EP3: PASAR ----------
 function pasar(X) {
@@ -451,7 +513,8 @@ function pasar(X) {
   crowdRow(X, 294, 9, 31, 0);
   X.actor(p.left || 'pedagang', 180, 302, {});
   X.actor(p.right || 'bima', 440, 304, { flip: 1, item: p.item || 'hp', pose: 'up' });
-  sigArc(g, 440, 214, t, p.sig || 1);
+  if (p.sig) sigArc(g, 440, 214, t, p.sig);
+  if (p.hewan) { hewan(g, 'bebek', 84, 334, t, 0, 1); hewan(g, 'ayam', 566, 304, t, 1, 1); }
 }
 // ---------- EP3: PELABUHAN ----------
 function pelabuhan(X) {
@@ -512,13 +575,14 @@ function balai(X) {
   R(g, '#8a6a45', 96, 292, 448, 10);
   R(g, '#20253d', 120, 250, 10, 16); if (fl(t * 2) % 2) R(g, C.red, 123, 254, 4, 4);
   for (let i = 0; i < 3; i++) { line(g, '#2b2f45', 125, 266, 150 + i * 26, 306, 1); R(g, '#20253d', 146 + i * 26, 302, 8, 12); }
-  panel(g, 472, 232, 122, 44, 'paper'); G.text('ANTRE', 533, 242, { a: 'c', s: 12, c: C.dbrown }); G.text('UPLOAD', 533, 258, { a: 'c', s: 12, c: C.dbrown });
+  panel(g, 472, 232, 122, 44, 'paper'); G.text('ANTRE', 533, 242, { a: 'c', s: 12, c: C.dbrown }); G.text('RANTANG', 533, 258, { a: 'c', s: 12, c: C.dbrown });
   if (malam) { for (let k = 0; k < 14; k++) { const bx = 110 + k * 34, by = 196 + Math.sin(k * 1.2) * 6; if (k) line(g, '#5a4632', bx - 34, 196 + Math.sin((k - 1) * 1.2) * 6, bx, by, 1); ell(g, '#ffe9a0', bx, by + 4, 3, 4); } }
   const pool = ['p0','p2','p5','p7','p9','p11','p13','w1','w4','w6'];
   for (let i = 0; i < 9; i++) X.crowd(pool[i], 128 + i * 46, 326, i + 90, 'idle', i % 3 === 0 ? 'hp' : '', false, .94);
   X.actor(p.left || 'guru', 330, 320, { item: 'buku' });
   X.actor(p.right || 'bima', 420, 322, { flip: 1, item: p.item || 'hp', pose: 'phone' });
-  sigArc(g, 420, 234, t, p.sig || 1);
+  if (p.sig) sigArc(g, 420, 234, t, p.sig);
+  if (p.hewan) { hewan(g, 'kucing', 122, 324, t, 0, 1); hewan(g, 'ayam', 602, 320, t, 1, 1); }
 }
 // ---------- EP3: PANGGUNG PERESMIAN ----------
 function panggung(X) {
@@ -541,4 +605,101 @@ function panggung(X) {
   if (p.party) confetti(g, t, 120);
 }
 
-export const SC = { rapat, kosan, stage, warung, tenda, loket, server, gang, panci, heli, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb, desa, kota, menara, sawah, pasar, pelabuhan, gunung, balai, panggung };
+// ---------- EP4: DAPUR UMUM ----------
+function dapur(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 41, 128, 30, malam ? '#26335e' : '#9fc8dc');
+  R(g, malam ? '#5a4a42' : '#c9bfae', 20, 120, 600, 192);
+  for (let i = 0; i < 10; i++) R(g, malam ? '#6b584c' : '#d8cdb8', 20, 128 + i * 18, 600, 2);
+  R(g, '#7a4a2b', 12, 106, 616, 15); R(g, '#8a5a35', 12, 106, 616, 4);
+  panel(g, 148, 124, 344, 42, 'red'); G.text(p.banner || 'DAPUR GIZI SEHATI', 320, 133, { a: 'c', s: 12, c: '#ffffff' }); G.text('SATU PORSI SEHAT UNTUK SEMUA', 320, 150, { a: 'c', s: 8, c: C.gold });
+  R(g, '#8fd0f5', 44, 176, 46, 42); R(g, '#8b8fa8', 66, 176, 3, 42); R(g, '#8b8fa8', 44, 196, 46, 3);
+  R(g, '#20253d', 556, 126, 28, 13); R(g, '#8fe8e4', 578, 129, 5, 5); if (fl(t * 2) % 2) R(g, C.red, 560, 129, 5, 5); line(g, '#20253d', 570, 139, 570, 152, 3);
+  groundB(g, 312, malam ? '#4a4238' : '#8a7a5f', malam ? '#3f3830' : '#76684f');
+  const nr = p.rantang || 5;
+  for (let i = 0; i < nr; i++) { const rx = 84 + i * 30; R(g, '#c7ccd8', rx, 274, 20, 5); R(g, '#9aa0b5', rx + 1, 269, 18, 5); R(g, '#c7ccd8', rx, 264, 20, 5); }
+  for (const px of [118, 502]) {
+    R(g, '#8b8fa8', px - 24, 248, 48, 34); R(g, '#6e7484', px - 26, 242, 52, 8); R(g, '#5a6076', px - 26, 240, 52, 4); ell(g, '#c7ccd8', px, 238, 10, 4);
+    for (let i = 0; i < 3; i++) { const u = (t * .7 + i * .33 + px * .01) % 1; g.globalAlpha = .5 - u * .35; ell(g, '#ffffff', px - 10 + i * 10 + Math.sin(t * 3 + i) * 2, 230 - u * 26, 7, 10); } g.globalAlpha = 1;
+  }
+  R(g, '#8a6a45', 56, 286, 528, 13); for (const lx of [66, 302, 556]) R(g, '#6b4a2b', lx, 299, 8, 25);
+  line(g, '#c78a1b', 344, 252, 344, 284, 3); line(g, '#c78a1b', 324, 254, 364, 254, 2); ell(g, '#ffc93c', 324, 260, 8, 4); ell(g, '#f6e3b4', 364, 258, 7, 4);
+  for (let i = 0; i < 3; i++) { const sx = 396 + i * 30; ell(g, '#d8b45a', sx, 282, 13, 10); R(g, '#b8933f', sx - 10, 272, 20, 4); }
+  // rak menu foto di dinding
+  if (p.menu) { panel(g, 452, 176, 108, 52, 'paper'); G.text('MENU FOTO', 506, 184, { a: 'c', s: 8, c: C.dbrown }); for (let i = 0; i < 3; i++) { ell(g, pick(['#e5484d', '#4f9a4a', '#ffb14a'], i, 43), 474 + i * 32, 206, 11, 8); R(g, '#fff', 463 + i * 32, 216, 22, 3); } }
+  if (p.kucing) hewan(g, 'kucing', 548, 324, t, 0, 1);
+  if (p.ayam) hewan(g, 'ayam', 66, 326, t, 1, 1);
+  if (p.crowd) crowdRow(X, 334, 8, 77, 0);
+  X.actor(p.left || 'koki', 205, 318, { item: p.item || 'centong', pose: 'hold' });
+  X.actor(p.right || 'pengawas', 462, 316, { flip: 1, item: p.item2 || 'papan' });
+  if (p.kids !== false) { X.actor('anak1', 298, 324, { item: 'rantang', pose: 'hold', s: .8 }); X.actor('anak2', 346, 324, { item: 'rantang', pose: 'hold', s: .8, flip: 1 }); }
+}
+// ---------- EP4: SEKOLAH ----------
+function sekolah(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'pagi', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 23, 240, 42, malam ? '#26335e' : '#9fc8dc');
+  R(g, malam ? '#8a7a5f' : '#e8d9b8', 70, 150, 500, 142);
+  R(g, '#7a3b2e', 56, 130, 528, 22); R(g, '#8a4636', 56, 130, 528, 6);
+  panel(g, 186, 158, 268, 22, 'dark'); G.text(p.sign || 'SDN RANTANGREJO 01', 320, 165, { a: 'c', s: 12, c: C.gold });
+  for (let i = 0; i < 5; i++) { const wx = 92 + i * 92; R(g, '#5a3a22', wx - 1, 196, 52, 44); R(g, malam ? '#ffd86a' : '#bfe8ff', wx, 197, 50, 42); R(g, '#8b8fa8', wx + 24, 197, 3, 42); R(g, '#8b8fa8', wx, 217, 50, 3); }
+  R(g, '#6b4a2b', 146, 238, 42, 52);
+  R(g, '#8b8fa8', 598, 158, 4, 142); R(g, '#e5484d', 602, 162 + Math.round(Math.sin(t * 3) * 1), 32, 11); R(g, '#ffffff', 602, 173 + Math.round(Math.sin(t * 3 + 1) * 1), 32, 11); ell(g, '#ffc93c', 600, 156, 4, 4);
+  groundB(g, 296, malam ? '#33502e' : '#7a9a52', malam ? '#2a4426' : '#678743');
+  for (let i = 0; i < 4; i++) { const bx = 110 + i * 92; R(g, '#8a6a45', bx, 308, 54, 6); R(g, '#6b4a2b', bx + 6, 314, 6, 12); R(g, '#6b4a2b', bx + 42, 314, 6, 12); R(g, '#c7ccd8', bx + 12, 300, 18, 5); ell(g, '#f6e3b4', bx + 20, 297, 7, 3); }
+  treeS(g, 32, 298, 1.15, 0); treeS(g, 626, 302, 1.05, 2);
+  if (p.hewan !== false) hewan(g, 'ayam', 556, 324, t, 1, 1);
+  if (p.kucing) hewan(g, 'kucing', 96, 328, t, 0, .9);
+  if (p.crowd) crowdRow(X, 330, 9, 88, 0);
+  X.actor(p.left || 'guru', 205, 320, { item: 'buku' });
+  X.actor(p.right || 'anak1', 448, 322, { flip: 1, item: p.item || 'rantang', pose: 'hold', s: .92 });
+}
+// ---------- EP4: PETERNAKAN ----------
+function peternakan(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 29, 236, 50, malam ? '#26335e' : '#8fc7dc'); hillsL(g, 31, 260, 34, malam ? '#2f4632' : '#7ab86a');
+  groundB(g, 268, malam ? '#33502e' : '#6da34a', malam ? '#2a4426' : '#598a3c');
+  housePanggung(g, 36, 284, 128, malam);
+  R(g, '#8a6a45', 182, 248, 118, 42); R(g, '#6b4a2b', 174, 234, 134, 15);
+  for (let i = 0; i < 6; i++) R(g, '#6b4a2b', 186 + i * 20, 252, 3, 38);
+  R(g, '#5a3a22', 220, 260, 26, 30);
+  panel(g, 198, 254, 86, 15, 'paper'); G.text('KANDANG AYAM', 241, 258, { a: 'c', s: 8, c: C.dbrown });
+  fenceR(g, 380, 294, 246);
+  R(g, '#a8733f', 392, 268, 150, 10); R(g, '#8a6a45', 392, 278, 150, 5);
+  if (p.crowd) crowdRow(X, 334, 5, 111, 0);
+  hewan(g, 'sapi', 450, 298, t, 0, 1.2);
+  hewan(g, 'kambing', 614, 314, t, 1, .95);
+  R(g, '#3a7ab8', 330, 308, 56, 14); R(g, '#8fd0f0', 330, 308, 56, 5);
+  for (let i = 0; i < 3; i++) ell(g, '#d8b45a', 316 + i * 26, 302, 12, 9);
+  hewan(g, 'ayam', 366, 324, t, 0, 1); hewan(g, 'ayam', 252, 332, t, 1, .9); hewan(g, 'bebek', 352, 332, t, 1, 1);
+  ell(g, '#f6e3b4', 300, 320, 10, 7); ell(g, '#f6e3b4', 316, 322, 9, 6);
+  if (p.kucing !== false) hewan(g, 'kucing', 146, 330, t, 0, 1);
+  X.actor(p.left || 'peternak', 168, 322, { item: 'ember' });
+  X.actor(p.right || 'ibu', 545, 324, { flip: 1, item: p.item || 'rantang', pose: 'hold' });
+}
+// ---------- EP4: TERMINAL ----------
+function terminal(X) {
+  const { G, t, p } = X, g = G.w, tod = p.tod || 'siang', malam = tod === 'malam';
+  skyB(g, tod, t); hillsL(g, 37, 244, 40, malam ? '#26335e' : '#9fc8dc');
+  groundB(g, 292, malam ? '#3a4055' : '#9a9484', malam ? '#2c3145' : '#847d6c');
+  R(g, malam ? '#2c3145' : '#5a5e6e', 0, 308, W, 52);
+  for (let i = 0; i < 8; i++) R(g, '#f2e3c2', i * 84 + 10, 332, 42, 4);
+  for (const px of [66, 208]) R(g, '#6b4a2b', px, 216, 7, 82);
+  R(g, '#2f7ab8', 52, 196, 186, 22); R(g, '#256a9e', 52, 196, 186, 6);
+  panel(g, 64, 201, 162, 13, 'gold'); G.text(p.sign || 'TERMINAL', 145, 205, { a: 'c', s: 8, c: C.gold });
+  R(g, '#8a6a45', 82, 272, 112, 7); R(g, '#6b4a2b', 90, 279, 7, 20); R(g, '#6b4a2b', 178, 279, 7, 20);
+  panel(g, 246, 222, 56, 64, 'paper'); G.text('JADWAL', 274, 230, { a: 'c', s: 8, c: C.dbrown }); for (let i = 0; i < 4; i++) R(g, '#8b8fa8', 254, 244 + i * 9, 40, 2);
+  const tx = 382;
+  R(g, '#b8323f', tx, 250, 96, 34); R(g, '#8f2630', tx, 250, 96, 6);
+  for (let i = 0; i < 3; i++) { R(g, '#a8733f', tx + 8 + i * 28, 232, 24, 18); line(g, '#6b4a2b', tx + 8 + i * 28, 232, tx + 32 + i * 28, 250, 1); }
+  R(g, '#c94a3a', tx + 96, 256, 54, 28); R(g, '#8fd0f5', tx + 120, 260, 22, 12);
+  for (const wx of [tx + 24, tx + 116]) { ell(g, C.ink, wx, 290, 13, 13); ell(g, '#8b8fa8', wx, 290, 6, 6); }
+  R(g, '#f2e3c2', tx + 18, 262, 54, 12); G.text('RANTANG', tx + 45, 265, { a: 'c', s: 8, c: C.dbrown });
+  for (let i = 0; i < 3; i++) R(g, '#a8733f', 36 + (i % 2) * 30, 296 - fl(i / 2) * 22, 28, 20);
+  ell(g, '#f6e3b4', 302, 298, 14, 8); ell(g, '#f6e3b4', 328, 300, 12, 7);
+  if (p.hewan !== false) hewan(g, 'ayam', 252, 334, t, 0, 1);
+  if (p.crowd) crowdRow(X, 320, 8, 99, 1);
+  X.actor(p.left || 'sopir', 148, 324, { item: p.item || 'rantang', pose: 'hold' });
+  X.actor(p.right || 'pedagang', 332, 326, { flip: 1 });
+}
+
+export const SC = { rapat, kosan, stage, warung, tenda, loket, server, gang, panci, heli, dermaga, swarm, quad, split, city, map, phone, term, chart, klas, parch, thumb, desa, kota, menara, sawah, pasar, pelabuhan, gunung, balai, panggung, dapur, sekolah, peternakan, terminal };

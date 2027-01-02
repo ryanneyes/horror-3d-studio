@@ -1,378 +1,2181 @@
 {
-  "title": "SIMULASI 365 HARI: 1 BAR SINYAL vs 17.000 PULAU",
-  "note": "Fiksi satir. Semua tokoh, tempat, instansi, dan peristiwa adalah karangan. Fenomena blankspot meniru kondisi nyata Indonesia secara umum.",
-  "chapters": [
+ "title": "SIMULASI 100 HARI: 1 PORSI GRATIS vs 1.000 JANJI",
+ "note": "Fiksi satir. Semua tokoh, tempat, instansi, dapur, dan peristiwa adalah karangan desa fiktif Rantangrejo. Fenomena dapur umum, antrean rantang, dan peresmian meniru keseharian secara umum. Semua angka bersifat ilustratif.",
+ "chapters": [
+  {
+   "id": 1,
+   "name": "PORSI PERTAMA",
+   "days": [
+    1,
+    12
+   ],
+   "scenes": [
     {
-      "id": 1,
-      "name": "DATA AWAL",
-      "days": [1, 30],
-      "scenes": [
-        { "type": "thumb", "props": { "dur": 2.6 }, "hud": { "day": 1, "a": 1, "r": 50, "bb": 100, "br": 0, "pb": 364, "pr": 5 }, "lines": [] },
-        { "type": "desa", "props": { "tod": "pagi" }, "hud": { "day": 1, "a": 1, "r": 50, "bb": 100, "br": 0, "pb": 364, "pr": 5 },
-          "lines": [
-            { "sp": "N", "t": "Hari pertama simulasi. Bima, siswa kelas dua belas, dapat pengumuman penting: berkas beasiswa harus diunggah secara daring. Batasnya {365 hari|tiga ratus enam puluh lima hari} lagi.", "fx": "boom", "p": 0.4 },
-            { "sp": "N", "t": "Masalahnya satu. Di Desa Lereng Awan, sinyal hanya {1 bar|satu bar}. Itupun kalau bar-nya sedang baik hati.", "p": 0.45 },
-            { "sp": "O", "t": "Satu bar lagi, Bu. Tinggal senyumnya yang belum full.", "b": ["bima", "1 bar lagi, Bu!"], "fx": "blip", "p": 0.5 },
-            { "sp": "S", "t": "Senyum full itu di kota, Nak. Di sini senyumnya juga satu bar.", "b": ["ibu", "Senyumnya satu bar"], "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "pagi", "sig": 1 }, "hud": { "day": 3, "a": 1, "r": 49, "bb": 98, "br": 0, "pb": 362, "pr": 7 },
-          "lines": [
-            { "sp": "N", "t": "Di bukit belakang desa berdiri menara provider. Miringnya permanen. Seperti janji yang fotonya diambil dari sudut terbaik.", "p": 0.45 },
-            { "sp": "O", "t": "Bar-nya satu, tapi semangatnya lima.", "b": ["bima", "Semangatnya lima!"], "p": 0.5 },
-            { "sp": "N", "t": "Bima belum tahu: satu bar ini akan menemaninya selama {365 hari|tiga ratus enam puluh lima hari}. Setia, tapi pelit.", "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "siang" }, "hud": { "day": 7, "a": 1, "r": 49, "bb": 96, "br": 0, "pb": 358, "pr": 9 },
-          "lines": [
-            { "sp": "N", "t": "Di kota, sepupu Bima tinggal di kosan. Sinyalnya {5 bar|lima bar}. Kuotanya {50 GB|lima puluh GB}. Hidupnya terlalu lancar untuk dibaca iri.", "p": 0.45 },
-            { "sp": "S", "t": "Bar-ku lima, kuota lima puluh. Kamu di sana bar-nya berapa?", "b": ["sepupu", "Bar-ku lima!"], "p": 0.5 },
-            { "sp": "O", "t": "Di sini satu bar. Itupun bar-nya bar-bar.", "b": ["bima", "Bar-nya bar-bar"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Perbedaan kota dan desa dimulai dari hal sederhana: berapa bar yang berani muncul di layar HP.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "sore", "spot": "atap", "crowd": true }, "hud": { "day": 14, "a": 1, "r": 48, "bb": 92, "br": 1, "pb": 351, "pr": 12 },
-          "lines": [
-            { "sp": "N", "t": "Hari keempat belas. Bima menemukan titik sinyal pertama: atap rumah sendiri. Tetangga ikut naik. Atapnya mendadak jadi tempat wisata.", "p": 0.45 },
-            { "sp": "O", "t": "Satu bar di atap, Bu. Rasanya seperti menang undian RT.", "b": ["bima", "Menang undian RT!"], "p": 0.5 },
-            { "sp": "S", "t": "Naik atap boleh. Jatuh ke genteng jangan. Ibu tidak punya kuota buat antar ke puskesmas.", "b": ["ibu", "Jangan jatuh!"], "p": 0.5 },
-            { "sp": "N", "t": "Satu bar di atap. Untuk unggah lima berkas, Bima butuh kira-kira 400 kali naik. Atapnya mulai mengenalnya secara pribadi.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "malam" }, "hud": { "day": 30, "a": 1, "r": 46, "bb": 88, "br": 2, "pb": 335, "pr": 18 },
-          "lines": [
-            { "sp": "N", "t": "Pengumuman resmi turun: berkas harus PDF, maksimal dua MB, diunggah daring. Di desa yang sinyalnya offline bila sudah malam.", "p": 0.45 },
-            { "sp": "S", "t": "Berkasnya harus online. Padahal sinyalnya offline. Kejam sekali aturan mainnya.", "b": ["ibu", "Online kok offline?"], "p": 0.5 },
-            { "sp": "O", "t": "Tiga ratus enam puluh lima hari. Cukup buat menabung sinyal. Atau menanam menara sendiri.", "b": ["bima", "Tanam menara sendiri"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Hari ke-30. Baterai penuh semangat. Sinyal tetap satu. Sabar warga naik pelan-pelan.", "p": 0.5 }
-          ] }
-      ]
+     "type": "thumb",
+     "props": {
+      "dur": 2.6
+     },
+     "hud": {
+      "day": 1,
+      "a": 500,
+      "r": 240,
+      "bb": 800,
+      "br": 0,
+      "pb": 99,
+      "pr": 8
+     },
+     "lines": []
     },
     {
-      "id": 2,
-      "name": "MENARA MIRING",
-      "days": [31, 75],
-      "scenes": [
-        { "type": "menara", "props": { "tod": "siang", "sig": 1 }, "hud": { "day": 31, "a": 1, "r": 45, "bb": 87, "br": 3, "pb": 334, "pr": 20 },
-          "lines": [
-            { "sp": "N", "t": "Teknisi provider akhirnya datang. Membawa koper peralatan dan satu jawaban yang sudah hafal di luar kepala.", "p": 0.45 },
-            { "sp": "O", "t": "Sparepart-nya habis, Mas. Menara ini sedang dalam perbaikan. Sejak... ingat-ingat lupa.", "b": ["teknisi", "Sedang diperbaiki"], "p": 0.5 },
-            { "sp": "N", "t": "Sejak kapan? Sejak sebelum Bima lahir. Dan Bima sekarang sudah kelas dua belas.", "p": 0.5 },
-            { "sp": "O", "t": "Kalau diperbaiki pakai apa, Pak?", "b": ["bima", "Pakai apa, Pak?"], "p": 0.5 },
-            { "sp": "O", "t": "Pakai doa dan kabel cadangan. Yang satu lagi menyusul tahun depan.", "b": ["teknisi", "Doa + kabel cadangan"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "pagi", "spot": "pohon", "crowd": true }, "hud": { "day": 45, "a": 1, "r": 44, "bb": 84, "br": 4, "pb": 320, "pr": 24 },
-          "lines": [
-            { "sp": "N", "t": "Titik sinyal kedua ditemukan: pohon beringin di ujung desa. Warga menamainya Pohon Sinyal. Burung-burungnya protes pelan.", "p": 0.45 },
-            { "sp": "S", "t": "Dulu pohon ini tempat burung. Sekarang tempat antre HP.", "b": ["ibu", "Tempat antre HP"], "p": 0.5 },
-            { "sp": "O", "t": "Satu bar, antre dua puluh orang. Rata-rata nol koma nol lima bar per orang.", "b": ["bima", "0,05 bar per orang"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "malam" }, "hud": { "day": 55, "a": 1, "r": 43, "bb": 82, "br": 5, "pb": 310, "pr": 27 },
-          "lines": [
-            { "sp": "N", "t": "Video call malam hari. Di kota, wajah sepupu datang lancar. Di desa, suaranya datang duluan, wajahnya menyusul beberapa detik kemudian.", "p": 0.45 },
-            { "sp": "S", "t": "Kamu dengar aku tidak? Di sini suaraku sudah sampai duluan atau ketinggalan?", "b": ["sepupu", "Suara-ku duluan?"], "p": 0.5 },
-            { "sp": "O", "t": "Suaramu barusan sampai. Mukanya masih di jalan. Mungkin macet.", "b": ["bima", "Mukanya masih macet"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "balai", "props": { "tod": "siang", "banner": "SOSIALISASI DIGITAL" }, "hud": { "day": 62, "a": 1, "r": 42, "bb": 80, "br": 5, "pb": 303, "pr": 29 },
-          "lines": [
-            { "sp": "N", "t": "Dinas mengadakan sosialisasi digital di balai desa. Materinya lengkap. Tautannya tidak bisa dibuka di balai desa.", "p": 0.45 },
-            { "sp": "S", "t": "Materi sosialisasinya ada di tautan. Tautannya tidak bisa dibuka di sini.", "b": ["guru", "Tautannya macet"], "p": 0.5 },
-            { "sp": "O", "t": "Jadi kita sosialisasi tentang tidak bisa sosialisasi.", "b": ["bima", "Sosialisasi... sosialisasi"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Efisien sekali. Satu rapat menyelesaikan nol masalah dengan sangat metodis, lengkap pakai daftar hadir.", "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "sore", "sig": 1 }, "hud": { "day": 70, "a": 1, "r": 41, "bb": 78, "br": 6, "pb": 295, "pr": 31 },
-          "lines": [
-            { "sp": "N", "t": "Bima bertanya kenapa bar-nya tidak pernah hilang total. Teknisi menjawab dengan filosofi tingkat tinggi.", "p": 0.45 },
-            { "sp": "O", "t": "Kalau sinyalnya hilang, jangan panik. Panik tidak menambah bar.", "b": ["teknisi", "Panik tak menambah bar"], "p": 0.5 },
-            { "sp": "O", "t": "Bar-nya cuma satu dari tadi. Dia setia sekali.", "b": ["bima", "Setia sekali"], "p": 0.5 },
-            { "sp": "N", "t": "Setia satu bar. Lebih setia dari janji yang cuma muncul lima tahun sekali, lalu menghilang setelah foto bersama.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "malam" }, "hud": { "day": 75, "a": 1, "r": 40, "bb": 76, "br": 6, "pb": 290, "pr": 32 },
-          "lines": [
-            { "sp": "N", "t": "Malam hari ke-75. Bima begadang menjaga satu bar. Ayahnya sudah tidur, HP-nya belum boleh.", "p": 0.45 },
-            { "sp": "S", "t": "Kalau HP-nya ketiduran, sinyalnya ikut kabur ya, Nak?", "b": ["ibu", "Sinyalnya kabur?"], "p": 0.5 },
-            { "sp": "O", "t": "Tolong jangan matikan semangatnya. Bar-nya baru mau naik.", "b": ["bima", "Baru mau naik!"], "p": 0.5 },
-            { "sp": "N", "t": "Unggahan hari ke-75: enam persen. Sisanya masih di perjalanan. Kemungkinan naik ojek daring, dan ikut terjebak macet.", "p": 0.5 }
-          ] }
-      ]
+     "type": "dapur",
+     "props": {
+      "tod": "pagi",
+      "kucing": 1,
+      "rantang": 6
+     },
+     "hud": {
+      "day": 1,
+      "a": 500,
+      "r": 240,
+      "bb": 800,
+      "br": 0,
+      "pb": 99,
+      "pr": 8
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari pertama. Di Desa Rantangrejo, dapur umum baru saja dibuka. Namanya Dapur Gizi Sehati. Porsinya {500 gram|lima ratus gram}. Janjinya satu ribu.",
+       "b": [
+        "koki",
+        "Dapur dibuka!"
+       ],
+       "fx": "boom",
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Silakan, silakan. Rantang pertama resmi jalan. Isinya nasi, telur, dan senyum pengawas.",
+       "b": [
+        "koki",
+        "Rantang pertama!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Saya tersenyum sesuai prosedur. Foto dulu sebelum dimakan, ya. Estetika juga termasuk gizi, kata banner.",
+       "b": [
+        "pengawas",
+        "Senyum sesuai SOP"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Banner dapurnya lebih besar dari dapurnya. Itu bukan masalah. Itu namanya skala prioritas.",
+       "b": [
+        "koki",
+        "Bannernya besar!"
+       ],
+       "p": 0.45
+      }
+     ]
     },
     {
-      "id": 3,
-      "name": "ANTREAN DIGITAL",
-      "days": [76, 120],
-      "scenes": [
-        { "type": "balai", "props": { "tod": "pagi" }, "hud": { "day": 76, "a": 1, "r": 39, "bb": 75, "br": 10, "pb": 289, "pr": 34 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-76. Unggah berkas desa dibuka. Antrean daring membengkak: nomor dua puluh delapan ribu.", "p": 0.45 },
-            { "sp": "S", "t": "Nomor antrean dua puluh delapan ribu. Yang daring saja segini, apalagi yang luring.", "b": ["guru", "Nomor 28.000!"], "p": 0.5 },
-            { "sp": "O", "t": "Estimasi selesainya kapan, Bu Guru?", "b": ["bima", "Kapan selesainya?"], "p": 0.5 },
-            { "sp": "S", "t": "Ditulis di layar: bersabarlah. Itu estimasi paling jujurnya sejauh ini.", "b": ["guru", "Bersabarlah..."], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Teknologi memindahkan antrean dari bangku kayu ke layar HP. Yang berubah cuma kursinya. Antrenya tetap legendaris.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "siang", "item": "gayung", "right": "ayah", "item2": "tongkat" }, "hud": { "day": 90, "a": 1, "r": 37, "bb": 71, "br": 16, "pb": 275, "pr": 38 },
-          "lines": [
-            { "sp": "N", "t": "Bima merakit antena gayung. Bahan: gayung, kaleng bekas, kabel sisa, dan keyakinan yang tidak bisa dijelaskan secara sains.", "p": 0.45 },
-            { "sp": "O", "t": "Diikat yang kuat. Urusan fisika nomor dua. Kekencangannya nomor satu.", "b": ["ayah", "Ikat yang kuat!"], "p": 0.5 },
-            { "sp": "O", "t": "Kalau sinyalnya nyangkut di gayung, kita panen sinyal pakai gayung, Pak.", "b": ["bima", "Panen pakai gayung"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Ilmu desa memang sederhana: gayung plus kaleng plus doa. Kadang yang paling canggih adalah yang paling bisa diperbaiki pakai tangan.", "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "siang" }, "hud": { "day": 100, "a": 1, "r": 35, "bb": 68, "br": 20, "pb": 265, "pr": 41 },
-          "lines": [
-            { "sp": "N", "t": "Sepupu membantu dari kota. Sinyalnya lima bar. Servernya tetap error. Masalahnya ternyata tidak mengenal kota atau desa.", "p": 0.45 },
-            { "sp": "S", "t": "Servernya error lagi. Server ini kayaknya ikut antre juga di tempat lain.", "b": ["sepupu", "Server ikut antre"], "p": 0.5 },
-            { "sp": "O", "t": "Server ikut antre nomor berapa, Sepu?", "b": ["bima", "Nomor berapa?"], "p": 0.5 },
-            { "sp": "S", "t": "Sabar ya. Di sini juga loading. Cuma loading-nya pakai AC ruangan.", "b": ["sepupu", "Loading pakai AC"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "balai", "props": { "tod": "sore" }, "hud": { "day": 108, "a": 1, "r": 33, "bb": 66, "br": 24, "pb": 257, "pr": 44 },
-          "lines": [
-            { "sp": "N", "t": "Satu colokan listrik diperebutkan tiga puluh HP. Colokan ini dijaga lebih ketat daripada pintu ruang ujian.", "p": 0.45 },
-            { "sp": "S", "t": "Yang baterainya tiga persen antre depan. Yang sembilan puluh persen jangan curang.", "b": ["guru", "Tiga persen depan!"], "p": 0.5 },
-            { "sp": "O", "t": "Baterai tiga persen itu bukan baterai. Itu harapan terakhir yang berkedip.", "b": ["bima", "Harapan berkedip"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Di kota, baterai tiga persen adalah drama. Di desa, itu jadwal piket.", "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "sore", "sig": 1 }, "hud": { "day": 114, "a": 2, "r": 32, "bb": 65, "br": 26, "pb": 251, "pr": 46 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-114. Keajaiban kecil terjadi: DUA BAR. Warga bersorak seperti mendengar pengumuman penting.", "p": 0.45 },
-            { "sp": "O", "t": "Dua bar! Tambah satu lagi kita pingsan bahagia!", "b": ["bima", "DUA BAR!"], "fx": "fanfare", "p": 0.5 },
-            { "sp": "O", "t": "Jangan pingsan di bukit. Turunnya jauh, nanti bar-nya ikut turun juga.", "b": ["teknisi", "Turunnya jauh"], "p": 0.5 },
-            { "sp": "N", "t": "Tiga menit kemudian: satu bar lagi. Kegembiraan desa memang tidak boleh terlalu lama. Nanti dikira curang.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "malam" }, "hud": { "day": 120, "a": 1, "r": 31, "bb": 64, "br": 28, "pb": 245, "pr": 47 },
-          "lines": [
-            { "sp": "N", "t": "Malam hari ke-120. Unggahan dua puluh delapan persen. Loading berputar dengan anggunnya yang menyebalkan.", "p": 0.45 },
-            { "sp": "O", "t": "Kalau loading ini bisa disuruh dorong, dari kemarin saya dorong sendiri.", "b": ["bima", "Saya dorong!"], "fx": "blip", "p": 0.5 },
-            { "sp": "S", "t": "Sudah, istirahat dulu. Loading-nya tidak akan iri sama yang tidur.", "b": ["ibu", "Istirahat dulu"], "p": 0.5 }
-          ] }
-      ]
+     "type": "sekolah",
+     "props": {
+      "tod": "pagi",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 2,
+      "a": 498,
+      "r": 238,
+      "bb": 760,
+      "br": 0,
+      "pb": 98,
+      "pr": 10
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Jam makan tiba. Anak-anak antre rapi di sekolah. Ayam halaman sekolah ikut antre. Dia mengira antre juga dapat nomor.",
+       "b": [
+        "anak1",
+        "Ikut antre!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Baim nomor satu, Bu! Rantang Baim paling berat. Soalnya isinya harapan.",
+       "b": [
+        "anak1",
+        "Baim nomor satu!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Antre yang rapi ya, Nak. Yang dorong-dorongan, porsinya diganti foto saja.",
+       "b": [
+        "guru",
+        "Antre yang rapi"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Ayamnya antre pakai kaki dua, Bu. Baim antre pakai kaki dua juga. Bedanya, Baim antre sambil membayangkan telur. Ayam membayangkan jagung.",
+       "b": [
+        "anak1",
+        "Ayam antre!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Ibu-ibu memotret rantang anaknya. Di grup keluarga, lima ratus gram langsung naik jadi lima ratus bintang.",
+       "b": [
+        "guru",
+        "Grup keluarga!"
+       ],
+       "p": 0.45
+      }
+     ]
     },
     {
-      "id": 4,
-      "name": "KELILING DAERAH",
-      "days": [121, 210],
-      "scenes": [
-        { "type": "sawah", "props": { "tod": "pagi" }, "hud": { "day": 121, "a": 1, "r": 30, "bb": 63, "br": 32, "pb": 244, "pr": 49 },
-          "lines": [
-            { "sp": "N", "t": "Perjalanan dimulai. Titik sinyal pertama di luar desa: pematang sawah. Petani yang lewat menatap HP Bima dengan bangga-bercampur-kasihan.", "p": 0.45 },
-            { "sp": "O", "t": "Sinyal di sawah satu bar, tapi pemandangannya lima bar.", "b": ["bima", "Pemandangan lima bar"], "p": 0.5 },
-            { "sp": "O", "t": "Panen sinyal di sini cuma bisa di pematang, Nak. Padinya sudah dipanen duluan sama pemiliknya.", "b": ["petani2", "Di pematang saja"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Panen padi setahun sekali. Panen sinyal tiap hari, hasilnya tetap satu bar per hektar berdiri.", "p": 0.5 }
-          ] },
-        { "type": "pasar", "props": { "tod": "siang", "sig": 1 }, "hud": { "day": 145, "a": 1, "r": 27, "bb": 60, "br": 38, "pb": 220, "pr": 54 },
-          "lines": [
-            { "sp": "N", "t": "Pasar sungai, rumah-rumah panggung. Titik sinyalnya ada di atap pasar. Ikan boleh basah, HP jangan.", "p": 0.45 },
-            { "sp": "S", "t": "Sinyalnya di atap pasar sebelah kiri, Nak. Yang ikan bandengnya paling segar itu.", "b": ["pedagang", "Sebelah kiri!"], "p": 0.5 },
-            { "sp": "O", "t": "Di pasar yang paling laris ternyata bukan ikan. Tapi posisi berdiri di bawah atap sebelah kiri.", "b": ["bima", "Posisi kiri laris"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Hari ke-145. Unggahan tiga puluh delapan persen. Ekonomi pasar jalan, ekonomi sinyal jalan di tempat.", "p": 0.5 }
-          ] },
-        { "type": "pelabuhan", "props": { "tod": "sore", "item": "gayung" }, "hud": { "day": 168, "a": 1, "r": 24, "bb": 57, "br": 44, "pb": 197, "pr": 59 },
-          "lines": [
-            { "sp": "N", "t": "Pelabuhan kecil. Di ujung dermaga, bar-nya satu. Di tengah laut, bar-nya memutuskan ikut berlayar.", "p": 0.45 },
-            { "sp": "O", "t": "Di ujung dermaga bar-nya satu, Nak. Kalau di tengah laut, bar-nya ikut pulang sama perahu.", "b": ["nelayan2", "Ikut berlayar"], "p": 0.5 },
-            { "sp": "O", "t": "Gayung ini antena resmi. Sertifikatnya sudah saya tulis di pegangannya.", "b": ["bima", "Antena resmi desa"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Hari ke-168. Tiga daerah dikunjungi, satu bar yang sama persis. Konsistensi yang tidak diminta siapa-siapa.", "p": 0.5 }
-          ] },
-        { "type": "gunung", "props": { "tod": "pagi", "sig": 2 }, "hud": { "day": 190, "a": 2, "r": 21, "bb": 55, "br": 48, "pb": 175, "pr": 63 },
-          "lines": [
-            { "sp": "N", "t": "Pegunungan berkabut. Di titik pandang tertinggi, bar-nya dua. Kabutnya gratis, tidak perlu kuota.", "p": 0.45 },
-            { "sp": "S", "t": "Di gunung sinyalnya di titik pandang. Kabutnya bonus. Anak-anak sekolah naik sebelum pelajaran demi satu momen ini.", "b": ["guru", "Di titik pandang!"], "p": 0.5 },
-            { "sp": "O", "t": "Kabut tebal, sinyal tipis. Seimbang. Alam memang adil dengan caranya sendiri.", "b": ["bima", "Seimbang"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Hari ke-190. Anak sekolah mendaki lebih semangat daripada hari libur. Demi sinyal. Demi masa depan yang harus diunggah.", "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "sore", "terminal": true }, "hud": { "day": 200, "a": 1, "r": 19, "bb": 53, "br": 52, "pb": 165, "pr": 66 },
-          "lines": [
-            { "sp": "N", "t": "Di terminal, bar-nya dua. Tapi hanya selama busnya berhenti. Bus jalan, sinyal ikut jalan. Menumpang dengan sopan.", "p": 0.45 },
-            { "sp": "O", "t": "Di terminal bar-nya dua, Mas. Kalau busnya datang, bar-nya ikut jalan. Sinyal di sini numpang bus juga.", "b": ["ojol", "Ikut jalan!"], "p": 0.5 },
-            { "sp": "O", "t": "Berarti sinyalnya penumpang gelap yang sopan. Naiknya diam-diam, turunnya di kota.", "b": ["bima", "Penumpang gelap sopan"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Hari ke-200. Bima pulang membawa peta titik sinyal. Peta yang dihafal lebih cepat daripada pelajaran sekolah.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "malam", "crowd": true }, "hud": { "day": 210, "a": 1, "r": 18, "bb": 52, "br": 55, "pb": 155, "pr": 68 },
-          "lines": [
-            { "sp": "N", "t": "Laporan perjalanan: sawah satu bar, pasar satu bar, dermaga satu bar, gunung dua bar, terminal dua bar kalau busnya diam.", "p": 0.45 },
-            { "sp": "O", "t": "Satu tahun kurang seratus lima puluh lima hari. Sinyal di desa masih satu. Tapi sekarang saya tahu di mana dia bersembunyi.", "b": ["bima", "Saya tahu sembunyinya"], "p": 0.5 },
-            { "sp": "S", "t": "Itu kemajuan, Nak. Dulu kamu tidak tahu apa-apa. Sekarang kamu tahu persis titiknya.", "b": ["ibu", "Itu kemajuan"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Kemajuan desa diukur dengan aneh: dari tidak tahu sinyal di mana, menjadi hafal pohonnya.", "p": 0.5 }
-          ] }
-      ]
+     "type": "pasar",
+     "props": {
+      "tod": "siang",
+      "hewan": 1,
+      "left": "pedagang",
+      "right": "ibu",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 4,
+      "a": 495,
+      "r": 235,
+      "bb": 720,
+      "br": 3,
+      "pb": 96,
+      "pr": 12
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari keempat. Bang Ucup, pedagang sayur, mulai menyuplai dapur. Katanya harga sayur minggu ini bersahabat. Sayurnya yang bersahabat, dompetnya yang tidak.",
+       "b": [
+        "pedagang",
+        "Sayur segar!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Sayur segar, Bu. Kalau ditawar, sayurnya ikut sedih. Saya juga ikut sedih. Semua sedihnya sopan di sini.",
+       "b": [
+        "pedagang",
+        "Semua sopan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu beli wortelnya yang bonus senyum ya, Bang. Soalnya porsi di rumah sekarang gaya dapur umum juga.",
+       "b": [
+        "ibu",
+        "Bonus senyum"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Wortel masuk keranjang. Senyum saya kasih gratis. Biaya operasional senyum tidak tercatat di anggaran mana pun.",
+       "b": [
+        "pedagang",
+        "Senyum gratis!"
+       ],
+       "p": 0.45
+      }
+     ]
     },
     {
-      "id": 5,
-      "name": "PERESMIAN",
-      "days": [211, 260],
-      "scenes": [
-        { "type": "panggung", "props": { "tod": "siang" }, "hud": { "day": 211, "a": 1, "r": 18, "bb": 54, "br": 56, "pb": 154, "pr": 70 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-211. Panggung peresmian dibangun. Dua ratus kursi. Satu banner raksasa. Sinyalnya masih dalam perjalanan.", "p": 0.45 },
-            { "sp": "O", "t": "Hari ini desa kita terhubung digital. Tepuk tangannya yang meriah!", "b": ["pejabat", "Terhubung digital!"], "p": 0.5 },
-            { "sp": "O", "t": "Sinyalnya belum datang, kursinya sudah datang duluan. Luar biasa tertibnya.", "b": ["bima", "Kursinya duluan"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "panggung", "props": { "tod": "siang", "party": true }, "hud": { "day": 230, "a": 5, "r": 17, "bb": 57, "br": 58, "pb": 135, "pr": 73 },
-          "lines": [
-            { "sp": "N", "t": "Saat kamera menyala, semua orang bersorak: LIMA BAR. Lima. Bar. Penuh. Seperti sinetron yang ratingnya naik.", "p": 0.45 },
-            { "sp": "O", "t": "Lihat! Lima bar! Digitalisasi berhasil! Foto yang banyak!", "b": ["pejabat", "LIMA BAR!"], "fx": "fanfare", "p": 0.5 },
-            { "sp": "O", "t": "Bar-nya lima pas difoto. Pas tidak difoto...", "b": ["bima", "Pas tidak difoto?"], "p": 0.5 },
-            { "sp": "N", "t": "Sinyal penuh cuma saat kamera datang. Persis janji yang cuma muncul saat spanduk dibentangkan. Datang kamera, datang sinyal. Pulang kamera, pulang sinyal.", "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "sore", "sig": 0 }, "hud": { "day": 245, "a": 0, "r": 17, "bb": 58, "br": 59, "pb": 120, "pr": 76 },
-          "lines": [
-            { "sp": "N", "t": "Acara selesai. Rombongan pulang. Bar-nya ikut pulang bareng. Menara replika itu akhirnya miring sendirian di bukit.", "p": 0.45 },
-            { "sp": "O", "t": "Habis acara bar-nya pamit pulang. Ikut dinas luar, Pak?", "b": ["bima", "Ikut dinas luar?"], "p": 0.5 },
-            { "sp": "O", "t": "Bar-nya ikut rombongan, Mas. Yang diresmikan fotonya. Yang dibangun caption-nya.", "b": ["teknisi", "Yang dibangun caption"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Dan seperti biasa, yang paling cepat selesai dari sebuah acara peresmian adalah foto-fotonya.", "p": 0.5 }
-          ] },
-        { "type": "balai", "props": { "tod": "sore" }, "hud": { "day": 252, "a": 1, "r": 16, "bb": 58, "br": 60, "pb": 113, "pr": 78 },
-          "lines": [
-            { "sp": "N", "t": "Warga menyampaikan aspirasi dengan sopan: sinyalnya mau yang tiap hari, bukan yang tiap acara.", "p": 0.45 },
-            { "sp": "S", "t": "Kami terima sinyalnya, Pak. Tiap hari, bukan tiap acara. Acara kami sudah cukup banyak.", "b": ["guru", "Tiap hari, Pak"], "p": 0.5 },
-            { "sp": "O", "t": "Kalau cuma bisa difoto, kami foto tiap hari saja di bukit. Sekalian promosi desa.", "b": ["bima", "Foto tiap hari!"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Rapat koordinasi selesai dengan hangat. Yang datang banyak, yang tersambung sedikit. Tradisi yang dijaga dengan rapi.", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "malam", "spot": "bukit" }, "hud": { "day": 256, "a": 1, "r": 16, "bb": 56, "br": 60, "pb": 109, "pr": 79 },
-          "lines": [
-            { "sp": "N", "t": "Malam harinya Bima tetap naik bukit. Tidak ada kamera. Tidak ada banner. Hanya satu bar dan langit.", "p": 0.45 },
-            { "sp": "S", "t": "Hari ini tidak ada kamera, Nak. Bar-nya tetap satu ya?", "b": ["ibu", "Tetap satu?"], "p": 0.5 },
-            { "sp": "O", "t": "Tetap satu, Bu. Tapi satu bar tanpa kamera itu lebih jujur.", "b": ["bima", "Lebih jujur"], "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "malam" }, "hud": { "day": 260, "a": 1, "r": 16, "bb": 58, "br": 60, "pb": 105, "pr": 80 },
-          "lines": [
-            { "sp": "N", "t": "Sepupu mengirimkan kartu perdana lewat kurir tercepat. Kartunya tiba sebelum sinyalnya. Harapan selalu datang lebih dulu.", "p": 0.45 },
-            { "sp": "S", "t": "Kartu barunya sudah di jalan. Semoga bar-nya ikut naik kelas.", "b": ["sepupu", "Kartunya di jalan"], "p": 0.5 },
-            { "sp": "O", "t": "Selamat datang kembali, harapan. Silakan naik ke atap seperti biasa.", "b": ["bima", "Ke atap lagi"], "fx": "blip", "p": 0.5 }
-          ] }
-      ]
-    },
-    {
-      "id": 6,
-      "name": "MUSIM HUJAN",
-      "days": [261, 310],
-      "scenes": [
-        { "type": "menara", "props": { "tod": "sore", "rain": true, "sig": 0 }, "hud": { "day": 261, "a": 0, "r": 16, "bb": 56, "br": 61, "pb": 104, "pr": 81 },
-          "lines": [
-            { "sp": "N", "t": "Musim hujan datang. Menara mati total. Yang masih hidup cuma petirnya, dan itu pun tidak bisa dipakai unggah berkas.", "p": 0.45 },
-            { "sp": "O", "t": "Bar-nya nol. Nol-nya bulat sempurna. Hujan memang meratakan semuanya.", "b": ["bima", "Nol. Bulat."], "fx": "blip", "p": 0.5 },
-            { "sp": "O", "t": "Menara mati total, Mas. Yang hidup cuma petirnya. Lumayan, bisa jadi lampu darurat.", "b": ["teknisi", "Petirnya hidup"], "p": 0.5 }
-          ] },
-        { "type": "balai", "props": { "tod": "malam" }, "hud": { "day": 278, "a": 2, "r": 13, "bb": 48, "br": 65, "pb": 87, "pr": 84 },
-          "lines": [
-            { "sp": "N", "t": "Wi-Fi balai desa jadi rebutan. Semua HP se-desa numpang di sini. Routernya berkeringat dingin.", "p": 0.45 },
-            { "sp": "S", "t": "Wi-Fi balai untuk semua. Yang mau download film, antre di belakang. Ini untuk berkas dulu.", "b": ["guru", "Berkas dulu!"], "p": 0.5 },
-            { "sp": "O", "t": "Router ini menanggung beban satu desa. Bebannya lebih berat dari beban pikiran admin grup RT.", "b": ["bima", "Router berkeringat"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Di kota, router kewalahan itu masalah teknis. Di desa, itu masalah gotong royong.", "p": 0.5 }
-          ] },
-        { "type": "gunung", "props": { "tod": "pagi", "sig": 1 }, "hud": { "day": 288, "a": 1, "r": 12, "bb": 45, "br": 67, "pb": 77, "pr": 86 },
-          "lines": [
-            { "sp": "N", "t": "Hujan reda. Anak-anak sekolah menemukan titik sinyal lama di batu besar. Batu itu langsung naik pangkat jadi infrastruktur.", "p": 0.45 },
-            { "sp": "S", "t": "Bu Guru! Sinyalnya di batu ini lagi! Batu ini hebat!", "b": ["anak2", "Batu ini hebat!"], "p": 0.5 },
-            { "sp": "O", "t": "Batu ini sudah seperti menara. Kasih nama saja: Batu Sinyal. Ada prasastinya nanti.", "b": ["bima", "Batu Sinyal"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "pelabuhan", "props": { "tod": "siang", "left": "guru" }, "hud": { "day": 298, "a": 1, "r": 11, "bb": 43, "br": 69, "pb": 67, "pr": 87 },
-          "lines": [
-            { "sp": "N", "t": "Jalur cadangan dibuka: berkas fisik dititipkan lewat perahu. Kertasnya berlayar. Sinyalnya menyusul belakangan.", "p": 0.45 },
-            { "sp": "S", "t": "Berkas fisiknya numpang perahu. Kertasnya setia, tidak loading, tidak minta kata sandi.", "b": ["guru", "Kertas setia"], "p": 0.5 },
-            { "sp": "O", "t": "Berkas kertas naik laut. Kalau sinyal bisa naik laut juga, kita sudah kirim dari kemarin.", "b": ["bima", "Naik laut juga"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "sore", "item": "antena", "right": "ayah", "item2": "tongkat" }, "hud": { "day": 304, "a": 1, "r": 10, "bb": 40, "br": 70, "pb": 61, "pr": 88 },
-          "lines": [
-            { "sp": "N", "t": "Gotong royong memperbaiki antena ranting. Seluruh gang ikut memegang, menyangga, dan memberi saran yang tidak diminta.", "p": 0.45 },
-            { "sp": "O", "t": "Antena rantingnya diikat doa juga, biar manjur. Fisikanya nomor dua, kekompakannya nomor satu.", "b": ["ayah", "Diikat doa"], "p": 0.5 },
-            { "sp": "O", "t": "Kalau sinyalnya nyangkut di ranting, rantingnya kita kasih nama. Biar ada yang bisa disalahkan.", "b": ["bima", "Kasih nama ranting"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "sawah", "props": { "tod": "malam", "sig": 2 }, "hud": { "day": 310, "a": 2, "r": 9, "bb": 38, "br": 72, "pb": 55, "pr": 89 },
-          "lines": [
-            { "sp": "N", "t": "Malam hari ke-310. Di saung sawah, bar-nya dua. Hujan baru reda, bintang-bintang keluar, sinyal ikut keluar sebentar.", "p": 0.45 },
-            { "sp": "O", "t": "Dua bar di saung. Ini pemandangan termahal musim hujan: sawah, bintang, dan unggahan yang jalan.", "b": ["bima", "Dua bar di saung"], "fx": "fanfare", "p": 0.5 },
-            { "sp": "N", "t": "Tujuh puluh dua persen. Sisa dua puluh delapan persen lagi. Jaraknya sudah dekat. Jaraknya juga yang paling menyebalkan.", "p": 0.5 }
-          ] }
-      ]
-    },
-    {
-      "id": 7,
-      "name": "DETIK TERAKHIR",
-      "days": [311, 350],
-      "scenes": [
-        { "type": "balai", "props": { "tod": "pagi" }, "hud": { "day": 311, "a": 2, "r": 8, "bb": 36, "br": 78, "pb": 54, "pr": 90 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-311. Unggah massal dibuka di balai. Satu desa, satu router, dan satu harapan yang dibagi-bagi.", "p": 0.45 },
-            { "sp": "S", "t": "Hari ini kita unggah bersama. Yang baterainya lowbat jangan deg-degan keras-keras, nanti kuotanya ikut bergetar.", "b": ["guru", "Jangan deg-degan"], "p": 0.5 },
-            { "sp": "O", "t": "Unggah bareng itu beratnya dibagi dua. Loading-nya tetap satu rombongan.", "b": ["bima", "Satu rombongan"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "siang", "right": "ayah" }, "hud": { "day": 325, "a": 1, "r": 6, "bb": 18, "br": 84, "pb": 40, "pr": 92 },
-          "lines": [
-            { "sp": "N", "t": "Baterai Bima tinggal delapan belas persen. Mode hemat diaktifkan. HP-nya disuruh puasa aplikasi.", "p": 0.45 },
-            { "sp": "O", "t": "Mode hematnya diaktifkan, Pak. HP ini sekarang lebih hemat dari dompet saya.", "b": ["ayah", "Lebih hemat"], "p": 0.5 },
-            { "sp": "O", "t": "Baterai delapan belas persen itu bukan baterai. Itu napas terakhir yang masih sopan.", "b": ["bima", "Napas terakhir"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "sore", "sig": 1 }, "hud": { "day": 338, "a": 1, "r": 4, "bb": 10, "br": 99, "pb": 27, "pr": 94 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-338. Sembilan puluh sembilan persen. Satu persen tersisa terasa seperti jarak dari bukit ke bulan.", "p": 0.45 },
-            { "sp": "O", "t": "Jangan berhenti di sembilan puluh sembilan. Di situ rasanya sudah sampai, padahal belum. Menyebalkan sekali.", "b": ["bima", "Jangan berhenti!"], "p": 0.5 },
-            { "sp": "O", "t": "Tahan, Mas. Satu persennya lagi sedang naik bukit. Pelan, tapi naik.", "b": ["teknisi", "Sedang naik bukit"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Sembilan puluh sembilan persen adalah angka paling tidak jujur di dunia. Hampir sampai, tapi belum sampai.", "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "malam" }, "hud": { "day": 343, "a": 1, "r": 3, "bb": 8, "br": 99, "pb": 22, "pr": 95 },
-          "lines": [
-            { "sp": "N", "t": "Sepupu begadang memantau dari kota. Servernya muter-muter dengan semangat yang sama seperti di desa.", "p": 0.45 },
-            { "sp": "S", "t": "Dari kota aku mantau. Servernya di sini juga muter-muter. Ternyata loading itu merata.", "b": ["sepupu", "Loading merata"], "p": 0.5 },
-            { "sp": "O", "t": "Muternya server sama seperti muternya sinyal di bukit. Kita satu perjuangan, beda colokan.", "b": ["bima", "Beda colokan"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "gunung", "props": { "tod": "pagi", "sig": 2 }, "hud": { "day": 348, "a": 2, "r": 2, "bb": 5, "br": 99, "pb": 17, "pr": 96 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-348. Seluruh warga naik ke titik pandang tertinggi. Satu desa mengantar satu persen terakhir pulang.", "p": 0.45 },
-            { "sp": "S", "t": "Semua naik pagi ini. Demi satu bar, satu desa mendaki. Ini gotong royong versi sinyal.", "b": ["guru", "Gotong royong sinyal"], "p": 0.5 },
-            { "sp": "O", "t": "Unggahnya jalan. Pelan. Seperti siput naik gunung pakai target waktu.", "b": ["bima", "Siput naik gunung"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Sepuluh persen terakhir ditempuh satu desa bersama-sama. Kalau gagal, gagalnya juga rame-rame.", "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "malam", "sig": 1 }, "hud": { "day": 350, "a": 1, "r": 1, "bb": 3, "pr": 97, "br": 99, "pb": 15 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-350. Unggah sembilan puluh sembilan persen. Baterai tiga persen. Jantung seratus persen.", "p": 0.45 },
-            { "sp": "O", "t": "Kalau ini berhasil, pohon sinyal yang pertama saya peluk. Setelah itu Ibu. Urutan damai saja.", "b": ["bima", "Peluk pohon dulu"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Loading berputar. Seluruh desa menahan napas. Dan sinyalnya... masih berpikir.", "p": 0.5 }
-          ] }
-      ]
-    },
-    {
-      "id": 8,
-      "name": "HARI KE-365",
-      "days": [351, 365],
-      "scenes": [
-        { "type": "desa", "props": { "tod": "pagi", "crowd": true }, "hud": { "day": 351, "a": 5, "r": 1, "bb": 4, "br": 99, "pb": 14, "pr": 98 },
-          "lines": [
-            { "sp": "N", "t": "Hari ke-365, pukul lima pagi. Menara baru menyala. Bar-nya: LIMA. Bukan satu lagi. Warga yang lewat pura-pura tidak kaget.", "p": 0.45 },
-            { "sp": "O", "t": "Lima bar, Bu! Lima! Bukan satu lagi! Saya bisa unggah sambil rebahan!", "b": ["bima", "LIMA BAR!"], "fx": "fanfare", "p": 0.5 },
-            { "sp": "S", "t": "Jangan teriak, Nak. Tetangga kira ada undian. Atau kira kamu akhirnya kaya.", "b": ["ibu", "Jangan teriak"], "p": 0.5 },
-            { "sp": "N", "t": "Bima mengunggah satu persen terakhir dari kasur. Satu persen yang ditempuh tiga ratus enam puluh lima hari.", "p": 0.5 }
-          ] },
-        { "type": "balai", "props": { "tod": "siang", "sig": 5 }, "hud": { "day": 355, "a": 5, "r": 1, "bb": 20, "br": 100, "pb": 10, "pr": 99 },
-          "lines": [
-            { "sp": "N", "t": "Kabar baik menyebar se-desa: berkas Bima masuk seratus persen. Guru mengumumkan seperti pengumuman hasil pertandingan.", "p": 0.45 },
-            { "sp": "S", "t": "Semua unggah hari ini. Yang kemarin sembilan puluh sembilan persen, akhirnya seratus persen. Selamat, Nak.", "b": ["guru", "Seratus persen!"], "p": 0.5 },
-            { "sp": "O", "t": "Berkasnya masuk. Bima bisa daftar. Tetap satu bar di hati saya. Kenangan itu menempel.", "b": ["bima", "Satu bar di hati"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Router balai akhirnya bisa istirahat. Seluruh desa akhirnya bisa video call tanpa muka yang datang terlambat.", "p": 0.5 }
-          ] },
-        { "type": "panggung", "props": { "tod": "sore", "party": true, "banner": "SYUKURAN SINYAL" }, "hud": { "day": 358, "a": 5, "r": 1, "bb": 30, "br": 100, "pb": 7, "pr": 99 },
-          "lines": [
-            { "sp": "N", "t": "Syukuran sederhana diadakan. Tidak ada banner raksasa. Tidak ada kamera terbang. Bar-nya tetap lima.", "p": 0.45 },
-            { "sp": "O", "t": "Digitalisasi berhasil! Sekali ini tanpa perlu foto berkali-kali!", "b": ["pejabat", "Berhasil!"], "p": 0.5 },
-            { "sp": "O", "t": "Bar-nya lima bahkan tanpa kamera. Dunia ternyata bisa berputar juga tanpa dokumentasi.", "b": ["bima", "Tanpa dokumentasi"], "fx": "blip", "p": 0.5 },
-            { "sp": "N", "t": "Kali ini sinyalnya menetap. Bukan cuma singgah buat foto, lalu pamit naik mobil dinas.", "p": 0.5 }
-          ] },
-        { "type": "kota", "props": { "tod": "sore", "terminal": true }, "hud": { "day": 360, "a": 5, "r": 1, "bb": 35, "br": 100, "pb": 5, "pr": 100 },
-          "lines": [
-            { "sp": "N", "t": "Sepupu datang ke desa membawa kabar dari kota. Sinyal di sana lima bar sejak dulu. Kuota di sini satu GB sejak tadi.", "p": 0.45 },
-            { "sp": "S", "t": "Di kota sinyal lima bar dari dulu. Kamu sudah biasa. Sekarang giliran desa yang lima bar.", "b": ["sepupu", "Giliran desa"], "p": 0.5 },
-            { "sp": "O", "t": "Di sini juga lima sekarang. Bedanya kuota kota lima puluh GB, kuotaku satu GB. Keadilan memang tidak pernah merata.", "b": ["bima", "Keadilan tak merata"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "menara", "props": { "tod": "sore", "sig": 1 }, "hud": { "day": 363, "a": 5, "r": 1, "bb": 40, "br": 100, "pb": 2, "pr": 100 },
-          "lines": [
-            { "sp": "N", "t": "Menara lama yang miring tetap berdiri. Warga sepakat merawatnya sebagai monumen. Monumen satu bar.", "p": 0.45 },
-            { "sp": "O", "t": "Menara lamanya tetap miring. Kita rawat sebagai monumen. Generasi berikutnya tidak akan tahu rasanya.", "b": ["teknisi", "Monumen satu bar"], "p": 0.5 },
-            { "sp": "O", "t": "Rasanya antre di atap sambil pegang gayung akan jadi cerita. Cerita yang akan diceritakan tiap musim hujan.", "b": ["bima", "Jadi cerita"], "fx": "blip", "p": 0.5 }
-          ] },
-        { "type": "desa", "props": { "tod": "malam", "crowd": true }, "hud": { "day": 365, "a": 5, "r": 1, "bb": 45, "br": 100, "pb": 0, "pr": 100 },
-          "pop": { "line": 2, "title": "SIMULASI 365 HARI", "sub": "MISI SINYAL BERIKUTNYA?", "icon": "coin" },
-          "lines": [
-            { "sp": "N", "t": "Vonis simulasi: {365 hari|tiga ratus enam puluh lima hari}, 17.000 pulau, satu bar yang setia menembus bukit, sawah, dermaga, dan tenggat waktu.", "fx": "fanfare", "p": 0.55 },
-            { "sp": "N", "t": "Di kota kuota lima puluh GB mengalir. Di desa satu bar diperjuangkan satu kampung. Dua-duanya akhirnya bisa video call tanpa drama.", "p": 0.5 },
-            { "sp": "N", "t": "Pertanyaannya buat penonton di rumah: di daerahmu sinyalnya berapa bar hari ini? Dan titik sinyal andalanmu di mana: atap, pohon, sawah, atau balai desa?", "fx": "chime", "p": 0.6 },
-            { "sp": "O", "t": "Satu bar saja cukup, asal tidak sendirian.", "b": ["bima", "Tidak sendirian"], "p": 0.5 },
-            { "sp": "S", "t": "Dan jangan lupa senyumnya. Itu bar gratis dari Ibu.", "b": ["ibu", "Bar gratis Ibu"], "fx": "blip", "p": 0.5 }
-          ] }
-      ]
+     "type": "desa",
+     "props": {
+      "tod": "sore",
+      "left": "ibu",
+      "right": "nenek",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 8,
+      "a": 490,
+      "r": 232,
+      "bb": 690,
+      "br": 5,
+      "pb": 92,
+      "pr": 15
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Sore hari di gang rumah Nek Sani. Rantang dari dapur tiba lebih dulu daripada tukang ojek. Tukang ojeknya besok.",
+       "b": [
+        "nenek",
+        "Rantang duluan!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Ini nasi apa lauknya, Nak? Dulu rantang zaman Nek isinya cerita. Sekarang isinya lauk. Maju zaman.",
+       "b": [
+        "nenek",
+        "Isinya cerita"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Lauknya telur, Nek. Telur itu awal yang baik. Apalagi kalau awal bulan, dompet juga baru menetas.",
+       "b": [
+        "ibu",
+        "Dompet menetas"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Gang ini lampunya dua, Nak. Satu untuk jalan, satu untuk cerita. Cerita rantang malam ini lebih terang dari lampunya.",
+       "b": [
+        "nenek",
+        "Lebih terang!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Di gang ini, berita berjalan kaki. Rantang berjalan membawa berita. Tetangga yang tidak dapat rantang dapat kabar. Adil.",
+       "b": [
+        "ibu",
+        "Berita jalan!"
+       ],
+       "p": 0.45
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": 2,
+   "name": "DAPUR RAKSASA",
+   "days": [
+    13,
+    25
+   ],
+   "scenes": [
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "siang",
+      "rantang": 9,
+      "crowd": 1,
+      "ayam": 1
+     },
+     "hud": {
+      "day": 13,
+      "a": 470,
+      "r": 228,
+      "bb": 640,
+      "br": 8,
+      "pb": 87,
+      "pr": 18
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Dua minggu berjalan. Dapur membesar. Rantang ditumpuk seperti menara. Kalau menara ini roboh, yang dicari dulu bukan rantangnya, tapi daftar hadirnya.",
+       "b": [
+        "koki",
+        "Menara rantang!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Pindahan hari ini, Pak... eh, Bu. Dulu masak pakai wajan tetangga. Sekarang wajannya punya alamat tetap. Alamatnya masih numpang.",
+       "b": [
+        "koki",
+        "Wajan pindahan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Tumpukannya rapi, Pak Roso. Tapi rantang nomor tujuh miring. Di foto nanti miringnya kelihatan ambisius.",
+       "b": [
+        "pengawas",
+        "Miring ambisius"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Uap panci ini penasihat saya, Bu. Dia muncul tiap masakan mulai. Dia menghilang tiap masakan selesai. Penasihat yang tepat waktu.",
+       "b": [
+        "koki",
+        "Penasihat uap!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Si Blangkon naik ke meja lagi. Dia tidak digaji. Dia hanya mengawasi ikan dengan sangat serius.",
+       "p": 0.45,
+       "b": [
+        "koki",
+        "Blangkon mengawasi!"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "peternakan",
+     "props": {
+      "tod": "siang"
+     },
+     "hud": {
+      "day": 17,
+      "a": 465,
+      "r": 224,
+      "bb": 600,
+      "br": 10,
+      "pb": 83,
+      "pr": 22
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Telur untuk dapur disuplai Pak Jago. Ayam-ayamnya bangun lebih pagi dari pengawas. Ayam tidak pernah meminta hari libur.",
+       "b": [
+        "peternak",
+        "Ayam semangat!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Telur segar, Bu. Ayam saya ini disiplin. Jam empat pagi sudah rapat. Rapatnya bunyinya kokok.",
+       "b": [
+        "peternak",
+        "Rapat kokok"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu pesan sepuluh ya, Pak. Yang lima untuk dapur. Yang lima untuk mengunci mulut Baim supaya tidak jajan di jalan.",
+       "b": [
+        "ibu",
+        "Kunci mulut Baim"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Sapi itu tetangga satu pagar, Bu. Dia tidak ikut antre. Dia yang ditonton antrean. Hiburan gratis kami yang besar itu.",
+       "b": [
+        "peternak",
+        "Hiburan besar!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Sapi tetangga menatap kandang ayam saya. Dia bukan pengurus. Dia hanya warga yang kebetulan besar. Di desa, yang besar biasanya dimintai foto.",
+       "b": [
+        "peternak",
+        "Sapi lihat saja"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "props": {
+      "tod": "siang",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 21,
+      "a": 460,
+      "r": 220,
+      "bb": 560,
+      "br": 14,
+      "pb": 79,
+      "pr": 26
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Rantang diangkut pickup Pak Dedi. Pickup ini sekarang selebriti jalan desa. Anak-anak melambai. Sopirnya membalas pakai klakson.",
+       "b": [
+        "sopir",
+        "Tiiin!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Rantang berangkat, Bang Ucup. Kalau tiiin dua kali, rantangnya lengkap. Kalau tiga kali, artinya saya lupa sesuatu.",
+       "b": [
+        "sopir",
+        "Rantang lengkap!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Hati-hati di jalan, Ded. Rantang itu isinya bukan cuma nasi. Isinya jadwal makan satu RT.",
+       "b": [
+        "pedagang",
+        "Isinya jadwal!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Jalan ke sekolah ada tiga lubang baru, Bang. Lubangnya sudah saya namai. Satu: sabar. Dua: pelan. Tiga: foto dulu.",
+       "b": [
+        "sopir",
+        "Lubang bernama!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Pickup melaju pelan. Bukan karena berat. Karena di desa ini, yang pelan justru yang sampai. Yang ngebut sampai ke grup sebelah.",
+       "b": [
+        "sopir",
+        "Pelan sampai!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "sore",
+      "rantang": 7,
+      "menu": 1
+     },
+     "hud": {
+      "day": 25,
+      "a": 455,
+      "r": 215,
+      "bb": 520,
+      "br": 15,
+      "pb": 75,
+      "pr": 30
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Menu foto dipasang di dinding dapur. Telurnya mengkilap. Ayam di foto itu tersenyum. Padahal ayamnya tidak pernah diajak rapat.",
+       "b": [
+        "koki",
+        "Menu foto!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Foto menu baru datang kemarin, Bu Awasi. Jurufotonya berpesan: jangan dimakan dulu. Ini untuk kenangan rasa.",
+       "b": [
+        "koki",
+        "Kenangan rasa"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Kenangan rasa dicatat rapi. Rasa aslinya dicatat belakangan. Setelah rapat. Setelah semua kenyang administrasi.",
+       "b": [
+        "pengawas",
+        "Kenyang administrasi"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Di dapur, panci berbunyi duk duk. Itu bunyi masakan. Di kantor, bunyi yang sama berarti rapat dimulai. Bedanya, di dapur yang lapar ikut rapat.",
+       "b": [
+        "koki",
+        "Duk duk bunyi!"
+       ],
+       "p": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "MENU FOTO",
+   "days": [
+    26,
+    40
+   ],
+   "scenes": [
+    {
+     "type": "sekolah",
+     "props": {
+      "tod": "pagi",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 26,
+      "a": 450,
+      "r": 210,
+      "bb": 500,
+      "br": 18,
+      "pb": 74,
+      "pr": 33
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari ke dua puluh enam. Anak-anak diminta memegang rantang menghadap matahari. Pelajaran pertama hari ini bukan berhitung. Berhitungnya soal cahaya.",
+       "b": [
+        "guru",
+        "Hadap matahari!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Senyum satu, dua, tiga. Yang rantangnya miring, giliran foto ulangan. Yang telurnya jatuh, anaknya sabar dulu ya.",
+       "b": [
+        "guru",
+        "Senyum satu dua"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Telur Baim jatuh, Bu. Kata Baim, telur yang jatuh itu sudah selesai berjuang. Boleh dimakan sambil berdiri.",
+       "b": [
+        "anak1",
+        "Telur jatuh!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Cahaya pagi ini bagus, Nak. Bagus untuk foto. Untuk berhitung juga bagus. Berhitungnya: satu rantang, tiga puluh senyum.",
+       "b": [
+        "guru",
+        "Tiga puluh senyum!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Foto selesai. Rantang dibuka. Isi sebenarnya lebih sederhana dari fotonya. Tapi Baim tetap senang. Baim memang cepat akur dengan nasib.",
+       "b": [
+        "anak1",
+        "Tetap senang!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "balai",
+     "props": {
+      "tod": "siang",
+      "banner": "BALAI DESA RANTANGREJO",
+      "hewan": 1,
+      "left": "pengawas",
+      "right": "guru",
+      "item": "buku"
+     },
+     "hud": {
+      "day": 31,
+      "a": 440,
+      "r": 205,
+      "bb": 470,
+      "br": 20,
+      "pb": 69,
+      "pr": 38
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Di balai desa, papan anggaran dipajang. Angkanya besar dan mengkilap. Papan ini lebih rajin digosok daripada lantai balai.",
+       "b": [
+        "pengawas",
+        "Angka mengkilap!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Papan ini saya gosok tiap pagi, Bu Lastri. Kalau angkanya buram, warga mengira angkanya bohong. Padahal buram saja.",
+       "b": [
+        "pengawas",
+        "Saya yang gosok"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Anak saya bertanya, Bu. Katanya anggaran itu seperti rantang. Besar di luar. Isinya harus dibuka dulu baru tahu.",
+       "b": [
+        "guru",
+        "Seperti rantang"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Papan anggaran itu mengkilapnya sama seperti trofi di sekolah kami, Bu. Bedanya, trofi mengkilap juga di dalam. Papan... kita lihat isinya.",
+       "b": [
+        "guru",
+        "Isinya kita lihat"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Pengawas mengangguk. Lalu menggosok papan itu lagi. Gosokannya bunyinya seperti tepuk tangan yang belum jadi.",
+       "b": [
+        "guru",
+        "Gosok lagi"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "peternakan",
+     "props": {
+      "tod": "sore"
+     },
+     "hud": {
+      "day": 35,
+      "a": 435,
+      "r": 202,
+      "bb": 445,
+      "br": 22,
+      "pb": 65,
+      "pr": 40
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Sore hari, Pak Jago menghitung telur untuk menu foto. Jumlahnya pas. Wajahnya tidak pas. Wajahnya lelah yang sopan.",
+       "b": [
+        "peternak",
+        "Hitung telur"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Telur untuk foto diambil yang paling mulus, Bu. Yang retak kita makan sendiri. Retak itu tidak fotogenik, tapi rasanya sama.",
+       "b": [
+        "peternak",
+        "Yang mulus foto"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu yang retak saja ya, Pak. Ibu sudah terbiasa dengan yang retak. Yang mulus biar untuk masa depan anak-anak.",
+       "b": [
+        "ibu",
+        "Ibu yang retak"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Kambing saya mendengarkan dengan serius. Dia satu-satunya yang tidak dimintai tanda tangan. Dia lega sekaligus curiga.",
+       "b": [
+        "peternak",
+        "Kambing curiga"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "pasar",
+     "props": {
+      "tod": "sore",
+      "hewan": 1,
+      "left": "pedagang",
+      "right": "ibu",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 36,
+      "a": 430,
+      "r": 198,
+      "bb": 430,
+      "br": 24,
+      "pb": 64,
+      "pr": 42
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Harga sayur naik pelan-pelan. Naiknya sopan. Pelan seperti pengawas berjalan ke dapur. Berhenti di setiap gang, lalu mencatat.",
+       "b": [
+        "pedagang",
+        "Naik sopan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Harga naik pelan, Bu. Saya tidak berani ngebut. Nanti sayurnya kaget. Dompetnya pingsan. Semua repot.",
+       "b": [
+        "pedagang",
+        "Dompet pingsan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu beli setengah saja, Bang. Setengahnya buat lauk. Setengahnya buat latihan ikhlas. Latihan ini mahal ternyata.",
+       "b": [
+        "ibu",
+        "Latihan ikhlas"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu bungkus sayurnya kecil saja, Bang. Kecil itu bukan pelit. Kecil itu pelajaran baru dari dapur umum. Pelajarannya dari banner juga.",
+       "b": [
+        "ibu",
+        "Bukan pelit!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Sayur saya bungkus rapi. Kebijakannya juga rapi. Yang tidak rapi hanya harga. Harga itu anak gang sebelah.",
+       "b": [
+        "pedagang",
+        "Dibungkus rapi!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "sore",
+      "rantang": 4,
+      "menu": 1
+     },
+     "hud": {
+      "day": 40,
+      "a": 420,
+      "r": 195,
+      "bb": 400,
+      "br": 26,
+      "pb": 60,
+      "pr": 45
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Foto menu diperbarui. Telurnya ditambah kilau. Kilau ini bukan bumbu. Ini hasil dua kali jepret dan satu kali doa.",
+       "b": [
+        "koki",
+        "Tambah kilau!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Saya tambahkan kilau, Bu. Rasa belum tentu naik, tapi semangat foto naik. Dapur kami memang dapur visual juga.",
+       "b": [
+        "koki",
+        "Dapur visual"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Kilau dicatat sebagai prestasi komunikasi. Rasa dicatat sebagai prestasi lain. Prestasinya tidak bertabrakan. Jaraknya saja jauh.",
+       "b": [
+        "pengawas",
+        "Dicatat kilau"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Di dapur ada dua daftar: daftar rasa dan daftar foto. Daftar foto rapi. Daftar rasa masih antre tanda tangan kepala dapur.",
+       "b": [
+        "koki",
+        "Daftar rasa antre"
+       ],
+       "p": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "ANTREAN RANTANG",
+   "days": [
+    41,
+    55
+   ],
+   "scenes": [
+    {
+     "type": "terminal",
+     "props": {
+      "tod": "pagi",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 41,
+      "a": 415,
+      "r": 192,
+      "bb": 380,
+      "br": 30,
+      "pb": 59,
+      "pr": 48
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Antrean rantang mulai dari sekolah sampai terminal. Ujungnya tidak terlihat. Ujungnya sedang foto bersama di ujung gang.",
+       "b": [
+        "sopir",
+        "Antre panjang!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Saya mengantar rantang, bukan mengantar antrean. Tapi antrean ikut naik sendiri. Mungkin antrean ini penumpang setia.",
+       "b": [
+        "sopir",
+        "Penumpang setia"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Antrean di sini ada dua. Satu antre rantang, satu antre sayur. Yang tengah antre sabar. Dia yang paling panjang.",
+       "b": [
+        "pedagang",
+        "Antre sabar!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Klakson saya sudah hafal antreannya, Bang Ucup. Tiiin panjang artinya ujung antrean dekat. Tiiin pendek artinya masih jauh.",
+       "b": [
+        "sopir",
+        "Hafal antrean!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Di ujung antrean, Nek Sani duduk membawa kursi sendiri. Dia sudah berpengalaman antre sejak zaman antre minyak tanah. Rantang hanya ganti nama.",
+       "b": [
+        "pedagang",
+        "Nek bawa kursi"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "sekolah",
+     "props": {
+      "tod": "siang",
+      "crowd": 1,
+      "kucing": 1
+     },
+     "hud": {
+      "day": 47,
+      "a": 405,
+      "r": 188,
+      "bb": 350,
+      "br": 34,
+      "pb": 53,
+      "pr": 52
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Guru membacakan nomor antrean. Nomor dua puluh delapan berkata hadir dengan perut. Perut tidak punya nomor. Tapi kehadirannya tercatat.",
+       "b": [
+        "guru",
+        "Nomor 28 hadir!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Giliran foto dulu ya, Nak. Habis itu giliran makan. Yang lapar berat, fotonya boleh sambil membayangkan telur.",
+       "b": [
+        "guru",
+        "Giliran foto"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Baim foto dulu, Bu. Kalau perut Baim bunyi, itu bunyi latar. Fotografernya senang dapat efek suara gratis.",
+       "b": [
+        "anak1",
+        "Efek suara!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Nomor dibacakan. Kami menjawab hadir. Rantang menjawab dengan bunyi tutup yang sangat meyakinkan.",
+       "b": [
+        "anak1",
+        "Tutup berbunyi!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "sawah",
+     "props": {
+      "tod": "sore",
+      "panen": 1,
+      "hewan": 1,
+      "left": "peternak",
+      "right": "nenek",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 52,
+      "a": 395,
+      "r": 184,
+      "bb": 320,
+      "br": 36,
+      "pb": 48,
+      "pr": 56
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Panen raya tiba. Beras desa mengalir ke dapur. Petani menitipkan karung sambil berpesan: jangan hanya jadi foto karung.",
+       "b": [
+        "peternak",
+        "Foto karung!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Karung ini untuk dapur, Nek. Tolong bilang ke pengawas: berasnya asli. Kalau dijadikan foto, pakai karung khusus foto saja.",
+       "b": [
+        "peternak",
+        "Berasnya asli"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Nek sudah tua, Nak. Nek tahu mana beras asli. Yang asli kalau dipegang berat. Yang foto kalau dipegang ringan. Ringan sekali.",
+       "b": [
+        "nenek",
+        "Yang asli berat"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Karungnya diangkat ke pickup pelan-pelan. Beratnya pindah. Ceritanya ikut pindah ke grup keluarga. Grup keluarga langsung ramai.",
+       "b": [
+        "nenek",
+        "Beratnya pindah!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "desa",
+     "props": {
+      "tod": "malam",
+      "left": "ibu",
+      "right": "nenek",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 55,
+      "a": 390,
+      "r": 180,
+      "bb": 300,
+      "br": 38,
+      "pb": 45,
+      "pr": 60
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Malam hari, rantang terakhir diantar ke ujung desa. Jalan gelap. Ujung desa terang oleh lampu rumah. Rantangnya hangat, omongannya dingin.",
+       "b": [
+        "ibu",
+        "Rantang terakhir!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Masih hangat, Nek. Rantang malam itu rasanya beda. Ada rasa capeknya sopir. Ada rasa sabarnya antrean.",
+       "b": [
+        "ibu",
+        "Masih hangat"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Rasa sabar itu lauk tambahan, Nak. Nek makan pelan-pelan. Pelan-pelan itu cara orang tua menikmati semua rasa sekaligus.",
+       "b": [
+        "nenek",
+        "Lauk sabar"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu simpan rantang kosongnya, Nek. Besok pagi rantangnya dijemput. Kosongnya rantang itu janji yang sedang diisi ulang.",
+       "b": [
+        "ibu",
+        "Janji diisi ulang"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Di ujung desa, antrean berhenti di angka nol. Besok antrean mulai lagi dari satu. Desa ini memang tidak pernah kehabisan antrean.",
+       "b": [
+        "nenek",
+        "Besok lagi!"
+       ],
+       "fx": "chime",
+       "p": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "PORSI MENYUSUT",
+   "days": [
+    56,
+    70
+   ],
+   "scenes": [
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "pagi",
+      "rantang": 3,
+      "kucing": 1
+     },
+     "hud": {
+      "day": 56,
+      "a": 360,
+      "r": 168,
+      "bb": 260,
+      "br": 40,
+      "pb": 44,
+      "pr": 63
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Minggu kedelapan. Porsi mulai menyusut. Lima ratus gram menjadi tiga ratus enam puluh. Penggaris pengawas mulai bekerja lebih keras dari centong.",
+       "b": [
+        "pengawas",
+        "Ukur lagi!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Tiga ratus enam puluh gram, Pak Roso. Diukur lurus, tanpa drama. Drama kita di bagian lain: dramanya di banner.",
+       "b": [
+        "pengawas",
+        "Tanpa drama"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Centong saya sudah saya kecilkan, Bu. Mengecilkan centong itu melatih hati. Hati yang besar muat porsi kecil, katanya.",
+       "b": [
+        "koki",
+        "Centong kecil"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Si Blangkon melihat timbangan. Dia tidak paham gram. Dia paham ikan yang berkurang. Itu matematika tingkat lanjut.",
+       "b": [
+        "koki",
+        "Kucing paham!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "peternakan",
+     "props": {
+      "tod": "siang"
+     },
+     "hud": {
+      "day": 61,
+      "a": 330,
+      "r": 160,
+      "bb": 220,
+      "br": 42,
+      "pb": 39,
+      "pr": 67
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Pakan ayam naik. Telur untuk dapur turun. Pak Jago rapat dengan ayamnya tiap subuh. Hasil rapatnya: ayam meminta libur bertelur satu hari.",
+       "b": [
+        "peternak",
+        "Ayam rapat!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Ayamnya minta libur, Bu. Saya bilang libur boleh, asal rapatnya tidak di dapur pengawas. Di sana semua dicatat.",
+       "b": [
+        "peternak",
+        "Minta libur"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu masak telur separuh dulu, Pak. Separuhnya lagi untuk doa. Doa itu tidak perlu ditimbang pengawas.",
+       "b": [
+        "ibu",
+        "Separuh untuk doa"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Pakan naik itu seperti antrean, Bu. Naiknya pelan, tapi sampai ke atap kandang. Ayam saya sekarang menghitung pakan pakai doa.",
+       "b": [
+        "peternak",
+        "Hitung pakai doa"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Sapi tetangga mengunyah pelan. Kunyahannya seperti rapat yang tidak selesai-selesai. Semua menunggu keputusannya. Sapi juga menunggu.",
+       "b": [
+        "peternak",
+        "Sapi menunggu"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "sawah",
+     "props": {
+      "tod": "pagi",
+      "hewan": 1,
+      "left": "peternak",
+      "right": "nenek",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 64,
+      "a": 320,
+      "r": 156,
+      "bb": 190,
+      "br": 43,
+      "pb": 36,
+      "pr": 69
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Di sawah, Pak Jago menanam pakan tambahan. Hasilnya belum kelihatan. Yang kelihatan hanya lumpur dan semangat. Semangatnya gratis, lumpurnya tidak.",
+       "b": [
+        "peternak",
+        "Tanam pakan!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "e",
+       "t": "Saya tanam pakan sendiri, Nek. Kalau menunggu kiriman, ayamnya ikut antri. Ayam kalau antre, bertelurnya pakai nomor juga nanti.",
+       "b": [
+        "peternak",
+        "Ayam antre!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Nek dulu juga begitu, Nak. Menanam sambil menunggu. Menunggu sambil tertawa. Tertawa itu pupuk yang tidak habis-habis.",
+       "b": [
+        "nenek",
+        "Pupuk tertawa"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Bebek-bebek itu barisnya rapi, Nak. Mereka berlatih dari zaman Nek kecil. Rantang juga bisa rapi kalau yang mengatur bukan perut kosong.",
+       "b": [
+        "nenek",
+        "Baris rapi!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Bebek sawah lewat berbaris. Barisannya rapi. Barisan rantang belum serapi itu. Bebek tidak pernah difoto pengawas. Bebek bebas.",
+       "b": [
+        "nenek",
+        "Bebek bebas!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "pasar",
+     "props": {
+      "tod": "pagi",
+      "hewan": 1,
+      "left": "pedagang",
+      "right": "ibu",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 66,
+      "a": 310,
+      "r": 152,
+      "bb": 185,
+      "br": 44,
+      "pb": 34,
+      "pr": 71
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Di pasar, Bang Ucup menimbang sayur dengan wajah serius. Timbangan miring sedikit. Yang miring bukan timbangan. Yang miring adalah harga.",
+       "b": [
+        "pedagang",
+        "Ditimbang pelan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Saya timbang pelan, Bu. Harga sekarang miring ke atas. Sayur saya lurus. Saya ikuti kemiringannya dengan sabar.",
+       "b": [
+        "pedagang",
+        "Harga miring"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Ibu hitung receh dulu, Bang. Receh yang bunyi keras itu receh yang percaya diri. Yang diam-diam itu sedang ditabung untuk besok.",
+       "b": [
+        "ibu",
+        "Receh percaya diri"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Sayur dibungkus. Receh berpindah. Porsi di rumah berpindah juga. Semua berpindah kecuali banner. Banner tetap di tempat, besar dan setia.",
+       "b": [
+        "pedagang",
+        "Banner setia!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "sore",
+      "rantang": 2,
+      "menu": 1
+     },
+     "hud": {
+      "day": 70,
+      "a": 300,
+      "r": 148,
+      "bb": 160,
+      "br": 46,
+      "pb": 30,
+      "pr": 75
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Foto menu tetap cantik di hari ketujuh puluh. Telurnya tetap mengkilap. Yang berubah hanya isi rantang di bawahnya. Foto tidak pernah ikut lapar.",
+       "b": [
+        "koki",
+        "Foto tetap cantik!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Foto ini jujur sebagai foto, Bu. Rantangnya jujur sebagai rantang. Kalau dua-duanya dicampur, hasilnya rapat yang panjang.",
+       "b": [
+        "koki",
+        "Foto jujur"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Rapat panjang itu sudah kami antisipasi. Kursinya cukup. Kopinya cukup. Kesimpulannya menyusul setelah porsi berikutnya.",
+       "b": [
+        "pengawas",
+        "Rapat panjang"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Di dapur, centong berbunyi pelan. Bunyinya seperti orang mengetuk pintu yang tidak dijawab. Pintunya bukan dapur. Pintunya anggaran.",
+       "b": [
+        "pengawas",
+        "Ketuk pintu..."
+       ],
+       "p": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "MATA KAMERA",
+   "days": [
+    71,
+    82
+   ],
+   "scenes": [
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "pagi",
+      "rantang": 4,
+      "menu": 1,
+      "crowd": 1
+     },
+     "hud": {
+      "day": 71,
+      "a": 295,
+      "r": 145,
+      "bb": 150,
+      "br": 46,
+      "pb": 29,
+      "pr": 78
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Kamera pengawas di dinding dapur bertambah dua. Sekarang ada tiga mata di langit-langit. Wajan saja sampai malu. Wajan cuma bisa menghadap bawah.",
+       "b": [
+        "koki",
+        "Tiga mata!"
+       ],
+       "fx": "tick",
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Kamera tiga, Bu. Dapur ini sekarang acara kenyataan. Bedanya, penontonnya lapar dan tidak bisa mengganti kanal.",
+       "b": [
+        "koki",
+        "Acara kenyataan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Semua terpantau rapi. Porsi terpantau. Antrean terpantau. Yang belum terpantau hanya kenapa pantauannya tidak ikut kenyang.",
+       "b": [
+        "pengawas",
+        "Semua terpantau"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Lampu kamera berkedip merah. Berkedipnya teratur. Seperti metronom untuk orang yang sedang menakar nasi dengan tegang.",
+       "b": [
+        "pengawas",
+        "Berkedip merah"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "balai",
+     "props": {
+      "tod": "siang",
+      "banner": "BALAI DESA RANTANGREJO",
+      "hewan": 1,
+      "left": "pengawas",
+      "right": "guru",
+      "item": "buku"
+     },
+     "hud": {
+      "day": 76,
+      "a": 285,
+      "r": 140,
+      "bb": 125,
+      "br": 44,
+      "pb": 24,
+      "pr": 82
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Di balai, rapat evaluasi digelar. Kursi rapat lebih banyak dari kursi antrean. Presentasinya berwarna. Kesimpulannya satu warna: lanjut.",
+       "b": [
+        "pengawas",
+        "Rapat evaluasi!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Kesimpulannya lanjut, Bu Lastri. Kata lanjut itu hemat. Satu kata untuk semua musim. Kering bisa. Hujan bisa.",
+       "b": [
+        "pengawas",
+        "Kata lanjut"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Satu kata hemat memang. Di sekolah saya juga begitu. Nilai lanjut, pelajaran lanjut, antrean lanjut. Semua lanjut.",
+       "b": [
+        "guru",
+        "Semua lanjut"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Ayam balai masuk ruangan rapat. Dia tidak punya undangan. Dia hanya ingin memastikan rapatnya tidak membicarakan ayam. Rapatnya membicarakan ayam juga.",
+       "b": [
+        "guru",
+        "Ayam ikut rapat"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "props": {
+      "tod": "sore",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 80,
+      "a": 275,
+      "r": 136,
+      "bb": 105,
+      "br": 42,
+      "pb": 20,
+      "pr": 86
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Pickup rantang berangkat sore. Jalannya pelan. Di bak belakang, rantang berbaris seperti barisan upacara. Bedanya, barisan ini bisa dimakan.",
+       "b": [
+        "sopir",
+        "Berangkat sore!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Barisan di bak ada dua belas, Bang. Dua belas rantang, satu ikatan. Kalau satu jatuh, yang lain ikut tegang. Saya juga ikut tegang.",
+       "b": [
+        "sopir",
+        "Ikatan rantang"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Bawa pelan ya, Ded. Rantang yang goyang itu rantang yang ceritanya banyak. Sampai rumah, cerita itu jadi lauk tambahan.",
+       "b": [
+        "pedagang",
+        "Lauk tambahan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Kamera terminal tadi berkedip ke arah saya, Bang. Saya melambai. Melambai ke kamera itu gratis. Melambai ke rantang jangan, nanti tumpah.",
+       "b": [
+        "sopir",
+        "Melambai gratis!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Pickup saya hilang di tikungan. Antrean terminal mengecil. Kecilnya antrean dihitung pengawas. Hitungannya masuk berita gembira satu kalimat.",
+       "b": [
+        "sopir",
+        "Mengecil!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "desa",
+     "props": {
+      "tod": "sore",
+      "left": "ibu",
+      "right": "nenek",
+      "item": "rantang"
+     },
+     "hud": {
+      "day": 81,
+      "a": 272,
+      "r": 138,
+      "bb": 115,
+      "br": 41,
+      "pb": 19,
+      "pr": 87
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Di gang desa, kamera pengawas baru berkedip dari tiang listrik. Warga melambai padanya tiap sore. Kamera itu dianggap tetangga baru yang pendiam.",
+       "b": [
+        "ibu",
+        "Tetangga baru!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Tetangga baru itu tidak pernah sapa, Nek. Tapi dia merekam semuanya. Termasuk Ibu yang sapa dia tiap sore. Lumayan, Ibu jadi artis gang.",
+       "b": [
+        "ibu",
+        "Artis gang!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Nek sapa pun tidak, Nak. Nek sudah tua. Yang Nek rekam bukan kamera. Yang Nek rekam adalah siapa yang masih mengantar rantang sore-sore.",
+       "b": [
+        "nenek",
+        "Yang mengantar"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Kamera gang itu pendiam tapi rajin, Nak. Nek lebih suka tetangga yang mengantar rantang. Tetangga itu bisa disapa sambil dibagi lauknya.",
+       "b": [
+        "nenek",
+        "Bisa disapa!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Rantang sore tiba. Kamera merekam. Warga melambai. Tiga hal itu terjadi bersamaan tiap hari, dan ketiganya tidak pernah bosan.",
+       "b": [
+        "nenek",
+        "Tiap hari!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "malam",
+      "rantang": 2
+     },
+     "hud": {
+      "day": 82,
+      "a": 270,
+      "r": 132,
+      "bb": 95,
+      "br": 40,
+      "pb": 18,
+      "pr": 88
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Malamnya, dapur hanya menyisakan sepanci kecil. Panci kecil ini dijaga centong dan satu kucing. Kucingnya tidak dibayar. Dia digaji ikan sisa.",
+       "b": [
+        "koki",
+        "Sepanci kecil!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Sepanci ini dijaga saya dan Si Blangkon, Bu. Saya jaga rasa. Dia jaga ikan. Pembagian tugasnya adil dan damai.",
+       "b": [
+        "koki",
+        "Jaga panci"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Laporan malam selesai. Porsinya kecil. Catatannya besar. Besok catatan itu yang dibuka duluan saat rapat, bukan pancinya.",
+       "b": [
+        "pengawas",
+        "Laporan malam"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Stempel pengawas turun ke kertas. Bunyinya berat. Bunyinya lebih berat dari rantang. Kertasnya menerima dengan ikhlas. Rantang besok juga begitu.",
+       "b": [
+        "pengawas",
+        "Stempel turun!"
+       ],
+       "fx": "chime",
+       "p": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "PERESMIAN BESAR",
+   "days": [
+    83,
+    95
+   ],
+   "scenes": [
+    {
+     "type": "panggung",
+     "props": {
+      "tod": "siang",
+      "banner": "PERESMIAN DAPUR GIZI SEHATI",
+      "party": 1,
+      "left": "pengawas",
+      "right": "anak1"
+     },
+     "hud": {
+      "day": 83,
+      "a": 260,
+      "r": 130,
+      "bb": 85,
+      "br": 36,
+      "pb": 17,
+      "pr": 90
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari ke delapan puluh tiga. Peresmian besar digelar. Panggungnya besar. Bannernya lebih besar. Dapurnya sedang difoto dari sudut terbaik.",
+       "b": [
+        "pengawas",
+        "Peresmian besar!"
+       ],
+       "fx": "boom",
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Dapur ini kini resmi. Porsinya sehat, semangatnya besar, bannernya terbesar. Mari kita sambut dengan tepuk tangan yang terukur.",
+       "b": [
+        "pengawas",
+        "Tepuk tangan!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Baim pegang rantang kosong, Bu. Kata fotografer, rantang kosong itu lebih fotogenik. Baim tidak paham. Baim pahamnya lapar.",
+       "b": [
+        "anak1",
+        "Baim paham lapar"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Kameramen mengarahkan kamera ke panggung. Kamera tidak mengarah ke dapur. Dapur sedang istirahat dari kamera. Dapur juga butuh privasi sesekali.",
+       "b": [
+        "pengawas",
+        "Kamera ke panggung"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "siang",
+      "rantang": 8,
+      "menu": 1,
+      "crowd": 1,
+      "kucing": 1
+     },
+     "hud": {
+      "day": 89,
+      "a": 230,
+      "r": 124,
+      "bb": 70,
+      "br": 32,
+      "pb": 11,
+      "pr": 93
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Setelah peresmian, dapur kembali bekerja. Rantang ditumpuk delapan. Kucing naik lagi ke meja. Pengawas tidak melarang. Kucing juga bagian dari pengawasan.",
+       "b": [
+        "koki",
+        "Kucing naik lagi!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Delapan rantang hari ini, Bu Awasi. Porsi dua ratus tiga puluh gram. Kalau ditanya kurang atau cukup, jawabannya: sesuai foto terbaru.",
+       "b": [
+        "koki",
+        "Sesuai foto!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Foto terbaru sudah saya setujui. Telurnya berkilau. Nasi di foto menumpuk ke kiri. Menumpuk ke kiri itu teknik, bukan janji.",
+       "b": [
+        "pengawas",
+        "Foto terbaru"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Centong menari di panci. Tarian centong adalah koreografi dapur paling jujur. Gerakannya kecil. Maknanya besar. Penontonnya perut-perut kecil.",
+       "b": [
+        "koki",
+        "Centong menari!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "props": {
+      "tod": "siang",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 92,
+      "a": 215,
+      "r": 120,
+      "bb": 62,
+      "br": 29,
+      "pb": 8,
+      "pr": 95
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Rantang peresmian diantar lagi ke sekolah. Pickup membawa bendera kecil. Benderanya berkibar. Rantangnya ikut berkibar di hati sopir.",
+       "b": [
+        "sopir",
+        "Bendera kecil!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "f",
+       "t": "Bendera ini boleh berkibar, Bang Ucup. Asal rantangnya tidak ikut berkibar keluar bak. Rantang yang terbang itu pengiriman ganda.",
+       "b": [
+        "sopir",
+        "Pengiriman ganda"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Bawa pelan ya, Ded. Anak sekolah menunggu. Kalau rantangnya berkibar, ceritanya sampai duluan sebelum nasinya.",
+       "b": [
+        "pedagang",
+        "Cerita duluan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "d",
+       "t": "Bendera kecil di bak itu manis, Ded. Manisnya seperti warung saya kalau lagi tidak ada antrean. Jarang, tapi berkesan.",
+       "b": [
+        "pedagang",
+        "Manis berkesan!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Pickup membelok ke sekolah. Anak-anak menyambutnya seperti menyambut liburan. Liburan yang ada lauknya. Liburan terbaik tahun ini.",
+       "b": [
+        "sopir",
+        "Disambut anak!"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "sekolah",
+     "props": {
+      "tod": "sore",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 93,
+      "a": 205,
+      "r": 118,
+      "bb": 58,
+      "br": 28,
+      "pb": 7,
+      "pr": 96
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Di sekolah, anak-anak makan bersama. Rantang dibuka serentak. Bunyi serentak itu seperti hujan kecil di jam makan. Hujan yang berbau nasi.",
+       "b": [
+        "guru",
+        "Makan serentak!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Habiskan pelan-pelan ya, Nak. Yang tidak habis boleh dibayangkan habis. Tapi lebih baik benar-benar habis. Perut tidak bisa dibayangkan.",
+       "b": [
+        "guru",
+        "Perut tidak dibayangkan"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Perut Baim tidak bisa dibayangkan, Bu. Perut Baim sudah membayangkan telur sejak tadi. Sekarang telur beneran ada. Selamat datang, Telur.",
+       "b": [
+        "anak1",
+        "Selamat datang Telur!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Makan bersama itu pelajaran tambahan ya, Nak. Pelajarannya: berbagi bunyi tutup rantang. Bunyinya bisa didengar satu sekolah.",
+       "b": [
+        "guru",
+        "Didengar sekolah!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Kami tertawa. Rantang tertawa dengan bunyi tutupnya. Sekolah sore itu terdengar seperti dapur raksasa yang sedang bahagia.",
+       "b": [
+        "anak1",
+        "Tertawa!"
+       ],
+       "fx": "chime",
+       "p": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "HARI KE-100",
+   "days": [
+    96,
+    100
+   ],
+   "scenes": [
+    {
+     "type": "sekolah",
+     "props": {
+      "tod": "pagi",
+      "crowd": 1
+     },
+     "hud": {
+      "day": 96,
+      "a": 180,
+      "r": 114,
+      "bb": 48,
+      "br": 24,
+      "pb": 4,
+      "pr": 97
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari ke sembilan puluh enam. Pengumuman terakhir dibacakan dengan suara tenang. Isinya: dapur lanjut, porsi lanjut, antrean lanjut. Kata lanjut juara tahun ini.",
+       "b": [
+        "guru",
+        "Dapur lanjut!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "b",
+       "t": "Dapur lanjut ya, Nak. Sampai jumpa besok, dan besoknya besok lagi. Yang rajin antre, porsinya dicatat dua kali.",
+       "b": [
+        "guru",
+        "Dicatat dua kali"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Baim antre dua kali boleh, Bu? Baim antre pakai hati. Hati Baim selalu paling depan. Perut Baim juga paling depan.",
+       "b": [
+        "anak1",
+        "Paling depan!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "g",
+       "t": "Besok Baim antre lagi, Bu. Antre itu seperti lagu. Satu, dua, tiga, rantang. Nadanya bunyi tutup. Liriknya telur.",
+       "b": [
+        "anak1",
+        "Lagunya telur!"
+       ],
+       "fx": "blip",
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Ibu guru tersenyum. Senyumnya dibagi untuk tiga puluh anak. Senyum itu tidak pernah menyusut. Senyum adalah satu-satunya porsi yang dibesarkan.",
+       "b": [
+        "guru",
+        "Senyum dibagi"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "dapur",
+     "props": {
+      "tod": "siang",
+      "rantang": 5,
+      "menu": 1,
+      "kucing": 1
+     },
+     "hud": {
+      "day": 99,
+      "a": 120,
+      "r": 112,
+      "bb": 40,
+      "br": 18,
+      "pb": 1,
+      "pr": 99
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari ke sembilan puluh sembilan. Satu rantang disiapkan khusus untuk foto penutup. Isinya ditimbang tiga kali. Timbangan pertama menangis. Timbangan kedua tertawa. Timbangan ketiga menyerah.",
+       "b": [
+        "koki",
+        "Rantang foto!"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Rantang foto ini yang paling rapi, Bu. Nasinya disisir. Telurnya dilap pakai doa. Porsinya seratus dua puluh gram, seperti karangan bunga. Cantiknya mengalahkan beratnya.",
+       "b": [
+        "koki",
+        "Cantiknya menang"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "i",
+       "t": "Seratus dua puluh gram tercatat. Terfoto tercatat. Termakan belum tercatat. Termakan itu urusan besok pagi.",
+       "b": [
+        "pengawas",
+        "Termakan besok"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "a",
+       "t": "Si Blangkon duduk di samping rantang foto. Foto terakhir akhirnya lengkap: rantang rapi, kucing rapi, pengawas rapi. Yang lapar hanya tidak masuk frame.",
+       "b": [
+        "koki",
+        "Kucing ikut foto"
+       ],
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "type": "desa",
+     "props": {
+      "tod": "sore",
+      "left": "ibu",
+      "right": "nenek",
+      "item": "rantang"
+     },
+     "pop": {
+      "line": 2,
+      "title": "SIMULASI 100 HARI",
+      "sub": "PORSI BERIKUTNYA?",
+      "icon": "coin"
+     },
+     "hud": {
+      "day": 100,
+      "a": 85,
+      "r": 110,
+      "bb": 35,
+      "br": 4,
+      "pb": 0,
+      "pr": 100
+     },
+     "lines": [
+      {
+       "sp": "n",
+       "t": "Hari ke seratus. Di ujung gang, satu porsi kecil dimakan pelan-pelan. Di panggung kemarin, seribu janji masih tergantung rapi. Dua-duanya nyata. Dua-duanya perlu dicatat.",
+       "b": [
+        "ibu",
+        "Satu porsi kecil"
+       ],
+       "fx": "boom",
+       "p": 0.5
+      },
+      {
+       "sp": "c",
+       "t": "Pelan-pelan saja ya, Nek. Porsinya kecil, tapi sore ini panjang. Sore yang panjang selalu ramah pada porsi kecil.",
+       "b": [
+        "ibu",
+        "Sore yang panjang"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "h",
+       "t": "Dicatat ya, Nak. Bukan porsinya yang Nek ingat. Yang Nek ingat siapa yang mengantarnya. Pengantarnya tidak pernah masuk foto. Hebatnya desa ini di situ.",
+       "b": [
+        "nenek",
+        "Yang mengantar"
+       ],
+       "p": 0.5
+      },
+      {
+       "sp": "n",
+       "t": "Seribu janji tertulis di banner. Satu porsi tertulis di perut. Besok yang mana yang dibacakan lagi? Desa ini sudah tahu jawabannya. Jawabannya: antre lagi dari nomor satu.",
+       "b": [
+        "ibu",
+        "Antre lagi!"
+       ],
+       "fx": "chime",
+       "p": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

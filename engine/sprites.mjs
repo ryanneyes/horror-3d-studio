@@ -38,6 +38,10 @@ export const CAST = {
   nenek: { n: 'NENEK', skin: SK[2], hs: 'bun', hair: '#b9bfdc', top: 'batik', c1: '#7a5aa8', c2: '#ffc93c', pants: '#5b4a6b', st: 1 },
   ojol: { n: 'OJOL', skin: SK[2], hs: 'cap', hair: '#2fa84f', top: 'jaket', c1: '#2fa84f', c2: '#ffffff', pants: '#3b3f50' },
   kameramen: { n: 'KAMERAMEN', skin: SK[1], hs: 'cap', hair: '#3a3f50', top: 'vest', c1: '#3a3f50', c2: '#cfd3e3', pants: '#2f3448' },
+  koki: { n: 'PAK ROSO', skin: SK[2], hs: 'koki', hair: '#ffffff', top: 'apron', c1: '#e9e3d0', c2: '#ffffff', pants: '#4a4f68' },
+  peternak: { n: 'PAK JAGO', skin: SK[3], hs: 'topi', hair: '#c9a24a', top: 'shirt', c1: '#d8b45a', c2: '#ffffff', pants: '#6b4a2f' },
+  sopir: { n: 'SOPIR DEDI', skin: SK[1], hs: 'cap', hair: '#ff7a1a', top: 'seragam', c1: '#d8d3c3', c2: '#2f7ab8', pants: '#3a3f50' },
+  pengawas: { n: 'BU AWASI', skin: SK[0], hs: 'bun', hair: '#2a2233', top: 'suit', c1: '#5b4a86', c2: '#ffc93c', pants: '#3a2f4a', gl: 1 },
 };
 for (let i = 0; i < 14; i++) CAST['p' + i] = { skin: SK[i % 4], hs: ['short', 'slick', 'bald', 'bob', 'hijab', 'bun', 'short'][i % 7], hair: i % 7 === 4 ? pick(['#5aa0d8', '#8fd18a', '#e8c15a'], i) : pick(['#2a2233', '#4a2f28', '#77778a'], i, 3), top: i % 5 === 3 ? 'batik' : 'suit', c1: pick(['#3b4a86', '#4a4f68', '#5b3a5e', '#2f6070', '#7a4032'], i, 5), c2: pick(['#e5484d', '#ffc93c', '#4fc95a', '#3ad6d0'], i, 7), gl: i % 4 === 1, fat: i % 3 === 0, st: i % 6 === 2 };
 for (let i = 0; i < 12; i++) CAST['w' + i] = { skin: SK[(i + 1) % 4], hs: ['short', 'hijab', 'cap', 'bun', 'messy', 'bob'][i % 6], hair: i % 6 === 1 ? pick(['#ffb14a', '#7fd4f5', '#c79bff'], i) : i % 6 === 2 ? pick(['#e5484d', '#3a7bd5'], i) : pick(['#2a2233', '#4a2f28', '#77778a'], i, 9), top: pick(['shirt', 'shirt', 'batik', 'hoodie'], i, 2), c1: pick(['#ff9540', '#4fc95a', '#5aa0d8', '#ffd45a', '#e06a8c', '#e9e3d0'], i, 4), c2: '#ffffff', pants: pick(['#3b4468', '#6b4b8a', '#5a4632'], i, 6) };
@@ -70,6 +74,7 @@ function draw(p, pose, st, mouth, blink, item) {
   if (p.hs === 'cap') { rr(g, h, 16, 13 + hy, 40, 16, 8); R(g, dh, 16, 27 + hy, 44, 4); R(g, lh, 23, 17 + hy, 10, 2); R(g, '#3a2d2a', 17, 31 + hy, 3, 6); R(g, '#3a2d2a', 52, 31 + hy, 3, 6); }
   if (p.hs === 'cone') { for (let i = 0; i < 18; i++) R(g, i % 4 === 3 ? dh : h, 36 - i * 1.6 - 1, 11 + i + hy, i * 3.2 + 2, 1); }
   if (p.hs === 'topi') { for (let i = 0; i < 7; i++) R(g, i % 3 === 2 ? dh : h, 36 - i * 3 - 1, 10 + i + hy, i * 6 + 2, 1); R(g, dh, 12, 18 + hy, 48, 3); }
+  if (p.hs === 'koki') { rr(g, '#ffffff', 20, 1 + hy, 32, 13, 5); ell(g, '#ffffff', 27, 3 + hy, 8, 6); ell(g, '#ffffff', 45, 3 + hy, 8, 6); R(g, '#e8e4da', 18, 12 + hy, 36, 4); }
   if (p.hs === 'panjang') { rr(g, h, 13, 12 + hy, 46, 52, 14); rr(g, sk, 19, 20 + hy, 34, 33, 11); R(g, h, 13, 12 + hy, 8, 40); R(g, h, 51, 12 + hy, 8, 40); rr(g, h, 16, 14 + hy, 40, 10, 6); }
   if (p.hs === 'hijab') { rr(g, h, 14, 13 + hy, 44, 44, 16); rr(g, dh, 17, 49 + hy, 38, 12, 5); rr(g, h, 19, 48 + hy, 34, 10, 5); rr(g, sk, 21, 23 + hy, 30, 28, 11); R(g, lh, 24, 16 + hy, 12, 2); R(g, dh, 50, 22 + hy, 2, 24); }
   // wajah
@@ -103,6 +108,10 @@ function draw(p, pose, st, mouth, blink, item) {
   if (item === 'payung') { line(g, C.ink, hx, hY + 4, hx, hY - 14, 2); ell(g, '#e5484d', hx, hY - 15, 15, 7); R(g, '#a62c3c', hx - 15, hY - 15, 30, 2); }
   if (item === 'tongkat') { line(g, '#8a6a4a', hx + 2, hY + 14, hx + 8, hY - 16, 2); ell(g, '#8a6a4a', hx + 8, hY - 17, 3, 3); }
   if (item === 'buku') { R(g, '#b8323f', hx - 4, hY - 10, 16, 13); R(g, '#fff', hx - 2, hY - 8, 12, 9); R(g, C.grey, hx, hY - 5, 8, 1); R(g, C.grey, hx, hY - 2, 8, 1); }
+  if (item === 'centong') { line(g, '#8b8fa8', hx, hY + 2, hx + 2, hY - 16, 2); ell(g, '#c7ccd8', hx - 2, hY - 18, 7, 4); ell(g, '#f6e3b4', hx - 2, hY - 19, 5, 2); }
+  if (item === 'rantang') { R(g, '#c7ccd8', hx - 6, hY - 16, 16, 5); R(g, '#9aa0b5', hx - 5, hY - 11, 14, 5); R(g, '#c7ccd8', hx - 6, hY - 6, 16, 5); line(g, '#8b8fa8', hx + 2, hY - 16, hx + 2, hY - 21, 2); ell(g, '#8b8fa8', hx + 2, hY - 22, 4, 3); }
+  if (item === 'papan') { R(g, '#a8733f', hx - 4, hY - 14, 15, 19); R(g, '#ffffff', hx - 2, hY - 12, 11, 15); R(g, '#8b8fa8', hx, hY - 9, 7, 1); R(g, '#8b8fa8', hx, hY - 6, 7, 1); R(g, '#c9a24a', hx + 1, hY - 15, 5, 3); }
+  if (item === 'ember') { R(g, '#d8b45a', hx - 5, hY - 8, 16, 11); R(g, '#b8933f', hx - 5, hY - 8, 16, 3); line(g, '#8b8fa8', hx - 5, hY - 8, hx + 2, hY - 14, 1); }
   if (item === 'uang') { for (let i = 0; i < 3; i++) { R(g, i === 1 ? '#7ddc86' : '#4fc95a', hx - 4 + i * 5, hY - 2 - i * 2, 12, 6); R(g, '#d8ffe0', hx - 2 + i * 5, hY - i * 2, 5, 3); } }
   return outline(g);
 }

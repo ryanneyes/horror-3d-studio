@@ -2,7 +2,7 @@
 import json,re,os,hashlib
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIX=[('SI PALING SINERGI BANGET','Si Paling Sinergi Banget'),('SI PALING SINERGI','Si Paling Sinergi'),('SI LEMOT','Si Lemot'),
-     ('SI MANTAN','Si Mantan'),('PUSING','Pusing'),('masuk SD','masuk es de'),('di HP','di ha pe'),('Huruf L.','Huruf el.')]
+     ('SI MANTAN','Si Mantan'),('PUSING','Pusing'),('masuk SD','masuk es de'),('di HP','di ha pe'),('Huruf L.','Huruf el.'),('CCTV','kamera pengawas')]
 def say(t):
     t=re.sub(r'\{([^|}]*)\|([^}]*)\}',r'\2',t)
     for a,b in FIX: t=t.replace(a,b)
@@ -15,8 +15,10 @@ def lines(d=None):
     return [(c['id'],si,li,l) for c in d['chapters'] for si,s in enumerate(c['scenes']) for li,l in enumerate(s['lines'])]
 def key(sp,t): return hashlib.sha1((sp+'|'+say(t)).encode()).hexdigest()[:16]
 def takes():
-    """10 naskah rekaman: narator per chapter, S & O masing-masing satu take."""
-    L=lines();out={'n':[l for l in L if l[3]['sp']=='N'],'o':[l for l in L if l[3]['sp']=='O'],'s':[l for l in L if l[3]['sp']=='S']};return out
+    """EP4: 10 pembicara {n,a,b,c,d,e,f,g,h,i} — hitung dinamis dari naskah."""
+    L=lines();out={}
+    for l in L: out.setdefault(l[3]['sp'],[]).append(l)
+    return out
 if __name__=='__main__':
     for k,v in takes().items():
         t='\n'.join(say(l[3]['t']) for l in v);print(f'##### {k} {len(v)} baris {len(t)} char\n{t}')
